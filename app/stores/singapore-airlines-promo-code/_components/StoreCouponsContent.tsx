@@ -44,10 +44,10 @@ interface StoreItem {
 const RELATED_STORES: StoreItem[] = [
   { name: "Airalo", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1784895740/airalo-logo_fc6u6p.webp", dealText: "Up to 20% OFF", href: "/stores/airalo-discount-code" },
   { name: "Klook", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002063/klook-logo_alzz2a.webp", dealText: "Up To 50% OFF", href: "/stores/klook-discount-code" },
-  { name: "Expedia", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1783502778/Expedia-coupon-code_k8dosy.jpg", dealText: "Up To 30% OFF", href: "/stores/expedia-promo-code" },
-  { name: "Etihad Airways", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1784784970/etihad-logo_lbl7mo.webp", dealText: "Up To 25% OFF", href: "/stores/etihad-airways-promo-code" },
-  { name: "Malaysia Airlines", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1784784971/malaysia-logo_xso2cj.webp", dealText: "Up To 20% OFF", href: "/stores/malaysia-airlines-promo-code" },
-  { name: "Booking.com", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787639269/booking-logo_dtnn30.webp", dealText: "Up To 20% OFF", href: "/stores/booking-discount-code" },
+  { name: "Expedia", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1783502778/Expedia-coupon-code_k8dosy.jpg", dealText: "Up To 30% OFF", href: "/stores/expedia-discount-code" },
+  { name: "Etihad Airways", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1784784970/etihad-logo_lbl7mo.webp", dealText: "Up To 25% OFF", href: "/stores/etihad-discount-code" },
+  { name: "Malaysia Airlines", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1784784971/malaysia-logo_xso2cj.webp", dealText: "Up To 20% OFF", href: "/stores/malaysia-airlines-discount-code" },
+  { name: "Booking.com", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787639269/booking-logo_dtnn30.webp", dealText: "Up To 20% OFF", href: "/stores/booking-promo-code" },
 ];
 
 export default function SingaporeAirlinesCouponsContent() {

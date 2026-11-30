@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/dore-and-rose-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/dore-and-rose-promo-code",
-      "en-IN": "https://www.couponsbit  .us/stores/dore-and-rose-promo-code",
+      "en-IN": "https://www.couponsbit.us/stores/dore-and-rose-promo-code",
       "x-default": "https://www.couponsbit.us/stores/dore-and-rose-promo-code",
     },
   },

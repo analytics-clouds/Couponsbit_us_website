@@ -71,7 +71,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
   };
 
   const RELATED_STORES = [
-    { name: "Kiwi.com", dealText: "Up to 50% OFF", href: "/stores/kiwicom-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494079/Kiwi.com-coupon-code_qox8uh.jpg" },
+    { name: "Kiwi.com", dealText: "Up to 50% OFF", href: "/stores/kiwi-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494079/Kiwi.com-coupon-code_qox8uh.jpg" },
     { name: "Latam Airlines", dealText: "Up to 45% OFF", href: "/stores/latam-airlines-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494079/latam-airlines-coupon-code_e5y4q7.jpg" },
     { name: "Etihad", dealText: "Up to 30% OFF", href: "/stores/etihad-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494079/Etihad-coupon-code_t63y3h.jpg" },
     { name: "Malaysia Airlines", dealText: "Up to 35% OFF", href: "/stores/malaysia-airlines-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494080/malaysia-airlines-coupon-code_zcqz8f.jpg" },

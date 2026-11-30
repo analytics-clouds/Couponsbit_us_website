@@ -50,7 +50,7 @@ const RELATED_STORES: StoreItem[] = [
   { name: "Instacart",  logo: "https://res.cloudinary.com/couponsbit/image/upload/v1788868873/instacart-logo_yhmlhq.webp",      dealText: "Save $20 + Free Delivery", href: "/stores/instacart-promo-code" },
 ];
 
-const STORE_URL = "https://tetr.io";
+const STORE_URL = "https://performance.gotrackier.com/click?campaign_id=5060&pub_id=1015";
 
 export default function TetrCouponsContent() {
   const [activeSlide, setActiveSlide] = useState(0);

@@ -788,7 +788,34 @@ export default function NuagewearCouponsContent() {
   </div>
 </section>
 
-        
+{/* Shop by City */}
+<section className="py-8 bg-[#f9f9f9] border-t border-[#f0f0f0]">
+  <div className="container mx-auto px-4 max-w-6xl">
+    <h2 className="text-black font-extrabold text-xl mb-5">Shop Nuagewear by City</h2>
+    <div className="flex flex-wrap gap-3">
+      {[
+        { name: "Atlanta",       href: "/stores/nuage-discount-code/atlanta"       },
+        { name: "Austin",        href: "/stores/nuage-discount-code/austin"        },
+        { name: "Boston",        href: "/stores/nuage-discount-code/boston"        },
+        { name: "Dallas",        href: "/stores/nuage-discount-code/dallas"        },
+        { name: "Los Angeles",   href: "/stores/nuage-discount-code/los-angeles"   },
+        { name: "Miami",         href: "/stores/nuage-discount-code/miami"         },
+        { name: "New York",      href: "/stores/nuage-discount-code/new-york"      },
+        { name: "San Francisco", href: "/stores/nuage-discount-code/san-francisco" },
+        { name: "Seattle",       href: "/stores/nuage-discount-code/seattle"       },
+      ].map((city) => (
+        <a
+          key={city.href}
+          href={city.href}
+          className="bg-white border border-[#e5e7eb] rounded-full px-5 py-2 text-sm font-semibold text-[#061b3a] hover:border-[#056bfa] hover:text-[#056bfa] transition-colors duration-200"
+        >
+          {city.name}
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
       </main>
 
       <Footer />

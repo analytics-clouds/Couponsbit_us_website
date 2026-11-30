@@ -25,7 +25,7 @@ const RELATED_STORES: StoreItem[] = [
   { name: "Amazon", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/amazon-logo_vt811s.webp", dealText: "Up To 52% OFF", href: "/stores/amazon-discount-code" },
   { name: "Harry and David", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1793688836/harryand-david-logo_psaq9y.webp", dealText: "Up To 30% OFF", href: "/stores/harry-and-david-promo-code" },
   { name: "Walmart", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787571687/walmart-logo_dpz4ux.webp", dealText: "Up To 50% OFF", href: "/stores/walmart-promo-code" },
-  { name: "Target", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787571687/target-logo_ereq8r.webp", dealText: "Up To 40% OFF", href: "/stores/target-promo-code" },
+  { name: "Target", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787571687/target-logo_ereq8r.webp", dealText: "Up To 40% OFF", href: "/stores/target-discount-code" },
   { name: "Vuori", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1793688836/vuori_euoigj.webp", dealText: "20% OFF First Order", href: "/stores/vuori-discount-code" },
 ];
 
@@ -227,11 +227,11 @@ export default function NespressoCouponsContent() {
                   <h3 className="text-black font-black text-lg mb-6">Top Categories</h3>
                   <div className="space-y-1">
                     {[
-                      { icon: Coffee, name: "Coffee Machines", count: "20+", color: "text-red-700", href: "/categories/more" },
-                      { icon: Package, name: "Coffee Capsules", count: "30+", color: "text-blue-500", href: "/categories/more" },
-                      { icon: Gift, name: "Gift Sets", count: "10+", color: "text-green-500", href: "/categories/more" },
-                      { icon: Recycle, name: "Refurbished", count: "8+", color: "text-teal-500", href: "/categories/more" },
-                      { icon: Search, name: "Accessories", count: "15+", color: "text-orange-500", href: "/categories/more" },
+                      { icon: Coffee, name: "Coffee Machines", count: "20+", color: "text-red-700", href: "/categories/" },
+                      { icon: Package, name: "Coffee Capsules", count: "30+", color: "text-blue-500", href: "/categories/" },
+                      { icon: Gift, name: "Gift Sets", count: "10+", color: "text-green-500", href: "/categories/" },
+                      { icon: Recycle, name: "Refurbished", count: "8+", color: "text-teal-500", href: "/categories/" },
+                      { icon: Search, name: "Accessories", count: "15+", color: "text-orange-500", href: "/categories/" },
                     ].map((cat, i) => (
                       <Link key={i} href={cat.href} className="flex items-center justify-between py-3 border-b border-[#f0f0f0] last:border-0 group cursor-pointer">
                         <div className="flex items-center gap-3">
