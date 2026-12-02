@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import TplinkCouponsContent from "./_components/StoreCouponsContent";
 import { TPLINK_COUPONS } from "./_components/offers";
 
-const TITLE = "TP-Link Promo Code: Up to 50% OFF Smart Devices | Nov 2026";
+const TITLE = "TP-Link Promo Code: Up to 50% OFF Smart Devices | Dec 2026";
 const DESCRIPTION =
-  "Use TP-Link Promo Code and TP-Link Discount Code to save 50% on Tapo products and 45% on Deco Wi-Fi systems. Verified Nov 2026 deals.";
+  "Use TP-Link Promo Code and TP-Link Discount Code to save 50% on Tapo products and 45% on Deco Wi-Fi systems. Verified Dec 2026 deals.";
 const CANONICAL = "https://www.couponsbit.us/stores/tplink-promo-code";
 
 export const metadata: Metadata = {
@@ -79,7 +79,6 @@ const storeOffers = TPLINK_COUPONS.map((coupon, index) => ({
     priceCurrency: "USD",
     price: "0",
     ...(coupon.validTill && { validThrough: coupon.validTill }),
-    ...(coupon.code && { couponCode: coupon.code }),
   },
 }));
 
@@ -94,7 +93,7 @@ const tplinkSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
     },

@@ -256,7 +256,7 @@ export default function TplinkCouponsContent() {
                       </span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Upgrade your smart home with TP-Link Promo Code savings, including up to 50% off Tapo devices and 45% off Deco Wi-Fi 7 systems. TP-Link Discount Code offers also include 30% off robot vacuums, 42% off security camera packs, and Buy 2 Get 2 Free on MagCam C425 cameras. Shop smart cameras, networking gear, and automated cleaning devices with hand-picked deals. Verified codes are updated for Nov 2026, helping shoppers find tested savings on top TP-Link products.
+                      Upgrade your smart home with TP-Link Promo Code savings, including up to 50% off Tapo devices and 45% off Deco Wi-Fi 7 systems. TP-Link Discount Code offers also include 30% off robot vacuums, 42% off security camera packs, and Buy 2 Get 2 Free on MagCam C425 cameras. Shop smart cameras, networking gear, and automated cleaning devices with hand-picked deals. Verified codes are updated for Dec 2026, helping shoppers find tested savings on top TP-Link products.
                     </p>
                     <a
                       href={STORE_URL}

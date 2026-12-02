@@ -249,7 +249,7 @@ export default function LordhairCouponsContent() {
                       </span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Find better value on hair replacement solutions with the latest Lordhair promo code and Lordhair discount code offers in Nov 2026. Save 35% on hair systems, get up to $100 off exclusive hair systems, or take $45 off select hair system purchases. You can also explore men’s wigs up to 25% off and featured systems like SuperSkin-V for $249. Our verified codes are regularly updated, helping you save on wigs, hairpieces, and custom hair solutions.
+                      Find better value on hair replacement solutions with the latest Lordhair promo code and Lordhair discount code offers in Dec 2026. Save 35% on hair systems, get up to $100 off exclusive hair systems, or take $45 off select hair system purchases. You can also explore men’s wigs up to 25% off and featured systems like SuperSkin-V for $249. Our verified codes are regularly updated, helping you save on wigs, hairpieces, and custom hair solutions.
                     </p>
                     <a
                       href={STORE_URL}

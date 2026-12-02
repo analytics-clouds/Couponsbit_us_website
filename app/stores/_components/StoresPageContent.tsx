@@ -31,7 +31,8 @@ import {
   Car,
   BedDouble,
   Glasses,
-  Shirt
+  Shirt,
+  Gift
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -295,6 +296,7 @@ export default function StoresPageContent() {
                     { label: "Hotels & Accommodation",  count: "40+",  icon: BedDouble,         href: "/categories/hotels" },
                     { label: "Eyewear",                 count: "30+",  icon: Glasses,           href: "/categories/eyewear" },
                     { label: "Fashion",                 count: "200+", icon: Shirt,             href: "/categories/fashion" },
+                    { label: "Gift Cards",              count: "20+",  icon: Gift,              href: "/categories/gift" },
                   ].map((cat, idx) => {
                     const IconComp = cat.icon;
                     return (

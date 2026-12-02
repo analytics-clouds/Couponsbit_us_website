@@ -175,7 +175,7 @@ export default function StubHubCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(18k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
-                      Save more on live events with the latest StubHub Discount Code and StubHub Promo Code for November 2026. Enjoy 10% OFF sitewide ticket orders over $40 or get $20 OFF your first booking as a new customer. Students can also save $25 OFF eligible ticket purchases. Browse verified StubHub deals on NBA Playoffs, The Lion King, Under The Big Sky Festival, rock concerts, sports events, theater shows, and thousands of live experiences at great prices.
+                      Save more on live events with the latest StubHub Discount Code and StubHub Promo Code for December 2026. Enjoy 10% OFF sitewide ticket orders over $40 or get $20 OFF your first booking as a new customer. Students can also save $25 OFF eligible ticket purchases. Browse verified StubHub deals on NBA Playoffs, The Lion King, Under The Big Sky Festival, rock concerts, sports events, theater shows, and thousands of live experiences at great prices.
                     </p>
                     <a
                       href="https://stubhub.prf.hn/click/camref:1100l4aspZ/pubref:1015"

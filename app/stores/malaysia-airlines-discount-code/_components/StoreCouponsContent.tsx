@@ -170,7 +170,7 @@ export default function MalaysiaAirlinesCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking for the latest Malaysia Airlines promo code? Save up to 35% on international flights with verified offers available throughout Nov 2026. Enjoy up to 35% off select international routes, an extra 5% off eligible flight bookings, and earn 2X Enrich Points on qualifying reservations. You can also find one-way fares from $399 and exclusive savings on online bookings and payments. Browse the latest Malaysia Airlines discount codes, coupons, and travel deals for your next journey.
+                      Looking for the latest Malaysia Airlines promo code? Save up to 35% on international flights with verified offers available throughout Dec 2026. Enjoy up to 35% off select international routes, an extra 5% off eligible flight bookings, and earn 2X Enrich Points on qualifying reservations. You can also find one-way fares from $399 and exclusive savings on online bookings and payments. Browse the latest Malaysia Airlines discount codes, coupons, and travel deals for your next journey.
                     </p>
                     <a
                       href="https://malaysiaairlines.sjv.io/c/4303217/1728493/20075?subId1=1015"

@@ -170,7 +170,7 @@ export default function WishCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking for the latest Wish promo code? Save up to 67% on trending products with verified offers throughout Nov 2026. Enjoy 67% off the Flower Bee Fidget Ring, up to 60% off Daily Deals, plus discounts on pet beds, charging cables, scooter accessories, reading glasses, voice recorders, and more. Whether you're shopping for home essentials, electronics, pet supplies, fashion, or unique gadgets, Wish offers incredible value with the latest discount codes, coupons, and limited-time deals across thousands of products.
+                      Looking for the latest Wish promo code? Save up to 67% on trending products with verified offers throughout Dec 2026. Enjoy 67% off the Flower Bee Fidget Ring, up to 60% off Daily Deals, plus discounts on pet beds, charging cables, scooter accessories, reading glasses, voice recorders, and more. Whether you're shopping for home essentials, electronics, pet supplies, fashion, or unique gadgets, Wish offers incredible value with the latest discount codes, coupons, and limited-time deals across thousands of products.
                     </p>
                     <a
                       href="https://performance.gotrackier.com/click?campaign_id=3168&pub_id=1015"

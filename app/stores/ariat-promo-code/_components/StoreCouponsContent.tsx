@@ -89,7 +89,7 @@ export default function AriatCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(6.8k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more on premium western wear with the latest Ariat Promo Code offers this Nov 2026. Enjoy an extra 25% off select items, an extra 20% off sale styles, or shop sale products from just $9. You can also grab 15% off eligible orders, 10% off your first purchase, and free rush shipping on orders over $250. We regularly verify every Ariat Discount Code, making it easy to find tested savings on boots, apparel, accessories, and outdoor gear.
+                      Save more on premium western wear with the latest Ariat Promo Code offers this Dec 2026. Enjoy an extra 25% off select items, an extra 20% off sale styles, or shop sale products from just $9. You can also grab 15% off eligible orders, 10% off your first purchase, and free rush shipping on orders over $250. We regularly verify every Ariat Discount Code, making it easy to find tested savings on boots, apparel, accessories, and outdoor gear.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors">
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />

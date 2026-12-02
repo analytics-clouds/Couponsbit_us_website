@@ -122,7 +122,7 @@ export default function CrocsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(18.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Crocs Promo Code deals make it easy to save on comfortable footwear, with up to 75% off select shoes, sandals, and accessories plus styles from just $19.99. I’ve reviewed these hand-picked offers to highlight women’s footwear at up to 50% off, Buy 3 and save 30%, and free shipping on orders over $34.99. Crocs Discount Code savings in Nov 2026 also include Jibbitz charms, kids’ styles, and popular collaborations. These verified deals help shoppers enjoy everyday comfort for less.
+                      Crocs Promo Code deals make it easy to save on comfortable footwear, with up to 75% off select shoes, sandals, and accessories plus styles from just $19.99. I’ve reviewed these hand-picked offers to highlight women’s footwear at up to 50% off, Buy 3 and save 30%, and free shipping on orders over $34.99. Crocs Discount Code savings in Dec 2026 also include Jibbitz charms, kids’ styles, and popular collaborations. These verified deals help shoppers enjoy everyday comfort for less.
                     </p>
                     <a
                       href={STORE_URL}

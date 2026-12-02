@@ -152,7 +152,7 @@ export default function AporroCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(19.6k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Refresh your jewellery collection with the latest Aporro promo code and get $50 off when you sign up for emails. You can also save 45% on the S925 Baguette Mix Halo Stud Earrings or shop the 2-Chain Combo for just $99. These verified discount code offers are regularly updated for Nov 2026, helping you save on chains, pendants, earrings, and stylish jewellery designed for everyday wear and special occasions.
+                      Refresh your jewellery collection with the latest Aporro promo code and get $50 off when you sign up for emails. You can also save 45% on the S925 Baguette Mix Halo Stud Earrings or shop the 2-Chain Combo for just $99. These verified discount code offers are regularly updated for Dec 2026, helping you save on chains, pendants, earrings, and stylish jewellery designed for everyday wear and special occasions.
                     </p>
                     <a
                       href={STORE_URL}

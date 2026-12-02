@@ -173,7 +173,7 @@ export default function CarCoversCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Protect your vehicle for less with the latest CarCovers promo code and enjoy up to 50% off clearance items plus 15% off eligible storewide purchases. You can also save $30 on Platinum and Black Satin Shield Covers or grab free standard shipping on qualifying orders. These verified discount code offers are regularly updated for Nov 2026, making it easy to save on car covers, truck covers, SUV covers, and premium detailing accessories while shopping with confidence.
+                      Protect your vehicle for less with the latest CarCovers promo code and enjoy up to 50% off clearance items plus 15% off eligible storewide purchases. You can also save $30 on Platinum and Black Satin Shield Covers or grab free standard shipping on qualifying orders. These verified discount code offers are regularly updated for Dec 2026, making it easy to save on car covers, truck covers, SUV covers, and premium detailing accessories while shopping with confidence.
                     </p>
                     <a
                       href="https://Carcovers.prf.hn/click/camref:1011l57tdq/pubref:1015"

@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import TetrCouponsContent from "./_components/StoreCouponsContent";
 import { TETR_COUPONS } from "./_components/offers";
 
-const TITLE = "Tetr Promo Code: Global Programs From $33,000 | Nov 2026";
+const TITLE = "Tetr Promo Code: Global Programs From $33,000 | Dec 2026";
 const DESCRIPTION =
-  "Explore a Tetr promo code and discover the latest discount code offers on global education programs from USD 33,000. Verified opportunities for Nov 2026.";
+  "Explore a Tetr promo code and discover the latest discount code offers on global education programs from USD 33,000. Verified opportunities for Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -82,7 +82,7 @@ const tetrSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-20",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

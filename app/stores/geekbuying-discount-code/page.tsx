@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import { GEEKBUYING_COUPONS } from "./_components/offers";
 import GeekbuyingCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Geekbuying Promo Code: Up to 56% Off | Nov 2026";
-const DESCRIPTION = "Save up to 56% with the latest Geekbuying promo code and discount code. Get 40% off charging stations, scooters, laser engravers, and more this Nov 2026.";
+const TITLE = "Geekbuying Promo Code: Up to 56% Off | Dec 2026";
+const DESCRIPTION = "Save up to 56% with the latest Geekbuying promo code and discount code. Get 40% off charging stations, scooters, laser engravers, and more this Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -75,7 +75,7 @@ const geekbuyingSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       datePublished: "2026-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

@@ -173,7 +173,7 @@ export default function DellCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking for the latest Dell discount code? Save up to $1,700 on Dell gaming PCs and enjoy up to $1,100 off the premium Dell XPS 16. You'll also find verified deals on laptops, desktops, monitors, accessories, and business PCs throughout Nov 2026. Whether you're a student, gamer, professional, or business user, Dell offers exclusive discounts, education savings, and limited-time promotions to help you upgrade your setup while spending less.
+                      Looking for the latest Dell discount code? Save up to $1,700 on Dell gaming PCs and enjoy up to $1,100 off the premium Dell XPS 16. You'll also find verified deals on laptops, desktops, monitors, accessories, and business PCs throughout Dec 2026. Whether you're a student, gamer, professional, or business user, Dell offers exclusive discounts, education savings, and limited-time promotions to help you upgrade your setup while spending less.
                     </p>
                     <a
                       href="https://www.anrdoezrs.net/click-100938140-15735549?sid=1015"

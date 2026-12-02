@@ -5,10 +5,10 @@ import { GAMMA_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Gamma Promo Code: 30% Off Subscriptions + Plan Savings | Nov 2026",
+    absolute: "Gamma Promo Code: 30% Off Subscriptions + Plan Savings | Dec 2026",
   },
   description:
-    "Use a Gamma Promo Code and Gamma Discount Code to save 30% with code M and E30 on eligible purchases. Verified Nov 2026 offers with plan savings. Save now.",
+    "Use a Gamma Promo Code and Gamma Discount Code to save 30% with code M and E30 on eligible purchases. Verified Dec 2026 offers with plan savings. Save now.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/gamma-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/gamma-discount-code",
-    title: "Gamma Promo Code: 30% Off Subscriptions + Plan Savings | Nov 2026",
+    title: "Gamma Promo Code: 30% Off Subscriptions + Plan Savings | Dec 2026",
     description:
-      "Use a Gamma Promo Code and Gamma Discount Code to save 30% with code M and E30 on eligible purchases. Verified Nov 2026 offers with plan savings. Save now.",
+      "Use a Gamma Promo Code and Gamma Discount Code to save 30% with code M and E30 on eligible purchases. Verified Dec 2026 offers with plan savings. Save now.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Gamma Promo Code: 30% Off Subscriptions + Plan Savings | Nov 2026",
+    title: "Gamma Promo Code: 30% Off Subscriptions + Plan Savings | Dec 2026",
     description:
-      "Use a Gamma Promo Code and Gamma Discount Code to save 30% with code M and E30 on eligible purchases. Verified Nov 2026 offers with plan savings. Save now.",
+      "Use a Gamma Promo Code and Gamma Discount Code to save 30% with code M and E30 on eligible purchases. Verified Dec 2026 offers with plan savings. Save now.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1791437484/gamma-logo_zh4kj5.webp"],
     site: "@couponsbit",
   },
@@ -63,12 +63,12 @@ const gammaSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/gamma-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/gamma-discount-code",
-      name: "Gamma Promo Code: 30% Off Subscriptions + Plan Savings | Nov 2026",
+      name: "Gamma Promo Code: 30% Off Subscriptions + Plan Savings | Dec 2026",
       description:
-        "Use a Gamma Promo Code and Gamma Discount Code to save 30% with code M and E30 on eligible purchases. Verified Nov 2026 offers with plan savings. Save now.",
+        "Use a Gamma Promo Code and Gamma Discount Code to save 30% with code M and E30 on eligible purchases. Verified Dec 2026 offers with plan savings. Save now.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/gamma-discount-code#breadcrumb" },

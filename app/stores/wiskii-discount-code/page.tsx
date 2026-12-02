@@ -5,10 +5,10 @@ import { WISKII_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Wiskii Promo Code: 67% Off Flower Bee Fidget Ring | Nov 2026",
+    absolute: "Wiskii Promo Code: 67% Off Flower Bee Fidget Ring | Dec 2026",
   },
   description:
-    "Save with a Wiskii promo code and Wiskii discount code on a Flower Bee Fidget Ring at 67% off and DIY Rhinestone Nail Art Stones from $3.12. Verified Nov 2026 deals.",
+    "Save with a Wiskii promo code and Wiskii discount code on a Flower Bee Fidget Ring at 67% off and DIY Rhinestone Nail Art Stones from $3.12. Verified Dec 2026 deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/wiskii-discount-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/wiskii-discount-code",
-    title: "Wiskii Promo Code: 67% Off Flower Bee Fidget Ring | Nov 2026",
+    title: "Wiskii Promo Code: 67% Off Flower Bee Fidget Ring | Dec 2026",
     description:
-      "Save with a Wiskii promo code and Wiskii discount code on a Flower Bee Fidget Ring at 67% off and DIY Rhinestone Nail Art Stones from $3.12. Verified Nov 2026 deals.",
+      "Save with a Wiskii promo code and Wiskii discount code on a Flower Bee Fidget Ring at 67% off and DIY Rhinestone Nail Art Stones from $3.12. Verified Dec 2026 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Wiskii Promo Code: 67% Off Flower Bee Fidget Ring | Nov 2026",
+    title: "Wiskii Promo Code: 67% Off Flower Bee Fidget Ring | Dec 2026",
     description:
-      "Save with a Wiskii promo code and Wiskii discount code on a Flower Bee Fidget Ring at 67% off and DIY Rhinestone Nail Art Stones from $3.12. Verified Nov 2026 deals.",
+      "Save with a Wiskii promo code and Wiskii discount code on a Flower Bee Fidget Ring at 67% off and DIY Rhinestone Nail Art Stones from $3.12. Verified Dec 2026 deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1784699426/wishki-logo_qveoyb.webp"],
     site: "@couponsbit",
   },
@@ -66,12 +66,12 @@ const wishkiSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/wiskii-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/wiskii-discount-code",
-      name: "Wiskii Promo Code: 67% Off Flower Bee Fidget Ring | Nov 2026",
+      name: "Wiskii Promo Code: 67% Off Flower Bee Fidget Ring | Dec 2026",
       description:
-        "Save with a Wiskii promo code and Wiskii discount code on a Flower Bee Fidget Ring at 67% off and DIY Rhinestone Nail Art Stones from $3.12. Verified Nov 2026 deals.",
+        "Save with a Wiskii promo code and Wiskii discount code on a Flower Bee Fidget Ring at 67% off and DIY Rhinestone Nail Art Stones from $3.12. Verified Dec 2026 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

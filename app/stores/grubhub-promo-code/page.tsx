@@ -5,10 +5,10 @@ import { GRUBHUB_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Grubhub Promo Code: 80% OFF on Food Orders | Nov 2026",
+    absolute: "Grubhub Promo Code: 80% OFF on Food Orders | Dec 2026",
   },
   description:
-    "Use Grubhub Promo Code and Grubhub Discount Code to get 80% off orders and 25% off $15+ new diner purchases. Verified Nov 2026 deals.",
+    "Use Grubhub Promo Code and Grubhub Discount Code to get 80% off orders and 25% off $15+ new diner purchases. Verified Dec 2026 deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/grubhub-promo-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/grubhub-promo-code",
-    title: "Grubhub Promo Code: 80% OFF on Food Orders | Nov 2026",
+    title: "Grubhub Promo Code: 80% OFF on Food Orders | Dec 2026",
     description:
-      "Use Grubhub Promo Code and Grubhub Discount Code to get 80% off orders and 25% off $15+ new diner purchases. Verified Nov 2026 deals.",
+      "Use Grubhub Promo Code and Grubhub Discount Code to get 80% off orders and 25% off $15+ new diner purchases. Verified Dec 2026 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Grubhub Promo Code: 80% OFF on Food Orders | Nov 2026",
+    title: "Grubhub Promo Code: 80% OFF on Food Orders | Dec 2026",
     description:
-      "Use Grubhub Promo Code and Grubhub Discount Code to get 80% off orders and 25% off $15+ new diner purchases. Verified Nov 2026 deals.",
+      "Use Grubhub Promo Code and Grubhub Discount Code to get 80% off orders and 25% off $15+ new diner purchases. Verified Dec 2026 deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1788868873/grubhub-logo_zzagn2.webp"],
     site: "@couponsbit",
   },
@@ -76,12 +76,12 @@ const grubhubSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/grubhub-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/grubhub-promo-code",
-      name: "Grubhub Promo Code: 80% OFF on Food Orders | Nov 2026",
+      name: "Grubhub Promo Code: 80% OFF on Food Orders | Dec 2026",
       description:
-        "Use Grubhub Promo Code and Grubhub Discount Code to get 80% off orders and 25% off $15+ new diner purchases. Verified Nov 2026 deals.",
+        "Use Grubhub Promo Code and Grubhub Discount Code to get 80% off orders and 25% off $15+ new diner purchases. Verified Dec 2026 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/grubhub-promo-code#breadcrumb" },
     },

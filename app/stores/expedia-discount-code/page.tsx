@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
 import { EXPEDIA_COUPONS } from "./_components/offers";
 
-const TITLE = "Expedia USA Discount Code: 40% Off + $464 Off | Nov 2026";
-const DESCRIPTION = "Save up to 40% with the latest Expedia USA discount code. Get up to $464 off hotels, plus verified deals on flights, car rentals, and vacation packages this Nov 2026.";
+const TITLE = "Expedia USA Discount Code: 40% Off + $464 Off | Dec 2026";
+const DESCRIPTION = "Save up to 40% with the latest Expedia USA discount code. Get up to $464 off hotels, plus verified deals on flights, car rentals, and vacation packages this Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1783502778/Expedia-coupon-code_k8dosy.jpg",
         width: 1200,
         height: 630,
-        alt: "Expedia Promo Codes & Travel Deals November 2026",
+        alt: "Expedia Promo Codes & Travel Deals December 2026",
       },
     ],
   },
@@ -143,7 +143,7 @@ export default function ExpediaPage() {
           "@type": "ItemList",
           "@id": "https://www.couponsbit.us/stores/expedia-discount-code#itemlist",
           name: "Expedia Coupon Codes & Deals",
-          description: "All verified Expedia promo codes, hotel discounts, and travel deals for November 2026.",
+          description: "All verified Expedia promo codes, hotel discounts, and travel deals for December 2026.",
           numberOfItems: EXPEDIA_COUPONS.length,
           itemListElement: storeOffers.map((offer, index) => ({
             "@type": "ListItem",

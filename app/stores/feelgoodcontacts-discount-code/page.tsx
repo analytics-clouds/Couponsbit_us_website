@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import FeelGoodContactsCouponsContent from "./_components/StoreCouponsContent";
 import { FEELGOOD_COUPONS } from "./_components/offers";
 
-const TITLE = "Feel Good Contacts Discount Code: 70% OFF Glasses | Nov 2026";
+const TITLE = "Feel Good Contacts Discount Code: 70% OFF Glasses | Dec 2026";
 const DESCRIPTION =
-  "Get the latest Feel Good Contacts Discount Code and Feel Good Contacts Promo Code for November 2026. Save up to 70% OFF glasses, 50% OFF contact lenses, and more.";
+  "Get the latest Feel Good Contacts Discount Code and Feel Good Contacts Promo Code for December 2026. Save up to 70% OFF glasses, 50% OFF contact lenses, and more.";
 
 export const metadata: Metadata = {
   title: {
@@ -115,7 +115,7 @@ const feelgoodSchema = {
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       about: { "@type": "Brand", name: "Feel Good Contacts" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-11",
+      dateModified: "2026-12-02",
       inLanguage: "en-GB",
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code#breadcrumb" },
     },
@@ -132,7 +132,7 @@ const feelgoodSchema = {
       "@type": "ItemList",
       "@id": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code#itemlist",
       name: "Feel Good Contacts Discount Codes & Offers",
-      description: "Latest verified Feel Good Contacts coupon codes and promo deals for November 2026.",
+      description: "Latest verified Feel Good Contacts coupon codes and promo deals for December 2026.",
       numberOfItems: FEELGOOD_COUPONS.length,
       itemListElement: feelgoodOffers,
     },

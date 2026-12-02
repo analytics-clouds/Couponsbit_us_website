@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import UdemyCouponsContent from "./_components/StoreCouponsContent";
 import { UDEMY_COUPONS } from "./_components/offers";
 
-const TITLE = "Udemy Discount Code: Get Up to 85% OFF Courses | Nov 2026";
+const TITLE = "Udemy Discount Code: Get Up to 85% OFF Courses | Dec 2026";
 const DESCRIPTION =
-  "Get the latest Udemy Discount Code and Udemy Promo Code for November 2026. Save up to 85% OFF online courses or enjoy 100% FREE select courses.";
+  "Get the latest Udemy Discount Code and Udemy Promo Code for December 2026. Save up to 85% OFF online courses or enjoy 100% FREE select courses.";
 
 export const metadata: Metadata = {
   title: {
@@ -106,7 +106,7 @@ const udemySchema = {
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       about: { "@type": "Brand", name: "Udemy" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-11",
+      dateModified: "2026-12-02",
       inLanguage: "en-US",
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/udemy-discount-code#breadcrumb" },
     },
@@ -123,7 +123,7 @@ const udemySchema = {
       "@type": "ItemList",
       "@id": "https://www.couponsbit.us/stores/udemy-discount-code#itemlist",
       name: "Udemy Discount Codes & Offers",
-      description: "Latest verified Udemy coupon codes and promo deals for November 2026.",
+      description: "Latest verified Udemy coupon codes and promo deals for December 2026.",
       numberOfItems: UDEMY_COUPONS.length,
       itemListElement: udemyOffers,
     },

@@ -122,7 +122,7 @@ export default function SephoraCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(21.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Sephora Promo Code shoppers can find beauty savings with up to 50% off skincare and beauty products, plus Colorful Blush for just $7 during select deals. Sephora Discount Code offers also include up to 30% off value sets and best sellers starting at $15.80. I recommend these verified offers for Nov 2026 beauty shoppers exploring makeup, fragrance, haircare, and skincare essentials. Tested deals make it easier to refresh your routine while choosing products from trusted collections.
+                      Sephora Promo Code shoppers can find beauty savings with up to 50% off skincare and beauty products, plus Colorful Blush for just $7 during select deals. Sephora Discount Code offers also include up to 30% off value sets and best sellers starting at $15.80. I recommend these verified offers for Dec 2026 beauty shoppers exploring makeup, fragrance, haircare, and skincare essentials. Tested deals make it easier to refresh your routine while choosing products from trusted collections.
                     </p>
                     <a
                       href={STORE_URL}

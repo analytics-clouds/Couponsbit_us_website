@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import UpworkCouponsContent from "./_components/StoreCouponsContent";
 import { UPWORK_COUPONS } from "./_components/offers";
 
-const TITLE = "Upwork Promo Code: 50% Off + Plan from $19.99 | Nov 2026";
-const DESCRIPTION = "Use the latest Upwork promo code and discount code to get 50% off your first Plus Membership month or subscribe from just $19.99/month. Verified for Nov 2026.";
+const TITLE = "Upwork Promo Code: 50% Off + Plan from $19.99 | Dec 2026";
+const DESCRIPTION = "Use the latest Upwork promo code and discount code to get 50% off your first Plus Membership month or subscribe from just $19.99/month. Verified for Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -75,7 +75,7 @@ const upworkSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       datePublished: "2026-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

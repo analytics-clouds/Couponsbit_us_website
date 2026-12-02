@@ -167,7 +167,7 @@ export default function SimbyeCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(2.1k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
-                      Stay connected worldwide for less with a Simbye promo code in Nov 2026. Verified offers include up to 35% off eligible travel eSIM plans, 20% off selected eSIM purchases, and 15% off your first order. Looking for a discount code? Simbye provides digital eSIM plans for international travel, making it easy to access mobile data without a physical SIM card. We regularly update these verified deals to help travelers save on reliable global connectivity.
+                      Stay connected worldwide for less with a Simbye promo code in Dec 2026. Verified offers include up to 35% off eligible travel eSIM plans, 20% off selected eSIM purchases, and 15% off your first order. Looking for a discount code? Simbye provides digital eSIM plans for international travel, making it easy to access mobile data without a physical SIM card. We regularly update these verified deals to help travelers save on reliable global connectivity.
                     </p>
                     <a
                       href={STORE_URL}

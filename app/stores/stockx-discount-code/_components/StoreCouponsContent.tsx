@@ -108,7 +108,7 @@ export default function StockXCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(5.8k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      StockX Promo Code shoppers can find lower prices with up to 60% off accessories and 50% off select apparel from top brands. StockX Discount Code offers also include sneakers starting at $56 and savings of up to 40% on popular sneaker styles. I recommend these verified deals for Nov 2026 buyers searching for sneakers, clothing, bags, and accessories. Tested offers help shoppers compare listings and secure branded products at prices below typical retail costs.
+                      StockX Promo Code shoppers can find lower prices with up to 60% off accessories and 50% off select apparel from top brands. StockX Discount Code offers also include sneakers starting at $56 and savings of up to 40% on popular sneaker styles. I recommend these verified deals for Dec 2026 buyers searching for sneakers, clothing, bags, and accessories. Tested offers help shoppers compare listings and secure branded products at prices below typical retail costs.
                     </p>
                     <a
                       href={STORE_URL}

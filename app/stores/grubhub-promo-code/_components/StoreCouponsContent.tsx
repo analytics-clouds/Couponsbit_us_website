@@ -123,7 +123,7 @@ export default function GrubhubCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(18.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Food lovers can enjoy Grubhub Promo Code savings with up to 80% off eligible orders and 25% off $15+ purchases for new diners. Grubhub Discount Code offers also include $8 off dinner orders over $30, $5 off lunch specials, and free delivery with Grubhub+. From restaurant meals and pizza to Mexican food and breakfast options, these hand-picked deals help reduce delivery costs. Verified codes are updated for Nov 2026, giving customers tested savings on convenient food orders.
+                      Food lovers can enjoy Grubhub Promo Code savings with up to 80% off eligible orders and 25% off $15+ purchases for new diners. Grubhub Discount Code offers also include $8 off dinner orders over $30, $5 off lunch specials, and free delivery with Grubhub+. From restaurant meals and pizza to Mexican food and breakfast options, these hand-picked deals help reduce delivery costs. Verified codes are updated for Dec 2026, giving customers tested savings on convenient food orders.
                     </p>
                     <a
                       href={STORE_URL}

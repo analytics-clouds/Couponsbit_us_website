@@ -169,7 +169,7 @@ export default function LoveJerkyCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Use a LovesJerkyCo Promo Code or LovesJerkyCo Discount Code to save on premium jerky, seasonings, and snack bundles this Nov 2026. Our regularly updated offers include up to 15% off sitewide, free shipping on orders over $66, and the 6-Flavour Sample Pack for just $50. You can also shop Red Chili Powder from $10 and popular seasonings from $24. Wondering how much you can save at LovesJerkyCo? Check our verified offers before placing your order to maximize your savings.
+                      Use a LovesJerkyCo Promo Code or LovesJerkyCo Discount Code to save on premium jerky, seasonings, and snack bundles this Dec 2026. Our regularly updated offers include up to 15% off sitewide, free shipping on orders over $66, and the 6-Flavour Sample Pack for just $50. You can also shop Red Chili Powder from $10 and popular seasonings from $24. Wondering how much you can save at LovesJerkyCo? Check our verified offers before placing your order to maximize your savings.
                     </p>
                     <a
                       href="https://lovesjerkyco.pxf.io/VOV7Ja"

@@ -5,10 +5,10 @@ import { ATT_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "AT&T Promo Code: Up to $1,900 Off Phones | Nov 2026",
+    absolute: "AT&T Promo Code: Up to $1,900 Off Phones | Dec 2026",
   },
   description:
-    "Save with AT&T Promo Code offers featuring $1,900 off Galaxy Z Fold8 Ultra and $1,200 off iPhone 18 Pro Max. Get a verified AT&T Discount Code Nov 2026.",
+    "Save with AT&T Promo Code offers featuring $1,900 off Galaxy Z Fold8 Ultra and $1,200 off iPhone 18 Pro Max. Get a verified AT&T Discount Code Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/att-promo-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/att-promo-code",
-    title: "AT&T Promo Code: Up to $1,900 Off Phones | Nov 2026",
+    title: "AT&T Promo Code: Up to $1,900 Off Phones | Dec 2026",
     description:
-      "Save with AT&T Promo Code offers featuring $1,900 off Galaxy Z Fold8 Ultra and $1,200 off iPhone 18 Pro Max. Get a verified AT&T Discount Code Nov 2026.",
+      "Save with AT&T Promo Code offers featuring $1,900 off Galaxy Z Fold8 Ultra and $1,200 off iPhone 18 Pro Max. Get a verified AT&T Discount Code Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "AT&T Promo Code: Up to $1,900 Off Phones | Nov 2026",
+    title: "AT&T Promo Code: Up to $1,900 Off Phones | Dec 2026",
     description:
-      "Save with AT&T Promo Code offers featuring $1,900 off Galaxy Z Fold8 Ultra and $1,200 off iPhone 18 Pro Max. Get a verified AT&T Discount Code Nov 2026.",
+      "Save with AT&T Promo Code offers featuring $1,900 off Galaxy Z Fold8 Ultra and $1,200 off iPhone 18 Pro Max. Get a verified AT&T Discount Code Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1789719709/att_logo_xntyq0.webp"],
     site: "@couponsbit",
   },
@@ -73,13 +73,13 @@ const attSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/att-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/att-promo-code",
-      name: "AT&T Promo Code: Up to $1,900 Off Phones | Nov 2026",
+      name: "AT&T Promo Code: Up to $1,900 Off Phones | Dec 2026",
       description:
-        "Save with AT&T Promo Code offers featuring $1,900 off Galaxy Z Fold8 Ultra and $1,200 off iPhone 18 Pro Max. Get a verified AT&T Discount Code Nov 2026.",
+        "Save with AT&T Promo Code offers featuring $1,900 off Galaxy Z Fold8 Ultra and $1,200 off iPhone 18 Pro Max. Get a verified AT&T Discount Code Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       datePublished: "2026-06-15",
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/att-promo-code#breadcrumb" },
     },

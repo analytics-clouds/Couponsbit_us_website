@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import BallboyzCouponsContent from "./_components/StoreCouponsContent";
 import { BALLBOYZ_COUPONS } from "./_components/offers";
 
-const TITLE = "BallBoyz Discount Code: 50% OFF Acne Care | Nov 2026";
+const TITLE = "BallBoyz Discount Code: 50% OFF Acne Care | Dec 2026";
 const DESCRIPTION =
-  "Get the latest BallBoyz Discount Code and BallBoyz Promo Code for November 2026. Save 50% OFF acne care kits or $60 OFF the Full Body Acne Gameplan.";
+  "Get the latest BallBoyz Discount Code and BallBoyz Promo Code for December 2026. Save 50% OFF acne care kits or $60 OFF the Full Body Acne Gameplan.";
 
 export const metadata: Metadata = {
   title: {
@@ -70,7 +70,7 @@ const ballboyzSchema = {
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

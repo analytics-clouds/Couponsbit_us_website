@@ -15,10 +15,10 @@ const storeOffers = WAYFAIR_COUPONS.map((coupon) => ({
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Wayfair Promo Code: Up to 80% Off + Extra 10% Off | Nov 2026",
+    absolute: "Wayfair Promo Code: Up to 80% Off + Extra 10% Off | Dec 2026",
   },
   description:
-    "Use a Wayfair promo code and Wayfair coupon code to save up to 80% on closeout items plus an extra 10% off for new subscribers. Verified Nov 2026. Shop now.",
+    "Use a Wayfair promo code and Wayfair coupon code to save up to 80% on closeout items plus an extra 10% off for new subscribers. Verified Dec 2026. Shop now.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/wayfair-discount-code",
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/wayfair-discount-code",
-    title: "Wayfair Promo Code: Up to 80% Off + Extra 10% Off | Nov 2026",
+    title: "Wayfair Promo Code: Up to 80% Off + Extra 10% Off | Dec 2026",
     description:
-      "Use a Wayfair promo code and Wayfair coupon code to save up to 80% on closeout items plus an extra 10% off for new subscribers. Verified Nov 2026. Shop now.",
+      "Use a Wayfair promo code and Wayfair coupon code to save up to 80% on closeout items plus an extra 10% off for new subscribers. Verified Dec 2026. Shop now.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -51,9 +51,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Wayfair Promo Code: Up to 80% Off + Extra 10% Off | Nov 2026",
+    title: "Wayfair Promo Code: Up to 80% Off + Extra 10% Off | Dec 2026",
     description:
-      "Use a Wayfair promo code and Wayfair coupon code to save up to 80% on closeout items plus an extra 10% off for new subscribers. Verified Nov 2026. Shop now.",
+      "Use a Wayfair promo code and Wayfair coupon code to save up to 80% on closeout items plus an extra 10% off for new subscribers. Verified Dec 2026. Shop now.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787124413/wayfair-logo_upnj98.webp"],
     site: "@couponsbit",
   },
@@ -75,12 +75,12 @@ const wayfairSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/wayfair-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/wayfair-discount-code",
-      name: "Wayfair Promo Code: Up to 80% Off + Extra 10% Off | Nov 2026",
+      name: "Wayfair Promo Code: Up to 80% Off + Extra 10% Off | Dec 2026",
       description:
-        "Use a Wayfair promo code and Wayfair coupon code to save up to 80% on closeout items plus an extra 10% off for new subscribers. Verified Nov 2026. Shop now.",
+        "Use a Wayfair promo code and Wayfair coupon code to save up to 80% on closeout items plus an extra 10% off for new subscribers. Verified Dec 2026. Shop now.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/wayfair-discount-code#breadcrumb" },

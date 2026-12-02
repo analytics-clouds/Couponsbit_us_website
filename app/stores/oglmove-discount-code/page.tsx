@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import OglmoveCouponsContent from "./_components/StoreCouponsContent";
 import { OGLMOVE_COUPONS } from "./_components/offers";
 
-const TITLE = "OGLmove Promo Code: Up to 75% OFF Fashion Deals | Nov 2026";
+const TITLE = "OGLmove Promo Code: Up to 75% OFF Fashion Deals | Dec 2026";
 const DESCRIPTION =
-  "Save with OGLmove Promo Code and OGLmove Discount Code. Get up to 75% off fashion and free shipping over $69. Verified Nov 2026 deals.";
+  "Save with OGLmove Promo Code and OGLmove Discount Code. Get up to 75% off fashion and free shipping over $69. Verified Dec 2026 deals.";
 const CANONICAL = "https://www.couponsbit.us/stores/oglmove-discount-code";
 
 export const metadata: Metadata = {
@@ -76,7 +76,7 @@ const oglmoveSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
     },

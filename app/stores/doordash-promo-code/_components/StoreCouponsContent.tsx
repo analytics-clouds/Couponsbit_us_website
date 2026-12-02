@@ -172,7 +172,7 @@ export default function DoorDashCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Ordering takeout costs less with the latest DoorDash Coupon Code offers available this Nov 2026. Enjoy 30% off eligible restaurant orders, $0 delivery fee on your first order, or save 15% on Taco Bell orders over $34. A DoorDash Discount Code can also unlock deals like Starbucks Caramel Frappuccino from $7.15 and $5 off Zio Al’s orders over $35. Our verified offers are refreshed regularly, making it simple to grab extra savings before checkout.
+                      Ordering takeout costs less with the latest DoorDash Coupon Code offers available this Dec 2026. Enjoy 30% off eligible restaurant orders, $0 delivery fee on your first order, or save 15% on Taco Bell orders over $34. A DoorDash Discount Code can also unlock deals like Starbucks Caramel Frappuccino from $7.15 and $5 off Zio Al’s orders over $35. Our verified offers are refreshed regularly, making it simple to grab extra savings before checkout.
                     </p>
                     <a
                       href="https://www.doordash.com/"

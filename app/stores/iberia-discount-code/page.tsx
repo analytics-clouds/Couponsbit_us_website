@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import IberiaCouponsContent from "./_components/StoreCouponsContent";
 import { IBERIA_COUPONS } from "./_components/offers";
 
-const TITLE = "Iberia Promo Code: Get 30% Off + Flights From $258 | Nov 2026";
+const TITLE = "Iberia Promo Code: Get 30% Off + Flights From $258 | Dec 2026";
 const DESCRIPTION =
-  "Use an Iberia promo code and Iberia discount code to book flights from $258 or save up to 30% on favorites. Verified Nov 2026 deals. Book your trip today.";
+  "Use an Iberia promo code and Iberia discount code to book flights from $258 or save up to 30% on favorites. Verified Dec 2026 deals. Book your trip today.";
 const CANONICAL = "https://www.couponsbit.us/stores/iberia-discount-code";
 
 export const metadata: Metadata = {
@@ -90,7 +90,7 @@ const iberiaSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
     },

@@ -213,7 +213,7 @@ export default function RingconnCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">Ratings</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking for the latest RingConn promo code? Save 20% on select smart rings and accessories, or grab the RingConn Gen 2 Air from just $199. Discover verified deals on RingConn Gen 2, Gen 3, charging accessories, and gift cards throughout Nov 2026. Whether you're tracking sleep, heart health, daily activity, or wellness goals, RingConn offers lightweight smart rings with long battery life and advanced health monitoring at exclusive prices.
+                      Looking for the latest RingConn promo code? Save 20% on select smart rings and accessories, or grab the RingConn Gen 2 Air from just $199. Discover verified deals on RingConn Gen 2, Gen 3, charging accessories, and gift cards throughout Dec 2026. Whether you're tracking sleep, heart health, daily activity, or wellness goals, RingConn offers lightweight smart rings with long battery life and advanced health monitoring at exclusive prices.
                     </p>
                     <div className="flex items-center gap-3 mt-4 mb-2">
                       <a

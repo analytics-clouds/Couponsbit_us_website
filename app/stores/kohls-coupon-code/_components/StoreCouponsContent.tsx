@@ -128,7 +128,7 @@ export default function KohlsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(21.7k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Kohl’s shoppers can find major savings with a Kohl’s Promo Code in Nov 2026, including up to 70% off clearance sale items and up to 50% off select kitchen appliances. Explore discounts across clothing, home goods, footwear, furniture, and seasonal products while comparing limited-time offers. Looking for a Kohl’s Discount Code? We regularly update verified codes and hand-picked deals to help shoppers discover current savings across popular Kohl’s categories.
+                      Kohl’s shoppers can find major savings with a Kohl’s Promo Code in Dec 2026, including up to 70% off clearance sale items and up to 50% off select kitchen appliances. Explore discounts across clothing, home goods, footwear, furniture, and seasonal products while comparing limited-time offers. Looking for a Kohl’s Discount Code? We regularly update verified codes and hand-picked deals to help shoppers discover current savings across popular Kohl’s categories.
                     </p>
                     <a
                       href={STORE_URL}

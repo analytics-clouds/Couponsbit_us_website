@@ -160,7 +160,7 @@ export default function TrainPalCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest TrainPal Discount Code and TrainPal Promo Code for November 2026. Enjoy 50% OFF eligible UK train fares with the 16–17 Saver or save 1/3 OFF rail tickets using TrainPal Railcards. You can also get the 26–30 Railcard from £35/year, the 3-Year Railcard for £80, and book routes like London to Manchester from £71.95 or Leeds to Edinburgh from £46.05. Browse verified TrainPal offers and travel across the UK for less.
+                      Save more with the latest TrainPal Discount Code and TrainPal Promo Code for December 2026. Enjoy 50% OFF eligible UK train fares with the 16–17 Saver or save 1/3 OFF rail tickets using TrainPal Railcards. You can also get the 26–30 Railcard from £35/year, the 3-Year Railcard for £80, and book routes like London to Manchester from £71.95 or Leeds to Edinburgh from £46.05. Browse verified TrainPal offers and travel across the UK for less.
                     </p>
                     <a
                       href="https://trainpal.sjv.io/c/4303217/2127739/27024?subId1=1015"

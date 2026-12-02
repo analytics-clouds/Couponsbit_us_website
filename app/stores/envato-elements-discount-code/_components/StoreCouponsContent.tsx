@@ -156,7 +156,7 @@ export default function EnvatoCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(21k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Envato Elements Discount Code and Envato Elements Promo Code for November 2026. Enjoy 50% OFF annual subscription plans or get unlimited creative assets from just $16.50/month. Students can save 30% OFF, while teams can get up to 34% OFF on eligible plans. Browse millions of premium templates, graphics, videos, photos, fonts, music, and AI-powered creative tools with unlimited downloads and a commercial license for freelancers, agencies, marketers, and content creators.
+                      Save more with the latest Envato Elements Discount Code and Envato Elements Promo Code for December 2026. Enjoy 50% OFF annual subscription plans or get unlimited creative assets from just $16.50/month. Students can save 30% OFF, while teams can get up to 34% OFF on eligible plans. Browse millions of premium templates, graphics, videos, photos, fonts, music, and AI-powered creative tools with unlimited downloads and a commercial license for freelancers, agencies, marketers, and content creators.
                     </p>
                     <a
                       href="http://1.envato.market/c/4303217/298927/4662?subId1=1015&u=https%3A%2F%2Felements.envato.com%2F"

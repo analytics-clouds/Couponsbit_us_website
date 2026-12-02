@@ -172,7 +172,7 @@ export default function MerachFitCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking to build a better home gym? Use the latest Merachfit promo code to save 30% on the UltraWalk W60 Plus Walking Pad or take $260 off the Q1S Interactive Rowing Machine. You can also get the NovaRow 950 Dual Resistance Rower with $250 off for a more realistic full-body workout. These verified discount code offers are regularly updated for Nov 2026, making it easier to save on quality rowing machines, walking pads, and home fitness equipment.
+                      Looking to build a better home gym? Use the latest Merachfit promo code to save 30% on the UltraWalk W60 Plus Walking Pad or take $260 off the Q1S Interactive Rowing Machine. You can also get the NovaRow 950 Dual Resistance Rower with $250 off for a more realistic full-body workout. These verified discount code offers are regularly updated for Dec 2026, making it easier to save on quality rowing machines, walking pads, and home fitness equipment.
                     </p>
                     <a
                       href="http://hongkongmerachtechnologycolimited.pxf.io/c/6434050/3279852/42158?subId1=1015"

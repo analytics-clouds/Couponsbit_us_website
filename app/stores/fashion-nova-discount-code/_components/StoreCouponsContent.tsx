@@ -109,7 +109,7 @@ export default function FashionNovaCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(41.7k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Score bigger savings on trending styles with a Fashion Nova Promo Code packed with verified offers in Nov 2026. Current highlights include Buy One, Get One Free on select jeans, dresses, jumpsuits, and matching sets, plus 80% off the Kissed By Nature Bikini Set for $1.98. You can also enjoy up to 70% off sitewide and major discounts on sleepwear, dresses, accessories, and loungewear. Looking for a working Fashion Nova Discount Code? These regularly updated deals help you save on the season's hottest fashion.
+                      Score bigger savings on trending styles with a Fashion Nova Promo Code packed with verified offers in Dec 2026. Current highlights include Buy One, Get One Free on select jeans, dresses, jumpsuits, and matching sets, plus 80% off the Kissed By Nature Bikini Set for $1.98. You can also enjoy up to 70% off sitewide and major discounts on sleepwear, dresses, accessories, and loungewear. Looking for a working Fashion Nova Discount Code? These regularly updated deals help you save on the season's hottest fashion.
                     </p>
                     <a
                       href={STORE_URL}

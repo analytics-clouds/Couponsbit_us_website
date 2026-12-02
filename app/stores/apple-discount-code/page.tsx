@@ -5,10 +5,10 @@ import { OFFERS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Apple Promo Code: Get 25% Off With Code MSM | Nov 2026",
+    absolute: "Apple Promo Code: Get 25% Off With Code MSM | Dec 2026",
   },
   description:
-    "Use an Apple Promo Code and Apple Discount Code with code MSM for 25% off eligible purchases and get up to $150 gift card on qualifying Mac and iPad deals. Verified Nov 2026 offers.",
+    "Use an Apple Promo Code and Apple Discount Code with code MSM for 25% off eligible purchases and get up to $150 gift card on qualifying Mac and iPad deals. Verified Dec 2026 offers.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/apple-discount-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/apple-discount-code",
-    title: "Apple Promo Code: 20% Off + $150 Gift Card | Nov 2026",
+    title: "Apple Promo Code: 20% Off + $150 Gift Card | Dec 2026",
     description:
-      "Use an Apple Promo Code and Apple Discount Code with code MSM for 25% off eligible purchases and get up to $150 gift card on qualifying Mac and iPad deals. Verified Nov 2026 offers.",
+      "Use an Apple Promo Code and Apple Discount Code with code MSM for 25% off eligible purchases and get up to $150 gift card on qualifying Mac and iPad deals. Verified Dec 2026 offers.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Apple Promo Code: 20% Off + $150 Gift Card | Nov 2026",
+    title: "Apple Promo Code: 20% Off + $150 Gift Card | Dec 2026",
     description:
-      "Use an Apple Promo Code and Apple Discount Code with code MSM for 25% off eligible purchases and get up to $150 gift card on qualifying Mac and iPad deals. Verified Nov 2026 offers.",
+      "Use an Apple Promo Code and Apple Discount Code with code MSM for 25% off eligible purchases and get up to $150 gift card on qualifying Mac and iPad deals. Verified Dec 2026 offers.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787205138/apple-logo_vrakxu.webp"],
     site: "@couponsbit",
   },
@@ -66,13 +66,13 @@ const appleSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/apple-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/apple-discount-code",
-      name: "Apple Promo Code: 20% Off + $150 Gift Card | Nov 2026",
+      name: "Apple Promo Code: 20% Off + $150 Gift Card | Dec 2026",
       description:
-        "Use an Apple Promo Code and Apple Discount Code with code MSM for 25% off eligible purchases and get up to $150 gift card on qualifying Mac and iPad deals. Verified Nov 2026 offers.",
+        "Use an Apple Promo Code and Apple Discount Code with code MSM for 25% off eligible purchases and get up to $150 gift card on qualifying Mac and iPad deals. Verified Dec 2026 offers.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/apple-discount-code#breadcrumb" },
     },

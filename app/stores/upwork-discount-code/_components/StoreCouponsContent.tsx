@@ -171,7 +171,7 @@ export default function UpworkCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Grow your freelance career for less with the latest Upwork promo code and save 50% on your first month of an Upwork Plus Membership. You can also unlock premium freelancer tools with the Upwork Plus Plan starting at just $19.99 per month or join the Basic Plan for free. These verified discount code offers are regularly updated for Nov 2026, helping freelancers and businesses save on memberships, hiring tools, and professional services.
+                      Grow your freelance career for less with the latest Upwork promo code and save 50% on your first month of an Upwork Plus Membership. You can also unlock premium freelancer tools with the Upwork Plus Plan starting at just $19.99 per month or join the Basic Plan for free. These verified discount code offers are regularly updated for Dec 2026, helping freelancers and businesses save on memberships, hiring tools, and professional services.
                     </p>
                     <a
                       href="https://upwork.pxf.io/OY59Mr"

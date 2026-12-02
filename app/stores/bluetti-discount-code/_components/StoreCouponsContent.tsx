@@ -171,7 +171,7 @@ export default function BluettiCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Power up for less with the latest BLUETTI promo code and unlock $200 off the Apex 300 + 2×B300K bundle plus an extra 10% off eligible storewide orders. You can also save $150 on the Elite 300 + Charger 2 bundle or claim a free $249 trolley with qualifying Apex 300 purchases. These verified discount code offers are regularly updated for Nov 2026, helping you save on portable power stations, solar generators, and reliable home backup solutions.
+                      Power up for less with the latest BLUETTI promo code and unlock $200 off the Apex 300 + 2×B300K bundle plus an extra 10% off eligible storewide orders. You can also save $150 on the Elite 300 + Charger 2 bundle or claim a free $249 trolley with qualifying Apex 300 purchases. These verified discount code offers are regularly updated for Dec 2026, helping you save on portable power stations, solar generators, and reliable home backup solutions.
                     </p>
                     <a
                       href="http://bluettius.sjv.io/c/6434050/1439830/17108?subId1=pubid&subId2=1015"

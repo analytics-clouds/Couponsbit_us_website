@@ -114,7 +114,7 @@ export default function EcoFlowContent() {
                       <span className="text-gray-600 font-bold text-sm">(3,100 Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      EcoFlow shoppers can use an EcoFlow Promo Code in Nov 2026 to access verified savings, including up to 57% off selected power stations and 35% off the DELTA 3 Max Plus Smart Extra Battery. Additional deals include 27% off DELTA Pro Ultra and 5% off first orders for new customers. An EcoFlow Discount Code helps buyers save on backup energy solutions, solar panels, and accessories. Tested offers make upgrading your power setup easier with current product savings.
+                      EcoFlow shoppers can use an EcoFlow Promo Code in Dec 2026 to access verified savings, including up to 57% off selected power stations and 35% off the DELTA 3 Max Plus Smart Extra Battery. Additional deals include 27% off DELTA Pro Ultra and 5% off first orders for new customers. An EcoFlow Discount Code helps buyers save on backup energy solutions, solar panels, and accessories. Tested offers make upgrading your power setup easier with current product savings.
                     </p>
                     <a
                       href={STORE_URL}

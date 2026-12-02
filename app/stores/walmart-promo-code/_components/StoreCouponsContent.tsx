@@ -151,7 +151,7 @@ export default function WalmartCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(64.8k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Big-ticket savings are easy to find with a Walmart Promo Code featuring verified offers throughout Nov 2026. Current highlights include up to 65% off select electronics, the Acer Nitro 27-inch Curved Gaming Monitor for just $119, and up to 35% off phones and tech. You'll also find everyday savings on home essentials, bedding, kitchen storage, and more, plus a 30-day Walmart+ trial for only $1. Wondering if Walmart has working discount codes? These regularly updated deals help you save across electronics, home, and everyday essentials.
+                      Big-ticket savings are easy to find with a Walmart Promo Code featuring verified offers throughout Dec 2026. Current highlights include up to 65% off select electronics, the Acer Nitro 27-inch Curved Gaming Monitor for just $119, and up to 35% off phones and tech. You'll also find everyday savings on home essentials, bedding, kitchen storage, and more, plus a 30-day Walmart+ trial for only $1. Wondering if Walmart has working discount codes? These regularly updated deals help you save across electronics, home, and everyday essentials.
                     </p>
                     <a
                       href={STORE_URL}

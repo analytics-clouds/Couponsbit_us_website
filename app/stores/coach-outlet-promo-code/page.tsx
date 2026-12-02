@@ -5,10 +5,10 @@ import { COACH_OUTLET_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Coach Outlet Promo Code: Save 80% on Jackets + More | Nov 2026",
+    absolute: "Coach Outlet Promo Code: Save 80% on Jackets + More | Dec 2026",
   },
   description:
-    "Save with a Coach Outlet Promo Code and Coach Outlet Discount Code. Get 80% off Tonal Signature Down Jacket and e-gift cards from $25. Verified Nov 2026.",
+    "Save with a Coach Outlet Promo Code and Coach Outlet Discount Code. Get 80% off Tonal Signature Down Jacket and e-gift cards from $25. Verified Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/coach-outlet-promo-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/coach-outlet-promo-code",
-    title: "Coach Outlet Promo Code: Save 80% on Jackets + More | Nov 2026",
+    title: "Coach Outlet Promo Code: Save 80% on Jackets + More | Dec 2026",
     description:
-      "Save with a Coach Outlet Promo Code and Coach Outlet Discount Code. Get 80% off Tonal Signature Down Jacket and e-gift cards from $25. Verified Nov 2026.",
+      "Save with a Coach Outlet Promo Code and Coach Outlet Discount Code. Get 80% off Tonal Signature Down Jacket and e-gift cards from $25. Verified Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Coach Outlet Promo Code: Save 80% on Jackets + More | Nov 2026",
+    title: "Coach Outlet Promo Code: Save 80% on Jackets + More | Dec 2026",
     description:
-      "Save with a Coach Outlet Promo Code and Coach Outlet Discount Code. Get 80% off Tonal Signature Down Jacket and e-gift cards from $25. Verified Nov 2026.",
+      "Save with a Coach Outlet Promo Code and Coach Outlet Discount Code. Get 80% off Tonal Signature Down Jacket and e-gift cards from $25. Verified Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1789719709/coach_outlet_logo_ysdxtk.webp"],
     site: "@couponsbit",
   },
@@ -73,12 +73,12 @@ const coachOutletSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/coach-outlet-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/coach-outlet-promo-code",
-      name: "Coach Outlet Promo Code: Save 80% on Jackets + More | Nov 2026",
+      name: "Coach Outlet Promo Code: Save 80% on Jackets + More | Dec 2026",
       description:
-        "Save with a Coach Outlet Promo Code and Coach Outlet Discount Code. Get 80% off Tonal Signature Down Jacket and e-gift cards from $25. Verified Nov 2026.",
+        "Save with a Coach Outlet Promo Code and Coach Outlet Discount Code. Get 80% off Tonal Signature Down Jacket and e-gift cards from $25. Verified Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/coach-outlet-promo-code#breadcrumb" },
     },

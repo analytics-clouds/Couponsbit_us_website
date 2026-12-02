@@ -109,7 +109,7 @@ export default function IkeaCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(12.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      IKEA shoppers can discover smart savings with an IKEA Promo Code in Nov 2026, including up to 70% off select products and up to 40% off bedsheets, cushions, and home accessories. Explore furniture, storage solutions, lighting, bedding, and decor to refresh your space at lower prices. Looking for an IKEA Discount Code? We regularly update verified codes and hand-picked deals to help shoppers find current offers on home essentials.
+                      IKEA shoppers can discover smart savings with an IKEA Promo Code in Dec 2026, including up to 70% off select products and up to 40% off bedsheets, cushions, and home accessories. Explore furniture, storage solutions, lighting, bedding, and decor to refresh your space at lower prices. Looking for an IKEA Discount Code? We regularly update verified codes and hand-picked deals to help shoppers find current offers on home essentials.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors">
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />

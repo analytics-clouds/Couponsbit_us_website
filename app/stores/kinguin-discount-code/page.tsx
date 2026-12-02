@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
 import { KINGUIN_COUPONS } from "./_components/offers";
 
-const TITLE = "Kinguin Discount Code: Get up to 97% Off | Nov 2026";
-const DESCRIPTION = "Save up to 97% with the latest Kinguin discount code. Shop verified deals on PC games, gift cards, software, and digital keys with instant delivery this Nov 2026.";
+const TITLE = "Kinguin Discount Code: Get up to 97% Off | Dec 2026";
+const DESCRIPTION = "Save up to 97% with the latest Kinguin discount code. Shop verified deals on PC games, gift cards, software, and digital keys with instant delivery this Dec 2026.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494079/kinguin-coupon-code_ugjj9s.jpg",
         width: 1200,
         height: 630,
-        alt: "Kinguin Promo Codes & Gaming Deals November 2026",
+        alt: "Kinguin Promo Codes & Gaming Deals December 2026",
       },
     ],
   },
@@ -133,7 +133,7 @@ export default function KinguinPage() {
           "@type": "ItemList",
           "@id": "https://www.couponsbit.us/stores/kinguin-discount-code#itemlist",
           name: "Kinguin Coupon Codes & Deals",
-          description: "All verified Kinguin promo codes, game key discounts, and digital deals for November 2026.",
+          description: "All verified Kinguin promo codes, game key discounts, and digital deals for December 2026.",
           numberOfItems: KINGUIN_COUPONS.length,
           itemListElement: storeOffers.map((offer, index) => ({
             "@type": "ListItem",

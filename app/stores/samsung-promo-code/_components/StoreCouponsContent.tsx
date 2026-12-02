@@ -123,7 +123,7 @@ export default function SamsungCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(22.3k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Upgrade your tech setup with Samsung Promo Code savings, including up to 60% off accessories and $1,400 off select OLED S90H TVs. Samsung Discount Code offers also feature 30% off Galaxy laptops, up to $500 off monitors, and $800 trade-in credit on Galaxy devices. From smartphones and wearables to TVs and computers, these hand-picked deals deliver value across Samsung products. Verified codes are updated for Nov 2026, helping shoppers find tested savings on the latest technology.
+                      Upgrade your tech setup with Samsung Promo Code savings, including up to 60% off accessories and $1,400 off select OLED S90H TVs. Samsung Discount Code offers also feature 30% off Galaxy laptops, up to $500 off monitors, and $800 trade-in credit on Galaxy devices. From smartphones and wearables to TVs and computers, these hand-picked deals deliver value across Samsung products. Verified codes are updated for Dec 2026, helping shoppers find tested savings on the latest technology.
                     </p>
                     <a
                       href={STORE_URL}

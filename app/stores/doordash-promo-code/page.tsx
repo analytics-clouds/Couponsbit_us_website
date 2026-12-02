@@ -5,10 +5,10 @@ import { COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "DoorDash Promo code: Get 30% Off + $0 Delivery charge | Nov 2026",
+    absolute: "DoorDash Promo code: Get 30% Off + $0 Delivery charge | Dec 2026",
   },
   description:
-    "Enjoy 30% off eligible orders with a DoorDash Promo code, plus $0 delivery on your first order. Find the latest DoorDash Discount Code deals for Nov 2026.",
+    "Enjoy 30% off eligible orders with a DoorDash Promo code, plus $0 delivery on your first order. Find the latest DoorDash Discount Code deals for Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/doordash-promo-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/doordash-promo-code",
-    title: "DoorDash Promo code: Get 30% Off + $0 Delivery charge | Nov 2026",
+    title: "DoorDash Promo code: Get 30% Off + $0 Delivery charge | Dec 2026",
     description:
-      "Enjoy 30% off eligible orders with a DoorDash Promo code, plus $0 delivery on your first order. Find the latest DoorDash Discount Code deals for Nov 2026.",
+      "Enjoy 30% off eligible orders with a DoorDash Promo code, plus $0 delivery on your first order. Find the latest DoorDash Discount Code deals for Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "DoorDash Promo code: Get 30% Off + $0 Delivery charge | Nov 2026",
+    title: "DoorDash Promo code: Get 30% Off + $0 Delivery charge | Dec 2026",
     description:
-      "Enjoy 30% off eligible orders with a DoorDash Promo code, plus $0 delivery on your first order. Find the latest DoorDash Discount Code deals for Nov 2026.",
+      "Enjoy 30% off eligible orders with a DoorDash Promo code, plus $0 delivery on your first order. Find the latest DoorDash Discount Code deals for Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/doordash-logo_pjyf0k.webp"],
     site: "@couponsbit",
   },
@@ -66,13 +66,13 @@ const doorDashSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/doordash-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/doordash-promo-code",
-      name: "DoorDash Promo code: Get 30% Off + $0 Delivery charge | Nov 2026",
+      name: "DoorDash Promo code: Get 30% Off + $0 Delivery charge | Dec 2026",
       description:
-        "Enjoy 30% off eligible orders with a DoorDash Promo code, plus $0 delivery on your first order. Find the latest DoorDash Discount Code deals for Nov 2026.",
+        "Enjoy 30% off eligible orders with a DoorDash Promo code, plus $0 delivery on your first order. Find the latest DoorDash Discount Code deals for Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

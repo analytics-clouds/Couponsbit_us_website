@@ -15,10 +15,10 @@ const storeOffers = OLD_NAVY_COUPONS.map((coupon) => ({
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Old Navy Promo Code: Up to 89% Off Clearance | Nov 2026",
+    absolute: "Old Navy Promo Code: Up to 89% Off Clearance | Dec 2026",
   },
   description:
-    "Use an Old Navy promo code or Old Navy coupon code to save up to 89% on $5 & Under Clearance and shop Halloween seasonal styles. Verified Nov 2026. Shop now.  ",
+    "Use an Old Navy promo code or Old Navy coupon code to save up to 89% on $5 & Under Clearance and shop Halloween seasonal styles. Verified Dec 2026. Shop now.  ",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/old-navy-promo-code",
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/old-navy-promo-code",
-    title: "Old Navy Promo Code: Up to 89% Off Clearance | Nov 2026",
+    title: "Old Navy Promo Code: Up to 89% Off Clearance | Dec 2026",
     description:
-      "Use an Old Navy promo code or Old Navy coupon code to save up to 89% on $5 & Under Clearance and shop Halloween seasonal styles. Verified Nov 2026. Shop now.  ",
+      "Use an Old Navy promo code or Old Navy coupon code to save up to 89% on $5 & Under Clearance and shop Halloween seasonal styles. Verified Dec 2026. Shop now.  ",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -51,9 +51,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Old Navy Promo Code: Up to 89% Off Clearance | Nov 2026",
+    title: "Old Navy Promo Code: Up to 89% Off Clearance | Dec 2026",
     description:
-      "Use an Old Navy promo code or Old Navy coupon code to save up to 89% on $5 & Under Clearance and shop Halloween seasonal styles. Verified Nov 2026. Shop now.  ",
+      "Use an Old Navy promo code or Old Navy coupon code to save up to 89% on $5 & Under Clearance and shop Halloween seasonal styles. Verified Dec 2026. Shop now.  ",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787571687/old-navy-logo_qa0qp6.webp"],
     site: "@couponsbit",
   },
@@ -75,12 +75,12 @@ const oldNavySchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/old-navy-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/old-navy-promo-code",
-      name: "Old Navy Promo Code: Up to 89% Off Clearance | Nov 2026",
+      name: "Old Navy Promo Code: Up to 89% Off Clearance | Dec 2026",
       description:
-        "Use an Old Navy promo code or Old Navy coupon code to save up to 89% on $5 & Under Clearance and shop Halloween seasonal styles. Verified Nov 2026. Shop now.  ",
+        "Use an Old Navy promo code or Old Navy coupon code to save up to 89% on $5 & Under Clearance and shop Halloween seasonal styles. Verified Dec 2026. Shop now.  ",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/old-navy-promo-code#breadcrumb" },

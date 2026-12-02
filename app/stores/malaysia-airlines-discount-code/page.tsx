@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import { MALAYSIA_AIRLINES_COUPONS } from "./_components/offers";
 import MalaysiaAirlinesCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Malaysia Airlines Promo Code: Up to 35% Off Flights + 5% Extra | Nov 2026";
-const DESCRIPTION = "Save with the latest Malaysia Airlines promo code and discount code. Get up to 35% off international flights and an extra 5% off select routes this Nov 2026.";
+const TITLE = "Malaysia Airlines Promo Code: Up to 35% Off Flights + 5% Extra | Dec 2026";
+const DESCRIPTION = "Save with the latest Malaysia Airlines promo code and discount code. Get up to 35% off international flights and an extra 5% off select routes this Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -75,7 +75,7 @@ const malaysiaAirlinesSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       datePublished: "2026-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

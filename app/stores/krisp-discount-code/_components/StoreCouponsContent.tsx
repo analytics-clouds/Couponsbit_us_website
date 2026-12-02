@@ -241,7 +241,7 @@ export default function KrispCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Krisp Discount Code and Krisp Promo Code for November 2026. Enjoy up to 80% OFF select AI meeting and noise cancellation plans, 50% OFF eligible subscriptions, 40% OFF storewide, and 30% OFF annual, premium, and business plans. Krisp uses advanced AI to remove background noise, enhance voice quality, transcribe meetings, and improve online communication. Browse verified Krisp offers to save on AI-powered tools for remote work, sales teams, businesses, and virtual meetings.
+                      Save more with the latest Krisp Discount Code and Krisp Promo Code for December 2026. Enjoy up to 80% OFF select AI meeting and noise cancellation plans, 50% OFF eligible subscriptions, 40% OFF storewide, and 30% OFF annual, premium, and business plans. Krisp uses advanced AI to remove background noise, enhance voice quality, transcribe meetings, and improve online communication. Browse verified Krisp offers to save on AI-powered tools for remote work, sales teams, businesses, and virtual meetings.
                     </p>
                     <a
                       href="http://krisp.pxf.io/c/4303217/2859289/33230?subId1=13A2026"

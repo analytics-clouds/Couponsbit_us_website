@@ -5,10 +5,10 @@ import { KROGER_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Kroger Promo Code: $30 Off on First order + Free Delivery | Nov 2026",
+    absolute: "Kroger Promo Code: $30 Off on First order + Free Delivery | Dec 2026",
   },
   description:
-    "Use a Kroger promo code and Kroger coupon code to get $30 off first orders plus free delivery or save $15 on $75+ orders. Verified Nov 2026. Shop today.",
+    "Use a Kroger promo code and Kroger coupon code to get $30 off first orders plus free delivery or save $15 on $75+ orders. Verified Dec 2026. Shop today.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/kroger-discount-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/kroger-discount-code",
-    title: "Kroger Promo Code: $30 Off on First order + Free Delivery | Nov 2026",
+    title: "Kroger Promo Code: $30 Off on First order + Free Delivery | Dec 2026",
     description:
-      "Use a Kroger promo code and Kroger coupon code to get $30 off first orders plus free delivery or save $15 on $75+ orders. Verified Nov 2026. Shop today.",
+      "Use a Kroger promo code and Kroger coupon code to get $30 off first orders plus free delivery or save $15 on $75+ orders. Verified Dec 2026. Shop today.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Kroger Promo Code: $30 Off on First order + Free Delivery | Nov 2026",
+    title: "Kroger Promo Code: $30 Off on First order + Free Delivery | Dec 2026",
     description:
-      "Use a Kroger promo code and Kroger coupon code to get $30 off first orders plus free delivery or save $15 on $75+ orders. Verified Nov 2026. Shop today.",
+      "Use a Kroger promo code and Kroger coupon code to get $30 off first orders plus free delivery or save $15 on $75+ orders. Verified Dec 2026. Shop today.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787639269/kroger-logo_berwr1.webp"],
     site: "@couponsbit",
   },
@@ -75,12 +75,12 @@ const krogerDigitalSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/kroger-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/kroger-discount-code",
-      name: "Kroger Promo Code: $30 Off on First order + Free Delivery | Nov 2026",
+      name: "Kroger Promo Code: $30 Off on First order + Free Delivery | Dec 2026",
       description:
-        "Use a Kroger promo code and Kroger coupon code to get $30 off first orders plus free delivery or save $15 on $75+ orders. Verified Nov 2026. Shop today.",
+        "Use a Kroger promo code and Kroger coupon code to get $30 off first orders plus free delivery or save $15 on $75+ orders. Verified Dec 2026. Shop today.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/kroger-discount-code#breadcrumb" },

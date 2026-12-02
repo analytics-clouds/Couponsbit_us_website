@@ -5,10 +5,10 @@ import { BURGER_KING_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Burger King Promo Code: Get 50% Off on Orders | Nov 2026",
+    absolute: "Burger King Promo Code: Get 50% Off on Orders | Dec 2026",
   },
   description:
-    "Use a Burger King Promo Code to get 50% off orders above Rs 199 and the $5 Duo Meal Deal. Verified Burger King Discount Code offers for Nov 2026.",
+    "Use a Burger King Promo Code to get 50% off orders above Rs 199 and the $5 Duo Meal Deal. Verified Burger King Discount Code offers for Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/burger-king-promo-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/burger-king-promo-code",
-    title: "Burger King Promo Code: Get 50% Off on Orders | Nov 2026",
+    title: "Burger King Promo Code: Get 50% Off on Orders | Dec 2026",
     description:
-      "Use a Burger King Promo Code to get 50% off orders above Rs 199 and the $5 Duo Meal Deal. Verified Burger King Discount Code offers for Nov 2026.",
+      "Use a Burger King Promo Code to get 50% off orders above Rs 199 and the $5 Duo Meal Deal. Verified Burger King Discount Code offers for Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Burger King Promo Code: Get 50% Off on Orders | Nov 2026",
+    title: "Burger King Promo Code: Get 50% Off on Orders | Dec 2026",
     description:
-      "Use a Burger King Promo Code to get 50% off orders above Rs 199 and the $5 Duo Meal Deal. Verified Burger King Discount Code offers for Nov 2026.",
+      "Use a Burger King Promo Code to get 50% off orders above Rs 199 and the $5 Duo Meal Deal. Verified Burger King Discount Code offers for Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787639269/burger-king-logo_m4nwmx.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const burgerKingSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/burger-king-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/burger-king-promo-code",
-      name: "Burger King Promo Code: Get 50% Off on Orders | Nov 2026",
+      name: "Burger King Promo Code: Get 50% Off on Orders | Dec 2026",
       description:
-        "Use a Burger King Promo Code to get 50% off orders above Rs 199 and the $5 Duo Meal Deal. Verified Burger King Discount Code offers for Nov 2026.",
+        "Use a Burger King Promo Code to get 50% off orders above Rs 199 and the $5 Duo Meal Deal. Verified Burger King Discount Code offers for Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/burger-king-promo-code#breadcrumb" },

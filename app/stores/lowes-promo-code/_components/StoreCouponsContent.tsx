@@ -161,7 +161,7 @@ export default function LowesCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(8.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Upgrade your home projects with the latest Lowe’s promo code and Lowe’s discount code offers in Nov 2026. Save up to 50% on power tools, bathroom essentials, and patio furniture, or get up to $600 off select major appliances. Shoppers can also save $150 with free delivery on eligible items and find Holland Pavers at 50% off. Our verified codes are regularly updated, helping you save on tools, appliances, outdoor products, and home improvement essentials.
+                      Upgrade your home projects with the latest Lowe’s promo code and Lowe’s discount code offers in Dec 2026. Save up to 50% on power tools, bathroom essentials, and patio furniture, or get up to $600 off select major appliances. Shoppers can also save $150 with free delivery on eligible items and find Holland Pavers at 50% off. Our verified codes are regularly updated, helping you save on tools, appliances, outdoor products, and home improvement essentials.
                     </p>
                     <a
                       href={STORE_URL}

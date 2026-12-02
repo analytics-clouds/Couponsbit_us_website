@@ -108,7 +108,7 @@ export default function HarborFreightCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(44.1k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                     Upgrade your workshop for less with a Harbor Freight Promo Code featuring verified savings in Nov 2026. Current offers include 33% off eligible purchases, the 12,000 lb. Winch for $399.99, and the 3 Ton Professional Floor Jack for $159.99. You'll also find member pricing on welders, utility trailers, steam cleaners, and cordless power tools. Wondering if Harbor Freight has a working discount code? These regularly updated deals help you save on automotive equipment, garage tools, and heavy-duty hardware.
+                     Upgrade your workshop for less with a Harbor Freight Promo Code featuring verified savings in Dec 2026. Current offers include 33% off eligible purchases, the 12,000 lb. Winch for $399.99, and the 3 Ton Professional Floor Jack for $159.99. You'll also find member pricing on welders, utility trailers, steam cleaners, and cordless power tools. Wondering if Harbor Freight has a working discount code? These regularly updated deals help you save on automotive equipment, garage tools, and heavy-duty hardware.
                     </p>
                     <a
                       href={STORE_URL}

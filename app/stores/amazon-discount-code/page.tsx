@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import AmazonCouponsContent from "./_components/StoreCouponsContent";
 import { AMAZON_COUPONS } from "./_components/offers";
 
-const TITLE = "Amazon Promo Code: get up to 74% Off | Nov 2026";
-const DESCRIPTION = "Use the latest Amazon promo code and discount code to save up to 74% on Cole Haan Men's Collection and 69% off KARL LAGERFELD. Verified offers for Nov 2026.";
+const TITLE = "Amazon Promo Code: get up to 74% Off | Dec 2026";
+const DESCRIPTION = "Use the latest Amazon promo code and discount code to save up to 74% on Cole Haan Men's Collection and 69% off KARL LAGERFELD. Verified offers for Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -76,7 +76,7 @@ const amazonSchema = {
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

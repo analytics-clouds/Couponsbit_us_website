@@ -239,7 +239,7 @@ export default function OpenartCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest OpenArt Discount Code and OpenArt Promo Code for November 2026. Get up to 27% OFF the Wonder Annual Plan or save 22% OFF the Infinite Annual Plan. You can also start with the Essential Plan from just $14/month or upgrade to the Advanced Plan for $29/month. Browse verified OpenArt offers to access over 100 AI image, video, and audio models, commercial usage rights, and up to 106,000 monthly credits for creating professional AI content.
+                      Save more with the latest OpenArt Discount Code and OpenArt Promo Code for December 2026. Get up to 27% OFF the Wonder Annual Plan or save 22% OFF the Infinite Annual Plan. You can also start with the Essential Plan from just $14/month or upgrade to the Advanced Plan for $29/month. Browse verified OpenArt offers to access over 100 AI image, video, and audio models, commercial usage rights, and up to 106,000 monthly credits for creating professional AI content.
                     </p>
                     <a
                       href="https://openartai.pxf.io/c/4303217/3106413/38572?subId1=1015"

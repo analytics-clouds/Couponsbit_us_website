@@ -137,7 +137,7 @@ export default function ConverseCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(22.1k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Converse fans can find fresh savings with a Converse Promo Code in Nov 2026, including 50% off the Chuck Taylor Leather Platform for $36 and 40% off the Chuck Taylor Dainty Canvas for $29. Shop discounted sneakers, apparel, and everyday styles while exploring classic designs at lower prices. Looking for a Converse Discount Code? We regularly update verified codes and hand-picked deals to help shoppers discover current offers on popular Converse collections.
+                      Converse fans can find fresh savings with a Converse Promo Code in Dec 2026, including 50% off the Chuck Taylor Leather Platform for $36 and 40% off the Chuck Taylor Dainty Canvas for $29. Shop discounted sneakers, apparel, and everyday styles while exploring classic designs at lower prices. Looking for a Converse Discount Code? We regularly update verified codes and hand-picked deals to help shoppers discover current offers on popular Converse collections.
                     </p>
                     <a
                       href="https://www.converse.com"

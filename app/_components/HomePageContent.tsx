@@ -38,12 +38,6 @@ const Hero = () => {
 
   const slides = [
     {
-      id: 1,
-      image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1795177436/Black_Friday_Tech_Sale_Showcase.webp",
-      alt: "OGL Moves Discount Code & Promo Deals",
-      href: "https://www.couponsbit.us/stores/amazon-discount-code"
-    },
-    {
       id: 2,
       image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144790/1_p1m23a.webp",
       alt: "OGL Moves Discount Code & Promo Deals",
@@ -228,7 +222,7 @@ const TOP_BRANDS = [
   { name: "Airalo", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1784895740/airalo-logo_fc6u6p.webp", discount: "USA eSIM From $4.50", href: "/stores/airalo-discount-code" },
   { name: "Blue Cypress", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786949027/blue-cypress-logo_ax2m7c.webp", discount: "20% OFF First Order", href: "/stores/blue-cypress-discount-code" },
   { name: "LovesJerkyCo", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002073/lovejurky-logo_o9v01b.webp", discount: "From $10", href: "/stores/lovejurky-discount-code" },
-  { name: "Amazon", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/amazon-logo_vt811s.webp", discount: "Up To 52% OFF", href: "/stores/amazon-discount-code" },
+  // { name: "Amazon", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/amazon-logo_vt811s.webp", discount: "Up To 52% OFF", href: "/stores/amazon-discount-code" },
 ];
 
 const TopBrands = () => {

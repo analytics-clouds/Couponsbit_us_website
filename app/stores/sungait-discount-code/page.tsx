@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import { SUNGAIT_COUPONS } from "./_components/offers";
 import SungaitCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "SUNGAIT Promo Code | 50% OFF + Extra 15% Off with CLOUDS15 | Nov 2026";
-const DESCRIPTION = "Use the latest SUNGAIT promo code and discount code and save up to 50% on Polygon Aviator Sunglasses. Use CLOUDS15 to get an extra 15% off. Verified for Nov 2026.";
+const TITLE = "SUNGAIT Promo Code | 50% OFF + Extra 15% Off with CLOUDS15 | Dec 2026";
+const DESCRIPTION = "Use the latest SUNGAIT promo code and discount code and save up to 50% on Polygon Aviator Sunglasses. Use CLOUDS15 to get an extra 15% off. Verified for Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -75,7 +75,7 @@ const sungaitSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       datePublished: "2026-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

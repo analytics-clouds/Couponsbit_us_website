@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import LatamCouponsContent from "./_components/StoreCouponsContent";
 import { LATAM_COUPONS } from "./_components/offers";
 
-const TITLE = "LATAM Airlines Discount Code: 40% OFF Deals | Nov 2026";
+const TITLE = "LATAM Airlines Discount Code: 40% OFF Deals | Dec 2026";
 const DESCRIPTION =
-  "Get the latest LATAM Airlines Discount Code and LATAM Airlines Promo Code for November 2026. Save up to 40% OFF travel packages and earn 40,000 bonus miles with eligible credit card offers.";
+  "Get the latest LATAM Airlines Discount Code and LATAM Airlines Promo Code for December 2026. Save up to 40% OFF travel packages and earn 40,000 bonus miles with eligible credit card offers.";
 
 export const metadata: Metadata = {
   title: {
@@ -85,7 +85,7 @@ const latamSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

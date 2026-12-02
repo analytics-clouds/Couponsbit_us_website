@@ -174,7 +174,7 @@ export default function AmazonCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Find big savings with the latest Amazon promo code and enjoy up to 74% off the Cole Haan Men’s Collection or save up to 69% on select KARL LAGERFELD products. You can also shop Early Black Friday deals with discounts of up to 35% or grab fitness essentials like the Zikopomi Weighted Vest at 52% off. These verified discount code offers are regularly updated for Nov 2026, helping you save on fashion, electronics, fitness gear, toys, and everyday essentials.
+                      Find big savings with the latest Amazon promo code and enjoy up to 74% off the Cole Haan Men’s Collection or save up to 69% on select KARL LAGERFELD products. You can also shop Early Black Friday deals with discounts of up to 35% or grab fitness essentials like the Zikopomi Weighted Vest at 52% off. These verified discount code offers are regularly updated for Dec 2026, helping you save on fashion, electronics, fitness gear, toys, and everyday essentials.
                     </p>
                     <a
                       href="https://www.amazon.com?&linkCode=ll2&tag=analytics0922-20&linkId=9a29e2639a93ee0a01cbc9eb8d14bdf1&language=en_US&ref_=as_li_ss_tl"

@@ -249,7 +249,7 @@ export default function GamsGoCouponsContent() {
                       </span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Unlock bigger savings with the latest GamsGo promo code and GamsGo discount code offers in Nov 2026. Save up to 85% on premium subscriptions across AI, streaming, gaming, and productivity services, or get ChatGPT GPT-5.6 Sol for just $5 per month. You'll also find Perplexity AI Pro from $2, Suno Pro for $4.99/month, and CapCut Pro for $7.49/month. Our verified codes are regularly updated, helping you save on popular digital subscriptions with confidence.
+                      Unlock bigger savings with the latest GamsGo promo code and GamsGo discount code offers in Dec 2026. Save up to 85% on premium subscriptions across AI, streaming, gaming, and productivity services, or get ChatGPT GPT-5.6 Sol for just $5 per month. You'll also find Perplexity AI Pro from $2, Suno Pro for $4.99/month, and CapCut Pro for $7.49/month. Our verified codes are regularly updated, helping you save on popular digital subscriptions with confidence.
                     </p>
                     <a
                       href={STORE_URL}

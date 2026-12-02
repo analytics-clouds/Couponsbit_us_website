@@ -5,10 +5,10 @@ import { HERTZ_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Hertz Promo Code: Up to 25% Off Car Rentals | Nov 2026",
+    absolute: "Hertz Promo Code: Up to 25% Off Car Rentals | Dec 2026",
   },
   description:
-    "Hertz Promo Code and Hertz Discount Code offer up to 25% off rentals plus $50 off SUVs and minivans. Grab verified Nov 2026 savings today.",
+    "Hertz Promo Code and Hertz Discount Code offer up to 25% off rentals plus $50 off SUVs and minivans. Grab verified Dec 2026 savings today.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/hertz-discount-code",
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/hertz-discount-code",
-    title: "Hertz Promo Code: Up to 25% Off Car Rentals | Nov 2026",
+    title: "Hertz Promo Code: Up to 25% Off Car Rentals | Dec 2026",
     description:
-      "Hertz Promo Code and Hertz Discount Code offer up to 25% off rentals plus $50 off SUVs and minivans. Grab verified Nov 2026 savings today.",
+      "Hertz Promo Code and Hertz Discount Code offer up to 25% off rentals plus $50 off SUVs and minivans. Grab verified Dec 2026 savings today.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -47,9 +47,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Hertz Promo Code: Up to 25% Off Car Rentals | Nov 2026",
+    title: "Hertz Promo Code: Up to 25% Off Car Rentals | Dec 2026",
     description:
-      "Hertz Promo Code and Hertz Discount Code offer up to 25% off rentals plus $50 off SUVs and minivans. Grab verified Nov 2026 savings today.",
+      "Hertz Promo Code and Hertz Discount Code offer up to 25% off rentals plus $50 off SUVs and minivans. Grab verified Dec 2026 savings today.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1791974650/hertz-logo_geobmi.webp"],
     site: "@couponsbit",
   },
@@ -72,12 +72,12 @@ const hertzSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/hertz-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/hertz-discount-code",
-      name: "Hertz Promo Code: Up to 25% Off Car Rentals | Nov 2026",
+      name: "Hertz Promo Code: Up to 25% Off Car Rentals | Dec 2026",
       description:
-        "Hertz Promo Code and Hertz Discount Code offer up to 25% off rentals plus $50 off SUVs and minivans. Grab verified Nov 2026 savings today.",
+        "Hertz Promo Code and Hertz Discount Code offer up to 25% off rentals plus $50 off SUVs and minivans. Grab verified Dec 2026 savings today.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/hertz-discount-code#breadcrumb" },

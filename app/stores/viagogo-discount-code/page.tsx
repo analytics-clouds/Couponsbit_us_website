@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import ViaggogoCouponsContent from "./_components/StoreCouponsContent";
 import { VIAGOGO_COUPONS } from "./_components/offers";
 
-const TITLE = "Viagogo Discount Code: Tickets From $49 | Nov 2026";
+const TITLE = "Viagogo Discount Code: Tickets From $49 | Dec 2026";
 const DESCRIPTION =
-  "Get the latest Viagogo Discount Code and Viagogo Promo Code for November 2026. Book event tickets from $49, plus save on concerts, festivals, sports, and theater events.";
+  "Get the latest Viagogo Discount Code and Viagogo Promo Code for December 2026. Book event tickets from $49, plus save on concerts, festivals, sports, and theater events.";
 
 export const metadata: Metadata = {
   title: {
@@ -82,7 +82,7 @@ const viagogoSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

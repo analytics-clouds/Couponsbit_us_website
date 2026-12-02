@@ -108,7 +108,7 @@ export default function JcpenneyCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(31.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Refresh your wardrobe and home for less with a JCPenney Promo Code featuring verified savings in Nov 2026. Current highlights include up to 70% off fine jewelry on qualifying purchases, up to 70% off clearance styles, and up to 50% plus an extra 30% off the Home Sale. You'll also find deals on women's dresses, jeans, shoes, Levi's apparel, and seasonal fashion. Looking for a working JCPenney Discount Code? These regularly updated offers help you save across fashion, jewelry, home essentials, and more.
+                      Refresh your wardrobe and home for less with a JCPenney Promo Code featuring verified savings in Dec 2026. Current highlights include up to 70% off fine jewelry on qualifying purchases, up to 70% off clearance styles, and up to 50% plus an extra 30% off the Home Sale. You'll also find deals on women's dresses, jeans, shoes, Levi's apparel, and seasonal fashion. Looking for a working JCPenney Discount Code? These regularly updated offers help you save across fashion, jewelry, home essentials, and more.
                     </p>
                     <a
                       href={STORE_URL}

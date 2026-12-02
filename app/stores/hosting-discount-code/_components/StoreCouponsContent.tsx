@@ -169,7 +169,7 @@ export default function HostingCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Start your website for less with the latest Hosting promo code and save 75% on the Starter Web Hosting plan, now available from just $2.99 per month. You can also get 70% off Pro Web Hosting or save 69% on Max Node.js Hosting for growing projects. These verified discount code offers are regularly updated for Nov 2026, helping you cut costs on web hosting, WordPress hosting, business email, and managed server solutions.
+                      Start your website for less with the latest Hosting promo code and save 75% on the Starter Web Hosting plan, now available from just $2.99 per month. You can also get 70% off Pro Web Hosting or save 69% on Max Node.js Hosting for growing projects. These verified discount code offers are regularly updated for Dec 2026, helping you cut costs on web hosting, WordPress hosting, business email, and managed server solutions.
                     </p>
                     <a
                       href="https://hostingcom.sjv.io/jR2YPv"

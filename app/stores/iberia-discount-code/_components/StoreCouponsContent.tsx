@@ -193,7 +193,7 @@ export default function IberiaCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(19.3k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Plan your next getaway with the latest Iberia promo code and Iberia discount code offers in Nov 2026. Travelers can find monthly flights from $258, save up to 30% on select favorites, or book Madrid getaway packages from $1,019 with flights and hotels included. You can also explore Barcelona flights from $550 and Paris fares from €87. Our verified codes are regularly updated, helping you secure better prices on flights, vacation packages, and travel experiences.
+                      Plan your next getaway with the latest Iberia promo code and Iberia discount code offers in Dec 2026. Travelers can find monthly flights from $258, save up to 30% on select favorites, or book Madrid getaway packages from $1,019 with flights and hotels included. You can also explore Barcelona flights from $550 and Paris fares from €87. Our verified codes are regularly updated, helping you secure better prices on flights, vacation packages, and travel experiences.
                     </p>
                     <div className="flex items-center gap-3 mt-4 mb-2">
                       <a
@@ -282,7 +282,7 @@ export default function IberiaCouponsContent() {
                   <div>
                     <h2 className="text-2xl font-black text-black leading-tight">Iberia Discount Codes & Offers</h2>
                     <p className="text-gray-500 text-sm font-semibold mt-1">
-                      Showing {filteredCoupons.length} verified offers for Nov 2026
+                      Showing {filteredCoupons.length} verified offers for Dec 2026
                     </p>
                   </div>
 

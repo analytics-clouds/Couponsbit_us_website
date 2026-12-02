@@ -5,10 +5,10 @@ import { TEMU_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Temu Promo Code: Up to 71% OFF Gel Mattress | Nov 2026",
+    absolute: "Temu Promo Code: Up to 71% OFF Gel Mattress | Dec 2026",
   },
   description:
-    "Use Temu Promo Code and Temu Coupon Code to save 71% on gel memory foam mattresses and get 15% off $40+ orders with free delivery. Verified Nov 2026.",
+    "Use Temu Promo Code and Temu Coupon Code to save 71% on gel memory foam mattresses and get 15% off $40+ orders with free delivery. Verified Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/temu-coupon-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/temu-coupon-code",
-    title: "Temu Promo Code: Up to 71% OFF Gel Mattress | Nov 2026",
+    title: "Temu Promo Code: Up to 71% OFF Gel Mattress | Dec 2026",
     description:
-      "Use Temu Promo Code and Temu Coupon Code to save 71% on gel memory foam mattresses and get 15% off $40+ orders with free delivery. Verified Nov 2026.",
+      "Use Temu Promo Code and Temu Coupon Code to save 71% on gel memory foam mattresses and get 15% off $40+ orders with free delivery. Verified Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Temu Promo Code: Up to 71% OFF Gel Mattress | Nov 2026",
+    title: "Temu Promo Code: Up to 71% OFF Gel Mattress | Dec 2026",
     description:
-      "Use Temu Promo Code and Temu Coupon Code to save 71% on gel memory foam mattresses and get 15% off $40+ orders with free delivery. Verified Nov 2026.",
+      "Use Temu Promo Code and Temu Coupon Code to save 71% on gel memory foam mattresses and get 15% off $40+ orders with free delivery. Verified Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1788783183/temu-logo_our7ig.webp"],
     site: "@couponsbit",
   },
@@ -76,12 +76,12 @@ const temuSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/temu-coupon-code#webpage",
       url: "https://www.couponsbit.us/stores/temu-coupon-code",
-      name: "Temu Promo Code: Up to 71% OFF Gel Mattress | Nov 2026",
+      name: "Temu Promo Code: Up to 71% OFF Gel Mattress | Dec 2026",
       description:
-        "Use Temu Promo Code and Temu Coupon Code to save 71% on gel memory foam mattresses and get 15% off $40+ orders with free delivery. Verified Nov 2026.",
+        "Use Temu Promo Code and Temu Coupon Code to save 71% on gel memory foam mattresses and get 15% off $40+ orders with free delivery. Verified Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/temu-coupon-code#breadcrumb" },
     },

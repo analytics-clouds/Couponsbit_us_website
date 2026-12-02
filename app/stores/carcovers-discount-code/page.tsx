@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import { CARCOVERS_COUPONS } from "./_components/offers";
 import CarCoversCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "CarCovers Promo Code: Up to 50% Off + 15% Off | Nov 2026";
-const DESCRIPTION = "Use the latest CarCovers promo code and discount code to save up to 50% on clearance plus 15% off storewide. Verified offers for Nov 2026.";
+const TITLE = "CarCovers Promo Code: Up to 50% Off + 15% Off | Dec 2026";
+const DESCRIPTION = "Use the latest CarCovers promo code and discount code to save up to 50% on clearance plus 15% off storewide. Verified offers for Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -75,7 +75,7 @@ const carCoversSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       datePublished: "2026-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

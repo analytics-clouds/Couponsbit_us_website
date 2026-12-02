@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import EnvatoCouponsContent from "./_components/StoreCouponsContent";
 import { ENVATO_COUPONS } from "./_components/offers";
 
-const TITLE = "Envato Elements Discount Code: Get 50% OFF | Nov 2026";
+const TITLE = "Envato Elements Discount Code: Get 50% OFF | Dec 2026";
 const DESCRIPTION =
-  "Get the latest Envato Elements Discount Code and Envato Elements Promo Code for November 2026. Save 50% OFF annual plans or enjoy unlimited downloads from $16.50/month.";
+  "Get the latest Envato Elements Discount Code and Envato Elements Promo Code for December 2026. Save 50% OFF annual plans or enjoy unlimited downloads from $16.50/month.";
 
 export const metadata: Metadata = {
   title: {
@@ -83,7 +83,7 @@ const envatoSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

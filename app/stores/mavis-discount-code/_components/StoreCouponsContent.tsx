@@ -89,7 +89,7 @@ export default function MavisCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(4.1k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Mavis Promo Code helps drivers reduce auto care costs with up to $250 off tire sets and $160 off eligible tire purchases. Mavis Discount Code offers also include $35 off wheel alignment services and all-season tires starting at $61.49. I recommend these verified deals for Nov 2026 customers replacing tires or booking vehicle maintenance. Tested offers make it easier to save on essential services, including brakes, oil changes, exhaust repairs, and everyday car care needs.
+                      Mavis Promo Code helps drivers reduce auto care costs with up to $250 off tire sets and $160 off eligible tire purchases. Mavis Discount Code offers also include $35 off wheel alignment services and all-season tires starting at $61.49. I recommend these verified deals for Dec 2026 customers replacing tires or booking vehicle maintenance. Tested offers make it easier to save on essential services, including brakes, oil changes, exhaust repairs, and everyday car care needs.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors">
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />

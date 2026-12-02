@@ -170,7 +170,7 @@ export default function SungaitCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Upgrade your everyday eyewear with the latest SUNGAIT promo code and save up to 50% on Polygon Aviator Sunglasses, now available for just $14.99. Use code CLOUDS15 at checkout to get an extra 15% off eligible orders and enjoy even bigger savings. These verified discount code offers are regularly updated for Nov 2026, helping you spend less on polarized sunglasses, aviators, driving glasses, and other stylish eyewear designed for daily comfort and UV protection.
+                      Upgrade your everyday eyewear with the latest SUNGAIT promo code and save up to 50% on Polygon Aviator Sunglasses, now available for just $14.99. Use code CLOUDS15 at checkout to get an extra 15% off eligible orders and enjoy even bigger savings. These verified discount code offers are regularly updated for Dec 2026, helping you spend less on polarized sunglasses, aviators, driving glasses, and other stylish eyewear designed for daily comfort and UV protection.
                     </p>
                     <a
                       href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=986"

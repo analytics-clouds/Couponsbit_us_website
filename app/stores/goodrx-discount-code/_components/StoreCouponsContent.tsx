@@ -152,7 +152,7 @@ export default function GoodRxCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(72.3k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                     Pay less for prescriptions and healthcare with the latest GoodRx savings this Nov 2026. A GoodRx Promo Code can unlock 20% off your first Chewy Pharmacy order, online weight loss care from $39 per month, and 250+ free medications with GoodRx Companion. Looking for even more value? A GoodRx Discount Code also features Wegovy from $149 and $50 off eligible Apoquel purchases. Our verified offers are updated regularly, making it easy to compare the best deals before you start treatment.
+                     Pay less for prescriptions and healthcare with the latest GoodRx savings this Dec 2026. A GoodRx Promo Code can unlock 20% off your first Chewy Pharmacy order, online weight loss care from $39 per month, and 250+ free medications with GoodRx Companion. Looking for even more value? A GoodRx Discount Code also features Wegovy from $149 and $50 off eligible Apoquel purchases. Our verified offers are updated regularly, making it easy to compare the best deals before you start treatment.
                     </p>
                     <a
                       href={STORE_URL}

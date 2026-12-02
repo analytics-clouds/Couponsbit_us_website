@@ -109,7 +109,7 @@ export default function OldNavyCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(58.3k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                     Refresh your wardrobe for less with the latest Old Navy promo code offers in Nov 2026. Save up to 89% on clearance clothing, including women's dresses and $5 & Under finds, or enjoy up to 60% off fashion with an extra 40% off eligible styles. You'll also find discounts on activewear, sweatshirts, and school uniforms for the whole family. Our verified codes are regularly updated, making it simple to maximize savings on everyday apparel and seasonal collections.
+                     Refresh your wardrobe for less with the latest Old Navy promo code offers in Dec 2026. Save up to 89% on clearance clothing, including women's dresses and $5 & Under finds, or enjoy up to 60% off fashion with an extra 40% off eligible styles. You'll also find discounts on activewear, sweatshirts, and school uniforms for the whole family. Our verified codes are regularly updated, making it simple to maximize savings on everyday apparel and seasonal collections.
                     </p>
                     <a
                       href={STORE_URL}

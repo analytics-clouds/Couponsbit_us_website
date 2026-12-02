@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import NewBalanceCouponsContent from "./_components/StoreCouponsContent";
 import { NEWBALANCE_COUPONS } from "./_components/offers";
 
-const TITLE = "New Balance Promo Code: Up to 70% Off Shoes | Nov 2026";
+const TITLE = "New Balance Promo Code: Up to 70% Off Shoes | Dec 2026";
 const DESCRIPTION =
-  "Use a New Balance promo code to save up to 70% on shoes and enjoy the latest discount code offers, including 15% off your first order in Nov 2026.";
+  "Use a New Balance promo code to save up to 70% on shoes and enjoy the latest discount code offers, including 15% off your first order in Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -82,7 +82,7 @@ const newBalanceSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-20",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

@@ -120,7 +120,7 @@ export default function VistaprintContent() {
                       <span className="text-gray-600 font-bold text-sm">(2,100 Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      VistaPrint Promo Code shoppers can save on custom products with up to 40% off calendars and free economy shipping on orders over $100. VistaPrint Discount Code offers also include 20% off first orders and $20 off $100+ purchases with SHOPCART. I recommend these verified deals for Nov 2026 customers creating business cards, apparel, prints, and personalized gifts. Tested offers help businesses and individuals reduce costs while designing quality custom products for everyday and professional needs.
+                      VistaPrint Promo Code shoppers can save on custom products with up to 40% off calendars and free economy shipping on orders over $100. VistaPrint Discount Code offers also include 20% off first orders and $20 off $100+ purchases with SHOPCART. I recommend these verified deals for Dec 2026 customers creating business cards, apparel, prints, and personalized gifts. Tested offers help businesses and individuals reduce costs while designing quality custom products for everyday and professional needs.
                     </p>
                     <a
                       href={STORE_URL}

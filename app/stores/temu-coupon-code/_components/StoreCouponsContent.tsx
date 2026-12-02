@@ -123,7 +123,7 @@ export default function TemuCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(30.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Upgrade your shopping experience with Temu Promo Code savings, including up to 71% off gel memory foam mattresses and 15% off eligible orders over $40. Temu Coupon Code offers also help shoppers enjoy free delivery while exploring affordable products across categories. From bedroom essentials to everyday purchases, these hand-picked deals provide extra value for budget-conscious customers. Verified codes are updated for Nov 2026, giving shoppers tested savings on popular Temu offers before completing their orders.
+                      Upgrade your shopping experience with Temu Promo Code savings, including up to 71% off gel memory foam mattresses and 15% off eligible orders over $40. Temu Coupon Code offers also help shoppers enjoy free delivery while exploring affordable products across categories. From bedroom essentials to everyday purchases, these hand-picked deals provide extra value for budget-conscious customers. Verified codes are updated for Dec 2026, giving shoppers tested savings on popular Temu offers before completing their orders.
                     </p>
                     <a
                       href={STORE_URL}

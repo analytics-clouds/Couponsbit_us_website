@@ -134,7 +134,7 @@ export default function BallboyzCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest BallBoyz Discount Code and BallBoyz Promo Code for November 2026. Enjoy 50% OFF the BOYZ Face Acne Gameplan, $60 OFF the Full Body Acne Gameplan, and up to 40% OFF during the Summer Acne Sale. You can also get $40 OFF the Pimple Pack and an extra 20% OFF Build Your Own Bundle. Browse verified BallBoyz offers to save on men's acne treatment, face cleansers, body scrubs, and complete skincare routines.
+                      Save more with the latest BallBoyz Discount Code and BallBoyz Promo Code for December 2026. Enjoy 50% OFF the BOYZ Face Acne Gameplan, $60 OFF the Full Body Acne Gameplan, and up to 40% OFF during the Summer Acne Sale. You can also get $40 OFF the Pimple Pack and an extra 20% OFF Build Your Own Bundle. Browse verified BallBoyz offers to save on men's acne treatment, face cleansers, body scrubs, and complete skincare routines.
                     </p>
                     <a
                       href="https://ballboyz.pxf.io/c/6434050/2197523/28283?subId1=1015"

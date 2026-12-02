@@ -5,10 +5,10 @@ import { IKEA_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "IKEA Promo Code: Up to 70% Off Select Products | Nov 2026",
+    absolute: "IKEA Promo Code: Up to 70% Off Select Products | Dec 2026",
   },
   description:
-    "Save with an IKEA Promo Code and IKEA Discount Code. Get up to 70% off select products and 40% off bedsheets, cushions & home accessories. Verified Nov 2026.",
+    "Save with an IKEA Promo Code and IKEA Discount Code. Get up to 70% off select products and 40% off bedsheets, cushions & home accessories. Verified Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/ikea-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/ikea-discount-code",
-    title: "IKEA Promo Code: Up to 70% Off Select Products | Nov 2026",
+    title: "IKEA Promo Code: Up to 70% Off Select Products | Dec 2026",
     description:
-      "Save with an IKEA Promo Code and IKEA Discount Code. Get up to 70% off select products and 40% off bedsheets, cushions & home accessories. Verified Nov 2026.",
+      "Save with an IKEA Promo Code and IKEA Discount Code. Get up to 70% off select products and 40% off bedsheets, cushions & home accessories. Verified Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "IKEA Promo Code: Up to 70% Off Select Products | Nov 2026",
+    title: "IKEA Promo Code: Up to 70% Off Select Products | Dec 2026",
     description:
-      "Save with an IKEA Promo Code and IKEA Discount Code. Get up to 70% off select products and 40% off bedsheets, cushions & home accessories. Verified Nov 2026.",
+      "Save with an IKEA Promo Code and IKEA Discount Code. Get up to 70% off select products and 40% off bedsheets, cushions & home accessories. Verified Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793614081/ikea-logo_suwglk.webp"],
     site: "@couponsbit",
   },
@@ -73,13 +73,13 @@ const ikeaSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/ikea-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/ikea-discount-code",
-      name: "IKEA Promo Code: Up to 70% Off Select Products | Nov 2026",
+      name: "IKEA Promo Code: Up to 70% Off Select Products | Dec 2026",
       description:
-        "Save with an IKEA Promo Code and IKEA Discount Code. Get up to 70% off select products and 40% off bedsheets, cushions & home accessories. Verified Nov 2026.",
+        "Save with an IKEA Promo Code and IKEA Discount Code. Get up to 70% off select products and 40% off bedsheets, cushions & home accessories. Verified Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-02",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/ikea-discount-code#breadcrumb" },
     },

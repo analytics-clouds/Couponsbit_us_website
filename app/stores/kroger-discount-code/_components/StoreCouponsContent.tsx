@@ -108,7 +108,7 @@ export default function KrogerDigitalCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(37.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                    Stretch your grocery budget with the latest Kroger promo code offers available in Nov 2026. New customers can save $30 on their first qualifying pickup or delivery order with free delivery, or get $15 off orders over $75. You'll also find Red Baron Pizza from $2.99, 10X Fuel Points on Simple Truth products, and fresh produce deals. Our verified codes are regularly updated, making it easy to enjoy extra savings on groceries, pantry staples, and household essentials.
+                    Stretch your grocery budget with the latest Kroger promo code offers available in Dec 2026. New customers can save $30 on their first qualifying pickup or delivery order with free delivery, or get $15 off orders over $75. You'll also find Red Baron Pizza from $2.99, 10X Fuel Points on Simple Truth products, and fresh produce deals. Our verified codes are regularly updated, making it easy to enjoy extra savings on groceries, pantry staples, and household essentials.
                     </p>
                     <a
                       href={STORE_URL}

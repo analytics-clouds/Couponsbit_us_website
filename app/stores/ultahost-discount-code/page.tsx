@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import UltahostCouponsContent from "./_components/StoreCouponsContent";
 import { ULTAHOST_COUPONS } from "./_components/offers";
 
-const TITLE = "UltaHost Promo Code: Up to 62% Off Hosting Plans | Nov 2026";
+const TITLE = "UltaHost Promo Code: Up to 62% Off Hosting Plans | Dec 2026";
 const DESCRIPTION =
-  "Grab the latest UltaHost promo codes & discount codes for November 2026 and save up to 62% on hosting plans starting from just $2/month.";
+  "Grab the latest UltaHost promo codes & discount codes for December 2026 and save up to 62% on hosting plans starting from just $2/month.";
 
 export const metadata: Metadata = {
   title: {
@@ -92,7 +92,7 @@ const ultahostSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

@@ -194,7 +194,7 @@ export default function FeelGoodContactsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(6.2k Ratings)</span>
                     </div>
                     <p className="text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Feel Good Contacts Discount Code and Feel Good Contacts Promo Code for November 2026. Enjoy up to 70% OFF glasses, up to 60% OFF sunglasses, and contact lenses up to 50% cheaper than high street opticians. You can also shop 2-for-1 glasses from £35, glasses under £30, and sunglasses from just £8. Browse verified Feel Good Contacts offers to save on prescription glasses, contact lenses, designer eyewear, and eye care essentials.
+                      Save more with the latest Feel Good Contacts Discount Code and Feel Good Contacts Promo Code for December 2026. Enjoy up to 70% OFF glasses, up to 60% OFF sunglasses, and contact lenses up to 50% cheaper than high street opticians. You can also shop 2-for-1 glasses from £35, glasses under £30, and sunglasses from just £8. Browse verified Feel Good Contacts offers to save on prescription glasses, contact lenses, designer eyewear, and eye care essentials.
                     </p>
                     <a
                       href={STORE_URL}

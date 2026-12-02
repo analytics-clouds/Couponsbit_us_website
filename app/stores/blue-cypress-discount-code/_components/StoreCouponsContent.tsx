@@ -151,7 +151,7 @@ export default function BlueCypressCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(3.1k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Refresh your golf wardrobe with the latest Blue Cypress promo code and save 20% on your first order after signing up. You can also shop premium styles like The Jackson Polo and The Stokes Polo from just $110 or explore women's essentials starting at $109.95. These verified discount code offers are regularly updated for Nov 2026, helping you save on polos, hoodies, quarter-zips, and premium golf apparel for every season.
+                      Refresh your golf wardrobe with the latest Blue Cypress promo code and save 20% on your first order after signing up. You can also shop premium styles like The Jackson Polo and The Stokes Polo from just $110 or explore women's essentials starting at $109.95. These verified discount code offers are regularly updated for Dec 2026, helping you save on polos, hoodies, quarter-zips, and premium golf apparel for every season.
                     </p>
                     <a
                       href={STORE_URL}

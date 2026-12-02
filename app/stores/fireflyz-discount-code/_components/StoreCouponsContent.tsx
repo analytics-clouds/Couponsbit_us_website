@@ -170,7 +170,7 @@ export default function FireflyzCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking for the latest Firefly discount code? Save up to 60% OFF on pre-booked extra baggage and enjoy an extra 5% OFF Summer Travel flights with verified offers available throughout Nov 2026. You can also book one-way flights from $29, unlock up to 30% OFF student fares, receive 10% OFF with eligible Buy Now, Pay Later payments, and earn bonus Reward Points on qualifying bookings. Browse the latest Firefly promo codes, coupons, and travel deals to maximize savings on every trip.
+                      Looking for the latest Firefly discount code? Save up to 60% OFF on pre-booked extra baggage and enjoy an extra 5% OFF Summer Travel flights with verified offers available throughout Dec 2026. You can also book one-way flights from $29, unlock up to 30% OFF student fares, receive 10% OFF with eligible Buy Now, Pay Later payments, and earn bonus Reward Points on qualifying bookings. Browse the latest Firefly promo codes, coupons, and travel deals to maximize savings on every trip.
                     </p>
                     <a
                       href="http://firefly.pxf.io/c/4303217/3814778/49591?subId1=1015%20&subId2=clickid"

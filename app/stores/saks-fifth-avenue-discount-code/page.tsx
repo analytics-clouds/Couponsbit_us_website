@@ -5,10 +5,10 @@ import { SAKS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Saks Fifth Avenue Promo Code: 25% OFF Styles | Nov 2026",
+    absolute: "Saks Fifth Avenue Promo Code: 25% OFF Styles | Dec 2026",
   },
   description:
-    "Saks Fifth Avenue Promo Code saves 25% on orders and 20% on $250+ purchases. Find Saks Fifth Avenue Discount Code deals with verified Nov 2026 savings.",
+    "Saks Fifth Avenue Promo Code saves 25% on orders and 20% on $250+ purchases. Find Saks Fifth Avenue Discount Code deals with verified Dec 2026 savings.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/saks-fifth-avenue-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/saks-fifth-avenue-discount-code",
-    title: "Saks Fifth Avenue Promo Code: 25% OFF Styles | Nov 2026",
+    title: "Saks Fifth Avenue Promo Code: 25% OFF Styles | Dec 2026",
     description:
-      "Saks Fifth Avenue Promo Code saves 25% on orders and 20% on $250+ purchases. Find Saks Fifth Avenue Discount Code deals with verified Nov 2026 savings.",
+      "Saks Fifth Avenue Promo Code saves 25% on orders and 20% on $250+ purchases. Find Saks Fifth Avenue Discount Code deals with verified Dec 2026 savings.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Saks Fifth Avenue Promo Code: 25% OFF Styles | Nov 2026",
+    title: "Saks Fifth Avenue Promo Code: 25% OFF Styles | Dec 2026",
     description:
-      "Saks Fifth Avenue Promo Code saves 25% on orders and 20% on $250+ purchases. Find Saks Fifth Avenue Discount Code deals with verified Nov 2026 savings.",
+      "Saks Fifth Avenue Promo Code saves 25% on orders and 20% on $250+ purchases. Find Saks Fifth Avenue Discount Code deals with verified Dec 2026 savings.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793688836/saks-fifth-avenue_senmoo.webp"],
     site: "@couponsbit",
   },
@@ -68,12 +68,12 @@ const saksFifthAvenueSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/saks-fifth-avenue-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/saks-fifth-avenue-discount-code",
-      name: "Saks Fifth Avenue Promo Code: 25% OFF Styles | Nov 2026",
+      name: "Saks Fifth Avenue Promo Code: 25% OFF Styles | Dec 2026",
       description:
-        "Saks Fifth Avenue Promo Code saves 25% on orders and 20% on $250+ purchases. Find Saks Fifth Avenue Discount Code deals with verified Nov 2026 savings.",
+        "Saks Fifth Avenue Promo Code saves 25% on orders and 20% on $250+ purchases. Find Saks Fifth Avenue Discount Code deals with verified Dec 2026 savings.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-03",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/saks-fifth-avenue-discount-code#breadcrumb" },

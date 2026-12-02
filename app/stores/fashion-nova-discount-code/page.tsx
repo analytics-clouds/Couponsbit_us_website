@@ -5,10 +5,10 @@ import { FASHION_NOVA_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Fashion Nova Promo Code: Save up to 80% on Bikini Set | Nov 2026",
+    absolute: "Fashion Nova Promo Code: Save up to 80% on Bikini Set | Dec 2026",
   },
   description:
-    "Use a Fashion Nova Promo Code to get Buy One, Get One Free and 80% off the Kissed By Nature Bikini Set. Verified Fashion Nova Discount Code deals for Nov 2026.",
+    "Use a Fashion Nova Promo Code to get Buy One, Get One Free and 80% off the Kissed By Nature Bikini Set. Verified Fashion Nova Discount Code deals for Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/fashion-nova-discount-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/fashion-nova-discount-code",
-    title: "Fashion Nova Promo Code: Save up to 80% on Bikini Set | Nov 2026",
+    title: "Fashion Nova Promo Code: Save up to 80% on Bikini Set | Dec 2026",
     description:
-      "Use a Fashion Nova Promo Code to get Buy One, Get One Free and 80% off the Kissed By Nature Bikini Set. Verified Fashion Nova Discount Code deals for Nov 2026.",
+      "Use a Fashion Nova Promo Code to get Buy One, Get One Free and 80% off the Kissed By Nature Bikini Set. Verified Fashion Nova Discount Code deals for Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Fashion Nova Promo Code: Save up to 80% on Bikini Set | Nov 2026",
+    title: "Fashion Nova Promo Code: Save up to 80% on Bikini Set | Dec 2026",
     description:
-      "Use a Fashion Nova Promo Code to get Buy One, Get One Free and 80% off the Kissed By Nature Bikini Set. Verified Fashion Nova Discount Code deals for Nov 2026.",
+      "Use a Fashion Nova Promo Code to get Buy One, Get One Free and 80% off the Kissed By Nature Bikini Set. Verified Fashion Nova Discount Code deals for Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787571687/fashion-nova_cm1al3.webp"],
     site: "@couponsbit",
   },
@@ -75,12 +75,12 @@ const fashionNovaSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/fashion-nova-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/fashion-nova-discount-code",
-      name: "Fashion Nova Promo Code: Save up to 80% on Bikini Set | Nov 2026",
+      name: "Fashion Nova Promo Code: Save up to 80% on Bikini Set | Dec 2026",
       description:
-        "Use a Fashion Nova Promo Code to get Buy One, Get One Free and 80% off the Kissed By Nature Bikini Set. Verified Fashion Nova Discount Code deals for Nov 2026.",
+        "Use a Fashion Nova Promo Code to get Buy One, Get One Free and 80% off the Kissed By Nature Bikini Set. Verified Fashion Nova Discount Code deals for Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/fashion-nova-discount-code#breadcrumb" },

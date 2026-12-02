@@ -15,10 +15,10 @@ const storeOffers = HOME_DEPOT_COUPONS.map((coupon) => ({
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Home Depot Promo Code: Up to $350 Off Appliances | Nov 2026",
+    absolute: "Home Depot Promo Code: Up to $350 Off Appliances | Dec 2026",
   },
   description:
-    "Use a Home Depot Promo Code to get up to $350 off select appliances and up to $120 off select tools. Verified Home Depot Discount Code deals for Nov 2026.",
+    "Use a Home Depot Promo Code to get up to $350 off select appliances and up to $120 off select tools. Verified Home Depot Discount Code deals for Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/home-depot-discount-code",
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/home-depot-discount-code",
-    title: "Home Depot Promo Code: Up to $350 Off Appliances | Nov 2026",
+    title: "Home Depot Promo Code: Up to $350 Off Appliances | Dec 2026",
     description:
-      "Use a Home Depot Promo Code to get up to $350 off select appliances and up to $120 off select tools. Verified Home Depot Discount Code deals for Nov 2026.",
+      "Use a Home Depot Promo Code to get up to $350 off select appliances and up to $120 off select tools. Verified Home Depot Discount Code deals for Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -51,9 +51,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Home Depot Promo Code: Up to $350 Off Appliances | Nov 2026",
+    title: "Home Depot Promo Code: Up to $350 Off Appliances | Dec 2026",
     description:
-      "Use a Home Depot Promo Code to get up to $350 off select appliances and up to $120 off select tools. Verified Home Depot Discount Code deals for Nov 2026.",
+      "Use a Home Depot Promo Code to get up to $350 off select appliances and up to $120 off select tools. Verified Home Depot Discount Code deals for Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787295216/home-depot-logo_aipbiv.webp"],
     site: "@couponsbit",
   },
@@ -75,12 +75,12 @@ const homeDepotSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/home-depot-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/home-depot-discount-code",
-      name: "Home Depot Promo Code: Up to $350 Off Appliances | Nov 2026",
+      name: "Home Depot Promo Code: Up to $350 Off Appliances | Dec 2026",
       description:
-        "Use a Home Depot Promo Code to get up to $350 off select appliances and up to $120 off select tools. Verified Home Depot Discount Code deals for Nov 2026.",
+        "Use a Home Depot Promo Code to get up to $350 off select appliances and up to $120 off select tools. Verified Home Depot Discount Code deals for Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/home-depot-discount-code#breadcrumb" },

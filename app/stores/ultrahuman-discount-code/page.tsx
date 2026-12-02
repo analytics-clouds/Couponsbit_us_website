@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import UltrahumanCouponsContent from "./_components/StoreCouponsContent";
 import { ULTRAHUMAN_COUPONS } from "./_components/offers";
 
-const TITLE = "Ultrahuman Discount Code: 40% OFF Ring AIR | Nov 2026";
+const TITLE = "Ultrahuman Discount Code: 40% OFF Ring AIR | Dec 2026";
 const DESCRIPTION =
-  "Get the latest Ultrahuman Discount Code and Ultrahuman Promo Code for November 2026. Save up to 40% OFF Ring AIR and get 3 months of UltrahumanX FREE.";
+  "Get the latest Ultrahuman Discount Code and Ultrahuman Promo Code for December 2026. Save up to 40% OFF Ring AIR and get 3 months of UltrahumanX FREE.";
 
 export const metadata: Metadata = {
   title: {
@@ -106,7 +106,7 @@ const ultrahumanSchema = {
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       about: { "@type": "Brand", name: "Ultrahuman" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-11",
+      dateModified: "2026-12-02",
       inLanguage: "en-US",
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/ultrahuman-discount-code#breadcrumb" },
     },
@@ -123,7 +123,7 @@ const ultrahumanSchema = {
       "@type": "ItemList",
       "@id": "https://www.couponsbit.us/stores/ultrahuman-discount-code#itemlist",
       name: "Ultrahuman Discount Codes & Offers",
-      description: "Latest verified Ultrahuman coupon codes and promo deals for November 2026.",
+      description: "Latest verified Ultrahuman coupon codes and promo deals for December 2026.",
       numberOfItems: ULTRAHUMAN_COUPONS.length,
       itemListElement: ultrahumanOffers,
     },

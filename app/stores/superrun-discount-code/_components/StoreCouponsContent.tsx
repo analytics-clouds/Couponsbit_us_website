@@ -154,7 +154,7 @@ export default function SuperrunCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(6.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Use a Superun Promo Code or Superun Discount Code to save on treadmills and fitness equipment this Nov 2026. Our regularly updated offers include up to 65% off, free shipping storewide, and the RUN Pro Foldable Treadmill for $264.99 after a $30 discount. You can also grab the Walk&Run 2-in-1 Foldable Treadmill for $249.99 or the WALK Urban Under Desk Treadmill for $129. Wondering how much you can save at Superun? Check our latest offers before placing your order.
+                      Use a Superun Promo Code or Superun Discount Code to save on treadmills and fitness equipment this Dec 2026. Our regularly updated offers include up to 65% off, free shipping storewide, and the RUN Pro Foldable Treadmill for $264.99 after a $30 discount. You can also grab the Walk&Run 2-in-1 Foldable Treadmill for $249.99 or the WALK Urban Under Desk Treadmill for $129. Wondering how much you can save at Superun? Check our latest offers before placing your order.
                     </p>
                     <a
                       href={STORE_URL}

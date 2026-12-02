@@ -137,7 +137,7 @@ export default function CartersCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(31.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Carters Promo code bring extra value in Nov 2026 with the Baby Girl Heart Fleece Layering Set for $22.80 and savings of up to 75% on select items. This three-piece baby outfit offers a practical choice for cooler weather while helping parents shop affordable clothing options. Looking for a Carters Discount Code? We regularly update verified codes and hand-picked deals to help families find current discounts on baby clothes, kids' essentials, and seasonal styles.
+                      Carters Promo code bring extra value in Dec 2026 with the Baby Girl Heart Fleece Layering Set for $22.80 and savings of up to 75% on select items. This three-piece baby outfit offers a practical choice for cooler weather while helping parents shop affordable clothing options. Looking for a Carters Discount Code? We regularly update verified codes and hand-picked deals to help families find current discounts on baby clothes, kids' essentials, and seasonal styles.
                     </p>
                     <a
                       href="https://www.carters.com"

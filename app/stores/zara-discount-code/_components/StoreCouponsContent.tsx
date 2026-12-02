@@ -125,7 +125,7 @@ export default function ZaraCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(47.9k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Give your wardrobe a fresh update with a Zara Promo Code featuring standout fashion savings in Nov 2026. Verified offers include 80% off the Short Lace Godet Dress, 80% off the Corset Halter Top, and up to 50% off women's outerwear with jackets starting from $23.96. You'll also find stylish shirts, sweaters, and occasion dresses at reduced prices. Looking for a working Zara Discount Code? These regularly updated deals make it easier to save on trendy apparel for every season.
+                      Give your wardrobe a fresh update with a Zara Promo Code featuring standout fashion savings in Dec 2026. Verified offers include 80% off the Short Lace Godet Dress, 80% off the Corset Halter Top, and up to 50% off women's outerwear with jackets starting from $23.96. You'll also find stylish shirts, sweaters, and occasion dresses at reduced prices. Looking for a working Zara Discount Code? These regularly updated deals make it easier to save on trendy apparel for every season.
                     </p>
                     <a
                       href={STORE_URL}

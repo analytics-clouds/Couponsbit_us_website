@@ -114,7 +114,7 @@ export default function HomeDepotCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(76.8k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Tackle your next home improvement project for less with a Home Depot Promo Code featuring verified savings in Nov 2026. Top offers include up to $350 extra off select appliances with free delivery, up to $120 off select tools, and 62% off the M12 Crown Stapler Kit for $129. You'll also find discounts on bath products, furniture, flooring, and smart home security devices. Looking for a working Home Depot Discount Code? These regularly updated deals help you save on appliances, tools, and home essentials.
+                      Tackle your next home improvement project for less with a Home Depot Promo Code featuring verified savings in Dec 2026. Top offers include up to $350 extra off select appliances with free delivery, up to $120 off select tools, and 62% off the M12 Crown Stapler Kit for $129. You'll also find discounts on bath products, furniture, flooring, and smart home security devices. Looking for a working Home Depot Discount Code? These regularly updated deals help you save on appliances, tools, and home essentials.
                     </p>
                     <a
                       href={STORE_URL}

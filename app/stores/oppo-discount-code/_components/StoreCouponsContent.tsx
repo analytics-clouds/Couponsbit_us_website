@@ -171,7 +171,7 @@ export default function OppoCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Upgrade your smartphone for less with the latest OPPO promo code and enjoy up to 60% off select OPPO devices for a limited time. You can also get the flagship OPPO Find X9 Ultra from $1,999 and save $950, or explore deals across the Reno Series, tablets, earbuds, and accessories. These verified discount code offers are regularly updated for Nov 2026, making it easy to save on premium OPPO technology.
+                      Upgrade your smartphone for less with the latest OPPO promo code and enjoy up to 60% off select OPPO devices for a limited time. You can also get the flagship OPPO Find X9 Ultra from $1,999 and save $950, or explore deals across the Reno Series, tablets, earbuds, and accessories. These verified discount code offers are regularly updated for Dec 2026, making it easy to save on premium OPPO technology.
                     </p>
                     <a
                       href="https://oppo-in.sjv.io/c/4303217/1200827/15008?subId1=clickid&subId2=1015"

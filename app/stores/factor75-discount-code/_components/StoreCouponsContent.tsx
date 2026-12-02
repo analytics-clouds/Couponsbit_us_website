@@ -165,7 +165,7 @@ export default function Factor75CouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Factor75 Discount Code and Factor75 Promo Code for November 2026. Enjoy up to 70% OFF eligible meal plans or get up to $130 OFF your first order with free breakfast for one year on qualifying subscriptions. You can also save up to 65% OFF chef-prepared meals, receive free shipping, and claim up to 50% OFF with bonus perks like free wellness shots or a free gift. Browse verified Factor75 offers for fresh, ready-to-eat meals delivered to your doorstep.
+                      Save more with the latest Factor75 Discount Code and Factor75 Promo Code for December 2026. Enjoy up to 70% OFF eligible meal plans or get up to $130 OFF your first order with free breakfast for one year on qualifying subscriptions. You can also save up to 65% OFF chef-prepared meals, receive free shipping, and claim up to 50% OFF with bonus perks like free wellness shots or a free gift. Browse verified Factor75 offers for fresh, ready-to-eat meals delivered to your doorstep.
                     </p>
                     <a
                       href="https://factorus.sjv.io/c/4303217/3278845/41435?subId1=1016"

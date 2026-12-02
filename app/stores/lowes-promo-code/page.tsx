@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import LowesCouponsContent from "./_components/StoreCouponsContent";
 import { LOWES_COUPONS } from "./_components/offers";
 
-const TITLE = "Lowe’s Promo Code: Save 50% on Holland Pavers | Nov 2026 ✅";
+const TITLE = "Lowe’s Promo Code: Save 50% on Holland Pavers | Dec 2026 ✅";
 const DESCRIPTION =
-  "Use a Lowe’s promo code and Lowe’s coupon code to save up to 50% on power tools and get up to $600 off major appliances. Verified Nov 2026. Shop now.";
+  "Use a Lowe’s promo code and Lowe’s coupon code to save up to 50% on power tools and get up to $600 off major appliances. Verified Dec 2026. Shop now.";
 const CANONICAL = "https://www.couponsbit.us/stores/lowes-promo-code";
 
 export const metadata: Metadata = {
@@ -76,7 +76,7 @@ const lowesSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
     },

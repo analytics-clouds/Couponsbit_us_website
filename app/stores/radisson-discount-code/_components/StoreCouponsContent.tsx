@@ -171,7 +171,7 @@ export default function RadissonCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Whether you're planning a quick city break or a longer vacation, the latest Radisson promo code helps you save up to 40% on select hotel stays through limited-time Deals of the Day. You can also earn 2,000 Bonus Rewards Points on eligible bookings or enjoy up to 35% off when you stay four nights or more. These verified discount code offers are regularly updated for Nov 2026, making it easier to book comfortable stays while keeping your travel budget under control.
+                      Whether you're planning a quick city break or a longer vacation, the latest Radisson promo code helps you save up to 40% on select hotel stays through limited-time Deals of the Day. You can also earn 2,000 Bonus Rewards Points on eligible bookings or enjoy up to 35% off when you stay four nights or more. These verified discount code offers are regularly updated for Dec 2026, making it easier to book comfortable stays while keeping your travel budget under control.
                     </p>
                     <a
                       href="https://www.kqzyfj.com/click-101413330-17069342?sid=1015"

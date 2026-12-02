@@ -133,7 +133,7 @@ export default function AppleCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(112.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Apple shoppers can use an Apple Promo Code in Nov 2026 to unlock verified savings, including 25% off eligible purchases with code MSM and up to $150 gift card offers on qualifying Mac and iPad models. These deals help students and educators reduce costs on selected Apple products with education benefits. An Apple Discount Code can provide extra value on eligible purchases while exploring current device offers. Tested promotions make upgrading Apple products easier with available savings.
+                      Apple shoppers can use an Apple Promo Code in Dec 2026 to unlock verified savings, including 25% off eligible purchases with code MSM and up to $150 gift card offers on qualifying Mac and iPad models. These deals help students and educators reduce costs on selected Apple products with education benefits. An Apple Discount Code can provide extra value on eligible purchases while exploring current device offers. Tested promotions make upgrading Apple products easier with available savings.
                     </p>
                     <a
                       href={STORE_URL}

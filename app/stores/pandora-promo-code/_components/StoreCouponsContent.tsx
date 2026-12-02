@@ -122,7 +122,7 @@ export default function PandoraCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(13.9k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Find stylish savings with Pandora Promo Code offers, including 50% off Marvel Spider-Man Mask Charms and 30% off Halo Heart Trilogy Rings. Pandora Discount Code deals also feature Disney Halloween charms at 50% off, bracelets starting at $37.99, and extra 15% student savings. From charm collections and rings to handcrafted jewelry gifts, these hand-picked offers help shoppers save more. Verified codes are updated for Nov 2026, providing tested deals for Pandora fans looking for discounted jewelry.
+                      Find stylish savings with Pandora Promo Code offers, including 50% off Marvel Spider-Man Mask Charms and 30% off Halo Heart Trilogy Rings. Pandora Discount Code deals also feature Disney Halloween charms at 50% off, bracelets starting at $37.99, and extra 15% student savings. From charm collections and rings to handcrafted jewelry gifts, these hand-picked offers help shoppers save more. Verified codes are updated for Dec 2026, providing tested deals for Pandora fans looking for discounted jewelry.
                     </p>
                     <a
                       href={STORE_URL}

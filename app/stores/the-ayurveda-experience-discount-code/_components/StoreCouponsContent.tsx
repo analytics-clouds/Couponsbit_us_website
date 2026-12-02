@@ -124,7 +124,7 @@ export default function TheAyurvedaExperienceCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(19.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      The Ayurveda Experience Promo Code offers verified skincare savings, including 50% off Yauvari Amplified Youth Spring for $24 and 20% off eligible storewide Ayurvedic products. The Ayurveda Experience Discount Code deals also include the Day & Night Face Oil Duo for $81 and Balaayah Firming Body Oil for $45. These working Nov 2026 offers cover face oils, creams, masks, and wellness essentials. I recommend checking product availability and discount terms to choose the right Ayurvedic skincare deal before checkout.
+                      The Ayurveda Experience Promo Code offers verified skincare savings, including 50% off Yauvari Amplified Youth Spring for $24 and 20% off eligible storewide Ayurvedic products. The Ayurveda Experience Discount Code deals also include the Day & Night Face Oil Duo for $81 and Balaayah Firming Body Oil for $45. These working Dec 2026 offers cover face oils, creams, masks, and wellness essentials. I recommend checking product availability and discount terms to choose the right Ayurvedic skincare deal before checkout.
                     </p>
                     <a
                       href={STORE_URL}

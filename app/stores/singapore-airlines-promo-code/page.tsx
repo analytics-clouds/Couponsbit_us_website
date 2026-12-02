@@ -4,10 +4,10 @@ import { SINGAPORE_AIRLINES_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Singapore Airlines Promo Code: Get 30% Off Awards | Nov 2026",
+    absolute: "Singapore Airlines Promo Code: Get 30% Off Awards | Dec 2026",
   },
   description:
-    "Singapore Airlines Promo Code and Singapore Airlines Discount Code offer 30% off Saver Awards plus 10% student fares. Get verified Nov 2026 deals.",
+    "Singapore Airlines Promo Code and Singapore Airlines Discount Code offer 30% off Saver Awards plus 10% student fares. Get verified Dec 2026 deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/singapore-airlines-promo-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/singapore-airlines-promo-code",
-    title: "Singapore Airlines Promo Code: Get 30% Off Awards | Nov 2026",
+    title: "Singapore Airlines Promo Code: Get 30% Off Awards | Dec 2026",
     description:
-      "Singapore Airlines Promo Code and Singapore Airlines Discount Code offer 30% off Saver Awards plus 10% student fares. Get verified Nov 2026 deals.",
+      "Singapore Airlines Promo Code and Singapore Airlines Discount Code offer 30% off Saver Awards plus 10% student fares. Get verified Dec 2026 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -39,9 +39,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Singapore Airlines Promo Code: Get 30% Off Awards | Nov 2026",
+    title: "Singapore Airlines Promo Code: Get 30% Off Awards | Dec 2026",
     description:
-      "Singapore Airlines Promo Code and Singapore Airlines Discount Code offer 30% off Saver Awards plus 10% student fares. Get verified Nov 2026 deals.",
+      "Singapore Airlines Promo Code and Singapore Airlines Discount Code offer 30% off Saver Awards plus 10% student fares. Get verified Dec 2026 deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793169709/Singapore_Airlines_logo_an5s0z.webp"],
     site: "@couponsbit",
   },
@@ -63,12 +63,12 @@ const singaporeAirlinesSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/singapore-airlines-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/singapore-airlines-promo-code",
-      name: "Singapore Airlines Promo Code: Get 30% Off Awards | Nov 2026",
+      name: "Singapore Airlines Promo Code: Get 30% Off Awards | Dec 2026",
       description:
-        "Singapore Airlines Promo Code and Singapore Airlines Discount Code offer 30% off Saver Awards plus 10% student fares. Get verified Nov 2026 deals.",
+        "Singapore Airlines Promo Code and Singapore Airlines Discount Code offer 30% off Saver Awards plus 10% student fares. Get verified Dec 2026 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/singapore-airlines-promo-code#breadcrumb" },

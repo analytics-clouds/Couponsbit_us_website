@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import SimbyeCouponsContent from "./_components/StoreCouponsContent";
 import { SIMBYE_COUPONS } from "./_components/offers";
 
-const TITLE = "Simbye Promo Code: Up to 35% Off eSIM Plans | Nov 2026";
+const TITLE = "Simbye Promo Code: Up to 35% Off eSIM Plans | Dec 2026";
 const DESCRIPTION =
-  "Use a Simbye promo code to save up to 35% on travel eSIM plans and enjoy a discount code for 15% off your first order. Verified deals for Nov 2026.";
+  "Use a Simbye promo code to save up to 35% on travel eSIM plans and enjoy a discount code for 15% off your first order. Verified deals for Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -82,7 +82,7 @@ const simbyeSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-30",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

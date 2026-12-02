@@ -114,7 +114,7 @@ export default function EtsyCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(68.3k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Find unique handmade products for less with an Etsy Promo Code featuring verified savings throughout Nov 2026. Current offers include 75% off Custom Neon Signs, 70% off Custom Keepsake Gifts, and up to 70% off select jewelry designs. You can also save up to 65% on new arrivals or shop personalized home décor, gifts, rings, and vintage finds at reduced prices. Looking for a working Etsy Discount Code? These regularly updated deals help you save across thousands of participating Etsy sellers.
+                      Find unique handmade products for less with an Etsy Promo Code featuring verified savings throughout Dec 2026. Current offers include 75% off Custom Neon Signs, 70% off Custom Keepsake Gifts, and up to 70% off select jewelry designs. You can also save up to 65% on new arrivals or shop personalized home décor, gifts, rings, and vintage finds at reduced prices. Looking for a working Etsy Discount Code? These regularly updated deals help you save across thousands of participating Etsy sellers.
                     </p>
                     <a
                       href={STORE_URL}

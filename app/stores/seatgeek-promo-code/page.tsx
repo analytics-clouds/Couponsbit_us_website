@@ -5,10 +5,10 @@ import { SEATGEEK_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "SeatGeek Promo Code: 10% OFF Concert Tickets | Nov 2026",
+    absolute: "SeatGeek Promo Code: 10% OFF Concert Tickets | Dec 2026",
   },
   description:
-    "Use SeatGeek Promo Code and SeatGeek Discount Code to get $20 off first orders and 10% off concert tickets. Verified Nov 2026 ticket deals.",
+    "Use SeatGeek Promo Code and SeatGeek Discount Code to get $20 off first orders and 10% off concert tickets. Verified Dec 2026 ticket deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/seatgeek-promo-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/seatgeek-promo-code",
-    title: "SeatGeek Promo Code: 10% OFF Concert Tickets | Nov 2026",
+    title: "SeatGeek Promo Code: 10% OFF Concert Tickets | Dec 2026",
     description:
-      "Use SeatGeek Promo Code and SeatGeek Discount Code to get $20 off first orders and 10% off concert tickets. Verified Nov 2026 ticket deals.",
+      "Use SeatGeek Promo Code and SeatGeek Discount Code to get $20 off first orders and 10% off concert tickets. Verified Dec 2026 ticket deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "SeatGeek Promo Code: 10% OFF Concert Tickets | Nov 2026",
+    title: "SeatGeek Promo Code: 10% OFF Concert Tickets | Dec 2026",
     description:
-      "Use SeatGeek Promo Code and SeatGeek Discount Code to get $20 off first orders and 10% off concert tickets. Verified Nov 2026 ticket deals.",
+      "Use SeatGeek Promo Code and SeatGeek Discount Code to get $20 off first orders and 10% off concert tickets. Verified Dec 2026 ticket deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1788868873/seatgeek-logo_rhvjww.webp"],
     site: "@couponsbit",
   },
@@ -76,12 +76,12 @@ const seatgeekSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/seatgeek-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/seatgeek-promo-code",
-      name: "SeatGeek Promo Code: 10% OFF Concert Tickets | Nov 2026",
+      name: "SeatGeek Promo Code: 10% OFF Concert Tickets | Dec 2026",
       description:
-        "Use SeatGeek Promo Code and SeatGeek Discount Code to get $20 off first orders and 10% off concert tickets. Verified Nov 2026 ticket deals.",
+        "Use SeatGeek Promo Code and SeatGeek Discount Code to get $20 off first orders and 10% off concert tickets. Verified Dec 2026 ticket deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/seatgeek-promo-code#breadcrumb" },
     },

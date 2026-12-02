@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import YasIslandCouponsContent from "./_components/StoreCouponsContent";
 import { YAS_ISLAND_COUPONS } from "./_components/offers";
 
-const TITLE = "Yas Island Promo Code: 25% Dining Off + Pass From AED 134 | Nov 20266";
+const TITLE = "Yas Island Promo Code: 25% Dining Off + Pass From AED 134 | Dec 20266";
 const DESCRIPTION =
-  "Use Yas Island Promo Code for an Annual Pass from AED 134/month and get 25% off dining with annual membership perks. Verified Nov 2026 savings.";
+  "Use Yas Island Promo Code for an Annual Pass from AED 134/month and get 25% off dining with annual membership perks. Verified Dec 2026 savings.";
 const CANONICAL = "https://www.couponsbit.us/stores/yas-island-promo-code";
 
 export const metadata: Metadata = {
@@ -90,7 +90,7 @@ const yasIslandSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
     },

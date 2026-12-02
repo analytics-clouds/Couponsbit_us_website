@@ -122,7 +122,7 @@ export default function PlanetFitnessCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(24.9k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Planet Fitness Promo Code deals make affordable gym memberships even better, with offers starting at $1 down and plans from $10 a month. I’ve reviewed these hand-picked promotions to highlight the first month free, two free months on eligible memberships, and PF Black Card plans from $24.99 a month. Planet Fitness Discount Code offers in Nov 2026 also include Classic Membership pricing and seasonal fitness promotions. These verified deals help new members join for less while enjoying flexible membership options.
+                      Planet Fitness Promo Code deals make affordable gym memberships even better, with offers starting at $1 down and plans from $10 a month. I’ve reviewed these hand-picked promotions to highlight the first month free, two free months on eligible memberships, and PF Black Card plans from $24.99 a month. Planet Fitness Discount Code offers in Dec 2026 also include Classic Membership pricing and seasonal fitness promotions. These verified deals help new members join for less while enjoying flexible membership options.
                     </p>
                     <a
                       href={STORE_URL}

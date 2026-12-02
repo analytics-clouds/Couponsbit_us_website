@@ -156,7 +156,7 @@ export default function LatamCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(25k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest LATAM Airlines Discount Code and LATAM Airlines Promo Code for November 2026. Enjoy up to 40% OFF on travel packages, hotels, and car rentals, or earn 40,000 bonus miles with eligible LATAM Airlines credit cards. You can also book flights from New York to Santiago starting at $308 and Miami to Punta Cana from just $136. Browse verified LATAM Airlines offers to save on flights, vacation packages, and travel essentials for your next trip.
+                      Save more with the latest LATAM Airlines Discount Code and LATAM Airlines Promo Code for December 2026. Enjoy up to 40% OFF on travel packages, hotels, and car rentals, or earn 40,000 bonus miles with eligible LATAM Airlines credit cards. You can also book flights from New York to Santiago starting at $308 and Miami to Punta Cana from just $136. Browse verified LATAM Airlines offers to save on flights, vacation packages, and travel essentials for your next trip.
                     </p>
                     <a
                       href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015"

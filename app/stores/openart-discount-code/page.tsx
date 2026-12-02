@@ -5,10 +5,10 @@ import { OPENART_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "OpenArt Discount Code: Up to 27% OFF | Nov 2026",
+    absolute: "OpenArt Discount Code: Up to 27% OFF | Dec 2026",
   },
   description:
-    "Get the latest OpenArt Discount Code and OpenArt Promo Code for November 2026. Save up to 27% OFF annual plans or subscribe from just $14/month with verified offers.",
+    "Get the latest OpenArt Discount Code and OpenArt Promo Code for December 2026. Save up to 27% OFF annual plans or subscribe from just $14/month with verified offers.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/openart-discount-code",
@@ -24,9 +24,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/openart-discount-code",
-    title: "OpenArt Discount Code: Up to 27% OFF | Nov 2026",
+    title: "OpenArt Discount Code: Up to 27% OFF | Dec 2026",
     description:
-      "Get the latest OpenArt Discount Code and OpenArt Promo Code for November 2026. Save up to 27% OFF annual plans or subscribe from just $14/month with verified offers.",
+      "Get the latest OpenArt Discount Code and OpenArt Promo Code for December 2026. Save up to 27% OFF annual plans or subscribe from just $14/month with verified offers.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_IN", "en_PK", "en_GB"],
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "OpenArt Discount Code: Up to 27% OFF | Nov 2026",
+    title: "OpenArt Discount Code: Up to 27% OFF | Dec 2026",
     description:
-      "Get the latest OpenArt Discount Code and OpenArt Promo Code for November 2026. Save up to 27% OFF annual plans or subscribe from just $14/month with verified offers.",
+      "Get the latest OpenArt Discount Code and OpenArt Promo Code for December 2026. Save up to 27% OFF annual plans or subscribe from just $14/month with verified offers.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1782288848/emergent-coupon-code_oeaxoh_aeoxm7.webp"],
     site: "@couponsbit",
   },
@@ -81,12 +81,12 @@ const openartSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/openart-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/openart-discount-code",
-      name: "OpenArt Discount Code: Up to 27% OFF | Nov 2026",
+      name: "OpenArt Discount Code: Up to 27% OFF | Dec 2026",
       description:
-        "Get the latest OpenArt Discount Code and OpenArt Promo Code for November 2026. Save up to 27% OFF annual plans or subscribe from just $14/month with verified offers.",
+        "Get the latest OpenArt Discount Code and OpenArt Promo Code for December 2026. Save up to 27% OFF annual plans or subscribe from just $14/month with verified offers.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
@@ -109,7 +109,7 @@ const openartSchema = {
       "@id": "https://www.couponsbit.us/stores/openart-discount-code#offerlist",
       name: "Openart.AI Coupon Codes & Promo Codes",
       description:
-        "Get the latest OpenArt Discount Code and OpenArt Promo Code for November 2026. Save up to 27% OFF annual plans or subscribe from just $14/month with verified offers.",
+        "Get the latest OpenArt Discount Code and OpenArt Promo Code for December 2026. Save up to 27% OFF annual plans or subscribe from just $14/month with verified offers.",
       url: "https://www.couponsbit.us/stores/openart-discount-code",
       numberOfItems: OPENART_COUPONS.length,
       itemListElement: openartOffers.map((offer, index) => ({

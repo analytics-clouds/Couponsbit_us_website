@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import JetpacCouponsContent from "./_components/StoreCouponsContent";
 import { JETPAC_COUPONS } from "./_components/offers";
 
-const TITLE = "Jetpac Promo Code: Up to 70% Off eSIMs + Extra 10% Off | Nov 2026";
+const TITLE = "Jetpac Promo Code: Up to 70% Off eSIMs + Extra 10% Off | Dec 2026";
 const DESCRIPTION =
-  "Use a Jetpac promo code and Jetpac discount code to save up to 70% on international eSIMs plus get extra 10% off with code ANC10. Verified Nov 2026. Save now.";
+  "Use a Jetpac promo code and Jetpac discount code to save up to 70% on international eSIMs plus get extra 10% off with code ANC10. Verified Dec 2026. Save now.";
 const CANONICAL = "https://www.couponsbit.us/stores/jetpac-discount-code";
 
 export const metadata: Metadata = {
@@ -79,7 +79,6 @@ const storeOffers = JETPAC_COUPONS.map((coupon, index) => ({
     priceCurrency: "USD",
     price: "0",
     ...(coupon.validTill && { validThrough: coupon.validTill }),
-    ...(coupon.code && { couponCode: coupon.code }),
   },
 }));
 
@@ -94,7 +93,7 @@ const jetpacSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
     },

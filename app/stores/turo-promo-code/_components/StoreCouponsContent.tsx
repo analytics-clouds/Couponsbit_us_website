@@ -109,7 +109,7 @@ export default function TuroContent() {
                       <span className="text-gray-600 font-bold text-sm">(1,900 Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Turo Promo Code helps travelers reduce rental costs with up to $1,000 off monthly rentals and 20% off eligible car bookings. Turo Discount Code deals also include $83 off BMW rentals and vehicles starting at $62 for budget-friendly trips. I recommend these verified offers for Nov 2026 drivers searching for flexible rentals, electric cars, and extended stays. Tested deals make it easier to compare vehicles and secure convenient transportation while spending less on your next journey.
+                      Turo Promo Code helps travelers reduce rental costs with up to $1,000 off monthly rentals and 20% off eligible car bookings. Turo Discount Code deals also include $83 off BMW rentals and vehicles starting at $62 for budget-friendly trips. I recommend these verified offers for Dec 2026 drivers searching for flexible rentals, electric cars, and extended stays. Tested deals make it easier to compare vehicles and secure convenient transportation while spending less on your next journey.
                     </p>
                     <a
                       href={STORE_URL}

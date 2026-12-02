@@ -122,7 +122,7 @@ export default function AndieSwimCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(3.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Andie Swim shoppers can use an Andie Swim promo code to find verified savings in Nov 2026, including up to 60% off the Lanikai One Piece and up to 40% off clearance swimwear styles. Additional offers include free shipping on orders over $150 and up to 50% off selected accessories. An Andie Swim discount code helps customers save on swimsuits, beachwear, and seasonal collections. Tested deals make it easier to refresh your swim wardrobe with stylish options at lower prices.
+                      Andie Swim shoppers can use an Andie Swim promo code to find verified savings in Dec 2026, including up to 60% off the Lanikai One Piece and up to 40% off clearance swimwear styles. Additional offers include free shipping on orders over $150 and up to 50% off selected accessories. An Andie Swim discount code helps customers save on swimsuits, beachwear, and seasonal collections. Tested deals make it easier to refresh your swim wardrobe with stylish options at lower prices.
                     </p>
                     <a
                       href={STORE_URL}

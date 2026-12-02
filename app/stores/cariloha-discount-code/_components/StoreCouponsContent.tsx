@@ -298,7 +298,7 @@ export default function CarilohaCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Cariloha Discount Code and Cariloha Promo Code for November 2026. Enjoy up to 50% OFF clearance items, free shipping on orders over $100, and a 100-night trial on qualifying products. Shop Retreat Bamboo Sheets from $339, Bamboo Bath Towels from $39, Resort Pillows from $139, and premium bamboo bedding, clothing, and home essentials. Browse verified Cariloha offers to save on soft, sustainable bamboo products designed for better sleep and everyday comfort.
+                      Save more with the latest Cariloha Discount Code and Cariloha Promo Code for December 2026. Enjoy up to 50% OFF clearance items, free shipping on orders over $100, and a 100-night trial on qualifying products. Shop Retreat Bamboo Sheets from $339, Bamboo Bath Towels from $39, Resort Pillows from $139, and premium bamboo bedding, clothing, and home essentials. Browse verified Cariloha offers to save on soft, sustainable bamboo products designed for better sleep and everyday comfort.
                     </p>
                     <a
                       href="https://cariloha.pxf.io/c/6434050/1117073/14163?subId1=1015"

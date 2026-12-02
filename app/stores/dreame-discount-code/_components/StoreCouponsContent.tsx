@@ -171,7 +171,7 @@ export default function DreameCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Upgrade your home and beauty essentials with the latest Dreame discount code and save 45% on the AirStyle Pro Hair Styler. You can also enjoy an extra 10% off eligible orders for even more value on select purchases. These verified promo code offers are regularly updated for Nov 2026, making it easy to save on robot vacuums, cordless vacuums, hair styling tools, and other smart home products while shopping with confidence.
+                      Upgrade your home and beauty essentials with the latest Dreame discount code and save 45% on the AirStyle Pro Hair Styler. You can also enjoy an extra 10% off eligible orders for even more value on select purchases. These verified promo code offers are regularly updated for Dec 2026, making it easy to save on robot vacuums, cordless vacuums, hair styling tools, and other smart home products while shopping with confidence.
                     </p>
                     <a
                       href="https://dreame.sjv.io/c/4303217/1700990/19782?subId1=1015"

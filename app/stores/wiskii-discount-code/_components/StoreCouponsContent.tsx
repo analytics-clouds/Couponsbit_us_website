@@ -144,7 +144,7 @@ export default function WiskiiCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Wiskii shoppers can use a Wiskii promo code to unlock hand-picked savings in Nov 2026, including 67% off the Flower Bee Fidget Ring for $0.79 and DIY Rhinestone Nail Art Stones starting at $3.12. These verified offers highlight affordable accessories and creative nail supplies for budget-friendly shopping. A Wiskii discount code can help customers find more value across selected products. Tested deals make it easier to enjoy everyday essentials while keeping costs low.
+                      Wiskii shoppers can use a Wiskii promo code to unlock hand-picked savings in Dec 2026, including 67% off the Flower Bee Fidget Ring for $0.79 and DIY Rhinestone Nail Art Stones starting at $3.12. These verified offers highlight affordable accessories and creative nail supplies for budget-friendly shopping. A Wiskii discount code can help customers find more value across selected products. Tested deals make it easier to enjoy everyday essentials while keeping costs low.
                     </p>
                     <a
                       href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015"

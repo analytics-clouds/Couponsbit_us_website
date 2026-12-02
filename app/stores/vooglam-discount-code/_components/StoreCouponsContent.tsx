@@ -176,7 +176,7 @@ export default function VooglamCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking for the latest Vooglam promo code? Save on premium eyewear with verified offers available throughout Nov 2026. Enjoy 20% off Charisse Eyeglasses, shop stylish Ando, Loos, Scarpa, and Meridian eyeglasses from just $65, grab Ando Aviator Sunglasses for $100, or pick up Razor Rectangle Black Sunglasses for $108.50. Personalize your frames with 20 lens tint options and explore the latest Vooglam discount codes, coupons, and voucher deals to save on fashionable eyewear for every occasion.
+                      Looking for the latest Vooglam promo code? Save on premium eyewear with verified offers available throughout Dec 2026. Enjoy 20% off Charisse Eyeglasses, shop stylish Ando, Loos, Scarpa, and Meridian eyeglasses from just $65, grab Ando Aviator Sunglasses for $100, or pick up Razor Rectangle Black Sunglasses for $108.50. Personalize your frames with 20 lens tint options and explore the latest Vooglam discount codes, coupons, and voucher deals to save on fashionable eyewear for every occasion.
                     </p>
                     <a
                       href="https://performance.gotrackier.com/click?campaign_id=4641&pub_id=1015"

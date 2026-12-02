@@ -173,7 +173,7 @@ export default function DiscountTireCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Planning to replace your tires? A Discount Tire Promo Code can help you unlock up to $130 in instant savings, while a Discount Tire Discount Code offers even more ways to cut costs this Nov 2026. Browse Yokohama YK-GTX tires from $129, Milestar Interceptor AS810 tires from $95, or save $80 on a qualifying set of four tires. Our verified offers are regularly updated, making it easy to find the best deal before you check out.
+                      Planning to replace your tires? A Discount Tire Promo Code can help you unlock up to $130 in instant savings, while a Discount Tire Discount Code offers even more ways to cut costs this Dec 2026. Browse Yokohama YK-GTX tires from $129, Milestar Interceptor AS810 tires from $95, or save $80 on a qualifying set of four tires. Our verified offers are regularly updated, making it easy to find the best deal before you check out.
                     </p>
                     <a
                       href="https://www.discounttire.com/"

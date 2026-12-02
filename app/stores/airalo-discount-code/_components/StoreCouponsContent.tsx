@@ -169,7 +169,7 @@ export default function AiraloCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Use the Airalo promo code AC10ALL to get an extra 10% off eligible eSIM purchases, then save up to 20% on select USA eSIM plans for even bigger value. First-time customers can also enjoy 15% off their first eligible eSIM, while affordable USA eSIM plans start from just $4.50 and unlimited USA data is available from $27. These verified discount code offers are regularly updated for Nov 2026, making Airalo a smart choice for affordable, instant travel connectivity.
+                      Use the Airalo promo code AC10ALL to get an extra 10% off eligible eSIM purchases, then save up to 20% on select USA eSIM plans for even bigger value. First-time customers can also enjoy 15% off their first eligible eSIM, while affordable USA eSIM plans start from just $4.50 and unlimited USA data is available from $27. These verified discount code offers are regularly updated for Dec 2026, making Airalo a smart choice for affordable, instant travel connectivity.
                     </p>
                     <a
                       href="https://www.airalo.com/?code=AC10ALL"

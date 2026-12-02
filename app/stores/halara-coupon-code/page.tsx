@@ -5,10 +5,10 @@ import { HALARA_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Halara Promo Code: Up to 80% Off Flash Sale | Nov 2026",
+    absolute: "Halara Promo Code: Up to 80% Off Flash Sale | Dec 2026",
   },
   description:
-    "Save with Halara Promo Code offers featuring 80% off flash sale styles and $100 coupon bundle with free shipping. Get verified Halara Discount Code Nov 2026.",
+    "Save with Halara Promo Code offers featuring 80% off flash sale styles and $100 coupon bundle with free shipping. Get verified Halara Discount Code Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/halara-coupon-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/halara-coupon-code",
-    title: "Halara Promo Code: Up to 80% Off Flash Sale | Nov 2026",
+    title: "Halara Promo Code: Up to 80% Off Flash Sale | Dec 2026",
     description:
-      "Save with Halara Promo Code offers featuring 80% off flash sale styles and $100 coupon bundle with free shipping. Get verified Halara Discount Code Nov 2026.",
+      "Save with Halara Promo Code offers featuring 80% off flash sale styles and $100 coupon bundle with free shipping. Get verified Halara Discount Code Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Halara Promo Code: Up to 80% Off Flash Sale | Nov 2026",
+    title: "Halara Promo Code: Up to 80% Off Flash Sale | Dec 2026",
     description:
-      "Save with Halara Promo Code offers featuring 80% off flash sale styles and $100 coupon bundle with free shipping. Get verified Halara Discount Code Nov 2026.",
+      "Save with Halara Promo Code offers featuring 80% off flash sale styles and $100 coupon bundle with free shipping. Get verified Halara Discount Code Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1789535819/halara_coupon_code_ujuwnv.webp"],
     site: "@couponsbit",
   },
@@ -73,12 +73,12 @@ const halaraSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/halara-coupon-code#webpage",
       url: "https://www.couponsbit.us/stores/halara-coupon-code",
-      name: "Halara Promo Code: Up to 80% Off Flash Sale | Nov 2026",
+      name: "Halara Promo Code: Up to 80% Off Flash Sale | Dec 2026",
       description:
-        "Save with Halara Promo Code offers featuring 80% off flash sale styles and $100 coupon bundle with free shipping. Get verified Halara Discount Code Nov 2026.",
+        "Save with Halara Promo Code offers featuring 80% off flash sale styles and $100 coupon bundle with free shipping. Get verified Halara Discount Code Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/halara-coupon-code#breadcrumb" },
     },

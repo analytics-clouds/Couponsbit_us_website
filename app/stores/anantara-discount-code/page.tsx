@@ -5,10 +5,10 @@ import { OFFERS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Anantara Deals: Save 35% on Mui Ne Resort Stays | Nov 2026",
+    absolute: "Anantara Deals: Save 35% on Mui Ne Resort Stays | Dec 2026",
   },
   description:
-    "Use an Anantara promo code and Anantara discount code to save up to 35% on Mui Ne stays and book Chiang Mai stays from $311. Verified Nov 2026 offers. Save now.",
+    "Use an Anantara promo code and Anantara discount code to save up to 35% on Mui Ne stays and book Chiang Mai stays from $311. Verified Dec 2026 offers. Save now.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/anantara-discount-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/anantara-discount-code",
-    title: "Anantara Deals: Save 35% on Mui Ne Resort Stays | Nov 2026",
+    title: "Anantara Deals: Save 35% on Mui Ne Resort Stays | Dec 2026",
     description:
-      "Use an Anantara promo code and Anantara discount code to save up to 35% on Mui Ne stays and book Chiang Mai stays from $311. Verified Nov 2026 offers. Save now.",
+      "Use an Anantara promo code and Anantara discount code to save up to 35% on Mui Ne stays and book Chiang Mai stays from $311. Verified Dec 2026 offers. Save now.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -39,9 +39,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Anantara Deals: Save 35% on Mui Ne Resort Stays | Nov 2026",
+    title: "Anantara Deals: Save 35% on Mui Ne Resort Stays | Dec 2026",
     description:
-      "Use an Anantara promo code and Anantara discount code to save up to 35% on Mui Ne stays and book Chiang Mai stays from $311. Verified Nov 2026 offers. Save now.",
+      "Use an Anantara promo code and Anantara discount code to save up to 35% on Mui Ne stays and book Chiang Mai stays from $311. Verified Dec 2026 offers. Save now.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1792761721/anatara-logo_b50jv5.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const anantaraSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/anantara-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/anantara-discount-code",
-      name: "Anantara Deals: Save 35% on Mui Ne Resort Stays | Nov 2026",
+      name: "Anantara Deals: Save 35% on Mui Ne Resort Stays | Dec 2026",
       description:
-        "Use an Anantara promo code and Anantara discount code to save up to 35% on Mui Ne stays and book Chiang Mai stays from $311. Verified Nov 2026 offers. Save now.",
+        "Use an Anantara promo code and Anantara discount code to save up to 35% on Mui Ne stays and book Chiang Mai stays from $311. Verified Dec 2026 offers. Save now.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/anantara-discount-code#breadcrumb" },

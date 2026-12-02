@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     absolute: "Lumibricks Promo Code: Get 40% OFF Storewide | Nov 202",
   },
   description:
-    "Lumibricks Promo Code saves 40% storewide and Horse Stable Building Sets from $56.99. Find Lumibricks Discount Code deals with verified Nov 2026 savings.",
+    "Lumibricks Promo Code saves 40% storewide and Horse Stable Building Sets from $56.99. Find Lumibricks Discount Code deals with verified Dec 2026 savings.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/lumibrick-discount-code",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     url: "https://www.couponsbit.us/stores/lumibrick-discount-code",
     title: "Lumibricks Promo Code: Get 40% OFF Storewide | Nov 202",
     description:
-      "Lumibricks Promo Code saves 40% storewide and Horse Stable Building Sets from $56.99. Find Lumibricks Discount Code deals with verified Nov 2026 savings.",
+      "Lumibricks Promo Code saves 40% storewide and Horse Stable Building Sets from $56.99. Find Lumibricks Discount Code deals with verified Dec 2026 savings.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Lumibricks Promo Code: Get 40% OFF Storewide | Nov 202",
     description:
-      "Lumibricks Promo Code saves 40% storewide and Horse Stable Building Sets from $56.99. Find Lumibricks Discount Code deals with verified Nov 2026 savings.",
+      "Lumibricks Promo Code saves 40% storewide and Horse Stable Building Sets from $56.99. Find Lumibricks Discount Code deals with verified Dec 2026 savings.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1782730730/lumricks-logo_a84nyo.webp"],
     site: "@couponsbit",
   },
@@ -62,10 +62,10 @@ const lumibrickSchema = {
       url: "https://www.couponsbit.us/stores/lumibrick-discount-code",
       name: "Lumibricks Promo Code: Get 40% OFF Storewide | Nov 202",
       description:
-        "Lumibricks Promo Code saves 40% storewide and Horse Stable Building Sets from $56.99. Find Lumibricks Discount Code deals with verified Nov 2026 savings.",
+        "Lumibricks Promo Code saves 40% storewide and Horse Stable Building Sets from $56.99. Find Lumibricks Discount Code deals with verified Dec 2026 savings.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
@@ -80,7 +80,7 @@ const lumibrickSchema = {
       "@id": "https://www.couponsbit.us/stores/lumibrick-discount-code#offerlist",
       name: "Lumibrick Coupon Codes & Promo Codes",
       description:
-        "Lumibricks Promo Code saves 40% storewide and Horse Stable Building Sets from $56.99. Find Lumibricks Discount Code deals with verified Nov 2026 savings.",
+        "Lumibricks Promo Code saves 40% storewide and Horse Stable Building Sets from $56.99. Find Lumibricks Discount Code deals with verified Dec 2026 savings.",
       url: "https://www.couponsbit.us/stores/lumibrick-discount-code",
       numberOfItems: 8,
       itemListElement: [

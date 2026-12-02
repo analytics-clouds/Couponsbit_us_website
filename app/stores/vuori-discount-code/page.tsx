@@ -5,10 +5,10 @@ import { VUORI_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Vuori Promo Code: Up to 40% OFF Activewear | Nov 2026",
+    absolute: "Vuori Promo Code: Up to 40% OFF Activewear | Dec 2026",
   },
   description:
-    "Vuori Promo Code saves up to 40% on activewear and 25% on purchases. Find Vuori Discount Code deals with verified Nov 2026 savings and shop today.",
+    "Vuori Promo Code saves up to 40% on activewear and 25% on purchases. Find Vuori Discount Code deals with verified Dec 2026 savings and shop today.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/vuori-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/vuori-discount-code",
-    title: "Vuori Promo Code: Up to 40% OFF Activewear | Nov 2026",
+    title: "Vuori Promo Code: Up to 40% OFF Activewear | Dec 2026",
     description:
-      "Vuori Promo Code saves up to 40% on activewear and 25% on purchases. Find Vuori Discount Code deals with verified Nov 2026 savings and shop today.",
+      "Vuori Promo Code saves up to 40% on activewear and 25% on purchases. Find Vuori Discount Code deals with verified Dec 2026 savings and shop today.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Vuori Promo Code: Up to 40% OFF Activewear | Nov 2026",
+    title: "Vuori Promo Code: Up to 40% OFF Activewear | Dec 2026",
     description:
-      "Vuori Promo Code saves up to 40% on activewear and 25% on purchases. Find Vuori Discount Code deals with verified Nov 2026 savings and shop today.",
+      "Vuori Promo Code saves up to 40% on activewear and 25% on purchases. Find Vuori Discount Code deals with verified Dec 2026 savings and shop today.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793688836/vuori_euoigj.webp"],
     site: "@couponsbit",
   },
@@ -68,12 +68,12 @@ const vuoriSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/vuori-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/vuori-discount-code",
-      name: "Vuori Promo Code: Up to 40% OFF Activewear | Nov 2026",
+      name: "Vuori Promo Code: Up to 40% OFF Activewear | Dec 2026",
       description:
-        "Vuori Promo Code saves up to 40% on activewear and 25% on purchases. Find Vuori Discount Code deals with verified Nov 2026 savings and shop today.",
+        "Vuori Promo Code saves up to 40% on activewear and 25% on purchases. Find Vuori Discount Code deals with verified Dec 2026 savings and shop today.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-03",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/vuori-discount-code#breadcrumb" },

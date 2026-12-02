@@ -168,7 +168,7 @@ export default function DriffleCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(14k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Driffle Discount Code and Driffle Promo Code for November 2026. Enjoy up to 95% OFF on XCOM 2 and up to 81% OFF on EA SPORTS FC 26. You can also save up to 94% on Neverwinter Nights: Enhanced Edition, 61% OFF Monster Hunter Wilds, 57% OFF Roblox Gift Cards, and 55% OFF Ghost of Tsushima Director's Cut. Browse verified Driffle deals on digital game keys, gift cards, and gaming currencies with instant delivery.
+                      Save more with the latest Driffle Discount Code and Driffle Promo Code for December 2026. Enjoy up to 95% OFF on XCOM 2 and up to 81% OFF on EA SPORTS FC 26. You can also save up to 94% on Neverwinter Nights: Enhanced Edition, 61% OFF Monster Hunter Wilds, 57% OFF Roblox Gift Cards, and 55% OFF Ghost of Tsushima Director's Cut. Browse verified Driffle deals on digital game keys, gift cards, and gaming currencies with instant delivery.
                     </p>
                     <a
                       href="https://www.tkqlhce.com/click-100938140-17275810?sid=1015"

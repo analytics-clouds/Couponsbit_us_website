@@ -116,7 +116,7 @@ export default function GammaContent() {
                       <span className="text-gray-600 font-bold text-sm">(2,900 Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Gamma users can apply a Gamma Promo Code in Nov 2026 to access verified savings, including 30% off eligible subscriptions with code M and 30% off purchases with code E30. Additional offers include up to 28% off annual plans and Gamma Pro subscriptions starting at $20 monthly. A Gamma Discount Code helps creators and teams reduce costs on presentation tools and plans. Tested deals make it easier to choose the right Gamma subscription while keeping expenses lower.
+                      Gamma users can apply a Gamma Promo Code in Dec 2026 to access verified savings, including 30% off eligible subscriptions with code M and 30% off purchases with code E30. Additional offers include up to 28% off annual plans and Gamma Pro subscriptions starting at $20 monthly. A Gamma Discount Code helps creators and teams reduce costs on presentation tools and plans. Tested deals make it easier to choose the right Gamma subscription while keeping expenses lower.
                     </p>
                     <a
                       href={STORE_URL}

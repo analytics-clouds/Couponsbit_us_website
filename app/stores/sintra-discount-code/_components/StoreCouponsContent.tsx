@@ -160,7 +160,7 @@ export default function SintraCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Sintra Discount Code and Sintra Promo Code for November 2026. Enjoy 70% OFF the 12-month subscription plan or get premium AI plans from just $15.60/month. You can also save 60% OFF the 3-month plan and 50% OFF the 1-month plan, plus unlock discounts on the Soshie AI tool. Browse verified Sintra offers to access AI-powered assistants for content creation, marketing, productivity, and business automation at the best available prices.
+                      Save more with the latest Sintra Discount Code and Sintra Promo Code for December 2026. Enjoy 70% OFF the 12-month subscription plan or get premium AI plans from just $15.60/month. You can also save 60% OFF the 3-month plan and 50% OFF the 1-month plan, plus unlock discounts on the Soshie AI tool. Browse verified Sintra offers to access AI-powered assistants for content creation, marketing, productivity, and business automation at the best available prices.
                     </p>
                     <a
                       href="https://playosinc.pxf.io/c/4303217/2128441/27038?subId1=1016B"

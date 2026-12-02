@@ -113,7 +113,7 @@ export default function YouFibreContent() {
                       <span className="text-gray-600 font-bold text-sm">(2,300 Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      YouFibre Promo Code offers bring verified broadband savings, including Full Fibre 1000 at £25/month and YOU 2000 plans from £30/month with high-speed full fibre connectivity. YouFibre Discount Code deals also feature YOU 8000 at £50/month with speeds up to 7000 Mbps. These working Nov 2026 offers suit streamers, remote workers, and multi-device homes needing reliable internet. I recommend checking availability, contract terms, and speed requirements to choose the right YouFibre broadband plan.
+                      YouFibre Promo Code offers bring verified broadband savings, including Full Fibre 1000 at £25/month and YOU 2000 plans from £30/month with high-speed full fibre connectivity. YouFibre Discount Code deals also feature YOU 8000 at £50/month with speeds up to 7000 Mbps. These working Dec 2026 offers suit streamers, remote workers, and multi-device homes needing reliable internet. I recommend checking availability, contract terms, and speed requirements to choose the right YouFibre broadband plan.
                     </p>
                     <a
                       href={STORE_URL}

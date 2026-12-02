@@ -5,10 +5,10 @@ import { NUAGE_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "NuageWears Promo Code: 39% Off Bras + Free Shipping | Nov 2026",
+    absolute: "NuageWears Promo Code: 39% Off Bras + Free Shipping | Dec 2026",
   },
   description:
-    "Use a NuageWears promo code to get 39% off the Wireless Soft Stay-Put Bra and free shipping on $60+ orders. Find the latest discount code deals for Nov 2026.",
+    "Use a NuageWears promo code to get 39% off the Wireless Soft Stay-Put Bra and free shipping on $60+ orders. Find the latest discount code deals for Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/nuage-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/nuage-discount-code",
-    title: "NuageWears Promo Code: 39% Off Bras + Free Shipping | Nov 2026",
+    title: "NuageWears Promo Code: 39% Off Bras + Free Shipping | Dec 2026",
     description:
-      "Use a NuageWears promo code to get 39% off the Wireless Soft Stay-Put Bra and free shipping on $60+ orders. Find the latest discount code deals for Nov 2026.",
+      "Use a NuageWears promo code to get 39% off the Wireless Soft Stay-Put Bra and free shipping on $60+ orders. Find the latest discount code deals for Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "NuageWears Promo Code: 39% Off Bras + Free Shipping | Nov 2026",
+    title: "NuageWears Promo Code: 39% Off Bras + Free Shipping | Dec 2026",
     description:
-      "Use a NuageWears promo code to get 39% off the Wireless Soft Stay-Put Bra and free shipping on $60+ orders. Find the latest discount code deals for Nov 2026.",
+      "Use a NuageWears promo code to get 39% off the Wireless Soft Stay-Put Bra and free shipping on $60+ orders. Find the latest discount code deals for Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1782373659/nuage-coupon-code_ggmnbf.jpg"],
     site: "@couponsbit",
   },
@@ -68,12 +68,12 @@ const nuagewearSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/nuage-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/nuage-discount-code",
-      name: "NuageWears Promo Code: 39% Off Bras + Free Shipping | Nov 2026",
+      name: "NuageWears Promo Code: 39% Off Bras + Free Shipping | Dec 2026",
       description:
-        "Use a NuageWears promo code to get 39% off the Wireless Soft Stay-Put Bra and free shipping on $60+ orders. Find the latest discount code deals for Nov 2026.",
+        "Use a NuageWears promo code to get 39% off the Wireless Soft Stay-Put Bra and free shipping on $60+ orders. Find the latest discount code deals for Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
@@ -88,7 +88,7 @@ const nuagewearSchema = {
       "@id": "https://www.couponsbit.us/stores/nuage-discount-code#offerlist",
       name: "Nuagewear Coupon Codes & Promo Codes",
       description:
-        "Use a NuageWears promo code to get 39% off the Wireless Soft Stay-Put Bra and free shipping on $60+ orders. Find the latest discount code deals for Nov 2026.",
+        "Use a NuageWears promo code to get 39% off the Wireless Soft Stay-Put Bra and free shipping on $60+ orders. Find the latest discount code deals for Dec 2026.",
       url: "https://www.couponsbit.us/stores/nuage-discount-code",
       numberOfItems: NUAGE_COUPONS.length,
       itemListElement: NUAGE_COUPONS.map((c, i) => ({

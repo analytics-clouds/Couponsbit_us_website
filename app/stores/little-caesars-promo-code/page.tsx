@@ -15,10 +15,10 @@ const storeOffers = LITTLE_CAESARS_COUPONS.map((coupon) => ({
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Little Caesars Promo Code: 20% Off + 2 Pizzas $4.99 | Nov 2026",
+    absolute: "Little Caesars Promo Code: 20% Off + 2 Pizzas $4.99 | Dec 2026",
   },
   description:
-    "Grab a Little Caesars promo code or Little Caesars coupon code for 20% off select categories and 2 large pizzas for $4.99 each. Verified Nov 2026. Order now.  ",
+    "Grab a Little Caesars promo code or Little Caesars coupon code for 20% off select categories and 2 large pizzas for $4.99 each. Verified Dec 2026. Order now.  ",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/little-caesars-promo-code",
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/little-caesars-promo-code",
-    title: "Little Caesars Promo Code: 20% Off + 2 Pizzas $4.99 | Nov 2026",
+    title: "Little Caesars Promo Code: 20% Off + 2 Pizzas $4.99 | Dec 2026",
     description:
-      "Grab a Little Caesars promo code or Little Caesars coupon code for 20% off select categories and 2 large pizzas for $4.99 each. Verified Nov 2026. Order now.  ",
+      "Grab a Little Caesars promo code or Little Caesars coupon code for 20% off select categories and 2 large pizzas for $4.99 each. Verified Dec 2026. Order now.  ",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -51,9 +51,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Little Caesars Promo Code: 20% Off + 2 Pizzas $4.99 | Nov 2026",
+    title: "Little Caesars Promo Code: 20% Off + 2 Pizzas $4.99 | Dec 2026",
     description:
-      "Grab a Little Caesars promo code or Little Caesars coupon code for 20% off select categories and 2 large pizzas for $4.99 each. Verified Nov 2026. Order now.  ",
+      "Grab a Little Caesars promo code or Little Caesars coupon code for 20% off select categories and 2 large pizzas for $4.99 each. Verified Dec 2026. Order now.  ",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787571687/little-ceaser-pizza_mbcw0k.webp"],
     site: "@couponsbit",
   },
@@ -75,12 +75,12 @@ const littleCaesarsSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/little-caesars-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/little-caesars-promo-code",
-      name: "Little Caesars Promo Code: 20% Off + 2 Pizzas $4.99 | Nov 2026",
+      name: "Little Caesars Promo Code: 20% Off + 2 Pizzas $4.99 | Dec 2026",
       description:
-        "Grab a Little Caesars promo code or Little Caesars coupon code for 20% off select categories and 2 large pizzas for $4.99 each. Verified Nov 2026. Order now.  ",
+        "Grab a Little Caesars promo code or Little Caesars coupon code for 20% off select categories and 2 large pizzas for $4.99 each. Verified Dec 2026. Order now.  ",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/little-caesars-promo-code#breadcrumb" },

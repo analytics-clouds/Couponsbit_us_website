@@ -122,7 +122,7 @@ export default function PapajohnsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(15.8k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Enjoy tasty savings with Papa Johns Promo Code offers, including 30% off select orders and customizable pizzas starting at $9.99. Papa Johns Discount Code deals also feature 25% off purchases, Grand Papa Pizza from $14.99, and extra 25% discounts on eligible menu items. From classic pizzas and meal bundles to shareable combos, these hand-picked deals help customers spend less. Verified codes are updated for Nov 2026, giving pizza lovers tested savings on their favorite Papa Johns orders.
+                      Enjoy tasty savings with Papa Johns Promo Code offers, including 30% off select orders and customizable pizzas starting at $9.99. Papa Johns Discount Code deals also feature 25% off purchases, Grand Papa Pizza from $14.99, and extra 25% discounts on eligible menu items. From classic pizzas and meal bundles to shareable combos, these hand-picked deals help customers spend less. Verified codes are updated for Dec 2026, giving pizza lovers tested savings on their favorite Papa Johns orders.
                     </p>
                     <a
                       href={STORE_URL}

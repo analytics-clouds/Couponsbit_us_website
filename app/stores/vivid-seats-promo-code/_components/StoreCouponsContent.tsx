@@ -122,7 +122,7 @@ export default function VividSeatsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(10.8k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Vivid Seats Promo Code deals help fans save on live events, including 15% off first purchases and tickets for events under $100. I’ve reviewed these hand-picked offers to highlight options like student savings, $20 off orders of $200 or more, and Seattle Seahawks tickets from $5. Vivid Seats Discount Code offers in Nov 2026 cover concerts, sports, festivals, and theater events. These verified deals make it easier to compare ticket prices and find seats for your favorite experiences at better value.
+                      Vivid Seats Promo Code deals help fans save on live events, including 15% off first purchases and tickets for events under $100. I’ve reviewed these hand-picked offers to highlight options like student savings, $20 off orders of $200 or more, and Seattle Seahawks tickets from $5. Vivid Seats Discount Code offers in Dec 2026 cover concerts, sports, festivals, and theater events. These verified deals make it easier to compare ticket prices and find seats for your favorite experiences at better value.
                     </p>
                     <a
                       href={STORE_URL}

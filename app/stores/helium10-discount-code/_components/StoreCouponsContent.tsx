@@ -153,7 +153,7 @@ export default function Helium10CouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(11.3k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Helium 10 Discount Code and Helium 10 Promo Code for November 2026. Use code ACLOUDS10 to get 25% OFF eligible plans or enjoy up to 50% OFF the Diamond Annual Plan. You can also save 20% OFF for your first 6 months, get 10% OFF every month for life, and start the Platinum Plan from just $96.75/month. Browse verified Helium 10 offers to access powerful Amazon seller tools for keyword research, product research, listing optimization, and analytics.
+                      Save more with the latest Helium 10 Discount Code and Helium 10 Promo Code for December 2026. Use code ACLOUDS10 to get 25% OFF eligible plans or enjoy up to 50% OFF the Diamond Annual Plan. You can also save 20% OFF for your first 6 months, get 10% OFF every month for life, and start the Platinum Plan from just $96.75/month. Browse verified Helium 10 offers to access powerful Amazon seller tools for keyword research, product research, listing optimization, and analytics.
                     </p>
                     <a
                       href={STORE_URL}

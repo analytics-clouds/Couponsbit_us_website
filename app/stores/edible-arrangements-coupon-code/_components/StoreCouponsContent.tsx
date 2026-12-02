@@ -139,7 +139,7 @@ export default function EdibleArrangementsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(14.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Edible Arrangements shoppers can enjoy sweet savings with an Edible Arrangements Promo Code in Nov 2026, including 25% off select orders with free shipping and $25 off the Best of the Bake Key Lime Cheesecake Platter. Explore fruit bouquets, dessert platters, gift bundles, and seasonal treats for birthdays or special occasions. Looking for an Edible Arrangements Discount Code? We regularly update verified codes and hand-picked deals to help you find current gifting offers.
+                      Edible Arrangements shoppers can enjoy sweet savings with an Edible Arrangements Promo Code in Dec 2026, including 25% off select orders with free shipping and $25 off the Best of the Bake Key Lime Cheesecake Platter. Explore fruit bouquets, dessert platters, gift bundles, and seasonal treats for birthdays or special occasions. Looking for an Edible Arrangements Discount Code? We regularly update verified codes and hand-picked deals to help you find current gifting offers.
                     </p>
                     <a
                       href="https://www.ediblearrangements.com"

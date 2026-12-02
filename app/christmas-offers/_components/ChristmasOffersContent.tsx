@@ -1,0 +1,650 @@
+"use client";
+
+import React, { useState } from "react";
+import Link from "next/link";
+import Image from "next/image";
+import {
+  Sparkles,
+  ChevronRight,
+  ChevronDown,
+  Gift,
+  Store,
+  Tag,
+  BookOpen,
+  CheckCircle,
+  ExternalLink,
+  Plus,
+  Minus,
+  Send,
+  TrendingUp,
+  HelpCircle,
+  LayoutGrid,
+} from "lucide-react";
+import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
+import { cn } from "@/lib/utils";
+import { CHRISTMAS_OFFERS, type ChristmasOffer } from "./offers";
+
+interface FaqItem {
+  q: string;
+  a: string;
+}
+
+interface RelatedStore {
+  name: string;
+  logo: string;
+  href: string;
+}
+
+const RELATED_STORES: RelatedStore[] = [
+  {
+    name: "Amazon",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/amazon-logo_vt811s.webp",
+    href: "/stores/amazon-discount-code",
+  },
+  {
+    name: "Walmart",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782200389/walmart-logo_qdux4f.webp",
+    href: "/stores/walmart-promo-code",
+  },
+  {
+    name: "Target",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782200389/target-logo_rwnjcx.webp",
+    href: "/stores/target-discount-code",
+  },
+  {
+    name: "Apple",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787205138/apple-logo_vrakxu.webp",
+    href: "/stores/apple-discount-code",
+  },
+  {
+    name: "Adidas",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782200389/adidas-logo_mivjdx.webp",
+    href: "/stores/adidas-promo-code",
+  },
+  {
+    name: "Zara",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782200389/zara-logo_o7dfrp.webp",
+    href: "/stores/zara-discount-code",
+  },
+];
+
+const FAQS: FaqItem[] = [
+  {
+    q: "When do Christmas sales 2026 start?",
+    a: "Christmas sales begin in late November right after Cyber Monday and peak through mid-December (Green Monday and Super Saturday). Final shipping deadlines typically fall between December 18 and December 21 for guaranteed Christmas Eve arrival.",
+  },
+  {
+    q: "Where is the best place to find Christmas gift deals online?",
+    a: "Top retailers like Amazon, Walmart, Target, Best Buy, and Macy's offer the widest holiday discounts across electronics, toys, apparel, and home decor. Checking verified coupon codes on Couponsbit ensures you don't miss out on stackable promo codes.",
+  },
+  {
+    q: "How can I get free shipping on holiday orders?",
+    a: "Many retailers offer free holiday shipping with low cart minimums (such as Amazon Prime, Walmart+ orders, or Target orders over $35). Look for special holiday free-shipping promo codes and order before carrier cut-off dates.",
+  },
+  {
+    q: "Are Christmas clearance sales better after December 25?",
+    a: "Yes! Starting December 26 (Boxing Day), retailers heavily discount remaining seasonal inventory, gift sets, winter clothing, and holiday decorations at up to 70% to 90% off to clear shelf space for the new year.",
+  },
+  {
+    q: "Can I combine Christmas coupon codes with store sales?",
+    a: "In many cases, yes. While some doorbuster electronics may restrict additional coupons, most apparel, home decor, beauty, and gift retailers allow you to stack sitewide promo codes with existing holiday markdowns.",
+  },
+  {
+    q: "What are the best days to shop during the Christmas season?",
+    a: "Key shopping dates include Cyber Week (late November), Green Monday (second Monday of December), Free Shipping Day (mid-December), and Super Saturday (the last Saturday before Christmas Eve).",
+  },
+];
+
+export default function ChristmasOffersContent() {
+  const [expandedOfferId, setExpandedOfferId] = useState<string | null>(null);
+  const [openFaq, setOpenFaq] = useState<number | null>(null);
+  const [showToast, setShowToast] = useState<boolean>(false);
+  const [toastMessage, setToastMessage] = useState<string>("");
+  const [emailInput, setEmailInput] = useState<string>("");
+  const [newsletterSubscribed, setNewsletterSubscribed] = useState<boolean>(false);
+
+  const handleCopyCode = (code: string) => {
+    if (!code) return;
+    navigator.clipboard.writeText(code);
+    setToastMessage(`Copied code: ${code}`);
+    setShowToast(true);
+    setTimeout(() => setShowToast(false), 2500);
+  };
+
+  const handleNewsletterSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!emailInput.trim()) return;
+    setNewsletterSubscribed(true);
+    setToastMessage("Subscribed to Christmas Festival Deals!");
+    setShowToast(true);
+    setTimeout(() => setShowToast(false), 3000);
+    setEmailInput("");
+  };
+
+  return (
+    <div className="min-h-screen bg-[#f8f9fc] font-sans selection:bg-[#056BFA] selection:text-white">
+      <Navbar />
+
+      {/* Floating Toast Notification */}
+      {showToast && (
+        <div className="fixed top-20 right-6 z-[70] bg-white rounded-2xl shadow-2xl border border-gray-100 p-4 flex items-center gap-3 animate-in slide-in-from-right duration-300">
+          <div className="bg-emerald-50 p-2 rounded-full">
+            <CheckCircle className="w-5 h-5 text-emerald-600" />
+          </div>
+          <div>
+            <p className="font-extrabold text-gray-900 text-sm">Success!</p>
+            <p className="text-gray-500 text-xs font-semibold">{toastMessage}</p>
+          </div>
+        </div>
+      )}
+
+      {/* Breadcrumb Navigation */}
+      <div className="bg-white border-b border-gray-100">
+        <div className="container mx-auto px-4 max-w-7xl py-3.5">
+          <nav className="flex items-center gap-2 text-sm font-medium text-gray-500">
+            <Link href="/" className="text-[#056BFA] hover:underline">
+              Home
+            </Link>
+            <ChevronRight className="w-4 h-4 text-gray-400" />
+            <Link href="/deals" className="text-[#056BFA] hover:underline">
+              Deals
+            </Link>
+            <ChevronRight className="w-4 h-4 text-gray-400" />
+            <span className="text-gray-900 font-extrabold">Christmas Offers</span>
+          </nav>
+        </div>
+      </div>
+
+      <main className="container mx-auto px-4 max-w-7xl py-8 md:py-12 space-y-12">
+        {/* ── Top Hero Banner Section ── */}
+        <section className="bg-white rounded-[32px] p-6 md:p-10 shadow-sm border border-gray-100">
+          <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-8 items-center">
+            {/* Left: Text Summary */}
+            <div className="space-y-4">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-[#056BFA] font-black text-xs uppercase tracking-wider">
+                <Sparkles className="w-3.5 h-3.5 text-[#056BFA]" />
+                Holiday Season Special
+              </div>
+              <h1 className="text-2xl sm:text-3xl md:text-4xl font-black text-gray-900 tracking-tight leading-tight">
+                Christmas 2026 — Best Christmas Deals on Gifts, Trees, Decorations & More
+              </h1>
+              <p className="text-gray-600 text-sm sm:text-base leading-relaxed text-justify">
+                Christmas is December 25 — and if you are shopping for holiday gifts, festive decorations, and winter
+                treats, the window between early December and December 20 is when you want to move. Prices on holiday
+                decorations, Christmas trees, tech gadgets, fashion, and toys reach their most competitive levels during
+                mid-December. By December 21, shipping cut-offs take effect and whatever remains sells out quickly. This
+                page covers everything: the holiday itself, smart savings stacks, which stores offer the best verified
+                discounts, and top offers to maximize your holiday budget.
+              </p>
+            </div>
+
+            {/* Right: Festive Banner Graphic with #056BFA Branding */}
+            <div className="relative rounded-[28px] overflow-hidden bg-gradient-to-tr from-[#023e8a] via-[#056BFA] to-[#0096c7] p-8 md:p-10 text-white shadow-xl min-h-[260px] flex flex-col justify-between">
+              <div className="space-y-2">
+                <span className="bg-white/20 backdrop-blur-md text-white text-[11px] font-black uppercase tracking-wider px-3 py-1 rounded-full inline-block">
+                  Merry Christmas & Happy Holidays
+                </span>
+                <h3 className="text-2xl sm:text-3xl font-black tracking-tight leading-snug">
+                  Unwrap Massive Festive Savings
+                </h3>
+                <p className="text-white/90 text-xs sm:text-sm font-medium">
+                  Verified Christmas promo codes and holiday deals updated daily for 2026.
+                </p>
+              </div>
+
+              <div className="flex items-center gap-4 pt-4 border-t border-white/20 mt-6">
+                <div>
+                  <div className="text-2xl sm:text-3xl font-black text-amber-300">Up to 84%</div>
+                  <div className="text-[10px] uppercase font-bold tracking-wider text-white/80">
+                    Holiday Markdowns
+                  </div>
+                </div>
+                <div className="h-8 w-px bg-white/30" />
+                <div>
+                  <div className="text-2xl sm:text-3xl font-black text-white">100%</div>
+                  <div className="text-[10px] uppercase font-bold tracking-wider text-white/80">
+                    Verified Deals
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ── Main Layout: Sidebar + Offers Section ── */}
+        <div className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-8 items-start">
+          {/* Left Sidebar */}
+          <aside className="space-y-6">
+            {/* Quick Navigation Card (Removed Product Deals & Festival Offers) */}
+            <div className="bg-white rounded-[24px] border border-gray-100 p-5 shadow-sm space-y-2">
+              <Link
+                href="/categories"
+                className="flex items-center gap-3.5 px-4 py-3 rounded-xl text-gray-700 font-bold text-sm hover:bg-gray-50 hover:text-[#056BFA] transition-colors"
+              >
+                <Tag className="w-4 h-4 text-gray-400" />
+                Categories
+              </Link>
+              <Link
+                href="/stores"
+                className="flex items-center gap-3.5 px-4 py-3 rounded-xl text-gray-700 font-bold text-sm hover:bg-gray-50 hover:text-[#056BFA] transition-colors"
+              >
+                <Store className="w-4 h-4 text-gray-400" />
+                Stores
+              </Link>
+              <Link
+                href="/blog"
+                className="flex items-center gap-3.5 px-4 py-3 rounded-xl text-gray-700 font-bold text-sm hover:bg-gray-50 hover:text-[#056BFA] transition-colors"
+              >
+                <BookOpen className="w-4 h-4 text-gray-400" />
+                Blog
+              </Link>
+            </div>
+
+            {/* Newsletter Subscribe Card */}
+            <div className="bg-gradient-to-b from-[#eef6ff] to-white rounded-[24px] border border-blue-100 p-6 shadow-sm space-y-4">
+              <div className="w-10 h-10 rounded-2xl bg-blue-100 text-[#056BFA] flex items-center justify-center">
+                <Gift className="w-5 h-5" />
+              </div>
+              <div>
+                <h4 className="text-gray-900 font-black text-base">Never Miss a Festival Deal!</h4>
+                <p className="text-gray-500 font-medium text-xs mt-1 leading-relaxed">
+                  Get the latest offers, deals, and holiday updates delivered directly to your inbox.
+                </p>
+              </div>
+
+              {newsletterSubscribed ? (
+                <div className="p-3 bg-emerald-50 border border-emerald-200 rounded-xl flex items-center gap-2 text-emerald-800 text-xs font-bold">
+                  <CheckCircle className="w-4 h-4 text-emerald-600" />
+                  You are all set for holiday deal alerts!
+                </div>
+              ) : (
+                <form onSubmit={handleNewsletterSubmit} className="space-y-2">
+                  <input
+                    type="email"
+                    value={emailInput}
+                    onChange={(e) => setEmailInput(e.target.value)}
+                    placeholder="Enter your email"
+                    required
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-xs text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#056BFA]"
+                  />
+                  <button
+                    type="submit"
+                    className="w-full bg-[#056BFA] hover:bg-[#0452c2] text-white font-black text-xs py-2.5 rounded-xl shadow-sm transition-colors flex items-center justify-center gap-1.5"
+                  >
+                    Subscribe <Send className="w-3 h-3" />
+                  </button>
+                </form>
+              )}
+            </div>
+
+            {/* More Stores Section (2 columns grid, 6 stores, Visit button, View More Stores at bottom) */}
+            <div className="bg-white rounded-[24px] border border-gray-100 p-5 shadow-sm space-y-4">
+              <div className="flex items-center justify-between pb-1 border-b border-gray-100">
+                <h4 className="text-gray-900 font-black text-sm">More Stores</h4>
+                <Store className="w-4 h-4 text-[#056BFA]" />
+              </div>
+
+              <div className="grid grid-cols-2 gap-3">
+                {RELATED_STORES.map((store, idx) => (
+                  <div
+                    key={idx}
+                    className="p-3 rounded-2xl border border-gray-100 bg-[#fafafa] flex flex-col items-center justify-between hover:border-[#056BFA] hover:shadow-sm transition-all text-center"
+                  >
+                    <div className="h-10 w-full flex items-center justify-center mb-2">
+                      <img
+                        src={store.logo}
+                        alt={store.name}
+                        className="max-h-7 max-w-[75px] w-auto object-contain"
+                        loading="lazy"
+                      />
+                    </div>
+                    <Link
+                      href={store.href}
+                      className="w-full bg-white hover:bg-[#056BFA] text-[#056BFA] hover:text-white border border-[#056BFA]/30 hover:border-[#056BFA] text-[11px] font-bold py-1.5 px-2 rounded-lg transition-colors flex items-center justify-center gap-1"
+                    >
+                      Visit <ExternalLink className="w-3 h-3" />
+                    </Link>
+                  </div>
+                ))}
+              </div>
+
+              <Link
+                href="/stores"
+                className="w-full mt-2 inline-flex items-center justify-center gap-1.5 text-xs font-black text-[#056BFA] hover:text-[#0452c2] py-2.5 border border-[#056BFA]/20 rounded-xl hover:bg-blue-50/50 transition-colors"
+              >
+                <LayoutGrid className="w-3.5 h-3.5" />
+                View More Stores
+              </Link>
+            </div>
+          </aside>
+
+          {/* Right Offers Column */}
+          <section className="space-y-6">
+            <div className="flex items-center gap-2.5 pb-2">
+              <div className="w-7 h-7 rounded-xl bg-blue-50 text-[#056BFA] flex items-center justify-center">
+                <Sparkles className="w-4 h-4" />
+              </div>
+              <div>
+                <h2 className="text-xl sm:text-2xl font-black text-gray-900">Top Christmas Offers</h2>
+                <p className="text-gray-500 text-xs font-semibold">
+                  Handpicked Christmas deals from top brands to help you save more this festive season.
+                </p>
+              </div>
+            </div>
+
+            {/* Offers List */}
+            <div className="space-y-5">
+              {CHRISTMAS_OFFERS.map((offer) => {
+                const isExpanded = expandedOfferId === offer.id;
+                return (
+                  <div
+                    key={offer.id}
+                    id={offer.id}
+                    className="bg-white rounded-[24px] border border-gray-100 shadow-sm overflow-hidden transition-shadow hover:shadow-md"
+                  >
+                    <div className="flex flex-col md:flex-row">
+                      {/* Left Badge Pillar in #056BFA */}
+                      <div className="w-full md:w-[170px] bg-[#056BFA] text-white flex flex-col items-center justify-center p-6 md:p-8 shrink-0 text-center relative">
+                        <span className="text-[10px] font-black uppercase tracking-widest text-blue-100">
+                          {offer.badgeType}
+                        </span>
+                        <div className="text-3xl sm:text-4xl font-black tracking-tight leading-none my-1 text-white">
+                          {offer.discountValue}
+                        </div>
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-blue-100">
+                          {offer.discountUnit}
+                        </span>
+                        <span className="mt-3 text-[9px] font-extrabold uppercase tracking-widest bg-white/15 px-2.5 py-0.5 rounded-full text-white">
+                          {offer.category}
+                        </span>
+                      </div>
+
+                      {/* Center Info Block */}
+                      <div className="flex-1 p-5 sm:p-6 flex flex-col justify-between border-b md:border-b-0 md:border-r border-dashed border-gray-200 min-w-0">
+                        <div>
+                          {/* Tags */}
+                          <div className="flex flex-wrap items-center gap-2 mb-2">
+                            <span className="text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-gray-100 text-gray-700">
+                              {offer.category}
+                            </span>
+                            {offer.verified && (
+                              <span className="text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 flex items-center gap-1">
+                                <CheckCircle className="w-3 h-3 text-emerald-600" />
+                                Verified
+                              </span>
+                            )}
+                          </div>
+
+                          <h3 className="text-base sm:text-lg font-black text-gray-900 leading-snug">
+                            {offer.title}
+                          </h3>
+                          <p className="mt-1.5 text-xs sm:text-sm text-gray-600 font-medium leading-relaxed">
+                            {offer.description}
+                          </p>
+
+                          {/* Toggle Details Button */}
+                          <button
+                            type="button"
+                            onClick={() => setExpandedOfferId(isExpanded ? null : offer.id)}
+                            className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-[#056BFA] hover:text-[#0452c2] transition-colors"
+                          >
+                            <span>{isExpanded ? "Hide Details" : "View Details"}</span>
+                            <ChevronDown
+                              className={cn(
+                                "w-3.5 h-3.5 transition-transform duration-200",
+                                isExpanded && "rotate-180"
+                              )}
+                            />
+                          </button>
+
+                          {/* Collapsible Details */}
+                          <div
+                            className={cn(
+                              "overflow-hidden transition-all duration-300",
+                              isExpanded ? "max-h-96 opacity-100 mt-3 pt-3 border-t border-gray-100" : "max-h-0 opacity-0"
+                            )}
+                          >
+                            <ul className="space-y-1.5 text-xs text-gray-600 font-medium">
+                              {offer.details.map((point, idx) => (
+                                <li key={idx} className="flex items-start gap-2">
+                                  <span className="text-[#056BFA] font-black mt-0.5">•</span>
+                                  <span>{point}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        </div>
+
+                        {/* Optional Promo Code Display */}
+                        {offer.code && (
+                          <div className="mt-4 pt-3 border-t border-gray-100 flex items-center gap-2">
+                            <span className="text-[11px] font-bold text-gray-500">Code:</span>
+                            <button
+                              onClick={() => handleCopyCode(offer.code!)}
+                              className="px-3 py-1 bg-blue-50 hover:bg-blue-100 text-[#056BFA] font-mono text-xs font-black rounded-lg transition-colors inline-flex items-center gap-1.5"
+                            >
+                              <span>{offer.code}</span>
+                              <span className="text-[10px] text-gray-500 font-sans">(Copy)</span>
+                            </button>
+                          </div>
+                        )}
+                      </div>
+
+                      {/* Right Action Block */}
+                      <div className="w-full md:w-[200px] p-5 sm:p-6 flex flex-col items-center justify-center gap-3 shrink-0 bg-white">
+                        {/* Store Logo */}
+                        <div className="h-10 flex items-center justify-center">
+                          <img
+                            src={offer.storeLogo}
+                            alt={offer.storeName}
+                            className="max-h-8 max-w-[110px] w-auto object-contain"
+                            loading="lazy"
+                          />
+                        </div>
+
+                        {/* Primary Deal Action in #056BFA */}
+                        <a
+                          href={offer.affiliateUrl}
+                          target="_blank"
+                          rel="nofollow noopener noreferrer"
+                          className="w-full bg-[#056BFA] hover:bg-[#ea4e30] text-white font-black text-xs sm:text-sm py-3 px-4 rounded-xl text-center shadow-sm transition-colors flex items-center justify-center gap-1"
+                        >
+                          Get Deal →
+                        </a>
+
+                        {/* Visit Store Link */}
+                        <Link
+                          href={offer.storeHref}
+                          className="text-[11px] font-bold text-gray-500 hover:text-gray-900 inline-flex items-center gap-1 transition-colors"
+                        >
+                          Visit Store <ExternalLink className="w-3 h-3" />
+                        </Link>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        </div>
+
+        {/* ── Overview & Savings Stack Grid Section ── */}
+        <section className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-8 items-start">
+          {/* Left: About Christmas Editorial Content */}
+          <div className="bg-white rounded-[32px] p-6 md:p-10 border border-gray-100 shadow-sm space-y-6 text-justify">
+            <div className="border-l-4 border-[#056BFA] pl-3">
+              <span className="text-[10px] font-black uppercase tracking-widest text-[#056BFA]">
+                Christmas 2026 Overview
+              </span>
+              <h2 className="text-2xl font-black text-gray-900 mt-1">About Christmas</h2>
+            </div>
+
+            <p className="text-gray-600 text-sm leading-relaxed">
+              Christmas is an annual festival commemorating the birth of Jesus Christ, observed primarily on December 25
+              as a religious and cultural celebration among billions of people around the world. Over centuries,
+              Christmas has evolved into the year's largest global gift-giving and retail holiday, bringing together
+              traditions from winter solstice celebrations, Saint Nicholas gift-giving, and festive family reunions.
+            </p>
+
+            <p className="text-gray-600 text-sm leading-relaxed">
+              Modern holiday customs include exchanging gifts, decorating Christmas trees, stringing outdoor holiday
+              lights, hanging stockings by the hearth, sharing festive feasts with loved ones, and waiting for Santa
+              Claus. From an economic perspective, Christmas and the wider holiday shopping season represent up to 20% to
+              30% of annual retail revenue across the United States, United Kingdom, and global retail markets.
+            </p>
+
+            <p className="text-gray-600 text-sm leading-relaxed">
+              <strong>Christmas Worldwide & Online:</strong> Whether you are shopping for family gifts, international
+              holiday packages, winter travel, or digital entertainment, holiday deals extend across online marketplaces,
+              fashion brands, tech innovators, and home retailers worldwide. Couponsbit gathers tested holiday deals,
+              exclusive promo codes, and timing advice to ensure you get top value for every dollar spent.
+            </p>
+          </div>
+
+          {/* Right: Christmas Savings Stack Card */}
+          <div className="bg-white rounded-[32px] p-6 md:p-8 border border-gray-100 shadow-sm space-y-5">
+            <div className="flex items-center gap-2">
+              <TrendingUp className="w-5 h-5 text-[#056BFA]" />
+              <h3 className="text-lg font-black text-gray-900">Christmas Savings Stack</h3>
+            </div>
+            <p className="text-gray-500 text-xs font-medium leading-relaxed">
+              Combine early-December sales, store loyalty rewards, and coupons for maximum holiday savings.
+            </p>
+
+            {/* 3 Step Stack */}
+            <div className="space-y-3">
+              <div className="p-3.5 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-between">
+                <div>
+                  <div className="text-xs font-black text-gray-900">1. Early-December Sale</div>
+                  <div className="text-[11px] text-gray-500 font-medium">Full Selection & Pre-Clearance</div>
+                </div>
+                <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-black">
+                  ✓
+                </div>
+              </div>
+
+              <div className="p-3.5 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-between">
+                <div>
+                  <div className="text-xs font-black text-gray-900">2. Free Shipping Window</div>
+                  <div className="text-[11px] text-gray-500 font-medium">No Minimums & Member Perks</div>
+                </div>
+                <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-black">
+                  ✓
+                </div>
+              </div>
+
+              <div className="p-3.5 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-between">
+                <div>
+                  <div className="text-xs font-black text-gray-900">3. Couponsbit Verified Code</div>
+                  <div className="text-[11px] text-gray-500 font-medium">Extra Verified Savings</div>
+                </div>
+                <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-black">
+                  ✓
+                </div>
+              </div>
+            </div>
+
+            {/* Combinable footer */}
+            <div className="pt-2 flex items-center justify-between border-t border-gray-100">
+              <span className="text-xs font-bold text-gray-700">Combinable?</span>
+              <span className="text-xs font-black text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">
+                Yes, select items
+              </span>
+            </div>
+          </div>
+        </section>
+
+        {/* ── Shopping Guide & FAQ Section ── */}
+        <section className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-8 items-start">
+          {/* Left: Reasons to Shop During Christmas Guide */}
+          <div className="bg-white rounded-[32px] p-6 md:p-10 border border-gray-100 shadow-sm space-y-6">
+            <div className="border-l-4 border-[#056BFA] pl-3">
+              <span className="text-[10px] font-black uppercase tracking-widest text-[#056BFA]">
+                Seasonal Shopping Guide
+              </span>
+              <h2 className="text-2xl font-black text-gray-900 mt-1">
+                Reasons to Shop During Christmas
+              </h2>
+            </div>
+
+            <p className="text-gray-600 text-sm leading-relaxed">
+              Christmas is the premier shopping window of the year. Here is why it pays to track discounts and shop
+              strategically:
+            </p>
+
+            <ul className="space-y-4 text-sm text-gray-600">
+              <li className="flex items-start gap-3">
+                <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+                <div>
+                  <strong className="text-gray-900">Deep Storewide Clearance:</strong> Retailers aggressively
+                  discount remaining winter inventory, electronics, and seasonal merchandise before annual inventory
+                  audits in January.
+                </div>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+                <div>
+                  <strong className="text-gray-900">Free Gift Bundles & Upgrades:</strong> Brands like Apple, Sephora,
+                  and Ulta offer free promotional gift cards, complimentary holiday sample sets, and bonus loyalty points.
+                </div>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+                <div>
+                  <strong className="text-gray-900">Extended Holiday Return Windows:</strong> Almost all major stores
+                  extend their standard 14–30 day return policies until mid or late January, allowing stress-free gifting.
+                </div>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+                <div>
+                  <strong className="text-gray-900">Guaranteed Holiday Delivery Deals:</strong> Merchants offer
+                  upgraded express shipping tiers and curbside order pickup up through Christmas Eve afternoon.
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          {/* Right: Collapsible Accordion FAQs */}
+          <div className="bg-white rounded-[32px] p-6 md:p-8 border border-gray-100 shadow-sm space-y-4">
+            <div className="flex items-center gap-2 mb-2">
+              <HelpCircle className="w-5 h-5 text-[#056BFA]" />
+              <h3 className="text-lg font-black text-gray-900">Christmas FAQ 2026</h3>
+            </div>
+
+            <div className="space-y-2.5">
+              {FAQS.map((faq, index) => {
+                const isOpen = openFaq === index;
+                return (
+                  <div
+                    key={index}
+                    className="border border-gray-100 rounded-2xl overflow-hidden transition-colors"
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setOpenFaq(isOpen ? null : index)}
+                      className="w-full flex items-center justify-between p-4 text-left text-xs sm:text-sm font-extrabold text-gray-900 hover:text-[#056BFA] bg-gray-50/50 hover:bg-gray-50 transition-colors"
+                    >
+                      <span className="pr-4">{faq.q}</span>
+                      <span className="w-6 h-6 rounded-full bg-white border border-gray-200 flex items-center justify-center shrink-0 text-gray-500">
+                        {isOpen ? <Minus className="w-3.5 h-3.5" /> : <Plus className="w-3.5 h-3.5" />}
+                      </span>
+                    </button>
+                    {isOpen && (
+                      <div className="p-4 pt-1 bg-white text-xs text-gray-600 font-medium leading-relaxed border-t border-gray-100">
+                        {faq.a}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <Footer />
+    </div>
+  );
+}

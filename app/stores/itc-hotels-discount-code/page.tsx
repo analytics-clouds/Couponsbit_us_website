@@ -5,10 +5,10 @@ import { OFFERS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "ITC Hotels Promo Code: Up to 50% Off Stays | Nov 2026",
+    absolute: "ITC Hotels Promo Code: Up to 50% Off Stays | Dec 2026",
   },
   description:
-    "ITC Hotels Promo Code and ITC Hotels Discount Code offer 50% membership savings plus 33% off Goa stays. Get verified Nov 2026 deals now.",
+    "ITC Hotels Promo Code and ITC Hotels Discount Code offer 50% membership savings plus 33% off Goa stays. Get verified Dec 2026 deals now.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/itc-hotels-discount-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/itc-hotels-discount-code",
-    title: "ITC Hotels Promo Code: Up to 50% Off Stays | Nov 2026",
+    title: "ITC Hotels Promo Code: Up to 50% Off Stays | Dec 2026",
     description:
-      "ITC Hotels Promo Code and ITC Hotels Discount Code offer 50% membership savings plus 33% off Goa stays. Get verified Nov 2026 deals now.",
+      "ITC Hotels Promo Code and ITC Hotels Discount Code offer 50% membership savings plus 33% off Goa stays. Get verified Dec 2026 deals now.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "ITC Hotels Promo Code: Up to 50% Off Stays | Nov 2026",
+    title: "ITC Hotels Promo Code: Up to 50% Off Stays | Dec 2026",
     description:
-      "ITC Hotels Promo Code and ITC Hotels Discount Code offer 50% membership savings plus 33% off Goa stays. Get verified Nov 2026 deals now.",
+      "ITC Hotels Promo Code and ITC Hotels Discount Code offer 50% membership savings plus 33% off Goa stays. Get verified Dec 2026 deals now.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787124413/itc-hotels-logo_ceakgl.webp"],
     site: "@couponsbit",
   },
@@ -66,13 +66,13 @@ const itcHotelsSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/itc-hotels-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/itc-hotels-discount-code",
-      name: "ITC Hotels Promo Code: Up to 50% Off Stays | Nov 2026",
+      name: "ITC Hotels Promo Code: Up to 50% Off Stays | Dec 2026",
       description:
-        "ITC Hotels Promo Code and ITC Hotels Discount Code offer 50% membership savings plus 33% off Goa stays. Get verified Nov 2026 deals now.",
+        "ITC Hotels Promo Code and ITC Hotels Discount Code offer 50% membership savings plus 33% off Goa stays. Get verified Dec 2026 deals now.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/itc-hotels-discount-code#breadcrumb" },
     },

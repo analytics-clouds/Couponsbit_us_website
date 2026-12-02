@@ -123,7 +123,7 @@ export default function AliexpressCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(25.6k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      AliExpress Promo Code offers help shoppers unlock up to 93% off during the Labour Day Sale and find best sellers starting at just $0.99. AliExpress Discount Code deals also include up to 70% off welcome savings, 80% off select best sellers, and 60% off phone accessories with free shipping furniture offers. From electronics and fashion to home essentials and gaming products, these hand-picked deals deliver value. Verified codes are updated for Nov 2026, helping customers find tested savings across AliExpress categories.
+                      AliExpress Promo Code offers help shoppers unlock up to 93% off during the Labour Day Sale and find best sellers starting at just $0.99. AliExpress Discount Code deals also include up to 70% off welcome savings, 80% off select best sellers, and 60% off phone accessories with free shipping furniture offers. From electronics and fashion to home essentials and gaming products, these hand-picked deals deliver value. Verified codes are updated for Dec 2026, helping customers find tested savings across AliExpress categories.
                     </p>
                     <a
                       href={STORE_URL}

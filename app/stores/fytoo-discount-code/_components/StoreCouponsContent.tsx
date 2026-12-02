@@ -161,7 +161,7 @@ export default function FytooCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Fytoo Discount Code and Fytoo Promo Code for November 2026. Enjoy Buy 1 Frame, Get the 2nd 50% OFF or save up to 40% OFF during the Weekly Savings Event. You can also shop Flash Sale and Clearance frames from just $1, get 20% OFF prescription glasses, and explore Premium Frames from $109. Browse verified Fytoo offers to find stylish prescription glasses, trendy frames, and everyday eyewear at unbeatable prices.
+                      Save more with the latest Fytoo Discount Code and Fytoo Promo Code for December 2026. Enjoy Buy 1 Frame, Get the 2nd 50% OFF or save up to 40% OFF during the Weekly Savings Event. You can also shop Flash Sale and Clearance frames from just $1, get 20% OFF prescription glasses, and explore Premium Frames from $109. Browse verified Fytoo offers to find stylish prescription glasses, trendy frames, and everyday eyewear at unbeatable prices.
                     </p>
                     <a
                       href="http://fytoo.sjv.io/c/4303217/1383992/16551?subid=1016b"

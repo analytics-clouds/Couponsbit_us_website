@@ -5,10 +5,10 @@ import { FIGS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FIGS Promo Code: Up to 40% Off Scrubs | Nov 2026",
+    absolute: "FIGS Promo Code: Up to 40% Off Scrubs | Dec 2026",
   },
   description:
-    "Save with FIGS Promo Code offers featuring up to 40% off scrubs and scrub tops from $38. Get a verified FIGS Discount Code Nov 2026.",
+    "Save with FIGS Promo Code offers featuring up to 40% off scrubs and scrub tops from $38. Get a verified FIGS Discount Code Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/figs-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/figs-discount-code",
-    title: "FIGS Promo Code: Up to 40% Off Scrubs | Nov 2026",
+    title: "FIGS Promo Code: Up to 40% Off Scrubs | Dec 2026",
     description:
-      "Save with FIGS Promo Code offers featuring up to 40% off scrubs and scrub tops from $38. Get a verified FIGS Discount Code Nov 2026.",
+      "Save with FIGS Promo Code offers featuring up to 40% off scrubs and scrub tops from $38. Get a verified FIGS Discount Code Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "FIGS Promo Code: Up to 40% Off Scrubs | Nov 2026",
+    title: "FIGS Promo Code: Up to 40% Off Scrubs | Dec 2026",
     description:
-      "Save with FIGS Promo Code offers featuring up to 40% off scrubs and scrub tops from $38. Get a verified FIGS Discount Code Nov 2026.",
+      "Save with FIGS Promo Code offers featuring up to 40% off scrubs and scrub tops from $38. Get a verified FIGS Discount Code Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1789535819/figs_discount_code_p5ah56.webp"],
     site: "@couponsbit",
   },
@@ -73,12 +73,12 @@ const figsSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/figs-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/figs-discount-code",
-      name: "FIGS Promo Code: Up to 40% Off Scrubs | Nov 2026",
+      name: "FIGS Promo Code: Up to 40% Off Scrubs | Dec 2026",
       description:
-        "Save with FIGS Promo Code offers featuring up to 40% off scrubs and scrub tops from $38. Get a verified FIGS Discount Code Nov 2026.",
+        "Save with FIGS Promo Code offers featuring up to 40% off scrubs and scrub tops from $38. Get a verified FIGS Discount Code Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/figs-discount-code#breadcrumb" },
     },

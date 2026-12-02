@@ -169,7 +169,7 @@ export default function KlookCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Planning your next trip is more affordable with the latest Klook Promo Code offers. Save up to 50% on the Klook Pass NYC, book Singapore staycations from $130, or grab teamLab Borderless Tokyo tickets from $22.85. You can also enjoy discounts on cruises, tours, and attractions worldwide using a Klook Discount Code. Our verified, regularly updated deals for Nov 2026 help you book popular travel experiences with confidence while keeping more money for your adventure.
+                      Planning your next trip is more affordable with the latest Klook Promo Code offers. Save up to 50% on the Klook Pass NYC, book Singapore staycations from $130, or grab teamLab Borderless Tokyo tickets from $22.85. You can also enjoy discounts on cruises, tours, and attractions worldwide using a Klook Discount Code. Our verified, regularly updated deals for Dec 2026 help you book popular travel experiences with confidence while keeping more money for your adventure.
                     </p>
                     <a
                       href="https://klook.prf.hn/click/camref:1110lasEy/pubref:1015"

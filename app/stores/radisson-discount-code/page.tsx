@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import { RADISSON_COUPONS } from "./_components/offers";
 import RadissonCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Radisson Promo Code: Up to 40% Off + 2,000 Rewards Points | Nov 2026";
-const DESCRIPTION = "Use the latest Radisson promo code and discount code to save up to 40% on hotel stays or earn 2,000 Bonus Rewards Points. Verified offers for Nov 2026.";
+const TITLE = "Radisson Promo Code: Up to 40% Off + 2,000 Rewards Points | Dec 2026";
+const DESCRIPTION = "Use the latest Radisson promo code and discount code to save up to 40% on hotel stays or earn 2,000 Bonus Rewards Points. Verified offers for Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -75,7 +75,7 @@ const radissonSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       datePublished: "2026-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

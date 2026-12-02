@@ -120,7 +120,7 @@ export default function EpicCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(21.3k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      EpicTV shoppers can use an EpicTV Promo Code in Nov 2026 to unlock verified savings, including up to 30% off eligible shop orders with code B30 and up to 20% off all orders with code D. Additional offers include 10% off selected Petzl and DMM climbing products. An EpicTV Discount Code helps outdoor enthusiasts save on adventure gear and equipment. Tested deals make it easier to shop climbing essentials while reducing costs on selected products.
+                      EpicTV shoppers can use an EpicTV Promo Code in Dec 2026 to unlock verified savings, including up to 30% off eligible shop orders with code B30 and up to 20% off all orders with code D. Additional offers include 10% off selected Petzl and DMM climbing products. An EpicTV Discount Code helps outdoor enthusiasts save on adventure gear and equipment. Tested deals make it easier to shop climbing essentials while reducing costs on selected products.
                     </p>
                     <a
                       href={STORE_URL}

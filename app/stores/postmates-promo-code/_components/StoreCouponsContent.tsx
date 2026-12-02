@@ -121,7 +121,7 @@ export default function PostmatesContent() {
                       <span className="text-gray-600 font-bold text-sm">(3,200 Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Postmates Promo Code brings fresh savings on food delivery with offers like 20% off Surf Club Sushi Chestnut and $8 off Nourish Cafe Hyde orders. Postmates Discount Code deals also include free delivery on orders over $15 and meals under $15 from select restaurants. I recommend these hand-picked offers for Nov 2026 users who want affordable dining options. Verified deals help customers enjoy burgers, sushi, desserts, groceries, and everyday meals without overspending.
+                      Postmates Promo Code brings fresh savings on food delivery with offers like 20% off Surf Club Sushi Chestnut and $8 off Nourish Cafe Hyde orders. Postmates Discount Code deals also include free delivery on orders over $15 and meals under $15 from select restaurants. I recommend these hand-picked offers for Dec 2026 users who want affordable dining options. Verified deals help customers enjoy burgers, sushi, desserts, groceries, and everyday meals without overspending.
                     </p>
                     <a
                       href={STORE_URL}

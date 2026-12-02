@@ -138,7 +138,7 @@ export default function NikeCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(94.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Refresh your sportswear without overspending by using a Nike Promo Code featuring standout clearance savings in Nov 2026. Verified offers include 60% off Nike One Women’s High-Rise Leggings, 43% off Ava Rover Premium Men’s Shoes, and 40% off Air Max Excee Men’s Shoes. You'll also find discounts on Jordan apparel, walking shoes, and kids' footwear, plus free shipping on qualifying Nike Member orders over $50. If you're wondering whether Nike has working promo codes, these regularly updated deals deliver real savings across footwear, apparel, and training essentials.
+                      Refresh your sportswear without overspending by using a Nike Promo Code featuring standout clearance savings in Dec 2026. Verified offers include 60% off Nike One Women’s High-Rise Leggings, 43% off Ava Rover Premium Men’s Shoes, and 40% off Air Max Excee Men’s Shoes. You'll also find discounts on Jordan apparel, walking shoes, and kids' footwear, plus free shipping on qualifying Nike Member orders over $50. If you're wondering whether Nike has working promo codes, these regularly updated deals deliver real savings across footwear, apparel, and training essentials.
                     </p>
                     <a
                       href={STORE_URL}

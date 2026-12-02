@@ -131,7 +131,7 @@ export default function H10CouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(6.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      H10 Hotels Promo Code helps travelers save on stays with hand-picked deals including up to 35% off flight and hotel packages plus 25% off select bookings. The H10 Hotels Discount Code options also feature Riviera Maya packages from ₹63,886 and coastal stays from €140. These working Nov 2026 offers cover beach resorts and hotels, with verified savings for vacation planners seeking reliable booking discounts before checkout. I recommend checking dates and terms to secure the best available vacation value before finalizing plans.
+                      H10 Hotels Promo Code helps travelers save on stays with hand-picked deals including up to 35% off flight and hotel packages plus 25% off select bookings. The H10 Hotels Discount Code options also feature Riviera Maya packages from ₹63,886 and coastal stays from €140. These working Dec 2026 offers cover beach resorts and hotels, with verified savings for vacation planners seeking reliable booking discounts before checkout. I recommend checking dates and terms to secure the best available vacation value before finalizing plans.
                     </p>
                     <a
                       href={STORE_URL}

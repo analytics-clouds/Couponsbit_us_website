@@ -170,7 +170,7 @@ export default function EtihadCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking for the latest Etihad discount code? Save up to 30% OFF on Business Class flights and enjoy 25% OFF selected Europe hotel stays with verified offers available throughout Nov 2026. You can also book international flights with up to 20% OFF, find round-trip fares to Málaga from $522, and unlock exclusive student savings on eligible bookings. Browse the latest Etihad promo codes, coupons, and travel deals to make your next business trip or vacation more affordable.
+                      Looking for the latest Etihad discount code? Save up to 30% OFF on Business Class flights and enjoy 25% OFF selected Europe hotel stays with verified offers available throughout Dec 2026. You can also book international flights with up to 20% OFF, find round-trip fares to Málaga from $522, and unlock exclusive student savings on eligible bookings. Browse the latest Etihad promo codes, coupons, and travel deals to make your next business trip or vacation more affordable.
                     </p>
                     <a
                       href="https://prf.hn/click/camref:1011l58Agp/pubref:1015"

@@ -122,7 +122,7 @@ export default function CostcoContent() {
                       <span className="text-gray-600 font-bold text-sm">(5,400 Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Costco shoppers can unlock bigger savings with a Costco Promo Code in Nov 2026, including $600 off eligible purchases and $500 off the iBUYPOWER Element Gaming PC Desktop for $1,299.99. Explore discounts across electronics, appliances, furniture, apparel, and everyday essentials while comparing high-value offers. Looking for a Costco Discount Code? We regularly update verified codes and hand-picked deals to help members find current savings on popular products and services.
+                      Costco shoppers can unlock bigger savings with a Costco Promo Code in Dec 2026, including $600 off eligible purchases and $500 off the iBUYPOWER Element Gaming PC Desktop for $1,299.99. Explore discounts across electronics, appliances, furniture, apparel, and everyday essentials while comparing high-value offers. Looking for a Costco Discount Code? We regularly update verified codes and hand-picked deals to help members find current savings on popular products and services.
                     </p>
                     <a
                       href={STORE_URL}

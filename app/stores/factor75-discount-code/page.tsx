@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import Factor75CouponsContent from "./_components/StoreCouponsContent";
 import { FACTOR75_COUPONS } from "./_components/offers";
 
-const TITLE = "Factor75 Discount Code: Get 70% OFF + $130 OFF | Nov 2026";
+const TITLE = "Factor75 Discount Code: Get 70% OFF + $130 OFF | Dec 2026";
 const DESCRIPTION =
-  "Get the latest Factor75 Discount Code and Factor75 Promo Code for November 2026. Save 70% OFF meal plans or enjoy up to $130 OFF plus free breakfast for 1 year.";
+  "Get the latest Factor75 Discount Code and Factor75 Promo Code for December 2026. Save 70% OFF meal plans or enjoy up to $130 OFF plus free breakfast for 1 year.";
 
 export const metadata: Metadata = {
   title: {
@@ -79,7 +79,7 @@ const factor75Schema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

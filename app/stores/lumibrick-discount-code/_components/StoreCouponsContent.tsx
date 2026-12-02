@@ -146,7 +146,7 @@ export default function LumibrickCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Lumibricks Promo Code helps builders save with 40% off storewide and 35% off select building set collections. Lumibricks Discount Code offers also include the Horse Stable Building Set from $56.99 and the Streetball Tour Bus from $74.99. I recommend these verified deals for Nov 2026 collectors exploring city, architecture, vehicle, and themed building kits. Tested offers make it easier to expand your collection while enjoying detailed models with creative designs and illuminated display features.
+                      Lumibricks Promo Code helps builders save with 40% off storewide and 35% off select building set collections. Lumibricks Discount Code offers also include the Horse Stable Building Set from $56.99 and the Streetball Tour Bus from $74.99. I recommend these verified deals for Dec 2026 collectors exploring city, architecture, vehicle, and themed building kits. Tested offers make it easier to expand your collection while enjoying detailed models with creative designs and illuminated display features.
                     </p>
                     <a
                       href="https://funwhole.sjv.io/c/4303217/1448255/17189?subId1=1015"

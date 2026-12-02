@@ -213,7 +213,7 @@ export default function AvisCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">Ratings</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Avis travelers can use an Avis Promo Code in Nov 2026 to unlock verified savings, including up to 40% off late-night pickup rentals and up to 35% off eligible vehicle bookings. Additional offers include up to 20% off Winter Sale rentals and USA reservations. An Avis Discount Code helps frequent renters find better rates on car hire, airport rides, and travel services. Tested deals make planning affordable trips easier with flexible savings on selected Avis bookings.
+                      Avis travelers can use an Avis Promo Code in Dec 2026 to unlock verified savings, including up to 40% off late-night pickup rentals and up to 35% off eligible vehicle bookings. Additional offers include up to 20% off Winter Sale rentals and USA reservations. An Avis Discount Code helps frequent renters find better rates on car hire, airport rides, and travel services. Tested deals make planning affordable trips easier with flexible savings on selected Avis bookings.
                     </p>
                     <div className="flex items-center gap-3 mt-4 mb-2">
                       <a

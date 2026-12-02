@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import ZenHotelsCouponsContent from "./_components/StoreCouponsContent";
 import { ZEN_HOTELS_COUPONS } from "./_components/offers";
 
-const TITLE = "ZenHotels Discount Code: Get $35 OFF Hotels | Nov 2026";
+const TITLE = "ZenHotels Discount Code: Get $35 OFF Hotels | Dec 2026";
 const DESCRIPTION =
-  "Get the latest ZenHotels Discount Code and ZenHotels Promo Code for November 2026. Save $35 OFF app bookings or book hotel stays from $291.";
+  "Get the latest ZenHotels Discount Code and ZenHotels Promo Code for December 2026. Save $35 OFF app bookings or book hotel stays from $291.";
 
 export const metadata: Metadata = {
   title: {
@@ -85,7 +85,7 @@ const zenhotelsSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

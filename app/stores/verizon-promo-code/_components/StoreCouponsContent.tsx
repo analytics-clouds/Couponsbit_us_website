@@ -121,7 +121,7 @@ export default function VerizonCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(21.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Verizon Promo Code deals help customers reduce wireless and internet costs with plans starting at $30/month and Home Internet from $30/month. I’ve reviewed these hand-picked offers, including up to $500 in Home Internet savings, 85% off select accessories, and $100 off the Samsung Galaxy S25 Edge. Verizon Discount Code options in Nov 2026 also include savings for students, military members, and first responders. These verified deals make it easier to choose affordable mobile plans, devices, and connectivity services.
+                      Verizon Promo Code deals help customers reduce wireless and internet costs with plans starting at $30/month and Home Internet from $30/month. I’ve reviewed these hand-picked offers, including up to $500 in Home Internet savings, 85% off select accessories, and $100 off the Samsung Galaxy S25 Edge. Verizon Discount Code options in Dec 2026 also include savings for students, military members, and first responders. These verified deals make it easier to choose affordable mobile plans, devices, and connectivity services.
                     </p>
                     <a
                       href={STORE_URL}

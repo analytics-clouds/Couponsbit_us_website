@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import Helium10CouponsContent from "./_components/StoreCouponsContent";
 import { HELIUM10_COUPONS } from "./_components/offers";
 
-const TITLE = "Helium 10 Discount Code: Get 50% OFF + Extra 25% OFF | Nov 2026";
+const TITLE = "Helium 10 Discount Code: Get 50% OFF + Extra 25% OFF | Dec 2026";
 const DESCRIPTION =
-  "Get the latest Helium 10 Discount Code and Helium 10 Promo Code for November 2026. Save 25% OFF with ACLOUDS10 or enjoy up to 50% OFF eligible plans.";
+  "Get the latest Helium 10 Discount Code and Helium 10 Promo Code for December 2026. Save 25% OFF with ACLOUDS10 or enjoy up to 50% OFF eligible plans.";
 
 export const metadata: Metadata = {
   title: {
@@ -83,7 +83,7 @@ const helium10Schema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/helium10-discount-code#breadcrumb" },
     },

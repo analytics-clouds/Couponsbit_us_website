@@ -213,7 +213,7 @@ export default function UltahostCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking for the latest UltaHost promo codes and discount codes for November 2026? Save up to 62% on premium hosting services, including Game Hosting, Shared Hosting, VPS, Dedicated Servers, Windows Hosting, and Mac Hosting. Whether you're building a personal website, business platform, online store, or game server, UltaHost delivers reliable performance at competitive prices. Explore our verified November 2026 UltaHost promo codes, discount codes, coupon codes, and voucher deals to unlock exclusive savings on hosting plans starting from just $2.00 per month.
+                      Looking for the latest UltaHost promo codes and discount codes for December 2026? Save up to 62% on premium hosting services, including Game Hosting, Shared Hosting, VPS, Dedicated Servers, Windows Hosting, and Mac Hosting. Whether you're building a personal website, business platform, online store, or game server, UltaHost delivers reliable performance at competitive prices. Explore our verified December 2026 UltaHost promo codes, discount codes, coupon codes, and voucher deals to unlock exclusive savings on hosting plans starting from just $2.00 per month.
                     </p>
                     <div className="flex items-center gap-3 mt-4 mb-2">
                       <a

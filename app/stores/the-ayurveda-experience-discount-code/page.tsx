@@ -5,10 +5,10 @@ import { AYURVEDA_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "The Ayurveda Experience Promo Code: 50% Off Yauvari | Nov 2026",
+    absolute: "The Ayurveda Experience Promo Code: 50% Off Yauvari | Dec 2026",
   },
   description:
-    "The Ayurveda Experience Promo Code and Discount Code offer 50% off Yauvari Youth Spring plus 20% off skincare. Get verified Nov 2026 deals.",
+    "The Ayurveda Experience Promo Code and Discount Code offer 50% off Yauvari Youth Spring plus 20% off skincare. Get verified Dec 2026 deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code",
-    title: "The Ayurveda Experience Promo Code: 50% Off Yauvari | Nov 2026",
+    title: "The Ayurveda Experience Promo Code: 50% Off Yauvari | Dec 2026",
     description:
-      "The Ayurveda Experience Promo Code and Discount Code offer 50% off Yauvari Youth Spring plus 20% off skincare. Get verified Nov 2026 deals.",
+      "The Ayurveda Experience Promo Code and Discount Code offer 50% off Yauvari Youth Spring plus 20% off skincare. Get verified Dec 2026 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "The Ayurveda Experience Promo Code: 50% Off Yauvari | Nov 2026",
+    title: "The Ayurveda Experience Promo Code: 50% Off Yauvari | Dec 2026",
     description:
-      "The Ayurveda Experience Promo Code and Discount Code offer 50% off Yauvari Youth Spring plus 20% off skincare. Get verified Nov 2026 deals.",
+      "The Ayurveda Experience Promo Code and Discount Code offer 50% off Yauvari Youth Spring plus 20% off skincare. Get verified Dec 2026 deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787295215/tae-logo_dwfmfi.webp"],
     site: "@couponsbit",
   },
@@ -66,12 +66,12 @@ const theAyurvedaExperienceSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code",
-      name: "The Ayurveda Experience Promo Code: 50% Off Yauvari | Nov 2026",
+      name: "The Ayurveda Experience Promo Code: 50% Off Yauvari | Dec 2026",
       description:
-        "The Ayurveda Experience Promo Code and Discount Code offer 50% off Yauvari Youth Spring plus 20% off skincare. Get verified Nov 2026 deals.",
+        "The Ayurveda Experience Promo Code and Discount Code offer 50% off Yauvari Youth Spring plus 20% off skincare. Get verified Dec 2026 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code#breadcrumb" },

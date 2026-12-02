@@ -5,10 +5,10 @@ import { PAPAJOHNS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Papa Johns Promo Code: Get 30% OFF Pizza Orders | Nov 2026",
+    absolute: "Papa Johns Promo Code: Get 30% OFF Pizza Orders | Dec 2026",
   },
   description:
-    "Use Papa Johns Promo Code and Papa Johns Discount Code to save 30% on orders and get pizzas from $9.99. Verified Nov 2026 pizza deals.",
+    "Use Papa Johns Promo Code and Papa Johns Discount Code to save 30% on orders and get pizzas from $9.99. Verified Dec 2026 pizza deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/papajohns-promo-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/papajohns-promo-code",
-    title: "Papa Johns Promo Code: Get 30% OFF Pizza Orders | Nov 2026",
+    title: "Papa Johns Promo Code: Get 30% OFF Pizza Orders | Dec 2026",
     description:
-      "Use Papa Johns Promo Code and Papa Johns Discount Code to save 30% on orders and get pizzas from $9.99. Verified Nov 2026 pizza deals.",
+      "Use Papa Johns Promo Code and Papa Johns Discount Code to save 30% on orders and get pizzas from $9.99. Verified Dec 2026 pizza deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Papa Johns Promo Code: Get 30% OFF Pizza Orders | Nov 2026",
+    title: "Papa Johns Promo Code: Get 30% OFF Pizza Orders | Dec 2026",
     description:
-      "Use Papa Johns Promo Code and Papa Johns Discount Code to save 30% on orders and get pizzas from $9.99. Verified Nov 2026 pizza deals.",
+      "Use Papa Johns Promo Code and Papa Johns Discount Code to save 30% on orders and get pizzas from $9.99. Verified Dec 2026 pizza deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1788868873/papa-johns_zqsir3.webp"],
     site: "@couponsbit",
   },
@@ -76,12 +76,12 @@ const papajohnsSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/papajohns-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/papajohns-promo-code",
-      name: "Papa Johns Promo Code: Get 30% OFF Pizza Orders | Nov 2026",
+      name: "Papa Johns Promo Code: Get 30% OFF Pizza Orders | Dec 2026",
       description:
-        "Use Papa Johns Promo Code and Papa Johns Discount Code to save 30% on orders and get pizzas from $9.99. Verified Nov 2026 pizza deals.",
+        "Use Papa Johns Promo Code and Papa Johns Discount Code to save 30% on orders and get pizzas from $9.99. Verified Dec 2026 pizza deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/papajohns-promo-code#breadcrumb" },
     },

@@ -5,10 +5,10 @@ import { INSTACART_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Instacart Promo Code: $50 OFF First Order + Free Delivery | Nov 2026",
+    absolute: "Instacart Promo Code: $50 OFF First Order + Free Delivery | Dec 2026",
   },
   description:
-    "Save with Instacart Promo Code and Instacart Discount Code. Get $50 off first orders and $35 off your first 2 orders. Verified Nov 2026 deals.",
+    "Save with Instacart Promo Code and Instacart Discount Code. Get $50 off first orders and $35 off your first 2 orders. Verified Dec 2026 deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/instacart-promo-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/instacart-promo-code",
-    title: "Instacart Promo Code: $50 OFF First Order + Free Delivery | Nov 2026",
+    title: "Instacart Promo Code: $50 OFF First Order + Free Delivery | Dec 2026",
     description:
-      "Save with Instacart Promo Code and Instacart Discount Code. Get $50 off first orders and $35 off your first 2 orders. Verified Nov 2026 deals.",
+      "Save with Instacart Promo Code and Instacart Discount Code. Get $50 off first orders and $35 off your first 2 orders. Verified Dec 2026 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Instacart Promo Code: $50 OFF First Order + Free Delivery | Nov 2026",
+    title: "Instacart Promo Code: $50 OFF First Order + Free Delivery | Dec 2026",
     description:
-      "Save with Instacart Promo Code and Instacart Discount Code. Get $50 off first orders and $35 off your first 2 orders. Verified Nov 2026 deals.",
+      "Save with Instacart Promo Code and Instacart Discount Code. Get $50 off first orders and $35 off your first 2 orders. Verified Dec 2026 deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1788868873/instacart-logo_yhmlhq.webp"],
     site: "@couponsbit",
   },
@@ -76,12 +76,12 @@ const instacartSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/instacart-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/instacart-promo-code",
-      name: "Instacart Promo Code: $50 OFF First Order + Free Delivery | Nov 2026",
+      name: "Instacart Promo Code: $50 OFF First Order + Free Delivery | Dec 2026",
       description:
-        "Save with Instacart Promo Code and Instacart Discount Code. Get $50 off first orders and $35 off your first 2 orders. Verified Nov 2026 deals.",
+        "Save with Instacart Promo Code and Instacart Discount Code. Get $50 off first orders and $35 off your first 2 orders. Verified Dec 2026 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/instacart-promo-code#breadcrumb" },
     },

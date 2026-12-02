@@ -160,7 +160,7 @@ export default function IsinwheelCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(5.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Cruise for less with the latest iSinwheel Promo Code offers this Nov 2026. Enjoy up to 50% off during the Autumn Ride Sale or take 30% off eligible storewide purchases on select products. Looking for another way to save? An iSinwheel Discount Code lets you claim an additional 10% off storewide, making electric scooters, e-bikes, and riding accessories even more affordable. Our verified deals are refreshed regularly, helping you find the best value before you place your order.
+                      Cruise for less with the latest iSinwheel Promo Code offers this Dec 2026. Enjoy up to 50% off during the Autumn Ride Sale or take 30% off eligible storewide purchases on select products. Looking for another way to save? An iSinwheel Discount Code lets you claim an additional 10% off storewide, making electric scooters, e-bikes, and riding accessories even more affordable. Our verified deals are refreshed regularly, helping you find the best value before you place your order.
                     </p>
                     <a
                       href={STORE_URL}

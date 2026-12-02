@@ -137,7 +137,7 @@ export default function SingaporeAirlinesCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(28.3k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Singapore Airlines Promo Code options bring verified travel savings with up to 30% off selected Saver Awards and 10% off eligible student fares. Singapore Airlines Discount Code deals also feature flights from Singapore to Jakarta from SGD 298 and Melbourne from SGD 697. These working Nov 2026 offers cover international routes, KrisFlyer rewards, and student travel benefits. I recommend checking fare availability, route eligibility, and booking conditions to secure the best flight value before your journey.
+                      Singapore Airlines Promo Code options bring verified travel savings with up to 30% off selected Saver Awards and 10% off eligible student fares. Singapore Airlines Discount Code deals also feature flights from Singapore to Jakarta from SGD 298 and Melbourne from SGD 697. These working Dec 2026 offers cover international routes, KrisFlyer rewards, and student travel benefits. I recommend checking fare availability, route eligibility, and booking conditions to secure the best flight value before your journey.
                     </p>
                     <a
                       href="https://performance.gotrackier.com/click?campaign_id=5047&pub_id=1015"

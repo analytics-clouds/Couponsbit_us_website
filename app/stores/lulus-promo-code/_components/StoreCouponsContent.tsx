@@ -160,7 +160,7 @@ export default function LulusCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(9.6k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Refresh your wardrobe with the latest Lulus Promo Code offers this Nov 2026 and enjoy stylish savings on dresses, tops, shorts, and swimwear. Grab the Buy 2, Get 1 Free deal, shop the Mulvaney Micro Shorts for just $10 (70% off), or pick up the Sultry Intentions Mini Dress for $47.20. A Lulus Discount Code can also help you score 80% off the Trendsetting Flirt Bustier Top for only $5 and 50% off the Alaia Satin Midi Dress. Our verified offers are updated regularly to help you save on every order.
+                      Refresh your wardrobe with the latest Lulus Promo Code offers this Dec 2026 and enjoy stylish savings on dresses, tops, shorts, and swimwear. Grab the Buy 2, Get 1 Free deal, shop the Mulvaney Micro Shorts for just $10 (70% off), or pick up the Sultry Intentions Mini Dress for $47.20. A Lulus Discount Code can also help you score 80% off the Trendsetting Flirt Bustier Top for only $5 and 50% off the Alaia Satin Midi Dress. Our verified offers are updated regularly to help you save on every order.
                     </p>
                     <a
                       href={STORE_URL}

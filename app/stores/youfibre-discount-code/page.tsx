@@ -5,10 +5,10 @@ import { YOUFIBRE_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "YouFibre Promo Code: Full Fibre 1000 £25/Month | Nov 2026",
+    absolute: "YouFibre Promo Code: Full Fibre 1000 £25/Month | Dec 2026",
   },
   description:
-    "YouFibre Promo Code and YouFibre Discount Code offer Full Fibre 1000 at £25/month plus YOU 2000 from £30/month. Get verified Nov 2026 deals.",
+    "YouFibre Promo Code and YouFibre Discount Code offer Full Fibre 1000 at £25/month plus YOU 2000 from £30/month. Get verified Dec 2026 deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/youfibre-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/youfibre-discount-code",
-    title: "YouFibre Promo Code: Full Fibre 1000 £25/Month | Nov 2026",
+    title: "YouFibre Promo Code: Full Fibre 1000 £25/Month | Dec 2026",
     description:
-      "YouFibre Promo Code and YouFibre Discount Code offer Full Fibre 1000 at £25/month plus YOU 2000 from £30/month. Get verified Nov 2026 deals.",
+      "YouFibre Promo Code and YouFibre Discount Code offer Full Fibre 1000 at £25/month plus YOU 2000 from £30/month. Get verified Dec 2026 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "YouFibre Promo Code: Full Fibre 1000 £25/Month | Nov 2026",
+    title: "YouFibre Promo Code: Full Fibre 1000 £25/Month | Dec 2026",
     description:
-      "YouFibre Promo Code and YouFibre Discount Code offer Full Fibre 1000 at £25/month plus YOU 2000 from £30/month. Get verified Nov 2026 deals.",
+      "YouFibre Promo Code and YouFibre Discount Code offer Full Fibre 1000 at £25/month plus YOU 2000 from £30/month. Get verified Dec 2026 deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1790831304/youfibre-logo_egqvo6.webp"],
     site: "@couponsbit",
   },
@@ -63,12 +63,12 @@ const youfibreSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/youfibre-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/youfibre-discount-code",
-      name: "YouFibre Promo Code: Full Fibre 1000 £25/Month | Nov 2026",
+      name: "YouFibre Promo Code: Full Fibre 1000 £25/Month | Dec 2026",
       description:
-        "YouFibre Promo Code and YouFibre Discount Code offer Full Fibre 1000 at £25/month plus YOU 2000 from £30/month. Get verified Nov 2026 deals.",
+        "YouFibre Promo Code and YouFibre Discount Code offer Full Fibre 1000 at £25/month plus YOU 2000 from £30/month. Get verified Dec 2026 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/youfibre-discount-code#breadcrumb" },

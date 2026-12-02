@@ -128,7 +128,7 @@ export default function ItcHotelsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(21.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      ITC Hotels Promo Code options help travelers unlock verified hotel savings, including up to 50% membership benefits and flat 33% off selected Goa stays. ITC Hotels Discount Code deals also feature up to 20% off All-In Getaway packages and 33% off extended escapes. These working Nov 2026 offers cover luxury stays, dining benefits, spa services, and vacation packages. I recommend checking property availability, membership requirements, and package details to secure the best ITC Hotels experience for your trip.
+                      ITC Hotels Promo Code options help travelers unlock verified hotel savings, including up to 50% membership benefits and flat 33% off selected Goa stays. ITC Hotels Discount Code deals also feature up to 20% off All-In Getaway packages and 33% off extended escapes. These working Dec 2026 offers cover luxury stays, dining benefits, spa services, and vacation packages. I recommend checking property availability, membership requirements, and package details to secure the best ITC Hotels experience for your trip.
                     </p>
                     <a
                       href={STORE_URL}

@@ -121,7 +121,7 @@ export default function ATTCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(18.6k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      AT&T Promo Code deals help customers save on the latest devices and services, including up to $1,900 off the Samsung Galaxy Z Fold8 Ultra and up to $1,200 off the iPhone 18 Pro Max with qualifying trade-ins. I’ve reviewed these hand-picked offers to highlight $300 off Apple Watch bundles, 50% off Samsung accessories, and fiber savings up to $150. AT&T Discount Code options in Nov 2026 also include wireless plans from $25 a month and device upgrades. These verified deals make switching or upgrading more affordable.
+                      AT&T Promo Code deals help customers save on the latest devices and services, including up to $1,900 off the Samsung Galaxy Z Fold8 Ultra and up to $1,200 off the iPhone 18 Pro Max with qualifying trade-ins. I’ve reviewed these hand-picked offers to highlight $300 off Apple Watch bundles, 50% off Samsung accessories, and fiber savings up to $150. AT&T Discount Code options in Dec 2026 also include wireless plans from $25 a month and device upgrades. These verified deals make switching or upgrading more affordable.
                     </p>
                     <a
                       href={STORE_URL}

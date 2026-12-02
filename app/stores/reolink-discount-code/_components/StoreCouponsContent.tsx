@@ -167,7 +167,7 @@ export default function ReolinkCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(10.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Reolink Discount Code and Reolink Promo Code for November 2026. Enjoy up to 50% OFF selected Reolink security cameras and up to $450 OFF the RLK16-1200D8-A Security System. You can also save $260 OFF the TrackFlex Floodlight WiFi bundle, 20% OFF the Solar Floodlight Cam, and explore deals on 4K PoE, WiFi, and smart home security cameras. Browse verified Reolink offers to upgrade your home or business security for less.
+                      Save more with the latest Reolink Discount Code and Reolink Promo Code for December 2026. Enjoy up to 50% OFF selected Reolink security cameras and up to $450 OFF the RLK16-1200D8-A Security System. You can also save $260 OFF the TrackFlex Floodlight WiFi bundle, 20% OFF the Solar Floodlight Cam, and explore deals on 4K PoE, WiFi, and smart home security cameras. Browse verified Reolink offers to upgrade your home or business security for less.
                     </p>
                     <a
                       href="https://reolink.pxf.io/c/4303217/1577849/18332?subId1=1015"

@@ -125,7 +125,7 @@ export default function HmCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(52.6k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Refresh your wardrobe for less with the latest H&M Promo Code offers this Nov 2026. Save up to 72% on women's summer fashion, 70% on beauty products, and grab the Regular-Fit Jacquard Resort Shirt for just $6.99 (77% off). Looking for even more savings? An H&M Discount Code can help you score deals on activewear, home bedding, and everyday essentials, including H&M MOVE Sports Leggings for $16.99. Our verified offers are updated regularly so you never miss the best value.
+                      Refresh your wardrobe for less with the latest H&M Promo Code offers this Dec 2026. Save up to 72% on women's summer fashion, 70% on beauty products, and grab the Regular-Fit Jacquard Resort Shirt for just $6.99 (77% off). Looking for even more savings? An H&M Discount Code can help you score deals on activewear, home bedding, and everyday essentials, including H&M MOVE Sports Leggings for $16.99. Our verified offers are updated regularly so you never miss the best value.
                     </p>
                     <a
                       href={STORE_URL}

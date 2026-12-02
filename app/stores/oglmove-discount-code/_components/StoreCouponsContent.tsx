@@ -160,7 +160,7 @@ export default function OglmoveCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(5.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Shoppers can find OGLmove Promo Code savings with up to 75% off select fashion styles and 50% off through text signup offers. The OGLmove Discount Code options also feature 15% off eligible orders, free shipping over $69, and stylish sets starting at $79. From dresses and tops to lounge outfits, these hand-picked deals provide valuable savings across collections. Verified codes are regularly updated for Nov 2026, helping shoppers secure tested discounts before checkout with confidence and enjoy seasonal fashion deals.
+                      Shoppers can find OGLmove Promo Code savings with up to 75% off select fashion styles and 50% off through text signup offers. The OGLmove Discount Code options also feature 15% off eligible orders, free shipping over $69, and stylish sets starting at $79. From dresses and tops to lounge outfits, these hand-picked deals provide valuable savings across collections. Verified codes are regularly updated for Dec 2026, helping shoppers secure tested discounts before checkout with confidence and enjoy seasonal fashion deals.
                     </p>
                     <a
                       href={STORE_URL}

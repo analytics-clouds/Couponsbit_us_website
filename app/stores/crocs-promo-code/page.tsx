@@ -5,10 +5,10 @@ import { CROCS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Crocs Promo Code: Up to 75% Off Sitewide | Nov 2026",
+    absolute: "Crocs Promo Code: Up to 75% Off Sitewide | Dec 2026",
   },
   description:
-    "Save with Crocs Promo Code offers featuring up to 75% off sitewide and shoes, sandals & Jibbitz from $19.99. Get a verified Crocs Discount Code Nov 2026. ",
+    "Save with Crocs Promo Code offers featuring up to 75% off sitewide and shoes, sandals & Jibbitz from $19.99. Get a verified Crocs Discount Code Dec 2026. ",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/crocs-promo-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/crocs-promo-code",
-    title: "Crocs Promo Code: Up to 75% Off Sitewide | Nov 2026",
+    title: "Crocs Promo Code: Up to 75% Off Sitewide | Dec 2026",
     description:
-      "Save with Crocs Promo Code offers featuring up to 75% off sitewide and shoes, sandals & Jibbitz from $19.99. Get a verified Crocs Discount Code Nov 2026. ",
+      "Save with Crocs Promo Code offers featuring up to 75% off sitewide and shoes, sandals & Jibbitz from $19.99. Get a verified Crocs Discount Code Dec 2026. ",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Crocs Promo Code: Up to 75% Off Sitewide | Nov 2026",
+    title: "Crocs Promo Code: Up to 75% Off Sitewide | Dec 2026",
     description:
-      "Save with Crocs Promo Code offers featuring up to 75% off sitewide and shoes, sandals & Jibbitz from $19.99. Get a verified Crocs Discount Code Nov 2026. ",
+      "Save with Crocs Promo Code offers featuring up to 75% off sitewide and shoes, sandals & Jibbitz from $19.99. Get a verified Crocs Discount Code Dec 2026. ",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1789535819/crocs_promo_code_tx3jlm.webp"],
     site: "@couponsbit",
   },
@@ -73,12 +73,12 @@ const crocsSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/crocs-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/crocs-promo-code",
-      name: "Crocs Promo Code: Up to 75% Off Sitewide | Nov 2026",
+      name: "Crocs Promo Code: Up to 75% Off Sitewide | Dec 2026",
       description:
-        "Save with Crocs Promo Code offers featuring up to 75% off sitewide and shoes, sandals & Jibbitz from $19.99. Get a verified Crocs Discount Code Nov 2026. ",
+        "Save with Crocs Promo Code offers featuring up to 75% off sitewide and shoes, sandals & Jibbitz from $19.99. Get a verified Crocs Discount Code Dec 2026. ",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/crocs-promo-code#breadcrumb" },
     },

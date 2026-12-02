@@ -5,10 +5,10 @@ import { EPIC_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Epic Promo Code: Up to 30% Off Adventure Gear | Nov 2026",
+    absolute: "Epic Promo Code: Up to 30% Off Adventure Gear | Dec 2026",
   },
   description:
-    "Use an Epic Promo Code and Epic Discount Code to save up to 30% with code B30 and 20% with code D on adventure gear. Verified Nov 2026 offers. Save now.",
+    "Use an Epic Promo Code and Epic Discount Code to save up to 30% with code B30 and 20% with code D on adventure gear. Verified Dec 2026 offers. Save now.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/epic-discount-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/epic-discount-code",
-    title: "Epic Promo Code: Up to 30% Off Adventure Gear | Nov 2026",
+    title: "Epic Promo Code: Up to 30% Off Adventure Gear | Dec 2026",
     description:
-      "Use an Epic Promo Code and Epic Discount Code to save up to 30% with code B30 and 20% with code D on adventure gear. Verified Nov 2026 offers. Save now.",
+      "Use an Epic Promo Code and Epic Discount Code to save up to 30% with code B30 and 20% with code D on adventure gear. Verified Dec 2026 offers. Save now.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Epic Promo Code: Up to 30% Off Adventure Gear | Nov 2026",
+    title: "Epic Promo Code: Up to 30% Off Adventure Gear | Dec 2026",
     description:
-      "Use an Epic Promo Code and Epic Discount Code to save up to 30% with code B30 and 20% with code D on adventure gear. Verified Nov 2026 offers. Save now.",
+      "Use an Epic Promo Code and Epic Discount Code to save up to 30% with code B30 and 20% with code D on adventure gear. Verified Dec 2026 offers. Save now.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1789032950/epic-logo_kxo5y0.webp"],
     site: "@couponsbit",
   },
@@ -66,12 +66,12 @@ const epicSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/epic-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/epic-discount-code",
-      name: "Epic Promo Code: Up to 30% Off Adventure Gear | Nov 2026",
+      name: "Epic Promo Code: Up to 30% Off Adventure Gear | Dec 2026",
       description:
-        "Use an Epic Promo Code and Epic Discount Code to save up to 30% with code B30 and 20% with code D on adventure gear. Verified Nov 2026 offers. Save now.",
+        "Use an Epic Promo Code and Epic Discount Code to save up to 30% with code B30 and 20% with code D on adventure gear. Verified Dec 2026 offers. Save now.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/epic-discount-code#breadcrumb" },

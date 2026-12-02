@@ -115,7 +115,7 @@ export default function WayfairCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(56.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Upgrade your home for less with the latest Wayfair promo code offers in Nov 2026. Save up to 80% during the Closeout Sale, enjoy up to 70% off area rugs, or unlock an extra 10% off as a new subscriber. You'll also find bedroom furniture up to 50% off, dorm room essentials from $20, and free shipping on orders over $35. Our verified codes are regularly updated, helping you save on furniture, décor, and home essentials with confidence.
+                      Upgrade your home for less with the latest Wayfair promo code offers in Dec 2026. Save up to 80% during the Closeout Sale, enjoy up to 70% off area rugs, or unlock an extra 10% off as a new subscriber. You'll also find bedroom furniture up to 50% off, dorm room essentials from $20, and free shipping on orders over $35. Our verified codes are regularly updated, helping you save on furniture, décor, and home essentials with confidence.
                     </p>
                     <a
                       href={STORE_URL}

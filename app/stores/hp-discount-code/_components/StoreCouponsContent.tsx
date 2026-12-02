@@ -143,7 +143,7 @@ export default function HPCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking for the latest HP discount code? Save up to 71% on HP laptops, desktops, printers, gaming PCs, and accessories with verified deals available this Nov 2026. You can also get $30 off select HP LaserJet printer bundles and enjoy exclusive savings on premium devices. Whether you're upgrading your home office, gaming setup, or everyday computer, HP offers great value with limited-time discounts, flexible financing, and special offers across its most popular products.
+                      Looking for the latest HP discount code? Save up to 71% on HP laptops, desktops, printers, gaming PCs, and accessories with verified deals available this Dec 2026. You can also get $30 off select HP LaserJet printer bundles and enjoy exclusive savings on premium devices. Whether you're upgrading your home office, gaming setup, or everyday computer, HP offers great value with limited-time discounts, flexible financing, and special offers across its most popular products.
                     </p>
                     <a
                       href="https://www.anrdoezrs.net/click-100938140-17148234?sid=1015"

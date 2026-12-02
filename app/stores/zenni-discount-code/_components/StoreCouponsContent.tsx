@@ -120,7 +120,7 @@ export default function ZenniCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(12.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Zenni Optical Promo Code offers help shoppers save on affordable eyewear, including up to 75% off Blokz lenses and up to 30% off selected glasses. I’ve reviewed these hand-picked deals to highlight popular options like complete eyeglasses under $20, 25% off orders of $89 or more, and stylish frames starting at $10.99. Zenni Optical Discount Code savings in Nov 2026 also include free shipping offers and first-order discounts. These verified deals make it easier to find prescription glasses, sunglasses, and lens upgrades at lower prices.
+                      Zenni Optical Promo Code offers help shoppers save on affordable eyewear, including up to 75% off Blokz lenses and up to 30% off selected glasses. I’ve reviewed these hand-picked deals to highlight popular options like complete eyeglasses under $20, 25% off orders of $89 or more, and stylish frames starting at $10.99. Zenni Optical Discount Code savings in Dec 2026 also include free shipping offers and first-order discounts. These verified deals make it easier to find prescription glasses, sunglasses, and lens upgrades at lower prices.
                     </p>
                     <a
                       href={STORE_URL}

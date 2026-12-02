@@ -223,7 +223,7 @@ export default function PhilipsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Philips shoppers can find verified savings in Nov 2026 with a Philips promo code, including up to 70% off dining room lights and £120 off the Sonicare DiamondClean 9900 Prestige toothbrush. Additional deals include 20% off selected products and free shipping on orders over £40. A Philips discount code helps customers save across lighting, personal care, appliances, and electronics. These tested offers make upgrading home and lifestyle products more affordable with regularly updated savings.
+                      Philips shoppers can find verified savings in Dec 2026 with a Philips promo code, including up to 70% off dining room lights and £120 off the Sonicare DiamondClean 9900 Prestige toothbrush. Additional deals include 20% off selected products and free shipping on orders over £40. A Philips discount code helps customers save across lighting, personal care, appliances, and electronics. These tested offers make upgrading home and lifestyle products more affordable with regularly updated savings.
                     </p>
                     <a
                       href="https://prf.hn/click/camref:1110lHvfP/pubref:1015"

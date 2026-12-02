@@ -5,10 +5,10 @@ import { TICKETMASTER_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Ticketmaster Promo Code: Up to 65% OFF Tickets | Nov 2026",
+    absolute: "Ticketmaster Promo Code: Up to 65% OFF Tickets | Dec 2026",
   },
   description:
-    "Ticketmaster Promo Code saves up to 65% on event tickets and 20% off purchases. Find Ticketmaster Discount Code deals with verified Nov 2026 savings.",
+    "Ticketmaster Promo Code saves up to 65% on event tickets and 20% off purchases. Find Ticketmaster Discount Code deals with verified Dec 2026 savings.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/ticketmaster-promo-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/ticketmaster-promo-code",
-    title: "Ticketmaster Promo Code: Up to 65% OFF Tickets | Nov 2026",
+    title: "Ticketmaster Promo Code: Up to 65% OFF Tickets | Dec 2026",
     description:
-      "Ticketmaster Promo Code saves up to 65% on event tickets and 20% off purchases. Find Ticketmaster Discount Code deals with verified Nov 2026 savings.",
+      "Ticketmaster Promo Code saves up to 65% on event tickets and 20% off purchases. Find Ticketmaster Discount Code deals with verified Dec 2026 savings.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Ticketmaster Promo Code: Up to 65% OFF Tickets | Nov 2026",
+    title: "Ticketmaster Promo Code: Up to 65% OFF Tickets | Dec 2026",
     description:
-      "Ticketmaster Promo Code saves up to 65% on event tickets and 20% off purchases. Find Ticketmaster Discount Code deals with verified Nov 2026 savings.",
+      "Ticketmaster Promo Code saves up to 65% on event tickets and 20% off purchases. Find Ticketmaster Discount Code deals with verified Dec 2026 savings.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793614081/ticketmaster-logo_boxlia.webp"],
     site: "@couponsbit",
   },
@@ -74,12 +74,12 @@ const ticketmasterSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/ticketmaster-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/ticketmaster-promo-code",
-      name: "Ticketmaster Promo Code: Up to 65% OFF Tickets | Nov 2026",
+      name: "Ticketmaster Promo Code: Up to 65% OFF Tickets | Dec 2026",
       description:
-        "Ticketmaster Promo Code saves up to 65% on event tickets and 20% off purchases. Find Ticketmaster Discount Code deals with verified Nov 2026 savings.",
+        "Ticketmaster Promo Code saves up to 65% on event tickets and 20% off purchases. Find Ticketmaster Discount Code deals with verified Dec 2026 savings.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-02",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/ticketmaster-promo-code#breadcrumb" },
     },

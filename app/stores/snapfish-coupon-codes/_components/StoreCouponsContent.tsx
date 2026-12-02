@@ -141,7 +141,7 @@ export default function SnapfishCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(18.7k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Snapfish Promo Code users can unlock major savings with 77% off matte photo tiles and 70% off custom cards for personalized creations. Snapfish Discount Code deals also include 65% off photo books and 4x6 prints for only $0.01 each. I recommend these hand-picked offers for Nov 2026 shoppers creating photo gifts, albums, and home decor. Verified deals help you print memories, design keepsakes, and choose affordable custom products with confidence.
+                      Snapfish Promo Code users can unlock major savings with 77% off matte photo tiles and 70% off custom cards for personalized creations. Snapfish Discount Code deals also include 65% off photo books and 4x6 prints for only $0.01 each. I recommend these hand-picked offers for Dec 2026 shoppers creating photo gifts, albums, and home decor. Verified deals help you print memories, design keepsakes, and choose affordable custom products with confidence.
                     </p>
                     <a
                       href="https://www.snapfish.com"

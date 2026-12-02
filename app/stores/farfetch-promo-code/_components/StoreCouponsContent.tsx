@@ -122,7 +122,7 @@ export default function FarfetchCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(16.7k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Fashion enthusiasts can find verified Farfetch Promo Code savings on luxury styles, including 75% off the TechnoMarine Coral Legacy Watch for $91 and up to 70% off SS26 sale collections. I’ve reviewed these hand-picked deals to highlight designer footwear, clothing, accessories, and kidswear offers. Farfetch shoppers can also save 70% on Philipp Plein sneakers and enjoy selected discounts across premium brands. These working Nov 2026 offers make it easier to access high-end fashion at reduced prices.
+                      Fashion enthusiasts can find verified Farfetch Promo Code savings on luxury styles, including 75% off the TechnoMarine Coral Legacy Watch for $91 and up to 70% off SS26 sale collections. I’ve reviewed these hand-picked deals to highlight designer footwear, clothing, accessories, and kidswear offers. Farfetch shoppers can also save 70% on Philipp Plein sneakers and enjoy selected discounts across premium brands. These working Dec 2026 offers make it easier to access high-end fashion at reduced prices.
                     </p>
                     <a
                       href={STORE_URL}

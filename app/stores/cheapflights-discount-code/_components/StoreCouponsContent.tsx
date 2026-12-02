@@ -168,7 +168,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                 </div>
 
                 <p className="text-gray-500 font-bold text-sm md:text-base max-w-3xl leading-relaxed mb-6">
-                  Looking for the latest CheapFlights discount code? Save up to 60% on eligible flight bookings and enjoy up to 45% off Business Class fares with verified travel deals. Explore exclusive discounts on domestic and international flights, hotels, cruises, car rentals, and vacation packages throughout Nov 2026. Whether you're traveling for business, a family holiday, or a weekend escape, CheapFlights helps you compare fares, unlock exclusive savings, and book your next trip at the best available price.
+                  Looking for the latest CheapFlights discount code? Save up to 60% on eligible flight bookings and enjoy up to 45% off Business Class fares with verified travel deals. Explore exclusive discounts on domestic and international flights, hotels, cruises, car rentals, and vacation packages throughout Dec 2026. Whether you're traveling for business, a family holiday, or a weekend escape, CheapFlights helps you compare fares, unlock exclusive savings, and book your next trip at the best available price.
                 </p>
 
                 {/* Badges / Micro-stats */}
@@ -179,7 +179,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                   </div>
                   <div className="flex items-center gap-2">
                     <Clock className="w-3.5 h-3.5 text-gray-400" />
-                    <span>Updated November 2026</span>
+                    <span>Updated December 2026</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Users className="w-3.5 h-3.5 text-gray-400" />

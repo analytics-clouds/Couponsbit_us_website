@@ -5,10 +5,10 @@ import { CARTERS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Carters promo: Save 75% on Baby Girl Fleece Set | Nov 2026",
+    absolute: "Carters promo: Save 75% on Baby Girl Fleece Set | Dec 2026",
   },
   description:
-    "Save with a Carters Promo Code and Carters Discount code. Get the Baby Girl Heart Fleece Layering Set for $22.80 with up to 75% off savings. Verified Nov 2026.",
+    "Save with a Carters Promo Code and Carters Discount code. Get the Baby Girl Heart Fleece Layering Set for $22.80 with up to 75% off savings. Verified Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/carters-promo-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/carters-promo-code",
-    title: "Carters promo: Save 75% on Baby Girl Fleece Set | Nov 2026",
+    title: "Carters promo: Save 75% on Baby Girl Fleece Set | Dec 2026",
     description:
-      "Save with a Carters Promo Code and Carters Discount code. Get the Baby Girl Heart Fleece Layering Set for $22.80 with up to 75% off savings. Verified Nov 2026.",
+      "Save with a Carters Promo Code and Carters Discount code. Get the Baby Girl Heart Fleece Layering Set for $22.80 with up to 75% off savings. Verified Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Carters promo: Save 75% on Baby Girl Fleece Set | Nov 2026",
+    title: "Carters promo: Save 75% on Baby Girl Fleece Set | Dec 2026",
     description:
-      "Save with a Carters Promo Code and Carters Discount code. Get the Baby Girl Heart Fleece Layering Set for $22.80 with up to 75% off savings. Verified Nov 2026.",
+      "Save with a Carters Promo Code and Carters Discount code. Get the Baby Girl Heart Fleece Layering Set for $22.80 with up to 75% off savings. Verified Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793338496/carters-logo_fcvfdh.webp"],
     site: "@couponsbit",
   },
@@ -76,12 +76,12 @@ const cartersSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/carters-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/carters-promo-code",
-      name: "Carters promo: Save 75% on Baby Girl Fleece Set | Nov 2026",
+      name: "Carters promo: Save 75% on Baby Girl Fleece Set | Dec 2026",
       description:
-        "Save with a Carters Promo Code and Carters Discount code. Get the Baby Girl Heart Fleece Layering Set for $22.80 with up to 75% off savings. Verified Nov 2026.",
+        "Save with a Carters Promo Code and Carters Discount code. Get the Baby Girl Heart Fleece Layering Set for $22.80 with up to 75% off savings. Verified Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/carters-promo-code#breadcrumb" },
     },

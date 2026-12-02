@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
 import { QATAR_HOLIDAYS_COUPONS } from "./_components/offers";
 
-const TITLE = "Qatar Holidays Discount Code: 40% Off + Doha from $76 | Nov 2026";
-const DESCRIPTION = "Save up to 40% with the latest Qatar Holidays discount code. Book Doha stopover packages from just $76 and enjoy verified holiday deals this Nov 2026.";
+const TITLE = "Qatar Holidays Discount Code: 40% Off + Doha from $76 | Dec 2026";
+const DESCRIPTION = "Save up to 40% with the latest Qatar Holidays discount code. Book Doha stopover packages from just $76 and enjoy verified holiday deals this Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1783502778/qatar-coupon-code_maxmdi.jpg",
         width: 1200,
         height: 630,
-        alt: "Qatar Holidays Promo Codes & Vacation Deals November 2026",
+        alt: "Qatar Holidays Promo Codes & Vacation Deals December 2026",
       },
     ],
   },
@@ -144,7 +144,7 @@ export default function QatarHolidaysPage() {
           "@type": "ItemList",
           "@id": "https://www.couponsbit.us/stores/qatar-holidays-discount-code#itemlist",
           name: "Qatar Holidays Coupon Codes & Deals",
-          description: "All verified Qatar Holidays promo codes, vacation package discounts, and travel deals for November 2026.",
+          description: "All verified Qatar Holidays promo codes, vacation package discounts, and travel deals for December 2026.",
           numberOfItems: QATAR_HOLIDAYS_COUPONS.length,
           itemListElement: storeOffers.map((offer, index) => ({
             "@type": "ListItem",

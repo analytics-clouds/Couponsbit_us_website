@@ -5,10 +5,10 @@ import { ECOFLOW_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "EcoFlow Promo Code: Up to 57% Off Power Stations | Nov 2026",
+    absolute: "EcoFlow Promo Code: Up to 57% Off Power Stations | Dec 2026",
   },
   description:
-    "Use an EcoFlow Promo Code and EcoFlow Discount Code to save up to 57% on power stations and 35% on DELTA 3 Max Plus Battery. Verified Nov 2026 offers. Save now.",
+    "Use an EcoFlow Promo Code and EcoFlow Discount Code to save up to 57% on power stations and 35% on DELTA 3 Max Plus Battery. Verified Dec 2026 offers. Save now.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/ecoflow-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/ecoflow-discount-code",
-    title: "EcoFlow Promo Code: Up to 57% Off Power Stations | Nov 2026",
+    title: "EcoFlow Promo Code: Up to 57% Off Power Stations | Dec 2026",
     description:
-      "Use an EcoFlow Promo Code and EcoFlow Discount Code to save up to 57% on power stations and 35% on DELTA 3 Max Plus Battery. Verified Nov 2026 offers. Save now.",
+      "Use an EcoFlow Promo Code and EcoFlow Discount Code to save up to 57% on power stations and 35% on DELTA 3 Max Plus Battery. Verified Dec 2026 offers. Save now.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "EcoFlow Promo Code: Up to 57% Off Power Stations | Nov 2026",
+    title: "EcoFlow Promo Code: Up to 57% Off Power Stations | Dec 2026",
     description:
-      "Use an EcoFlow Promo Code and EcoFlow Discount Code to save up to 57% on power stations and 35% on DELTA 3 Max Plus Battery. Verified Nov 2026 offers. Save now.",
+      "Use an EcoFlow Promo Code and EcoFlow Discount Code to save up to 57% on power stations and 35% on DELTA 3 Max Plus Battery. Verified Dec 2026 offers. Save now.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1790831304/ecoflow_bc7yqs.webp"],
     site: "@couponsbit",
   },
@@ -63,12 +63,12 @@ const ecoflowSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/ecoflow-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/ecoflow-discount-code",
-      name: "EcoFlow Promo Code: Up to 57% Off Power Stations | Nov 2026",
+      name: "EcoFlow Promo Code: Up to 57% Off Power Stations | Dec 2026",
       description:
-        "Use an EcoFlow Promo Code and EcoFlow Discount Code to save up to 57% on power stations and 35% on DELTA 3 Max Plus Battery. Verified Nov 2026 offers. Save now.",
+        "Use an EcoFlow Promo Code and EcoFlow Discount Code to save up to 57% on power stations and 35% on DELTA 3 Max Plus Battery. Verified Dec 2026 offers. Save now.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/ecoflow-discount-code#breadcrumb" },

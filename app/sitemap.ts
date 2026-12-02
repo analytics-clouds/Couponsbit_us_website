@@ -55,13 +55,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "weekly" as const,
     })),
-    // Store pages not yet in stores-data.ts
-    {
-      url: `${BASE_URL}/stores/planet-fitness-promo-code`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-    },
-
     // Nuagewear location pages
     ...NUAGEWEAR_LOCATIONS.map((slug) => ({
       url: `${BASE_URL}/stores/nuage-discount-code/${slug}`,

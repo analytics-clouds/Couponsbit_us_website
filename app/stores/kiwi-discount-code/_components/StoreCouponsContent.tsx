@@ -216,7 +216,7 @@ export default function KiwiCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                     Save more with the latest Kiwi Discount Code and Kiwi Promo Code for November 2026. Join the Kiwi.com Club for free to unlock travel rewards worth up to $580 and access exclusive member-only fares. You can also book flights from just $64, with popular routes including Portland to Los Angeles from $64, Vancouver to Los Angeles from $102, and Chicago to Los Angeles from $320. Browse verified Kiwi offers to save on domestic and international travel.
+                     Save more with the latest Kiwi Discount Code and Kiwi Promo Code for December 2026. Join the Kiwi.com Club for free to unlock travel rewards worth up to $580 and access exclusive member-only fares. You can also book flights from just $64, with popular routes including Portland to Los Angeles from $64, Vancouver to Los Angeles from $102, and Chicago to Los Angeles from $320. Browse verified Kiwi offers to save on domestic and international travel.
                     </p>
                     <a
                       href="https://tracking.syndicmarketing.com/c?o=21418851&m=23654&a=636605&&sub_aff_id=1015"

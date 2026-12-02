@@ -5,10 +5,10 @@ import { STOCKX_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "StockX Promo Code: Up to 60% OFF Accessories | Nov 2026",
+    absolute: "StockX Promo Code: Up to 60% OFF Accessories | Dec 2026",
   },
   description:
-    "StockX Promo Code saves up to 60% on accessories and 50% on apparel. Explore StockX Discount Code deals with verified Nov 2026 savings today.",
+    "StockX Promo Code saves up to 60% on accessories and 50% on apparel. Explore StockX Discount Code deals with verified Dec 2026 savings today.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/stockx-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/stockx-discount-code",
-    title: "StockX Promo Code: Up to 60% OFF Accessories | Nov 2026",
+    title: "StockX Promo Code: Up to 60% OFF Accessories | Dec 2026",
     description:
-      "StockX Promo Code saves up to 60% on accessories and 50% on apparel. Explore StockX Discount Code deals with verified Nov 2026 savings today.",
+      "StockX Promo Code saves up to 60% on accessories and 50% on apparel. Explore StockX Discount Code deals with verified Dec 2026 savings today.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "StockX Promo Code: Up to 60% OFF Accessories | Nov 2026",
+    title: "StockX Promo Code: Up to 60% OFF Accessories | Dec 2026",
     description:
-      "StockX Promo Code saves up to 60% on accessories and 50% on apparel. Explore StockX Discount Code deals with verified Nov 2026 savings today.",
+      "StockX Promo Code saves up to 60% on accessories and 50% on apparel. Explore StockX Discount Code deals with verified Dec 2026 savings today.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1792648465/stock-logo_ixdvkn.webp"],
     site: "@couponsbit",
   },
@@ -74,12 +74,12 @@ const stockxSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/stockx-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/stockx-discount-code",
-      name: "StockX Promo Code: Up to 60% OFF Accessories | Nov 2026",
+      name: "StockX Promo Code: Up to 60% OFF Accessories | Dec 2026",
       description:
-        "StockX Promo Code saves up to 60% on accessories and 50% on apparel. Explore StockX Discount Code deals with verified Nov 2026 savings today.",
+        "StockX Promo Code saves up to 60% on accessories and 50% on apparel. Explore StockX Discount Code deals with verified Dec 2026 savings today.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/stockx-discount-code#breadcrumb" },
     },

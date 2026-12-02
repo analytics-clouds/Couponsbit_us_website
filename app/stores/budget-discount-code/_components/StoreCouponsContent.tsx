@@ -164,7 +164,7 @@ export default function BudgetCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">Ratings</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more on your next trip with the latest Budget promo code and enjoy up to 35% off prepaid rental bookings at participating locations. Planning a longer journey? You can also get up to 25% off weekly rentals or rent a cargo van from just $29.99 per day. These verified discount code offers are regularly updated for Nov 2026, helping you cut costs on car rentals for vacations, business travel, weekend getaways, and moving needs. 
+                      Save more on your next trip with the latest Budget promo code and enjoy up to 35% off prepaid rental bookings at participating locations. Planning a longer journey? You can also get up to 25% off weekly rentals or rent a cargo van from just $29.99 per day. These verified discount code offers are regularly updated for Dec 2026, helping you cut costs on car rentals for vacations, business travel, weekend getaways, and moving needs. 
                     </p>
                     <a
                       href={STORE_URL}

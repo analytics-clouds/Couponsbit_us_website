@@ -5,10 +5,10 @@ import { TYPHUR_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Typhur Promo Code: Up to 40% Off Fall Sale | Nov 2026",
+    absolute: "Typhur Promo Code: Up to 40% Off Fall Sale | Dec 2026",
   },
   description:
-    "Typhur Promo Code and Typhur Discount Code offer $140 off Dome 2 Bundle plus 40% off kitchen products. Get verified Nov 2026 deals now.",
+    "Typhur Promo Code and Typhur Discount Code offer $140 off Dome 2 Bundle plus 40% off kitchen products. Get verified Dec 2026 deals now.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/typhur-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/typhur-discount-code",
-    title: "Typhur Promo Code: Up to 40% Off Fall Sale | Nov 2026",
+    title: "Typhur Promo Code: Up to 40% Off Fall Sale | Dec 2026",
     description:
-      "Typhur Promo Code and Typhur Discount Code offer $140 off Dome 2 Bundle plus 40% off kitchen products. Get verified Nov 2026 deals now.",
+      "Typhur Promo Code and Typhur Discount Code offer $140 off Dome 2 Bundle plus 40% off kitchen products. Get verified Dec 2026 deals now.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Typhur Promo Code: Up to 40% Off Fall Sale | Nov 2026",
+    title: "Typhur Promo Code: Up to 40% Off Fall Sale | Dec 2026",
     description:
-      "Typhur Promo Code and Typhur Discount Code offer $140 off Dome 2 Bundle plus 40% off kitchen products. Get verified Nov 2026 deals now.",
+      "Typhur Promo Code and Typhur Discount Code offer $140 off Dome 2 Bundle plus 40% off kitchen products. Get verified Dec 2026 deals now.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1790146959/typhur-logo_abminz.webp"],
     site: "@couponsbit",
   },
@@ -63,12 +63,12 @@ const typhurSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/typhur-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/typhur-discount-code",
-      name: "Typhur Promo Code: Up to 40% Off Fall Sale | Nov 2026",
+      name: "Typhur Promo Code: Up to 40% Off Fall Sale | Dec 2026",
       description:
-        "Typhur Promo Code and Typhur Discount Code offer $140 off Dome 2 Bundle plus 40% off kitchen products. Get verified Nov 2026 deals now.",
+        "Typhur Promo Code and Typhur Discount Code offer $140 off Dome 2 Bundle plus 40% off kitchen products. Get verified Dec 2026 deals now.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/typhur-discount-code#breadcrumb" },

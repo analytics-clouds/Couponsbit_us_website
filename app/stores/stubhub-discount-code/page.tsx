@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import StubHubCouponsContent from "./_components/StoreCouponsContent";
 import { STUBHUB_COUPONS } from "./_components/offers";
 
-const TITLE = "StubHub Discount Code: 10% OFF + $20 OFF | Nov 2026";
+const TITLE = "StubHub Discount Code: 10% OFF + $20 OFF | Dec 2026";
 const DESCRIPTION =
-  "Get the latest StubHub Discount Code and StubHub Promo Code for November 2026. Save 10% OFF orders over $40 or get $20 OFF your first ticket booking.";
+  "Get the latest StubHub Discount Code and StubHub Promo Code for December 2026. Save 10% OFF orders over $40 or get $20 OFF your first ticket booking.";
 
 export const metadata: Metadata = {
   title: {
@@ -82,7 +82,7 @@ const stubHubSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

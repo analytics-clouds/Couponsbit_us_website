@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import FytooCouponsContent from "./_components/StoreCouponsContent";
 import { FYTOO_COUPONS } from "./_components/offers";
 
-const TITLE = "Fytoo Discount Code: 50% OFF 2nd Frame + $1 Sale | Nov 2026";
+const TITLE = "Fytoo Discount Code: 50% OFF 2nd Frame + $1 Sale | Dec 2026";
 const DESCRIPTION =
-  "Get the latest Fytoo Discount Code and Fytoo Promo Code for November 2026. Enjoy Buy 1, Get 1 50% OFF or save up to 40% OFF stylish eyewear.";
+  "Get the latest Fytoo Discount Code and Fytoo Promo Code for December 2026. Enjoy Buy 1, Get 1 50% OFF or save up to 40% OFF stylish eyewear.";
 
 export const metadata: Metadata = {
   title: {
@@ -82,7 +82,7 @@ const fytooSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },
@@ -103,7 +103,7 @@ const fytooSchema = {
       "@id": "https://www.couponsbit.us/stores/fytoo-discount-code#offerlist",
       name: "Fytoo Coupon Codes & Promo Codes",
       description:
-        "Use a verified Fytoo discount code or promo code — grab frames from just $1 in the flash sale & save up to 40% off selected eyewear collections. Updated November 2026.",
+        "Use a verified Fytoo discount code or promo code — grab frames from just $1 in the flash sale & save up to 40% off selected eyewear collections. Updated December 2026.",
       url: "https://www.couponsbit.us/stores/fytoo-discount-code",
       numberOfItems: FYTOO_COUPONS.length,
       itemListElement: fytooOffers.map((offer, index) => ({

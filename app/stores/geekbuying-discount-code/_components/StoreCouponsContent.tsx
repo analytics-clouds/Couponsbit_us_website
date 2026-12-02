@@ -169,7 +169,7 @@ export default function GeekbuyingCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking for the latest Geekbuying promo code? Save up to 56% on top tech products with verified offers available throughout Nov 2026. Enjoy 56% off the DJI Mic Mini, 40% off the ZIKE 100W GaN Charging Station, 46% off the LONGER Laser Engraver, and great deals on Joyor electric scooters, Android tablets, and more. Whether you're shopping for gadgets, smart devices, creator gear, or e-mobility products, Geekbuying offers unbeatable savings with the latest discount codes, coupons, and limited-time deals.
+                      Looking for the latest Geekbuying promo code? Save up to 56% on top tech products with verified offers available throughout Dec 2026. Enjoy 56% off the DJI Mic Mini, 40% off the ZIKE 100W GaN Charging Station, 46% off the LONGER Laser Engraver, and great deals on Joyor electric scooters, Android tablets, and more. Whether you're shopping for gadgets, smart devices, creator gear, or e-mobility products, Geekbuying offers unbeatable savings with the latest discount codes, coupons, and limited-time deals.
                     </p>
                     <a
                       href="https://performance.gotrackier.com/click?campaign_id=4323&pub_id=1015"

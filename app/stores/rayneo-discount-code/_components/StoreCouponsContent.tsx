@@ -153,7 +153,7 @@ export default function RayneoCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(8.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking to save on your next wearable tech purchase? A RayNeo promo code can help you get up to 30% off selected smart glasses and accessories in Nov 2026. If you're wondering whether RayNeo offers a discount code, the answer is yes—verified promotions are available on eligible products, with savings varying by item. We regularly update these offers, making it easier to find trusted deals before you complete your purchase.
+                      Looking to save on your next wearable tech purchase? A RayNeo promo code can help you get up to 30% off selected smart glasses and accessories in Dec 2026. If you're wondering whether RayNeo offers a discount code, the answer is yes—verified promotions are available on eligible products, with savings varying by item. We regularly update these offers, making it easier to find trusted deals before you complete your purchase.
                     </p>
                     <a
                       href="https://rayneo.pxf.io/c/4303217/1983430/24338?subId1=1016b"
@@ -531,7 +531,7 @@ export default function RayneoCouponsContent() {
       {/* Left Column: Main Text Content */}
       <div className="prose max-w-none text-justify">
         <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-          Rayneo Discount , Voucher & promo code & Smart Glasses Deals | Nov 2026
+          Rayneo Discount , Voucher & promo code & Smart Glasses Deals | Dec 2026
         </h2>
 
         <div className="my-12 overflow-hidden rounded-[24px] border-2 border-gray-100 bg-white shadow-sm">

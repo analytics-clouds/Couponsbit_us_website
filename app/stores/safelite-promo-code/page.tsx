@@ -3,10 +3,10 @@ import SafeliteCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Safelite Promo Code: Save $100 on Auto Glass | Nov 2026",
+    absolute: "Safelite Promo Code: Save $100 on Auto Glass | Dec 2026",
   },
   description:
-    "Safelite Promo Code and Safelite Discount Code offer $100 off replacements plus $45 repair savings. Get verified Nov 2026 deals and save now.",
+    "Safelite Promo Code and Safelite Discount Code offer $100 off replacements plus $45 repair savings. Get verified Dec 2026 deals and save now.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/safelite-promo-code",
@@ -19,9 +19,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/safelite-promo-code",
-    title: "Safelite Promo Code: Save $100 on Auto Glass | Nov 2026",
+    title: "Safelite Promo Code: Save $100 on Auto Glass | Dec 2026",
     description:
-      "Safelite Promo Code and Safelite Discount Code offer $100 off replacements plus $45 repair savings. Get verified Nov 2026 deals and save now.",
+      "Safelite Promo Code and Safelite Discount Code offer $100 off replacements plus $45 repair savings. Get verified Dec 2026 deals and save now.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -36,9 +36,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Safelite Promo Code: Save $100 on Auto Glass | Nov 2026",
+    title: "Safelite Promo Code: Save $100 on Auto Glass | Dec 2026",
     description:
-      "Safelite Promo Code and Safelite Discount Code offer $100 off replacements plus $45 repair savings. Get verified Nov 2026 deals and save now.",
+      "Safelite Promo Code and Safelite Discount Code offer $100 off replacements plus $45 repair savings. Get verified Dec 2026 deals and save now.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1789994531/safelite-logo_szoht4.webp"],
     site: "@couponsbit",
   },
@@ -60,12 +60,12 @@ const safeliteSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/safelite-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/safelite-promo-code",
-      name: "Safelite Promo Code: Save $100 on Auto Glass | Nov 2026",
+      name: "Safelite Promo Code: Save $100 on Auto Glass | Dec 2026",
       description:
-        "Safelite Promo Code and Safelite Discount Code offer $100 off replacements plus $45 repair savings. Get verified Nov 2026 deals and save now.",
+        "Safelite Promo Code and Safelite Discount Code offer $100 off replacements plus $45 repair savings. Get verified Dec 2026 deals and save now.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/safelite-promo-code#breadcrumb" },

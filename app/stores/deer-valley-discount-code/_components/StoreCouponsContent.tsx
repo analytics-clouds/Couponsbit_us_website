@@ -274,7 +274,7 @@ export default function DeerValleyCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                    Save more with the latest DeerValley Discount Code and DeerValley Promo Code for November 2026. Enjoy up to 60% OFF during the Anniversary Sale, 48% OFF one-piece and smart tankless toilets, 40% OFF smart kitchen sinks, and 41% OFF LED vanity mirrors. You can also save on farmhouse sinks, mirror cabinets, and other premium bathroom and kitchen fixtures. Browse verified DeerValley offers to upgrade your home with stylish, durable, and modern renovation essentials at the best prices.
+                    Save more with the latest DeerValley Discount Code and DeerValley Promo Code for December 2026. Enjoy up to 60% OFF during the Anniversary Sale, 48% OFF one-piece and smart tankless toilets, 40% OFF smart kitchen sinks, and 41% OFF LED vanity mirrors. You can also save on farmhouse sinks, mirror cabinets, and other premium bathroom and kitchen fixtures. Browse verified DeerValley offers to upgrade your home with stylish, durable, and modern renovation essentials at the best prices.
                     </p>
                     <a
                       href="https://deervalley.sjv.io/c/6434050/1830355/21845?subId1=1015"

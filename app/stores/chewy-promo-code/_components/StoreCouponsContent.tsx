@@ -172,7 +172,7 @@ export default function ChewyCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Use a Chewy Promo Code or Chewy Discount Code to save on pet food, toys, flea treatments, and everyday pet essentials this Nov 2026. Our regularly updated offers include 50% off your first qualifying order, a free $15 eGift Card on eligible orders of $49+, and buy 3 pet toys, get the 4th free. You can also shop Nylabone Tough Chewer Dog Toys from $12.74. Wondering how much you can save at Chewy? Check our verified offers before placing your order.
+                      Use a Chewy Promo Code or Chewy Discount Code to save on pet food, toys, flea treatments, and everyday pet essentials this Dec 2026. Our regularly updated offers include 50% off your first qualifying order, a free $15 eGift Card on eligible orders of $49+, and buy 3 pet toys, get the 4th free. You can also shop Nylabone Tough Chewer Dog Toys from $12.74. Wondering how much you can save at Chewy? Check our verified offers before placing your order.
                     </p>
                     <a
                       href="https://www.chewy.com/"

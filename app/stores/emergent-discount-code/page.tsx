@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import EmergentCouponsContent from "./_components/StoreCouponsContent";
 import { EMERGENT_PLANS } from "./_components/offers";
 
-const TITLE = "Emergent Promo Code: 85% OFF Standard Pass | Nov 2026";
+const TITLE = "Emergent Promo Code: 85% OFF Standard Pass | Dec 2026";
 const DESCRIPTION =
-  "Emergent Promo Code saves 85% on the 7-Day Standard Pass and 20% on Pro Plans. Find Emergent Discount Code deals with verified Nov 2026 savings.";
+  "Emergent Promo Code saves 85% on the 7-Day Standard Pass and 20% on Pro Plans. Find Emergent Discount Code deals with verified Dec 2026 savings.";
 
 export const metadata: Metadata = {
   title: {
@@ -81,7 +81,7 @@ const emergentSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

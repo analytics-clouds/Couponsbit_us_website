@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
 import { CHEAPFLIGHTS_COUPONS } from "./_components/offers";
 
-const TITLE = "CheapFlights Discount Code: Up to 60% Off Flights | Nov 2026";
-const DESCRIPTION = "Save up to 60% with the latest CheapFlights discount code. Get up to 45% off Business Class flights and verified travel deals on flights, hotels, and more this Nov 2026.";
+const TITLE = "CheapFlights Discount Code: Up to 60% Off Flights | Dec 2026";
+const DESCRIPTION = "Save up to 60% with the latest CheapFlights discount code. Get up to 45% off Business Class flights and verified travel deals on flights, hotels, and more this Dec 2026.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494079/Cheepflights-coupon-code_cbqikz.jpg",
         width: 1200,
         height: 630,
-        alt: "CheapFlights Promo Codes & Travel Deals November 2026",
+        alt: "CheapFlights Promo Codes & Travel Deals December 2026",
       },
     ],
   },
@@ -133,7 +133,7 @@ export default function CheapflightsPage() {
           "@type": "ItemList",
           "@id": "https://www.couponsbit.us/stores/cheapflights-discount-code#itemlist",
           name: "Cheapflights Coupon Codes & Deals",
-          description: "All verified Cheapflights promo codes, flight discounts, and travel deals for November 2026.",
+          description: "All verified Cheapflights promo codes, flight discounts, and travel deals for December 2026.",
           numberOfItems: CHEAPFLIGHTS_COUPONS.length,
           itemListElement: storeOffers.map((offer, index) => ({
             "@type": "ListItem",

@@ -131,7 +131,7 @@ export default function TargetCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(88.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Target shoppers can use a Target promo code to find verified savings in Nov 2026, including up to 50% off pillows and bedding plus 13% off Sharpie S-Gel Pens priced at $4.89. These offers cover home essentials and office supplies for budget-friendly purchases. A Target discount code helps customers unlock extra value on selected products across different categories. Tested deals make it easier to shop for everyday items while keeping spending under control.
+                      Target shoppers can use a Target promo code to find verified savings in Dec 2026, including up to 50% off pillows and bedding plus 13% off Sharpie S-Gel Pens priced at $4.89. These offers cover home essentials and office supplies for budget-friendly purchases. A Target discount code helps customers unlock extra value on selected products across different categories. Tested deals make it easier to shop for everyday items while keeping spending under control.
                     </p>
                     <a
                       href={STORE_URL}

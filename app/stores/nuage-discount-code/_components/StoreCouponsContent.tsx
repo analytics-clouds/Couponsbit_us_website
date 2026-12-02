@@ -162,7 +162,7 @@ export default function NuagewearCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                     Refresh your everyday essentials for less with a NuageWears promo code in Nov 2026. Verified offers include 39% off the Wireless Soft Stay-Put Bra, 37% off the NuBloom Bra, and free worldwide shipping on orders over $60. Looking for a discount code? You can also save 35% on the Daily Cover Comfort Guard Bra and shop everyday bras, shapewear, briefs, and underwear starting from $14 with regularly updated deals.
+                     Refresh your everyday essentials for less with a NuageWears promo code in Dec 2026. Verified offers include 39% off the Wireless Soft Stay-Put Bra, 37% off the NuBloom Bra, and free worldwide shipping on orders over $60. Looking for a discount code? You can also save 35% on the Daily Cover Comfort Guard Bra and shop everyday bras, shapewear, briefs, and underwear starting from $14 with regularly updated deals.
                     </p>
                     <a
                       href="https://go.sjv.io/c/4303217/3232402/41026?subId1=1015"

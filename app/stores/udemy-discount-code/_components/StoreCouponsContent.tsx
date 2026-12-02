@@ -190,7 +190,7 @@ export default function UdemyCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(12.3k Ratings)</span>
                     </div>
                     <p className="text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Udemy Discount Code and Udemy Promo Code for November 2026. Enjoy up to 85% OFF online courses, 100% FREE select courses, 50% OFF annual plans, and up to 40% OFF certification exam vouchers. You can also enroll in bestselling courses like Python Bootcamp from ₹569 and explore learning bundles from ₹1,328. Browse verified Udemy offers to save on coding, AI, business, marketing, design, and career development courses taught by industry experts.
+                      Save more with the latest Udemy Discount Code and Udemy Promo Code for December 2026. Enjoy up to 85% OFF online courses, 100% FREE select courses, 50% OFF annual plans, and up to 40% OFF certification exam vouchers. You can also enroll in bestselling courses like Python Bootcamp from ₹569 and explore learning bundles from ₹1,328. Browse verified Udemy offers to save on coding, AI, business, marketing, design, and career development courses taught by industry experts.
                     </p>
                     <a
                       href={STORE_URL}

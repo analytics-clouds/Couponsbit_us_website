@@ -122,7 +122,7 @@ export default function HalaraCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(9.8k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Halara Promo Code deals bring shoppers major savings on activewear, dresses, leggings, and everyday fashion, including up to 80% off flash sale styles and 20% off storewide purchases. I’ve reviewed these hand-picked offers to highlight valuable discounts like the $100 coupon bundle with free shipping and up to 60% off skirts and skorts. Halara Discount Code options in Nov 2026 also include bundle deals, bestsellers, and affordable picks like $24.95 leggings. These verified deals help shoppers refresh their wardrobe while spending less.
+                      Halara Promo Code deals bring shoppers major savings on activewear, dresses, leggings, and everyday fashion, including up to 80% off flash sale styles and 20% off storewide purchases. I’ve reviewed these hand-picked offers to highlight valuable discounts like the $100 coupon bundle with free shipping and up to 60% off skirts and skorts. Halara Discount Code options in Dec 2026 also include bundle deals, bestsellers, and affordable picks like $24.95 leggings. These verified deals help shoppers refresh their wardrobe while spending less.
                     </p>
                     <a
                       href={STORE_URL}

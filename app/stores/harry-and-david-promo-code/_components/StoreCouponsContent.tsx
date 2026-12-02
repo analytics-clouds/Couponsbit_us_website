@@ -89,7 +89,7 @@ export default function HarryAndDavidCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(5.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Harry and David Promo Code shoppers can enjoy gourmet gift savings with 30% off Cheryl's Cookie Flavor Box and 25% off the Berry Breakfast Box. Harry and David Discount Code offers also include 20% off Fruit-of-the-Month Club gifts and up to 25% off multiple gift purchases. I recommend these verified deals for Nov 2026 shoppers choosing fruit baskets, sweets, and specialty treats. Tested offers make gifting easier while helping you find curated food collections at better prices.
+                      Harry and David Promo Code shoppers can enjoy gourmet gift savings with 30% off Cheryl's Cookie Flavor Box and 25% off the Berry Breakfast Box. Harry and David Discount Code offers also include 20% off Fruit-of-the-Month Club gifts and up to 25% off multiple gift purchases. I recommend these verified deals for Dec 2026 shoppers choosing fruit baskets, sweets, and specialty treats. Tested offers make gifting easier while helping you find curated food collections at better prices.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors">
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />

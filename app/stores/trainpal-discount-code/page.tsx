@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import TrainPalCouponsContent from "./_components/StoreCouponsContent";
 import { TRAINPAL_COUPONS } from "./_components/offers";
 
-const TITLE = "TrainPal Discount Code: Get 50% OFF + 1/3 OFF | Nov 2026";
+const TITLE = "TrainPal Discount Code: Get 50% OFF + 1/3 OFF | Dec 2026";
 const DESCRIPTION =
-  "Get the latest TrainPal Discount Code and TrainPal Promo Code for November 2026. Save 50% OFF with the 16–17 Saver or enjoy 1/3 OFF UK train fares.";
+  "Get the latest TrainPal Discount Code and TrainPal Promo Code for December 2026. Save 50% OFF with the 16–17 Saver or enjoy 1/3 OFF UK train fares.";
 
 export const metadata: Metadata = {
   title: {
@@ -82,7 +82,7 @@ const trainpalSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

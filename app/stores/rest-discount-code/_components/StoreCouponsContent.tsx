@@ -122,7 +122,7 @@ export default function RestCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(2.8k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Rest Promo Code deals bring verified savings on cooling sleep essentials, including 40% off Evercool Cooling Pajamas Shorts Set for $77 and 25% off the Evercool+ Cooling Starter Sheet Set for $134. Rest Discount Code offers also feature up to 30% off selected bedding and sleepwear products. These working Nov 2026 deals cover pillows, sheets, comforters, and pajamas designed for comfortable nights. I recommend checking sizes and availability to find the best cooling bedding offers before they sell out.
+                      Rest Promo Code deals bring verified savings on cooling sleep essentials, including 40% off Evercool Cooling Pajamas Shorts Set for $77 and 25% off the Evercool+ Cooling Starter Sheet Set for $134. Rest Discount Code offers also feature up to 30% off selected bedding and sleepwear products. These working Dec 2026 deals cover pillows, sheets, comforters, and pajamas designed for comfortable nights. I recommend checking sizes and availability to find the best cooling bedding offers before they sell out.
                     </p>
                     <a
                       href={STORE_URL}

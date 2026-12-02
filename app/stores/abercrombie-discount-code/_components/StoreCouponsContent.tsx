@@ -249,7 +249,7 @@ export default function AbercrombieCouponsContent() {
                       </span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Refresh your wardrobe with the latest Abercrombie promo code and Abercrombie discount code offers in Nov 2026. Save up to 30% on almost everything, or take advantage of the Buy One, Get One 50% Off deal across eligible Abercrombie Kids styles. You'll also find up to 20% off qualifying purchases, free shipping on orders over $99, and clearance apparel at reduced prices. Our verified codes are regularly updated, helping you save on clothing, accessories, and seasonal fashion with confidence.
+                      Refresh your wardrobe with the latest Abercrombie promo code and Abercrombie discount code offers in Dec 2026. Save up to 30% on almost everything, or take advantage of the Buy One, Get One 50% Off deal across eligible Abercrombie Kids styles. You'll also find up to 20% off qualifying purchases, free shipping on orders over $99, and clearance apparel at reduced prices. Our verified codes are regularly updated, helping you save on clothing, accessories, and seasonal fashion with confidence.
                     </p>
                     <a
                       href={STORE_URL}

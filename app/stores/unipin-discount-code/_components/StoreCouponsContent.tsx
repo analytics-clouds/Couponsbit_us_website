@@ -158,7 +158,7 @@ export default function UnipinCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      UniPin Promo Code offers bring verified gaming savings with 25% extra Robux on eligible purchases and up to 17% off selected game vouchers. UniPin Discount Code deals also include Mobile Legends top-ups from $1 and Magic Chess credits from $0.94. These working Nov 2026 offers cover popular games like PUBG Mobile, Fortnite, Roblox, and more digital gaming needs. I recommend checking account details, region limits, and eligible products to complete your top-up safely and get the best available value.
+                      UniPin Promo Code offers bring verified gaming savings with 25% extra Robux on eligible purchases and up to 17% off selected game vouchers. UniPin Discount Code deals also include Mobile Legends top-ups from $1 and Magic Chess credits from $0.94. These working Dec 2026 offers cover popular games like PUBG Mobile, Fortnite, Roblox, and more digital gaming needs. I recommend checking account details, region limits, and eligible products to complete your top-up safely and get the best available value.
                     </p>
                     <a
                       href="https://unipin.sjv.io/c/4303217/1151699/14562?subId1=1015"

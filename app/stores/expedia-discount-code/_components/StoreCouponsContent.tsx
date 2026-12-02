@@ -170,7 +170,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                 </div>
 
                 <p className="text-gray-500 font-bold text-sm md:text-base max-w-3xl leading-relaxed mb-6">
-                  Looking for the latest Expedia USA discount code? Save up to 40% on hotels, flights, vacation packages, and car rentals with verified Expedia travel deals. You can also enjoy up to $464 off select hotel stays in top destinations worldwide. Whether you're planning a family vacation, business trip, romantic getaway, or weekend escape, Expedia USA makes it easy to compare prices, earn travel rewards, and book your entire trip while saving more with exclusive offers throughout Nov 2026.
+                  Looking for the latest Expedia USA discount code? Save up to 40% on hotels, flights, vacation packages, and car rentals with verified Expedia travel deals. You can also enjoy up to $464 off select hotel stays in top destinations worldwide. Whether you're planning a family vacation, business trip, romantic getaway, or weekend escape, Expedia USA makes it easy to compare prices, earn travel rewards, and book your entire trip while saving more with exclusive offers throughout Dec 2026.
                 </p>
 
                 {/* Badges / Micro-stats */}
@@ -181,7 +181,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                   </div>
                   <div className="flex items-center gap-2">
                     <Clock className="w-3.5 h-3.5 text-gray-400" />
-                    <span>Updated November 2026</span>
+                    <span>Updated December 2026</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Users className="w-3.5 h-3.5 text-gray-400" />

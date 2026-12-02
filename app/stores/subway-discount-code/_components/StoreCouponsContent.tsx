@@ -108,7 +108,7 @@ export default function SubwayCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.6k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more on your next meal with the latest Subway promo code offers in Nov 2026. New customers can enjoy 20% off their first online order, while members can also claim 20% off eligible purchases. Budget-friendly options include meals from $4.99 and the Steak Philly Combo from $6.99. Our verified codes are regularly updated, making it easy to find working savings on subs, combo meals, drinks, and other Subway favorites.
+                      Save more on your next meal with the latest Subway promo code offers in Dec 2026. New customers can enjoy 20% off their first online order, while members can also claim 20% off eligible purchases. Budget-friendly options include meals from $4.99 and the Steak Philly Combo from $6.99. Our verified codes are regularly updated, making it easy to find working savings on subs, combo meals, drinks, and other Subway favorites.
                     </p>
                     <a
                       href={STORE_URL}

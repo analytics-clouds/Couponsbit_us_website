@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import SpiritHalloweenCouponsContent from "./_components/StoreCouponsContent";
 import { SPIRIT_HALLOWEEN_COUPONS } from "./_components/offers";
 
-const TITLE = " Spirit halloweens Promo Code - 36 % off Code | November 2026";
-const DESCRIPTION = "Get the 4 Ft 6 In Scary Sitting Scarecrow Animatronic for only $119.99 (Regular Price $189.99) | November 2026";
+const TITLE = " Spirit halloweens Promo Code - 36 % off Code | December 2026";
+const DESCRIPTION = "Get the 4 Ft 6 In Scary Sitting Scarecrow Animatronic for only $119.99 (Regular Price $189.99) | December 2026";
 
 export const metadata: Metadata = {
   title: {
@@ -70,13 +70,13 @@ const spiritHalloweenSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/spirit-halloween-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/spirit-halloween-discount-code",
-      name: " Spirit halloweens Promo Code - 36 % off Code | November 2026",
+      name: " Spirit halloweens Promo Code - 36 % off Code | December 2026",
       description:
-        "Get the 4 Ft 6 In Scary Sitting Scarecrow Animatronic for only $119.99 (Regular Price $189.99) | November 2026",
+        "Get the 4 Ft 6 In Scary Sitting Scarecrow Animatronic for only $119.99 (Regular Price $189.99) | December 2026",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

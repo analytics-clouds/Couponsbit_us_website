@@ -5,10 +5,10 @@ import { TURO_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Turo Promo Code: Up to $1,000 OFF Rentals | Nov 2026",
+    absolute: "Turo Promo Code: Up to $1,000 OFF Rentals | Dec 2026",
   },
   description:
-    "Turo Promo Code saves up to $1,000 on monthly rentals and 20% off car bookings. Find Turo Discount Code offers with verified Nov 2026 savings.",
+    "Turo Promo Code saves up to $1,000 on monthly rentals and 20% off car bookings. Find Turo Discount Code offers with verified Dec 2026 savings.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/turo-promo-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/turo-promo-code",
-    title: "Turo Promo Code: Up to $1,000 OFF Rentals | Nov 2026",
+    title: "Turo Promo Code: Up to $1,000 OFF Rentals | Dec 2026",
     description:
-      "Turo Promo Code saves up to $1,000 on monthly rentals and 20% off car bookings. Find Turo Discount Code offers with verified Nov 2026 savings.",
+      "Turo Promo Code saves up to $1,000 on monthly rentals and 20% off car bookings. Find Turo Discount Code offers with verified Dec 2026 savings.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Turo Promo Code: Up to $1,000 OFF Rentals | Nov 2026",
+    title: "Turo Promo Code: Up to $1,000 OFF Rentals | Dec 2026",
     description:
-      "Turo Promo Code saves up to $1,000 on monthly rentals and 20% off car bookings. Find Turo Discount Code offers with verified Nov 2026 savings.",
+      "Turo Promo Code saves up to $1,000 on monthly rentals and 20% off car bookings. Find Turo Discount Code offers with verified Dec 2026 savings.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1790238446/turo-logo_exsf96.webp"],
     site: "@couponsbit",
   },
@@ -73,12 +73,12 @@ const turoSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/turo-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/turo-promo-code",
-      name: "Turo Promo Code: Up to $1,000 OFF Rentals | Nov 2026",
+      name: "Turo Promo Code: Up to $1,000 OFF Rentals | Dec 2026",
       description:
-        "Turo Promo Code saves up to $1,000 on monthly rentals and 20% off car bookings. Find Turo Discount Code offers with verified Nov 2026 savings.",
+        "Turo Promo Code saves up to $1,000 on monthly rentals and 20% off car bookings. Find Turo Discount Code offers with verified Dec 2026 savings.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/turo-promo-code#breadcrumb" },
     },

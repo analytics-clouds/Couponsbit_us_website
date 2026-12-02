@@ -162,7 +162,7 @@ export default function DoreAndRoseCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(12.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Upgrade your sleep routine for less with the latest Dore & Rose offers this Nov 2026. A Dore & Rose Promo code can unlock up to 65% off during the Summer Clearance or bring the Cooling Sleep Bundle down to just $143.85. Looking for more ways to save? A Dore & Rose Discount Code also features the Scalloped Silk Pillowcase for $89 and the Aura Silk Sleep Mask at 50% off. Our verified deals are updated regularly to help you shop with confidence.
+                      Upgrade your sleep routine for less with the latest Dore & Rose offers this Dec 2026. A Dore & Rose Promo code can unlock up to 65% off during the Summer Clearance or bring the Cooling Sleep Bundle down to just $143.85. Looking for more ways to save? A Dore & Rose Discount Code also features the Scalloped Silk Pillowcase for $89 and the Aura Silk Sleep Mask at 50% off. Our verified deals are updated regularly to help you shop with confidence.
                     </p>
                     <a
                       href={STORE_URL}

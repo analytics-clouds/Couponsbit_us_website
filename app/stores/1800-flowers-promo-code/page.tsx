@@ -5,10 +5,10 @@ import { FLOWERS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "1-800-Flowers Promo Code: 30% Off Flowers & Gifts | Nov 2026",
+    absolute: "1-800-Flowers Promo Code: 30% Off Flowers & Gifts | Dec 2026",
   },
   description:
-    "Save with 1-800-Flowers Promo Code deals featuring 30% off flowers and gifts plus bouquets from $39.99. Get a verified 1-800-Flowers Discount Code Nov 2026.",
+    "Save with 1-800-Flowers Promo Code deals featuring 30% off flowers and gifts plus bouquets from $39.99. Get a verified 1-800-Flowers Discount Code Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/1800-flowers-promo-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/1800-flowers-promo-code",
-    title: "1-800-Flowers Promo Code: 30% Off Flowers & Gifts | Nov 2026",
+    title: "1-800-Flowers Promo Code: 30% Off Flowers & Gifts | Dec 2026",
     description:
-      "Save with 1-800-Flowers Promo Code deals featuring 30% off flowers and gifts plus bouquets from $39.99. Get a verified 1-800-Flowers Discount Code Nov 2026.",
+      "Save with 1-800-Flowers Promo Code deals featuring 30% off flowers and gifts plus bouquets from $39.99. Get a verified 1-800-Flowers Discount Code Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "1-800-Flowers Promo Code: 30% Off Flowers & Gifts | Nov 2026",
+    title: "1-800-Flowers Promo Code: 30% Off Flowers & Gifts | Dec 2026",
     description:
-      "Save with 1-800-Flowers Promo Code deals featuring 30% off flowers and gifts plus bouquets from $39.99. Get a verified 1-800-Flowers Discount Code Nov 2026.",
+      "Save with 1-800-Flowers Promo Code deals featuring 30% off flowers and gifts plus bouquets from $39.99. Get a verified 1-800-Flowers Discount Code Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1789719709/1800_flower_logo_uqwufx.webp"],
     site: "@couponsbit",
   },
@@ -73,12 +73,12 @@ const flowersSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/1800-flowers-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/1800-flowers-promo-code",
-      name: "1-800-Flowers Promo Code: 30% Off Flowers & Gifts | Nov 2026",
+      name: "1-800-Flowers Promo Code: 30% Off Flowers & Gifts | Dec 2026",
       description:
-        "Save with 1-800-Flowers Promo Code deals featuring 30% off flowers and gifts plus bouquets from $39.99. Get a verified 1-800-Flowers Discount Code Nov 2026.",
+        "Save with 1-800-Flowers Promo Code deals featuring 30% off flowers and gifts plus bouquets from $39.99. Get a verified 1-800-Flowers Discount Code Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/1800-flowers-promo-code#breadcrumb" },
     },

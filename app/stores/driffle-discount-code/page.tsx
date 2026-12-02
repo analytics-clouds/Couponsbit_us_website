@@ -5,10 +5,10 @@ import { DRIFFLE_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Driffle Discount Code: Get Up to 95% OFF | Nov 2026",
+    absolute: "Driffle Discount Code: Get Up to 95% OFF | Dec 2026",
   },
   description:
-    "Get the latest Driffle Discount Code and Driffle Promo Code for November 2026. Save up to 95% OFF on XCOM 2 and up to 81% OFF EA SPORTS FC 26.",
+    "Get the latest Driffle Discount Code and Driffle Promo Code for December 2026. Save up to 95% OFF on XCOM 2 and up to 81% OFF EA SPORTS FC 26.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/driffle-discount-code",
@@ -24,9 +24,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/driffle-discount-code",
-    title: "Driffle Discount Code: Get Up to 95% OFF | Nov 2026",
+    title: "Driffle Discount Code: Get Up to 95% OFF | Dec 2026",
     description:
-      "Get the latest Driffle Discount Code and Driffle Promo Code for November 2026. Save up to 95% OFF on XCOM 2 and up to 81% OFF EA SPORTS FC 26.",
+      "Get the latest Driffle Discount Code and Driffle Promo Code for December 2026. Save up to 95% OFF on XCOM 2 and up to 81% OFF EA SPORTS FC 26.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN", "en_PK"],
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Driffle Discount Code: Get Up to 95% OFF | Nov 2026",
+    title: "Driffle Discount Code: Get Up to 95% OFF | Dec 2026",
     description:
-      "Get the latest Driffle Discount Code and Driffle Promo Code for November 2026. Save up to 95% OFF on XCOM 2 and up to 81% OFF EA SPORTS FC 26.",
+      "Get the latest Driffle Discount Code and Driffle Promo Code for December 2026. Save up to 95% OFF on XCOM 2 and up to 81% OFF EA SPORTS FC 26.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1781775923/driffle-coupon-code_n2upgl.webp"],
     site: "@couponsbit",
   },
@@ -67,12 +67,12 @@ const driffleSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/driffle-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/driffle-discount-code",
-      name: "Driffle Discount Code: Get Up to 95% OFF | Nov 2026",
+      name: "Driffle Discount Code: Get Up to 95% OFF | Dec 2026",
       description:
-        "Get the latest Driffle Discount Code and Driffle Promo Code for November 2026. Save up to 95% OFF on XCOM 2 and up to 81% OFF EA SPORTS FC 26.",
+        "Get the latest Driffle Discount Code and Driffle Promo Code for December 2026. Save up to 95% OFF on XCOM 2 and up to 81% OFF EA SPORTS FC 26.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

@@ -5,10 +5,10 @@ import { HOKA_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "HOKA Promo Code: Up to 50% Off Sale Items | Nov 2026",
+    absolute: "HOKA Promo Code: Up to 50% Off Sale Items | Dec 2026",
   },
   description:
-    "Save with a HOKA Promo Code and HOKA Discount Code. Get up to 50% off sale items and 30% off Ora Athletic Slide with verified Nov 2026 deals.",
+    "Save with a HOKA Promo Code and HOKA Discount Code. Get up to 50% off sale items and 30% off Ora Athletic Slide with verified Dec 2026 deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/hoka-coupon-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/hoka-coupon-code",
-    title: "HOKA Promo Code: Up to 50% Off Sale Items | Nov 2026",
+    title: "HOKA Promo Code: Up to 50% Off Sale Items | Dec 2026",
     description:
-      "Save with a HOKA Promo Code and HOKA Discount Code. Get up to 50% off sale items and 30% off Ora Athletic Slide with verified Nov 2026 deals.",
+      "Save with a HOKA Promo Code and HOKA Discount Code. Get up to 50% off sale items and 30% off Ora Athletic Slide with verified Dec 2026 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "HOKA Promo Code: Up to 50% Off Sale Items | Nov 2026",
+    title: "HOKA Promo Code: Up to 50% Off Sale Items | Dec 2026",
     description:
-      "Save with a HOKA Promo Code and HOKA Discount Code. Get up to 50% off sale items and 30% off Ora Athletic Slide with verified Nov 2026 deals.",
+      "Save with a HOKA Promo Code and HOKA Discount Code. Get up to 50% off sale items and 30% off Ora Athletic Slide with verified Dec 2026 deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1789994531/hoka-logo_zrq4ot.webp"],
     site: "@couponsbit",
   },
@@ -73,13 +73,13 @@ const hokaSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/hoka-coupon-code#webpage",
       url: "https://www.couponsbit.us/stores/hoka-coupon-code",
-      name: "HOKA Promo Code: Up to 50% Off Sale Items | Nov 2026",
+      name: "HOKA Promo Code: Up to 50% Off Sale Items | Dec 2026",
       description:
-        "Save with a HOKA Promo Code and HOKA Discount Code. Get up to 50% off sale items and 30% off Ora Athletic Slide with verified Nov 2026 deals.",
+        "Save with a HOKA Promo Code and HOKA Discount Code. Get up to 50% off sale items and 30% off Ora Athletic Slide with verified Dec 2026 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/hoka-coupon-code#breadcrumb" },
     },

@@ -137,7 +137,7 @@ export default function UberEatsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(52.3k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more on food delivery with an Uber Eats Promo Code featuring verified restaurant discounts in Nov 2026. Current offers include up to 60% off eligible orders over $15, $10 off your first order, and $15 off Denny's orders over $35. You can also unlock savings on Dunkin, Hollywood Diner, and participating local restaurants, plus free fries on qualifying purchases. Looking for a working Uber Eats Discount Code? These regularly updated deals help reduce the cost of everyday takeout and delivery.
+                      Save more on food delivery with an Uber Eats Promo Code featuring verified restaurant discounts in Dec 2026. Current offers include up to 60% off eligible orders over $15, $10 off your first order, and $15 off Denny's orders over $35. You can also unlock savings on Dunkin, Hollywood Diner, and participating local restaurants, plus free fries on qualifying purchases. Looking for a working Uber Eats Discount Code? These regularly updated deals help reduce the cost of everyday takeout and delivery.
                     </p>
                     <a
                       href={STORE_URL}

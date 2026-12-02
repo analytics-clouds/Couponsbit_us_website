@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import SintraCouponsContent from "./_components/StoreCouponsContent";
 import { SINTRA_COUPONS } from "./_components/offers";
 
-const TITLE = "Sintra Discount Code: Get 70% OFF on Plans | Nov 2026";
+const TITLE = "Sintra Discount Code: Get 70% OFF on Plans | Dec 2026";
 const DESCRIPTION =
-  "Get the latest Sintra Discount Code and Sintra Promo Code for November 2026. Save 70% OFF annual plans or get AI plans from just $15.60/month.";
+  "Get the latest Sintra Discount Code and Sintra Promo Code for December 2026. Save 70% OFF annual plans or get AI plans from just $15.60/month.";
 
 export const metadata: Metadata = {
   title: {
@@ -84,7 +84,7 @@ const sintraSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

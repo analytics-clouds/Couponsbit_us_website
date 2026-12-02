@@ -122,7 +122,7 @@ export default function CoachOutletCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(12.7k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Coach Outlet shoppers can unlock major savings with a Coach Outlet Promo Code in Nov 2026, including 80% off the Tonal Signature Down Jacket for $150 and 70% off the Signature Canvas 3-in-1 Wallet for $53.40. Explore discounted handbags, accessories, footwear, and outerwear while finding designer styles at lower prices. Looking for a Coach Outlet Discount Code? We regularly update verified codes and hand-picked deals to help you discover current savings across popular collections.
+                      Coach Outlet shoppers can unlock major savings with a Coach Outlet Promo Code in Dec 2026, including 80% off the Tonal Signature Down Jacket for $150 and 70% off the Signature Canvas 3-in-1 Wallet for $53.40. Explore discounted handbags, accessories, footwear, and outerwear while finding designer styles at lower prices. Looking for a Coach Outlet Discount Code? We regularly update verified codes and hand-picked deals to help you discover current savings across popular collections.
                     </p>
                     <a
                       href={STORE_URL}

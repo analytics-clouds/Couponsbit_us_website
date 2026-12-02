@@ -153,7 +153,7 @@ export default function MacysCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(41.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Find standout savings across fashion, home, beauty, and more with the latest Macy’s Promo Code offers this Nov 2026. Enjoy up to 60% off during the Big Home Event, up to 75% off Diamond Sale jewelry, or take an extra 10%–30% off in the Friends & Family Sale. Looking for even more deals? A Macy’s Discount Code unlocks 40%–60% off Star Deals Week and up to 40% off the Great Shoe Sale. Our verified offers are updated regularly to help you shop for less.
+                      Find standout savings across fashion, home, beauty, and more with the latest Macy’s Promo Code offers this Dec 2026. Enjoy up to 60% off during the Big Home Event, up to 75% off Diamond Sale jewelry, or take an extra 10%–30% off in the Friends & Family Sale. Looking for even more deals? A Macy’s Discount Code unlocks 40%–60% off Star Deals Week and up to 40% off the Great Shoe Sale. Our verified offers are updated regularly to help you shop for less.
                     </p>
                     <a
                       href={STORE_URL}

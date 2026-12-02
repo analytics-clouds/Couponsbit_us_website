@@ -160,7 +160,7 @@ export default function MajorFitnessCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(6.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Upgrade your home gym for less with the latest Major Fitness Coupon Code offers available in Nov 2026. Verified deals include $250 off the B52 PRO, $50 off your first qualifying order, and the F35 All-In-One Home Gym from $949.99. You can also shop Olympic Grip Plates from $139.99 and Barbell Collars from $29.99. Looking for a Major Fitness Discount Code? We regularly update verified offers so you can confidently maximize savings on racks, benches, weights, and accessories.
+                      Upgrade your home gym for less with the latest Major Fitness Coupon Code offers available in Dec 2026. Verified deals include $250 off the B52 PRO, $50 off your first qualifying order, and the F35 All-In-One Home Gym from $949.99. You can also shop Olympic Grip Plates from $139.99 and Barbell Collars from $29.99. Looking for a Major Fitness Discount Code? We regularly update verified offers so you can confidently maximize savings on racks, benches, weights, and accessories.
                     </p>
                     <a
                       href={STORE_URL}

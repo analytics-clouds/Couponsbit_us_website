@@ -114,7 +114,7 @@ export default function SailyContent() {
                       <span className="text-gray-600 font-bold text-sm">(1,400 Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Saily Promo Code users can unlock verified travel savings with 15% off eligible eSIM data plans and flexible international mobile packages. Saily Discount Code offers also include US phone numbers from $1.99 per month and referral rewards up to US$10 in credits. These working Nov 2026 deals help travelers stay connected abroad without physical SIM cards. I recommend comparing destination coverage, plan limits, and available codes to choose the right mobile data option for your next trip.
+                      Saily Promo Code users can unlock verified travel savings with 15% off eligible eSIM data plans and flexible international mobile packages. Saily Discount Code offers also include US phone numbers from $1.99 per month and referral rewards up to US$10 in credits. These working Dec 2026 deals help travelers stay connected abroad without physical SIM cards. I recommend comparing destination coverage, plan limits, and available codes to choose the right mobile data option for your next trip.
                     </p>
                     <a
                       href={STORE_URL}

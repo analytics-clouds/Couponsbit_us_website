@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import AporroCouponsContent from "./_components/StoreCouponsContent";
 import { APORRO_COUPONS } from "./_components/offers";
 
-const TITLE = "Aporro Promo Code: 45% Off + $50 off on welcome order | Nov 2026";
-const DESCRIPTION = "Use the latest Aporro promo code and discount code to get $50 off your first order plus 45% off select jewellery. Verified offers for Nov 2026.";
+const TITLE = "Aporro Promo Code: 45% Off + $50 off on welcome order | Dec 2026";
+const DESCRIPTION = "Use the latest Aporro promo code and discount code to get $50 off your first order plus 45% off select jewellery. Verified offers for Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -76,7 +76,7 @@ const aporroSchema = {
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/aporro-discount-code#breadcrumb" },
     },

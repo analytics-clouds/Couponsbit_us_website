@@ -5,10 +5,10 @@ import { OUTFITR_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Outfitr Discount Code: Get 62% OFF Bike Racks | Nov 2026",
+    absolute: "Outfitr Discount Code: Get 62% OFF Bike Racks | Dec 2026",
   },
   description:
-    "Get the latest Outfitr Discount Code and Outfitr Promo Code for November 2026. Save up to 62% OFF bike racks or $189.99 OFF select e-bike racks.",
+    "Get the latest Outfitr Discount Code and Outfitr Promo Code for December 2026. Save up to 62% OFF bike racks or $189.99 OFF select e-bike racks.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/outfitr-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/outfitr-discount-code",
-    title: "Outfitr Discount Code: Get 62% OFF Bike Racks | Nov 2026",
+    title: "Outfitr Discount Code: Get 62% OFF Bike Racks | Dec 2026",
     description:
-      "Get the latest Outfitr Discount Code and Outfitr Promo Code for November 2026. Save up to 62% OFF bike racks or $189.99 OFF select e-bike racks.",
+      "Get the latest Outfitr Discount Code and Outfitr Promo Code for December 2026. Save up to 62% OFF bike racks or $189.99 OFF select e-bike racks.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Outfitr Discount Code: Get 62% OFF Bike Racks | Nov 2026",
+    title: "Outfitr Discount Code: Get 62% OFF Bike Racks | Dec 2026",
     description:
-      "Get the latest Outfitr Discount Code and Outfitr Promo Code for November 2026. Save up to 62% OFF bike racks or $189.99 OFF select e-bike racks.",
+      "Get the latest Outfitr Discount Code and Outfitr Promo Code for December 2026. Save up to 62% OFF bike racks or $189.99 OFF select e-bike racks.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1782451456/outfitr-coupon-code_zbvad3.jpg"],
     site: "@couponsbit",
   },
@@ -77,12 +77,12 @@ const outfitrSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/outfitr-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/outfitr-discount-code",
-      name: "Outfitr Discount Code: Get 62% OFF Bike Racks | Nov 2026",
+      name: "Outfitr Discount Code: Get 62% OFF Bike Racks | Dec 2026",
       description:
-        "Get the latest Outfitr Discount Code and Outfitr Promo Code for November 2026. Save up to 62% OFF bike racks or $189.99 OFF select e-bike racks.",
+        "Get the latest Outfitr Discount Code and Outfitr Promo Code for December 2026. Save up to 62% OFF bike racks or $189.99 OFF select e-bike racks.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
@@ -105,7 +105,7 @@ const outfitrSchema = {
       "@id": "https://www.couponsbit.us/stores/outfitr-discount-code#offerlist",
       name: "Outfitr Coupon Codes & Promo Codes",
       description:
-        "Get the latest Outfitr Discount Code and Outfitr Promo Code for November 2026. Save up to 62% OFF bike racks or $189.99 OFF select e-bike racks.",
+        "Get the latest Outfitr Discount Code and Outfitr Promo Code for December 2026. Save up to 62% OFF bike racks or $189.99 OFF select e-bike racks.",
       url: "https://www.couponsbit.us/stores/outfitr-discount-code",
       numberOfItems: OUTFITR_COUPONS.length,
       itemListElement: outfitrOffers.map((offer, index) => ({

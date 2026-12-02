@@ -5,10 +5,10 @@ import { OFFERS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Andie Swim Promo Code: Up to 60% Off Lanikai One Piece | Nov 2026",
+    absolute: "Andie Swim Promo Code: Up to 60% Off Lanikai One Piece | Dec 2026",
   },
   description:
-    "Use an Andie Swim promo code and Andie Swim discount code to save up to 60% on Lanikai One Piece and 40% off clearance swimwear. Verified Nov 2026 deals. Save now.",
+    "Use an Andie Swim promo code and Andie Swim discount code to save up to 60% on Lanikai One Piece and 40% off clearance swimwear. Verified Dec 2026 deals. Save now.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/andie-swim-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/andie-swim-discount-code",
-    title: "Andie Swim Promo Code: Up to 60% Off Lanikai One Piece | Nov 2026",
+    title: "Andie Swim Promo Code: Up to 60% Off Lanikai One Piece | Dec 2026",
     description:
-      "Use an Andie Swim promo code and Andie Swim discount code to save up to 60% on Lanikai One Piece and 40% off clearance swimwear. Verified Nov 2026 deals. Save now.",
+      "Use an Andie Swim promo code and Andie Swim discount code to save up to 60% on Lanikai One Piece and 40% off clearance swimwear. Verified Dec 2026 deals. Save now.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Andie Swim Promo Code: Up to 60% Off Lanikai One Piece | Nov 2026",
+    title: "Andie Swim Promo Code: Up to 60% Off Lanikai One Piece | Dec 2026",
     description:
-      "Use an Andie Swim promo code and Andie Swim discount code to save up to 60% on Lanikai One Piece and 40% off clearance swimwear. Verified Nov 2026 deals. Save now.",
+      "Use an Andie Swim promo code and Andie Swim discount code to save up to 60% on Lanikai One Piece and 40% off clearance swimwear. Verified Dec 2026 deals. Save now.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1791543378/Andie_swim_discount_code_cnars1.webp"],
     site: "@couponsbit",
   },
@@ -64,12 +64,12 @@ const andieSwimSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/andie-swim-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/andie-swim-discount-code",
-      name: "Andie Swim Promo Code: Up to 60% Off Lanikai One Piece | Nov 2026",
+      name: "Andie Swim Promo Code: Up to 60% Off Lanikai One Piece | Dec 2026",
       description:
-        "Use an Andie Swim promo code and Andie Swim discount code to save up to 60% on Lanikai One Piece and 40% off clearance swimwear. Verified Nov 2026 deals. Save now.",
+        "Use an Andie Swim promo code and Andie Swim discount code to save up to 60% on Lanikai One Piece and 40% off clearance swimwear. Verified Dec 2026 deals. Save now.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/andie-swim-discount-code#breadcrumb" },

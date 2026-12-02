@@ -151,7 +151,7 @@ export default function ValvolineCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(38.7k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Use a Valvoline Promo Code or Valvoline Discount Code to save on oil changes and vehicle maintenance this Nov 2026. Our regularly updated offers include up to 50% off vehicle maintenance services, $15 off a Synthetic Blend Oil Change, and up to 40% off radiator services. You can also save $10 on a Full-Service Conventional Oil Change or 20% on select items. Wondering how much you can save at Valvoline? Check our verified offers before booking your next service.
+                      Use a Valvoline Promo Code or Valvoline Discount Code to save on oil changes and vehicle maintenance this Dec 2026. Our regularly updated offers include up to 50% off vehicle maintenance services, $15 off a Synthetic Blend Oil Change, and up to 40% off radiator services. You can also save $10 on a Full-Service Conventional Oil Change or 20% on select items. Wondering how much you can save at Valvoline? Check our verified offers before booking your next service.
                     </p>
                     <a
                       href={STORE_URL}

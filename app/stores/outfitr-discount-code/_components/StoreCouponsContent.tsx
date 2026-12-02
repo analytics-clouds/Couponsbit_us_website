@@ -161,7 +161,7 @@ export default function OutfitrCouponsContent() {
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       
-                      Save more with the latest Outfitr Discount Code and Outfitr Promo Code for November 2026. Enjoy up to 62% OFF the 2-Bike Hitch Rack Lite Edition or save $189.99 OFF the Single Hitch E-Bike Rack with Ramp. You can also get 50% OFF the Single Hitch E-Bike Rack Lite Edition, up to 47% OFF cargo carriers, and discounts on foldable bike racks, e-bike racks, and travel accessories. Browse verified Outfitr offers for secure bike transport and outdoor adventures.
+                      Save more with the latest Outfitr Discount Code and Outfitr Promo Code for December 2026. Enjoy up to 62% OFF the 2-Bike Hitch Rack Lite Edition or save $189.99 OFF the Single Hitch E-Bike Rack with Ramp. You can also get 50% OFF the Single Hitch E-Bike Rack Lite Edition, up to 47% OFF cargo carriers, and discounts on foldable bike racks, e-bike racks, and travel accessories. Browse verified Outfitr offers for secure bike transport and outdoor adventures.
                     </p>
                     <a
                       href="https://forcomeecommerceinc.sjv.io/c/6434050/2843329/32890?subId=1015"

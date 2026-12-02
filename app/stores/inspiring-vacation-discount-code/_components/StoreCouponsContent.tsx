@@ -173,7 +173,7 @@ export default function InspiringVacationCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Plan your next getaway with the latest Inspiring Vacations promo code and save up to 50% when you bring a friend on select tours. You can also earn 5,000 Bonus Velocity Points on eligible Fly, Stay & Cruise bookings or choose from expertly guided adventures across Africa, Central America, and Morocco. These verified discount code offers are regularly updated for Nov 2026, helping travelers enjoy exceptional value on unforgettable escorted tours and vacation packages.
+                      Plan your next getaway with the latest Inspiring Vacations promo code and save up to 50% when you bring a friend on select tours. You can also earn 5,000 Bonus Velocity Points on eligible Fly, Stay & Cruise bookings or choose from expertly guided adventures across Africa, Central America, and Morocco. These verified discount code offers are regularly updated for Dec 2026, helping travelers enjoy exceptional value on unforgettable escorted tours and vacation packages.
                     </p>
                     <a
                       href="https://inspiringv.prf.hn/click/camref:1011l5iy2s/pubref:publisherid/ar:cnc"

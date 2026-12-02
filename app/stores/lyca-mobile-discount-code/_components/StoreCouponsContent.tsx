@@ -169,7 +169,7 @@ export default function LycaCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(11.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Lyca Mobile Discount Code and Lyca Mobile Promo Code for November 2026. Enjoy 50% OFF selected mobile plans and get an extra 10% OFF with code LYCA10. Choose from 30GB for just £5, 75GB 5G plans, or Unlimited Data from £12.50 for the first few months. Browse verified Lyca Mobile offers on Pay As You Go, Pay Monthly, SIM-only, and 5G plans to enjoy reliable connectivity at lower prices.
+                      Save more with the latest Lyca Mobile Discount Code and Lyca Mobile Promo Code for December 2026. Enjoy 50% OFF selected mobile plans and get an extra 10% OFF with code LYCA10. Choose from 30GB for just £5, 75GB 5G plans, or Unlimited Data from £12.50 for the first few months. Browse verified Lyca Mobile offers on Pay As You Go, Pay Monthly, SIM-only, and 5G plans to enjoy reliable connectivity at lower prices.
                     </p>
                     <a
                       href="https://www.lycamobile.co.uk/en/affiliate-coupon-code-10/?im_ref=VlX35y3mRxyZUPhT3qXyp0onUkr2fZV5qV790U0&utm_campaign=4303217&utm_content=Analytics%20clouds&utm_source=impact&utm_medium=Affiliate&irgwc=1&afsrc=1"

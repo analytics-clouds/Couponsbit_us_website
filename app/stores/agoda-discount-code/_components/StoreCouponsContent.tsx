@@ -138,7 +138,7 @@ export default function AgodaCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Agoda Promo Code helps travelers save with up to 50% off the Go City New York Explorer Pass and U.S. hotels starting from just $5 per night. Agoda Discount Code offers also include up to 20% off Anaheim attractions and up to 16% off the Niagara Falls 2-Day Tour. I recommend these verified deals for Nov 2026 travelers booking hotels, attraction tickets, sightseeing tours, and vacation experiences. Tested offers make planning memorable trips more affordable while stretching your travel budget.
+                      Agoda Promo Code helps travelers save with up to 50% off the Go City New York Explorer Pass and U.S. hotels starting from just $5 per night. Agoda Discount Code offers also include up to 20% off Anaheim attractions and up to 16% off the Niagara Falls 2-Day Tour. I recommend these verified deals for Dec 2026 travelers booking hotels, attraction tickets, sightseeing tours, and vacation experiences. Tested offers make planning memorable trips more affordable while stretching your travel budget.
                     </p>
                     <a
                       href="https://www.tkqlhce.com/click-101212283-17095165?sid=1015"

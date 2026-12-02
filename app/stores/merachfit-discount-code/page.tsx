@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import MerachFitCouponsContent from "./_components/StoreCouponsContent";
 import { MERACHFIT_COUPONS } from "./_components/offers";
 
-const TITLE = "Merachfit Promo Code: Get 30% Off + $260 Off | Nov 2026";
+const TITLE = "Merachfit Promo Code: Get 30% Off + $260 Off | Dec 2026";
 const DESCRIPTION =
-  "Grab the latest Merachfit promo code and discount code to save 30% on the UltraWalk W60 Plus or get $260 off the Q1S Rowing Machine. Verified for Nov 2026.";
+  "Grab the latest Merachfit promo code and discount code to save 30% on the UltraWalk W60 Plus or get $260 off the Q1S Rowing Machine. Verified for Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -72,7 +72,7 @@ const merachFitSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       datePublished: "2026-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

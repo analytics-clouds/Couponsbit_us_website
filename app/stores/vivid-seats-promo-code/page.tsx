@@ -5,10 +5,10 @@ import { VIVID_SEATS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Vivid Seats Coupon Code: 15% Off First Purchase | Nov 2026",
+    absolute: "Vivid Seats Coupon Code: 15% Off First Purchase | Dec 2026",
   },
   description:
-    "Save with Vivid Seats Promo Code offers featuring 15% off first purchases and events under $100. Get a verified Vivid Seats Discount Code Nov 2026.",
+    "Save with Vivid Seats Promo Code offers featuring 15% off first purchases and events under $100. Get a verified Vivid Seats Discount Code Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/vivid-seats-promo-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/vivid-seats-promo-code",
-    title: "Vivid Seats Coupon Code: 15% Off First Purchase | Nov 2026",
+    title: "Vivid Seats Coupon Code: 15% Off First Purchase | Dec 2026",
     description:
-      "Save with Vivid Seats Promo Code offers featuring 15% off first purchases and events under $100. Get a verified Vivid Seats Discount Code Nov 2026.",
+      "Save with Vivid Seats Promo Code offers featuring 15% off first purchases and events under $100. Get a verified Vivid Seats Discount Code Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Vivid Seats Coupon Code: 15% Off First Purchase | Nov 2026",
+    title: "Vivid Seats Coupon Code: 15% Off First Purchase | Dec 2026",
     description:
-      "Save with Vivid Seats Promo Code offers featuring 15% off first purchases and events under $100. Get a verified Vivid Seats Discount Code Nov 2026.",
+      "Save with Vivid Seats Promo Code offers featuring 15% off first purchases and events under $100. Get a verified Vivid Seats Discount Code Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1788951742/vividset-logo_pzyiuj.webp"],
     site: "@couponsbit",
   },
@@ -76,12 +76,12 @@ const vividSeatsSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/vivid-seats-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/vivid-seats-promo-code",
-      name: "Vivid Seats Coupon Code: 15% Off First Purchase | Nov 2026",
+      name: "Vivid Seats Coupon Code: 15% Off First Purchase | Dec 2026",
       description:
-        "Save with Vivid Seats Promo Code offers featuring 15% off first purchases and events under $100. Get a verified Vivid Seats Discount Code Nov 2026.",
+        "Save with Vivid Seats Promo Code offers featuring 15% off first purchases and events under $100. Get a verified Vivid Seats Discount Code Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/vivid-seats-promo-code#breadcrumb" },
     },

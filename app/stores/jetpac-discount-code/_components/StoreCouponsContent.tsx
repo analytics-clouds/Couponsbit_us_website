@@ -250,7 +250,7 @@ export default function JetpacCouponsContent() {
                       </span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Stay connected worldwide with the latest Jetpac promo code and Jetpac discount code offers in Nov 2026. Save up to 70% on international eSIM plans and use code ANC10 for an extra 10% off eligible purchases. Travelers can also get up to 53% off airport lounge access, worldwide voice calls from $4.99, and Jetpac storewide savings. Our verified codes are regularly updated, helping you cut travel costs on eSIMs, lounge services, and mobile connectivity solutions.
+                      Stay connected worldwide with the latest Jetpac promo code and Jetpac discount code offers in Dec 2026. Save up to 70% on international eSIM plans and use code ANC10 for an extra 10% off eligible purchases. Travelers can also get up to 53% off airport lounge access, worldwide voice calls from $4.99, and Jetpac storewide savings. Our verified codes are regularly updated, helping you cut travel costs on eSIMs, lounge services, and mobile connectivity solutions.
                     </p>
                     <a
                       href={STORE_URL}

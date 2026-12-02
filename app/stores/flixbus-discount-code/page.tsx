@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
 import { FLIXBUS_COUPONS } from "./_components/offers";
 
-const TITLE = "FlixBus Discount Code: 50% Off + 20% Off with code | Nov 2026";
-const DESCRIPTION = "Save up to 50% with the latest FlixBus discount code. Use code FLXAUGND for an extra 20% off app bookings and enjoy verified bus deals this Nov 2026.";
+const TITLE = "FlixBus Discount Code: 50% Off + 20% Off with code | Dec 2026";
+const DESCRIPTION = "Save up to 50% with the latest FlixBus discount code. Use code FLXAUGND for an extra 20% off app bookings and enjoy verified bus deals this Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -148,7 +148,7 @@ export default function FlixBusPage() {
           "@type": "ItemList",
           "@id": "https://www.couponsbit.us/stores/flixbus-discount-code#itemlist",
           name: "FlixBus Coupon Codes & Deals",
-          description: "All verified FlixBus promo codes, bus ticket discounts, and travel deals for November 2026.",
+          description: "All verified FlixBus promo codes, bus ticket discounts, and travel deals for December 2026.",
           numberOfItems: FLIXBUS_COUPONS.length,
           itemListElement: storeOffers.map((offer, index) => ({
             "@type": "ListItem",

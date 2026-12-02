@@ -52,7 +52,7 @@ const RELATED_STORES: StoreItem[] = [
 
 const STORE_URL = "https://performance.gotrackier.com/click?campaign_id=5060&pub_id=1015";
 
-export default function TetrCouponsContent() {
+export default function TetrCouponsContent() {  
   const [activeSlide, setActiveSlide] = useState(0);
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
@@ -169,7 +169,7 @@ export default function TetrCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(1.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
-                      Explore world-class learning opportunities with a Tetr promo code and discover innovative global education programs in Nov 2026. Verified listings include the Pathfinder: US Edition from USD 33,000, the Global Gap Year Program for USD 55,000, and the Family Business Program priced at USD 62,790. Looking for a discount code? Browse international entrepreneurship, technology, and leadership programs spanning multiple countries, with regularly updated information to help you compare your options confidently.
+                      Explore world-class learning opportunities with a Tetr promo code and discover innovative global education programs in Dec 2026. Verified listings include the Pathfinder: US Edition from USD 33,000, the Global Gap Year Program for USD 55,000, and the Family Business Program priced at USD 62,790. Looking for a discount code? Browse international entrepreneurship, technology, and leadership programs spanning multiple countries, with regularly updated information to help you compare your options confidently.
                     </p>
                     <a
                       href={STORE_URL}

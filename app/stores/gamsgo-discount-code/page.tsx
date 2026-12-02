@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import GamsGoCouponsContent from "./_components/StoreCouponsContent";
 import { GAMSGO_COUPONS } from "./_components/offers";
 
-const TITLE = "GamsGo Promo Code: Up to 85% Off Subscriptions | Nov 2026";
+const TITLE = "GamsGo Promo Code: Up to 85% Off Subscriptions | Dec 2026";
 const DESCRIPTION =
-  "Use a GamsGo promo code and GamsGo discount code to save up to 85% on premium subscriptions or get ChatGPT GPT-5.6 Sol for $5/month. Verified Nov 2026. Shop now.";
+  "Use a GamsGo promo code and GamsGo discount code to save up to 85% on premium subscriptions or get ChatGPT GPT-5.6 Sol for $5/month. Verified Dec 2026. Shop now.";
 const CANONICAL = "https://www.couponsbit.us/stores/gamsgo-discount-code";
 
 export const metadata: Metadata = {
@@ -79,7 +79,6 @@ const storeOffers = GAMSGO_COUPONS.map((coupon, index) => ({
     priceCurrency: "USD",
     price: "0",
     ...(coupon.validTill && { validThrough: coupon.validTill }),
-    ...(coupon.code && { couponCode: coupon.code }),
   },
 }));
 
@@ -94,7 +93,7 @@ const gamsGoSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
     },

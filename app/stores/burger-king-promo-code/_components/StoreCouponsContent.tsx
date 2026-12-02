@@ -108,7 +108,7 @@ export default function BurgerKingCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(52.6k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Stretch your fast-food budget with a Burger King Promo Code featuring verified dining offers in Nov 2026. Top savings include 50% off orders above Rs 199, the $5 Duo Meal Deal, and Whopper Wednesday for just $3.98. Royal Perks members can also earn 2X Crowns on eligible King Jr. Meals and enjoy free fries with qualifying purchases. Looking for a working Burger King Discount Code? These regularly updated deals help you save on burgers, combo meals, family favorites, and limited-time menu specials.
+                      Stretch your fast-food budget with a Burger King Promo Code featuring verified dining offers in Dec 2026. Top savings include 50% off orders above Rs 199, the $5 Duo Meal Deal, and Whopper Wednesday for just $3.98. Royal Perks members can also earn 2X Crowns on eligible King Jr. Meals and enjoy free fries with qualifying purchases. Looking for a working Burger King Discount Code? These regularly updated deals help you save on burgers, combo meals, family favorites, and limited-time menu specials.
                     </p>
                     <a
                       href={STORE_URL}

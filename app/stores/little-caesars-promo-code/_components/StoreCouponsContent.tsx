@@ -109,7 +109,7 @@ export default function LittleCaesarsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(27.9k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Feed the whole family for less with the latest Little Caesars promo code offers in Nov 2026. Enjoy 20% off select menu categories, order two large pizzas for just $4.99 each, or save $5 on orders of $30 or more. You can also claim free Crazy Puffs with a qualifying pizza purchase and discounts on delivery orders. Our verified codes are regularly updated, helping you save on pizzas, sides, and combo meals with confidence.
+                      Feed the whole family for less with the latest Little Caesars promo code offers in Dec 2026. Enjoy 20% off select menu categories, order two large pizzas for just $4.99 each, or save $5 on orders of $30 or more. You can also claim free Crazy Puffs with a qualifying pizza purchase and discounts on delivery orders. Our verified codes are regularly updated, helping you save on pizzas, sides, and combo meals with confidence.
                     </p>
                     <a
                       href={STORE_URL}

@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import DellCouponsContent from "./_components/StoreCouponsContent";
 import { DELL_COUPONS } from "./_components/offers";
 
-const TITLE = "Dell Discount Code: $1,700 Off + $1,100 Off XPS | Nov 2026";
+const TITLE = "Dell Discount Code: $1,700 Off + $1,100 Off XPS | Dec 2026";
 const DESCRIPTION =
-  "Save up to $1,700 with the latest Dell discount code. Get up to $1,100 off Dell XPS laptops plus verified deals on PCs, gaming, and accessories this Nov 2026.";
+  "Save up to $1,700 with the latest Dell discount code. Get up to $1,100 off Dell XPS laptops plus verified deals on PCs, gaming, and accessories this Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/dell-discount-code",
-    title: "Dell Discount Code: $1,700 OFF Gaming Sale + Saves $750 on Laptopss | Nov 2026",
+    title: "Dell Discount Code: $1,700 OFF Gaming Sale + Saves $750 on Laptopss | Dec 2026",
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
@@ -70,7 +70,7 @@ const dellSchema = {
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

@@ -5,10 +5,10 @@ import { SAMSUNG_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Samsung Discount Code: Up to 60% OFF Accessories | Nov 2026",
+    absolute: "Samsung Discount Code: Up to 60% OFF Accessories | Dec 2026",
   },
   description:
-    "Save with Samsung Promo Code and Samsung Discount Code. Get 60% off accessories and save $1,400 on OLED TVs. Verified Nov 2026 deals.",
+    "Save with Samsung Promo Code and Samsung Discount Code. Get 60% off accessories and save $1,400 on OLED TVs. Verified Dec 2026 deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/samsung-promo-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/samsung-promo-code",
-    title: "Samsung Discount Code: Up to 60% OFF Accessories | Nov 2026",
+    title: "Samsung Discount Code: Up to 60% OFF Accessories | Dec 2026",
     description:
-      "Save with Samsung Promo Code and Samsung Discount Code. Get 60% off accessories and save $1,400 on OLED TVs. Verified Nov 2026 deals.",
+      "Save with Samsung Promo Code and Samsung Discount Code. Get 60% off accessories and save $1,400 on OLED TVs. Verified Dec 2026 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Samsung Discount Code: Up to 60% OFF Accessories | Nov 2026",
+    title: "Samsung Discount Code: Up to 60% OFF Accessories | Dec 2026",
     description:
-      "Save with Samsung Promo Code and Samsung Discount Code. Get 60% off accessories and save $1,400 on OLED TVs. Verified Nov 2026 deals.",
+      "Save with Samsung Promo Code and Samsung Discount Code. Get 60% off accessories and save $1,400 on OLED TVs. Verified Dec 2026 deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1788868873/samsung-logo_o6jp7u.webp"],
     site: "@couponsbit",
   },
@@ -76,12 +76,12 @@ const samsungSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/samsung-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/samsung-promo-code",
-      name: "Samsung Discount Code: Up to 60% OFF Accessories | Nov 2026",
+      name: "Samsung Discount Code: Up to 60% OFF Accessories | Dec 2026",
       description:
-        "Save with Samsung Promo Code and Samsung Discount Code. Get 60% off accessories and save $1,400 on OLED TVs. Verified Nov 2026 deals.",
+        "Save with Samsung Promo Code and Samsung Discount Code. Get 60% off accessories and save $1,400 on OLED TVs. Verified Dec 2026 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/samsung-promo-code#breadcrumb" },
     },

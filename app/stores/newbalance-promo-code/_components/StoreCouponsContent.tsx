@@ -167,7 +167,7 @@ export default function NewBalanceCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(3.8k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
-                      Step into bigger savings with a New Balance promo code and shop top footwear and apparel deals in Nov 2026. Verified offers include up to 70% off selected shoes, up to 60% off footwear, and 15% off your first online order when you subscribe. Looking for a discount code? You can also find up to 53% off apparel and retailer-exclusive savings across sneakers, running shoes, activewear, and accessories with regularly updated deals.
+                      Step into bigger savings with a New Balance promo code and shop top footwear and apparel deals in Dec 2026. Verified offers include up to 70% off selected shoes, up to 60% off footwear, and 15% off your first online order when you subscribe. Looking for a discount code? You can also find up to 53% off apparel and retailer-exclusive savings across sneakers, running shoes, activewear, and accessories with regularly updated deals.
                     </p>
                     <a
                       href={STORE_URL}

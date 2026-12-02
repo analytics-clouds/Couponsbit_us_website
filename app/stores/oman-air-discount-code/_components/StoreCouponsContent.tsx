@@ -205,7 +205,7 @@ export default function OmanAirCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Oman Air Promo Code offers help travelers find verified flight savings, including up to 50% off selected flights with the Oman Air Pass and 25% off eligible Economy and Business Class fares. Oman Air Discount Code deals also feature Chennai to Muscat flights from $165 and Dhaka to Muscat fares from $328. These working Nov 2026 offers cover international routes and flexible cabin options. I recommend checking route availability, travel dates, and fare conditions to secure the best Oman Air booking value.
+                      Oman Air Promo Code offers help travelers find verified flight savings, including up to 50% off selected flights with the Oman Air Pass and 25% off eligible Economy and Business Class fares. Oman Air Discount Code deals also feature Chennai to Muscat flights from $165 and Dhaka to Muscat fares from $328. These working Dec 2026 offers cover international routes and flexible cabin options. I recommend checking route availability, travel dates, and fare conditions to secure the best Oman Air booking value.
                     </p>
                     <div className="flex items-center gap-3 mt-4 mb-2">
                       <a

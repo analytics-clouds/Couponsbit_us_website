@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import VooglamCouponsContent from "./_components/StoreCouponsContent";
 import { VOOGLAM_COUPONS } from "./_components/offers";
 
-const TITLE = "Vooglam Promo Code: Up to 20% Off | Nov 2026";
-const DESCRIPTION = "Save with the latest Vooglam promo code and Vooglam discount code. Get 20% off Charisse Eyeglasses, eyeglasses from $65, and sunglasses from $100 this Nov 2026.";
+const TITLE = "Vooglam Promo Code: Up to 20% Off | Dec 2026";
+const DESCRIPTION = "Save with the latest Vooglam promo code and Vooglam discount code. Get 20% off Charisse Eyeglasses, eyeglasses from $65, and sunglasses from $100 this Dec 2026.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -73,7 +73,7 @@ const vooglamSchema = {
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/vooglam-discount-code#breadcrumb" },
     },

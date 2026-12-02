@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import TargetCouponsContent from "./_components/StoreCouponsContent";
 import { TARGET_COUPONS } from "./_components/offers";
 
-const TITLE = "Target Promo Code: Up to 50% Off Pillows & Bedding | Nov 2026";
+const TITLE = "Target Promo Code: Up to 50% Off Pillows & Bedding | Dec 2026";
 const DESCRIPTION =
-  "Use a Target promo code and Target discount code to save up to 50% on pillows and bedding plus 13% off Sharpie S-Gel Pens for $4.89. Verified Nov 2026 deals. Save now.";
+  "Use a Target promo code and Target discount code to save up to 50% on pillows and bedding plus 13% off Sharpie S-Gel Pens for $4.89. Verified Dec 2026 deals. Save now.";
 
 export const metadata: Metadata = {
   title: {
@@ -72,7 +72,7 @@ const targetSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       datePublished: "2026-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/target-discount-code#breadcrumb" },

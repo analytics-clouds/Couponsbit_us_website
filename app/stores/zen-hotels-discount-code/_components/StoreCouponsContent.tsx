@@ -159,7 +159,7 @@ export default function ZenHotelsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest ZenHotels Discount Code and ZenHotels Promo Code for November 2026. Enjoy $35 OFF eligible hotel bookings made through the ZenHotels app or book hotel stays from just $291. Discover great deals on luxury hotels in New York, Greece, Portugal, Prague, Paris, Milan, and the UK, with stays at top-rated properties like Residence Inn by Marriott JFK, Tivoli Carvoeiro, and Hotel Berna. Browse verified ZenHotels offers and book your next trip for less.
+                      Save more with the latest ZenHotels Discount Code and ZenHotels Promo Code for December 2026. Enjoy $35 OFF eligible hotel bookings made through the ZenHotels app or book hotel stays from just $291. Discover great deals on luxury hotels in New York, Greece, Portugal, Prague, Paris, Milan, and the UK, with stays at top-rated properties like Residence Inn by Marriott JFK, Tivoli Carvoeiro, and Hotel Berna. Browse verified ZenHotels offers and book your next trip for less.
                     </p>
                     <a
                       href="https://emergingtravelinc.pxf.io/c/4303217/3321365/43614?subId1=1015"

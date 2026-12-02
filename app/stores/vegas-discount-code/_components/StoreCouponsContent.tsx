@@ -169,7 +169,7 @@ export default function VegasCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking for the latest Vegas.com promo code? Save up to 35% on Las Vegas hotels, shows, tours, and attractions with verified offers throughout Nov 2026. Enjoy up to 35% off Flamingo Las Vegas stays, 30% off Cirque du Soleil tickets, 19% off Michael Jackson ONE, and discounts on Grand Canyon bus tours and the Titanic: The Artifact Exhibition. Whether you're planning a Vegas vacation or weekend getaway, find the best discount codes, coupons, and limited-time travel deals in one place.
+                      Looking for the latest Vegas.com promo code? Save up to 35% on Las Vegas hotels, shows, tours, and attractions with verified offers throughout Dec 2026. Enjoy up to 35% off Flamingo Las Vegas stays, 30% off Cirque du Soleil tickets, 19% off Michael Jackson ONE, and discounts on Grand Canyon bus tours and the Titanic: The Artifact Exhibition. Whether you're planning a Vegas vacation or weekend getaway, find the best discount codes, coupons, and limited-time travel deals in one place.
                     </p>
                     <a
                       href="https://performance.gotrackier.com/click?campaign_id=3502&pub_id=1015"

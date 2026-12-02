@@ -123,7 +123,7 @@ export default function ViatorCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(19.6k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Travelers can unlock Viator Promo Code savings with 15% off the Valley of Fire and Seven Magic Mountains tour plus Las Vegas experiences starting at $39. Viator Discount Code offers also include Charleston tours from $33, Key West activities from $79, and helicopter night flights from $99. Explore guided adventures, cultural visits, and sightseeing experiences worldwide with these hand-picked deals. Verified codes are updated for Nov 2026, helping travelers find tested savings while planning memorable trips and excursions.
+                      Travelers can unlock Viator Promo Code savings with 15% off the Valley of Fire and Seven Magic Mountains tour plus Las Vegas experiences starting at $39. Viator Discount Code offers also include Charleston tours from $33, Key West activities from $79, and helicopter night flights from $99. Explore guided adventures, cultural visits, and sightseeing experiences worldwide with these hand-picked deals. Verified codes are updated for Dec 2026, helping travelers find tested savings while planning memorable trips and excursions.
                     </p>
                     <a
                       href={STORE_URL}

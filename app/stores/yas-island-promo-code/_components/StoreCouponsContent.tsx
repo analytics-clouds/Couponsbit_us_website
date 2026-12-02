@@ -184,7 +184,7 @@ export default function YasIslandCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(22.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Plan memorable visits with Yas Island Promo Code offers, including Annual Passes from AED 134/month and 25% off dining at selected partner restaurants. Yas Island Discount Code deals also feature 50% off eligible flying and climbing experiences, Diamond Passes for AED 3,295, and Gold Passes for AED 1,795. From theme parks and adventure activities to food perks, these hand-picked deals help visitors save more. Verified codes are updated for Nov 2026, providing tested savings for exciting Yas Island experiences.
+                      Plan memorable visits with Yas Island Promo Code offers, including Annual Passes from AED 134/month and 25% off dining at selected partner restaurants. Yas Island Discount Code deals also feature 50% off eligible flying and climbing experiences, Diamond Passes for AED 3,295, and Gold Passes for AED 1,795. From theme parks and adventure activities to food perks, these hand-picked deals help visitors save more. Verified codes are updated for Dec 2026, providing tested savings for exciting Yas Island experiences.
                     </p>
                     <div className="flex items-center gap-3 mt-4 mb-2">
                       <a
@@ -273,7 +273,7 @@ export default function YasIslandCouponsContent() {
                   <div>
                     <h2 className="text-2xl font-black text-black leading-tight">Yas Island Promo Codes & Offers</h2>
                     <p className="text-gray-500 text-sm font-semibold mt-1">
-                      Showing {filteredCoupons.length} verified offers for Nov 2026
+                      Showing {filteredCoupons.length} verified offers for Dec 2026
                     </p>
                   </div>
 

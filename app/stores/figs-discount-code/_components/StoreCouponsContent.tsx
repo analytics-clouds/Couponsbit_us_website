@@ -122,7 +122,7 @@ export default function FigsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(7.6k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      FIGS Promo Code deals help healthcare professionals save on premium medical apparel, including up to 40% off select scrubs and scrub tops starting at $38. I’ve reviewed these hand-picked offers to highlight 20% student savings, 15% off first orders, and scrub pants from $31.90. FIGS Discount Code offers in Nov 2026 also cover jackets, vests, scrub caps, and everyday workwear. These verified deals make it easier to build a comfortable, professional wardrobe while keeping costs under control.
+                      FIGS Promo Code deals help healthcare professionals save on premium medical apparel, including up to 40% off select scrubs and scrub tops starting at $38. I’ve reviewed these hand-picked offers to highlight 20% student savings, 15% off first orders, and scrub pants from $31.90. FIGS Discount Code offers in Dec 2026 also cover jackets, vests, scrub caps, and everyday workwear. These verified deals make it easier to build a comfortable, professional wardrobe while keeping costs under control.
                     </p>
                     <a
                       href={STORE_URL}

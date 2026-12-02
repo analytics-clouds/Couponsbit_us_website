@@ -5,10 +5,10 @@ import { REST_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Rest Promo Code: 40% Off Cooling Pajamas | Nov 2026",
+    absolute: "Rest Promo Code: 40% Off Cooling Pajamas | Dec 2026",
   },
   description:
-    "Rest Promo Code and Rest Discount Code offer 40% off cooling pajamas plus 30% off bedding. Get verified Nov 2026 savings and shop today.",
+    "Rest Promo Code and Rest Discount Code offer 40% off cooling pajamas plus 30% off bedding. Get verified Dec 2026 savings and shop today.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/rest-discount-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/rest-discount-code",
-    title: "Rest Promo Code: 40% Off Cooling Pajamas | Nov 2026",
+    title: "Rest Promo Code: 40% Off Cooling Pajamas | Dec 2026",
     description:
-      "Rest Promo Code and Rest Discount Code offer 40% off cooling pajamas plus 30% off bedding. Get verified Nov 2026 savings and shop today.",
+      "Rest Promo Code and Rest Discount Code offer 40% off cooling pajamas plus 30% off bedding. Get verified Dec 2026 savings and shop today.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Rest Promo Code: 40% Off Cooling Pajamas | Nov 2026",
+    title: "Rest Promo Code: 40% Off Cooling Pajamas | Dec 2026",
     description:
-      "Rest Promo Code and Rest Discount Code offer 40% off cooling pajamas plus 30% off bedding. Get verified Nov 2026 savings and shop today.",
+      "Rest Promo Code and Rest Discount Code offer 40% off cooling pajamas plus 30% off bedding. Get verified Dec 2026 savings and shop today.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1791978343/restus-logo_qyvz2a.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const restSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/rest-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/rest-discount-code",
-      name: "Rest Promo Code: 40% Off Cooling Pajamas | Nov 2026",
+      name: "Rest Promo Code: 40% Off Cooling Pajamas | Dec 2026",
       description:
-        "Rest Promo Code and Rest Discount Code offer 40% off cooling pajamas plus 30% off bedding. Get verified Nov 2026 savings and shop today.",
+        "Rest Promo Code and Rest Discount Code offer 40% off cooling pajamas plus 30% off bedding. Get verified Dec 2026 savings and shop today.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/rest-discount-code#breadcrumb" },

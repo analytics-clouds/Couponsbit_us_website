@@ -4,10 +4,10 @@ import { VISTAPRINT_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "VistaPrint Promo Code: 40% OFF Calendars + Free Ship | Nov 2026",
+    absolute: "VistaPrint Promo Code: 40% OFF Calendars + Free Ship | Dec 2026",
   },
   description:
-    "VistaPrint Promo Code saves 40% on calendars and offers free shipping on $100+ orders. Use VistaPrint Discount Code deals with verified Nov 2026 savings.",
+    "VistaPrint Promo Code saves 40% on calendars and offers free shipping on $100+ orders. Use VistaPrint Discount Code deals with verified Dec 2026 savings.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/vistaprint-promo-code",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/vistaprint-promo-code",
-    title: "VistaPrint Promo Code: 40% OFF Calendars + Free Ship | Nov 2026",
+    title: "VistaPrint Promo Code: 40% OFF Calendars + Free Ship | Dec 2026",
     description:
-      "VistaPrint Promo Code saves 40% on calendars and offers free shipping on $100+ orders. Use VistaPrint Discount Code deals with verified Nov 2026 savings.",
+      "VistaPrint Promo Code saves 40% on calendars and offers free shipping on $100+ orders. Use VistaPrint Discount Code deals with verified Dec 2026 savings.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "VistaPrint Promo Code: 40% OFF Calendars + Free Ship | Nov 2026",
+    title: "VistaPrint Promo Code: 40% OFF Calendars + Free Ship | Dec 2026",
     description:
-      "VistaPrint Promo Code saves 40% on calendars and offers free shipping on $100+ orders. Use VistaPrint Discount Code deals with verified Nov 2026 savings.",
+      "VistaPrint Promo Code saves 40% on calendars and offers free shipping on $100+ orders. Use VistaPrint Discount Code deals with verified Dec 2026 savings.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1790238446/vista-logo_xyfgde.webp"],
     site: "@couponsbit",
   },
@@ -61,12 +61,12 @@ const vistaprintSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/vistaprint-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/vistaprint-promo-code",
-      name: "VistaPrint Promo Code: 40% OFF Calendars + Free Ship | Nov 2026",
+      name: "VistaPrint Promo Code: 40% OFF Calendars + Free Ship | Dec 2026",
       description:
-        "VistaPrint Promo Code saves 40% on calendars and offers free shipping on $100+ orders. Use VistaPrint Discount Code deals with verified Nov 2026 savings.",
+        "VistaPrint Promo Code saves 40% on calendars and offers free shipping on $100+ orders. Use VistaPrint Discount Code deals with verified Dec 2026 savings.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/vistaprint-promo-code#breadcrumb" },

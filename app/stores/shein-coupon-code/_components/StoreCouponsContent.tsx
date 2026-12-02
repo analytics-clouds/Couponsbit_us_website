@@ -138,7 +138,7 @@ export default function SheinCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(28.9k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Fashion lovers can stretch their budget further with a SHEIN Promo Code packed with limited-time savings in Nov 2026. Verified offers include up to 90% off Super Savings, up to 85% off the Final Bell Sale, and up to 70% off Back to School styles. You'll also find affordable picks like the INAWLY Long Sleeve Top for $11.49 and the BAE Plus Size Floral Camisole for $10.99. Looking for a working SHEIN Discount Code? These regularly updated deals help you save on clothing, beauty, swimwear, and accessories.
+                      Fashion lovers can stretch their budget further with a SHEIN Promo Code packed with limited-time savings in Dec 2026. Verified offers include up to 90% off Super Savings, up to 85% off the Final Bell Sale, and up to 70% off Back to School styles. You'll also find affordable picks like the INAWLY Long Sleeve Top for $11.49 and the BAE Plus Size Floral Camisole for $10.99. Looking for a working SHEIN Discount Code? These regularly updated deals help you save on clothing, beauty, swimwear, and accessories.
                     </p>
                     <a
                       href={STORE_URL}

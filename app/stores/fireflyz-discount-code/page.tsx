@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import { FIREFLYZ_COUPONS } from "./_components/offers";
 import FireflyzCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Firefly Promo Code: 60% OFF Baggage + Extra 5% OFF | Nov 2026";
-const DESCRIPTION = "Save with the latest Firefly Promo code and Firefly discount code. Get up to 60% OFF extra baggage plus an extra 5% OFF Summer Travel flights this Nov 2026.";
+const TITLE = "Firefly Promo Code: 60% OFF Baggage + Extra 5% OFF | Dec 2026";
+const DESCRIPTION = "Save with the latest Firefly Promo code and Firefly discount code. Get up to 60% OFF extra baggage plus an extra 5% OFF Summer Travel flights this Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -75,7 +75,7 @@ const fireflyzSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       datePublished: "2026-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

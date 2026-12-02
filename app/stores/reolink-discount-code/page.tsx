@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import ReolinkCouponsContent from "./_components/StoreCouponsContent";
 import { REOLINK_COUPONS } from "./_components/offers";
 
-const TITLE = "Reolink Discount Code: 50% OFF + $450 OFF | Nov 2026";
+const TITLE = "Reolink Discount Code: 50% OFF + $450 OFF | Dec 2026";
 const DESCRIPTION =
-  "Get the latest Reolink Discount Code and Reolink Promo Code for November 2026. Save up to 50% OFF security cameras and up to $450 OFF selected camera systems.";
+  "Get the latest Reolink Discount Code and Reolink Promo Code for December 2026. Save up to 50% OFF security cameras and up to $450 OFF selected camera systems.";
 
 export const metadata: Metadata = {
   title: {
@@ -81,7 +81,7 @@ const reolinkSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

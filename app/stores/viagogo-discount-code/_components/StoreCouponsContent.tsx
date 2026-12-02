@@ -166,7 +166,7 @@ export default function ViaggogoCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(12k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save on live entertainment with the latest Viagogo Discount Code and Viagogo Promo Code for November 2026. Book event tickets from just $49 or grab World Cup tickets from $120 and Coachella Music Festival tickets from $603. You can also find deals on Westlife concerts, Katseye Governors Ball, Madonna parking passes, sports events, theater shows, and thousands of live experiences worldwide. Browse verified Viagogo offers to secure your seats before tickets sell out.
+                      Save on live entertainment with the latest Viagogo Discount Code and Viagogo Promo Code for December 2026. Book event tickets from just $49 or grab World Cup tickets from $120 and Coachella Music Festival tickets from $603. You can also find deals on Westlife concerts, Katseye Governors Ball, Madonna parking passes, sports events, theater shows, and thousands of live experiences worldwide. Browse verified Viagogo offers to secure your seats before tickets sell out.
                     </p>
                     <a
                       href="https://viagogo.prf.hn/click/camref:1100l4aspY/pubref:1015"

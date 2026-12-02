@@ -5,10 +5,10 @@ import EdibleArrangementsCouponsContent from "./_components/StoreCouponsContent"
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Edible Arrangements Promo Code: Save 25% + Free Shipping | Nov 2026",
+    absolute: "Edible Arrangements Promo Code: Save 25% + Free Shipping | Dec 2026",
   },
   description:
-    "Save with an Edible Arrangements Promo Code and Edible Arrangements Discount Code. Get 25% off select orders with free shipping and $25 off bake platters. Verified Nov 2026.",
+    "Save with an Edible Arrangements Promo Code and Edible Arrangements Discount Code. Get 25% off select orders with free shipping and $25 off bake platters. Verified Dec 2026.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/edible-arrangements-coupon-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/edible-arrangements-coupon-code",
-    title: "Edible Arrangements Promo Code: Save 25% + Free Shipping | Nov 2026",
+    title: "Edible Arrangements Promo Code: Save 25% + Free Shipping | Dec 2026",
     description:
-      "Save with an Edible Arrangements Promo Code and Edible Arrangements Discount Code. Get 25% off select orders with free shipping and $25 off bake platters. Verified Nov 2026.",
+      "Save with an Edible Arrangements Promo Code and Edible Arrangements Discount Code. Get 25% off select orders with free shipping and $25 off bake platters. Verified Dec 2026.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Edible Arrangements Promo Code: Save 25% + Free Shipping | Nov 2026",
+    title: "Edible Arrangements Promo Code: Save 25% + Free Shipping | Dec 2026",
     description:
-      "Save with an Edible Arrangements Promo Code and Edible Arrangements Discount Code. Get 25% off select orders with free shipping and $25 off bake platters. Verified Nov 2026.",
+      "Save with an Edible Arrangements Promo Code and Edible Arrangements Discount Code. Get 25% off select orders with free shipping and $25 off bake platters. Verified Dec 2026.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793338496/edible_arrangements_logo_hcpsvl.webp"],
     site: "@couponsbit",
   },
@@ -75,12 +75,12 @@ const edibleArrangementsSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/edible-arrangements-coupon-code#webpage",
       url: "https://www.couponsbit.us/stores/edible-arrangements-coupon-code",
-      name: "Edible Arrangements Promo Code: Save 25% + Free Shipping | Nov 2026",
+      name: "Edible Arrangements Promo Code: Save 25% + Free Shipping | Dec 2026",
       description:
-        "Save with an Edible Arrangements Promo Code and Edible Arrangements Discount Code. Get 25% off select orders with free shipping and $25 off bake platters. Verified Nov 2026.",
+        "Save with an Edible Arrangements Promo Code and Edible Arrangements Discount Code. Get 25% off select orders with free shipping and $25 off bake platters. Verified Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/edible-arrangements-coupon-code#breadcrumb" },
     },

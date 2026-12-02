@@ -173,7 +173,7 @@ export default function KeralaAyurvedaCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more on natural wellness with the latest Kerala Ayurveda discount code and enjoy up to 20% off eligible products plus an extra 10% off when you use promo code COUNTNEW10. Shop Ayurvedic favorites like Kumkumadi Oil from $27, Shilajit Capsules for $25.95, and Digi Eye Defense for $31.95 at reduced prices. These verified promo code offers are regularly updated for Nov 2026, helping you save on trusted supplements, skincare, and everyday wellness essentials.
+                      Save more on natural wellness with the latest Kerala Ayurveda discount code and enjoy up to 20% off eligible products plus an extra 10% off when you use promo code COUNTNEW10. Shop Ayurvedic favorites like Kumkumadi Oil from $27, Shilajit Capsules for $25.95, and Digi Eye Defense for $31.95 at reduced prices. These verified promo code offers are regularly updated for Dec 2026, helping you save on trusted supplements, skincare, and everyday wellness essentials.
                     </p>
                     <a
                       href="https://keralaayurveda.store/?utm_source=count&utm_medium=affiliate&utm_campaign=February2026"
@@ -280,7 +280,7 @@ export default function KeralaAyurvedaCouponsContent() {
               <div className="top-offers lg:w-[65%]">
                 <div className="mb-10">
                   <h2 className="text-2xl font-black text-black leading-tight">
-                  Use code COUNTNEW10 for 10% OFF | Nov 2026
+                  Use code COUNTNEW10 for 10% OFF | Dec 2026
                   </h2>
 
                 </div>

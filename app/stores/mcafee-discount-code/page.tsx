@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import McafeeCouponsContent from "./_components/StoreCouponsContent";
 import { MCAFEE_COUPONS } from "./_components/offers";
 
-const TITLE = "McAfee Discount Code: Up to 75% Off | Nov 2026";
+const TITLE = "McAfee Discount Code: Up to 75% Off | Dec 2026";
 const DESCRIPTION =
-  "Save up to 75% with the latest McAfee discount code. Get verified deals on Total Protection, antivirus, identity protection, and online security this Nov 2026.";
+  "Save up to 75% with the latest McAfee discount code. Get verified deals on Total Protection, antivirus, identity protection, and online security this Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -91,7 +91,7 @@ const mcafeeSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

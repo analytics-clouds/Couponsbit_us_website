@@ -156,7 +156,7 @@ export default function BamboocoolCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(14.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                     Refresh your wardrobe with the latest BambooCool promo code and enjoy up to 25% off the Summer Collection for a limited time. You can also pick up the BambooCool Men’s Polo Shirt from just $27.29 or save 20% on your first order after signing up. These verified discount code offers are regularly updated for Nov 2026, making it easy to save on breathable underwear, polos, pajamas, and everyday apparel designed for lasting comfort.
+                     Refresh your wardrobe with the latest BambooCool promo code and enjoy up to 25% off the Summer Collection for a limited time. You can also pick up the BambooCool Men’s Polo Shirt from just $27.29 or save 20% on your first order after signing up. These verified discount code offers are regularly updated for Dec 2026, making it easy to save on breathable underwear, polos, pajamas, and everyday apparel designed for lasting comfort.
                     </p>
                     <a
                       href={STORE_URL}

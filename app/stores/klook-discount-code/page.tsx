@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import KlookCouponsContent from "./_components/StoreCouponsContent";
 import { KLOOK_COUPONS } from "./_components/offers";
 
-const TITLE = "Klook Promo Code: Up to 50% Off Klook Pass NYC | Nov 2026";
+const TITLE = "Klook Promo Code: Up to 50% Off Klook Pass NYC | Dec 2026";
 const DESCRIPTION =
-  "Save more with the Klook Promo Code and Klook Discount Code. Get up to 50% off Klook Pass NYC plus Singapore staycations from $130. Verified deals, Nov 2026.";
+  "Save more with the Klook Promo Code and Klook Discount Code. Get up to 50% off Klook Pass NYC plus Singapore staycations from $130. Verified deals, Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -74,11 +74,11 @@ const klookSchema = {
       url: "https://www.couponsbit.us/stores/klook-discount-code",
       name: "Klook Discount Code | Save Up to 50% OFF + Singapore Staycation Deals from Just $130.",
       description:
-        "Use a Klook Discount Code to save up to 50% OFF on NYC attractions, Book amazing Singapore staycations starting from just $130. Book Universal Studios Hollywood tickets from US$80.85 | Nov 2026.",
+        "Use a Klook Discount Code to save up to 50% OFF on NYC attractions, Book amazing Singapore staycations starting from just $130. Book Universal Studios Hollywood tickets from US$80.85 | Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       datePublished: "2026-01-01",
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

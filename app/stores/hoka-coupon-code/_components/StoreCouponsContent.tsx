@@ -128,7 +128,7 @@ export default function HokaCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(8.9k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      HOKA shoppers can unlock better savings with a HOKA Promo Code in Nov 2026, including up to 50% off select sale items and 30% off the Ora Athletic Slide. Explore running shoes, accessories, and cushioned footwear designed for training, recovery, and everyday comfort. Looking for a HOKA Discount Code? We regularly update verified codes and hand-picked deals to help runners and active shoppers find current offers on popular HOKA products.
+                      HOKA shoppers can unlock better savings with a HOKA Promo Code in Dec 2026, including up to 50% off select sale items and 30% off the Ora Athletic Slide. Explore running shoes, accessories, and cushioned footwear designed for training, recovery, and everyday comfort. Looking for a HOKA Discount Code? We regularly update verified codes and hand-picked deals to help runners and active shoppers find current offers on popular HOKA products.
                     </p>
                     <a
                       href={STORE_URL}

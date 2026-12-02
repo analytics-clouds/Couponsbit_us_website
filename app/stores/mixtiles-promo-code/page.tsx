@@ -5,10 +5,10 @@ import MixtilesCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Mixtiles Promo Code: Up to 77% OFF | Nov 2026",
+    absolute: "Mixtiles Promo Code: Up to 77% OFF | Dec 2026",
   },
   description:
-    "Mixtiles Promo Code saves up to 77% on select items and Wild Visuals from $164.25. Mixtiles Discount Code has verified Nov 2026 savings. Shop now.",
+    "Mixtiles Promo Code saves up to 77% on select items and Wild Visuals from $164.25. Mixtiles Discount Code has verified Dec 2026 savings. Shop now.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/mixtiles-promo-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/mixtiles-promo-code",
-    title: "Mixtiles Promo Code: Up to 77% OFF | Nov 2026",
+    title: "Mixtiles Promo Code: Up to 77% OFF | Dec 2026",
     description:
-      "Mixtiles Promo Code saves up to 77% on select items and Wild Visuals from $164.25. Mixtiles Discount Code has verified Nov 2026 savings. Shop now.",
+      "Mixtiles Promo Code saves up to 77% on select items and Wild Visuals from $164.25. Mixtiles Discount Code has verified Dec 2026 savings. Shop now.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Mixtiles Promo Code: Up to 77% OFF | Nov 2026",
+    title: "Mixtiles Promo Code: Up to 77% OFF | Dec 2026",
     description:
-      "Mixtiles Promo Code saves up to 77% on select items and Wild Visuals from $164.25. Mixtiles Discount Code has verified Nov 2026 savings. Shop now.",
+      "Mixtiles Promo Code saves up to 77% on select items and Wild Visuals from $164.25. Mixtiles Discount Code has verified Dec 2026 savings. Shop now.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793338496/mixtiles-logo_xrh8pf.webp"],
     site: "@couponsbit",
   },
@@ -75,12 +75,12 @@ const mixtilesSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/mixtiles-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/mixtiles-promo-code",
-      name: "Mixtiles Promo Code: Up to 77% OFF | Nov 2026",
+      name: "Mixtiles Promo Code: Up to 77% OFF | Dec 2026",
       description:
-        "Mixtiles Promo Code saves up to 77% on select items and Wild Visuals from $164.25. Mixtiles Discount Code has verified Nov 2026 savings. Shop now.",
+        "Mixtiles Promo Code saves up to 77% on select items and Wild Visuals from $164.25. Mixtiles Discount Code has verified Dec 2026 savings. Shop now.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/mixtiles-promo-code#breadcrumb" },
     },

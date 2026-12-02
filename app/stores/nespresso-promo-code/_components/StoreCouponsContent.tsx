@@ -89,7 +89,7 @@ export default function NespressoCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(9.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Nespresso Promo Code offers help coffee lovers save with 20% off CitiZ bundles and a free Essenza Mini machine on qualifying orders. Nespresso Discount Code deals also include 18% off Essenza Mini bundles and Original Line sleeves from ₹4,490. I recommend these verified offers for Nov 2026 shoppers upgrading their coffee setup. Tested deals make it easier to choose machines, capsules, and accessories for daily brewing needs while enjoying better value.
+                      Nespresso Promo Code offers help coffee lovers save with 20% off CitiZ bundles and a free Essenza Mini machine on qualifying orders. Nespresso Discount Code deals also include 18% off Essenza Mini bundles and Original Line sleeves from ₹4,490. I recommend these verified offers for Dec 2026 shoppers upgrading their coffee setup. Tested deals make it easier to choose machines, capsules, and accessories for daily brewing needs while enjoying better value.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors">
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />

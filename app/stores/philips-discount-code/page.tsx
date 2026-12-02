@@ -5,10 +5,10 @@ import { PHILIPS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Philips Promo Code: Up to 70% Off Dining Room Lights | Nov 2026",
+    absolute: "Philips Promo Code: Up to 70% Off Dining Room Lights | Dec 2026",
   },
   description:
-    "Use a Philips promo code and Philips discount code to get up to 70% off dining lights and £120 off Sonicare DiamondClean 9900. Verified Nov 2026 offers. Save now.",
+    "Use a Philips promo code and Philips discount code to get up to 70% off dining lights and £120 off Sonicare DiamondClean 9900. Verified Dec 2026 offers. Save now.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/philips-discount-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/philips-discount-code",
-    title: "Philips Promo Code: Up to 70% Off Dining Room Lights | Nov 2026",
+    title: "Philips Promo Code: Up to 70% Off Dining Room Lights | Dec 2026",
     description:
-      "Use a Philips promo code and Philips discount code to get up to 70% off dining lights and £120 off Sonicare DiamondClean 9900. Verified Nov 2026 offers. Save now.",
+      "Use a Philips promo code and Philips discount code to get up to 70% off dining lights and £120 off Sonicare DiamondClean 9900. Verified Dec 2026 offers. Save now.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Philips Promo Code: Up to 70% Off Dining Room Lights | Nov 2026",
+    title: "Philips Promo Code: Up to 70% Off Dining Room Lights | Dec 2026",
     description:
-      "Use a Philips promo code and Philips discount code to get up to 70% off dining lights and £120 off Sonicare DiamondClean 9900. Verified Nov 2026 offers. Save now.",
+      "Use a Philips promo code and Philips discount code to get up to 70% off dining lights and £120 off Sonicare DiamondClean 9900. Verified Dec 2026 offers. Save now.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1784881809/philips-logo_yuwckz.webp"],
     site: "@couponsbit",
   },
@@ -66,12 +66,12 @@ const philipsSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/philips-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/philips-discount-code",
-      name: "Philips Promo Code: Up to 70% Off Dining Room Lights | Nov 2026",
+      name: "Philips Promo Code: Up to 70% Off Dining Room Lights | Dec 2026",
       description:
-        "Use a Philips promo code and Philips discount code to get up to 70% off dining lights and £120 off Sonicare DiamondClean 9900. Verified Nov 2026 offers. Save now.",
+        "Use a Philips promo code and Philips discount code to get up to 70% off dining lights and £120 off Sonicare DiamondClean 9900. Verified Dec 2026 offers. Save now.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

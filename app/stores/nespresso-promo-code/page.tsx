@@ -5,10 +5,10 @@ import { NESPRESSO_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Nespresso Promo Code: 20% OFF CitiZ Bundle | Nov 2026",
+    absolute: "Nespresso Promo Code: 20% OFF CitiZ Bundle | Dec 2026",
   },
   description:
-    "Nespresso Promo Code saves 20% on CitiZ bundles and includes free Essenza Mini offers. Find Nespresso Discount Code deals with verified Nov 2026 savings.",
+    "Nespresso Promo Code saves 20% on CitiZ bundles and includes free Essenza Mini offers. Find Nespresso Discount Code deals with verified Dec 2026 savings.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/nespresso-promo-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/nespresso-promo-code",
-    title: "Nespresso Promo Code: 20% OFF CitiZ Bundle | Nov 2026",
+    title: "Nespresso Promo Code: 20% OFF CitiZ Bundle | Dec 2026",
     description:
-      "Nespresso Promo Code saves 20% on CitiZ bundles and includes free Essenza Mini offers. Find Nespresso Discount Code deals with verified Nov 2026 savings.",
+      "Nespresso Promo Code saves 20% on CitiZ bundles and includes free Essenza Mini offers. Find Nespresso Discount Code deals with verified Dec 2026 savings.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Nespresso Promo Code: 20% OFF CitiZ Bundle | Nov 2026",
+    title: "Nespresso Promo Code: 20% OFF CitiZ Bundle | Dec 2026",
     description:
-      "Nespresso Promo Code saves 20% on CitiZ bundles and includes free Essenza Mini offers. Find Nespresso Discount Code deals with verified Nov 2026 savings.",
+      "Nespresso Promo Code saves 20% on CitiZ bundles and includes free Essenza Mini offers. Find Nespresso Discount Code deals with verified Dec 2026 savings.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793688836/nespresso-logo_evanwx.webp"],
     site: "@couponsbit",
   },
@@ -68,12 +68,12 @@ const nespressoSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/nespresso-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/nespresso-promo-code",
-      name: "Nespresso Promo Code: 20% OFF CitiZ Bundle | Nov 2026",
+      name: "Nespresso Promo Code: 20% OFF CitiZ Bundle | Dec 2026",
       description:
-        "Nespresso Promo Code saves 20% on CitiZ bundles and includes free Essenza Mini offers. Find Nespresso Discount Code deals with verified Nov 2026 savings.",
+        "Nespresso Promo Code saves 20% on CitiZ bundles and includes free Essenza Mini offers. Find Nespresso Discount Code deals with verified Dec 2026 savings.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-03",
+      dateModified: "2026-12-02",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/nespresso-promo-code#breadcrumb" },

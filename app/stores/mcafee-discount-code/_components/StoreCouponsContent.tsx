@@ -214,7 +214,7 @@ export default function McafeeCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">Ratings</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Looking for the latest McAfee discount code? Save up to 75% on McAfee Total Protection and secure your devices with trusted antivirus, identity theft protection, and online privacy features. Choose from plans for individuals, families, and multiple devices while enjoying verified discounts throughout Nov 2026. Whether you want to protect your PC, Mac, smartphone, or tablet, McAfee delivers comprehensive digital security with powerful threat detection and exclusive offers at affordable prices.
+                      Looking for the latest McAfee discount code? Save up to 75% on McAfee Total Protection and secure your devices with trusted antivirus, identity theft protection, and online privacy features. Choose from plans for individuals, families, and multiple devices while enjoying verified discounts throughout Dec 2026. Whether you want to protect your PC, Mac, smartphone, or tablet, McAfee delivers comprehensive digital security with powerful threat detection and exclusive offers at affordable prices.
                     </p>
                     <div className="flex items-center gap-3 mt-4 mb-2">
                       <a

@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import OmanAirCouponsContent from "./_components/StoreCouponsContent";
 import { OMAN_AIR_COUPONS } from "./_components/offers";
 
-const TITLE = "Oman Air Promo Code: 50% Off Oman Air Pass | Nov 2026";
+const TITLE = "Oman Air Promo Code: 50% Off Oman Air Pass | Dec 2026";
 const DESCRIPTION =
-  "Oman Air Promo Code and Oman Air Discount Code offer up to 50% off flights plus 25% off fares. Get verified Nov 2026 travel deals now.";
+  "Oman Air Promo Code and Oman Air Discount Code offer up to 50% off flights plus 25% off fares. Get verified Dec 2026 travel deals now.";
 
 export const metadata: Metadata = {
   title: {
@@ -94,7 +94,7 @@ const omanAirSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-11-01",
+      dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

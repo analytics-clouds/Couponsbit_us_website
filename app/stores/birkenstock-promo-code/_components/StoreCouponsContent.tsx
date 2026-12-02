@@ -108,7 +108,7 @@ export default function BirkenstockCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(7.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Whether you're shopping for the family or premium styles, a Birkenstock Promo Code can help you save in Nov 2026. Enjoy up to 50% off select little kids' footwear, explore the exclusive 1774 Uerzell Suede collection from $395, or browse men's clogs starting at just $59 for everyday comfort. Wondering if Birkenstock has a Birkenstock Discount Code? We regularly update verified codes and hand-picked deals, making it easy to find the latest offers before you shop.
+                      Whether you're shopping for the family or premium styles, a Birkenstock Promo Code can help you save in Dec 2026. Enjoy up to 50% off select little kids' footwear, explore the exclusive 1774 Uerzell Suede collection from $395, or browse men's clogs starting at just $59 for everyday comfort. Wondering if Birkenstock has a Birkenstock Discount Code? We regularly update verified codes and hand-picked deals, making it easy to find the latest offers before you shop.
                     </p>
                     <a
                       href={STORE_URL}
