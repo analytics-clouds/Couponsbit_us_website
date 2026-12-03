@@ -173,83 +173,42 @@ const stubHubSchema = {
     },
 
     {
-      "@type": "FAQPage",
-      "@id": "https://www.couponsbit.us/stores/stubhub-discount-code#faq",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Does StubHub Have a Coupon Code?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "StubHub may offer promotional codes, discounts, and special offers at different times. Check CouponsBit for currently available StubHub coupon codes before purchasing tickets.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Where Can I Find a StubHub Promo Code?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "You can check CouponsBit for available StubHub promo codes, discount codes, and ticket offers before completing your order.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Is There a Real StubHub Discount Code?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Available promotions can change, so check the current StubHub offers on CouponsBit and review the terms of each deal before using it.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What Can I Buy With StubHub Tickets?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "StubHub offers tickets for concerts, professional and college sports, theater, comedy, festivals, and other live entertainment events.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Can I Find StubHub World Cup Tickets?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "StubHub may have listings for major international sporting events, including World Cup-related events. Availability and pricing can vary significantly depending on the match and demand.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Can I Find StubHub NFL Tickets?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes, StubHub features listings for NFL games. Search by team, matchup, location, or event date to find available tickets.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Can I Find StubHub Concert Tickets?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. StubHub offers tickets for numerous concerts, tours, and music events. Availability depends on the artist, venue, date, and current listings.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Can I Sell Tickets on StubHub?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Eligible ticket holders may be able to list tickets they can no longer use through StubHub's marketplace, subject to the platform's applicable requirements.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Is CouponsBit Free to Use?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. CouponsBit is free to use. You can browse available coupon codes, promotions, and deals across entertainment, travel, fashion, technology, and other categories.",
-          },
-        },
-      ],
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does StubHub offer a first-order discount?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Occasionally. StubHub has run first-time buyer promotions in the past, but these aren't always active. The best way to find one is to create an account and check for a welcome offer in your dashboard or email within the first 24 hours of signing up."
+      }
     },
+    {
+      "@type": "Question",
+      "name": "Can I use a StubHub promo code on any event?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most codes have restrictions — specific event categories, minimum order amounts, or expiration dates. After selecting your tickets and proceeding to payment, look for the field labeled \"Add a gift code or promo code\" and apply it there to see if the discount applies to your order."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is StubHub safe to buy from?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. StubHub is one of the largest ticket resale platforms in the US, operating since 2000. Their FanProtect guarantee means you receive valid tickets or a full refund. Since May 2025, fees are shown upfront before checkout."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the best alternative if I can't find a working code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Compare the all-in price on TickPick (no buyer fees) against StubHub's total. For the same seats, TickPick's fee-free pricing often beats StubHub even without a promo code — especially on higher-priced tickets where the fee gap widens."
+      }
+    }
+  ]
+},
   ],
 };
 

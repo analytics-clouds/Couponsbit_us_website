@@ -402,15 +402,38 @@ export default function ViaggogoCouponsContent() {
                 </div>
 
                 {/* About Card */}
-                <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
-                  <h3 className="text-black font-black text-lg mb-6">About Viagogo</h3>
-                  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
-                   Viagogo is one of the world's largest <Link href="/stores/stubhub-discount-code">ticket resale marketplaces</Link>, allowing users to buy and sell tickets for live events across numerous countries. Founded in 2006, the platform serves millions of customers looking for access to concerts, sporting events, theater performances, comedy shows, festivals, and other live entertainment experiences.
-                  </p>
-                  <a href="https://viagogo.prf.hn/click/camref:1100l4aspY/pubref:1015" target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
-                    Visit Store <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </div>
+                <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
+  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
+    Where to Find a Working Viagogo Coupon Code
+  </h3>
+
+  <ul className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-disc list-inside">
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Verified deal sites</span>{" "}
+      <span className="text-[#2C2C40]">
+        — Sites like Picodi and GrabOn list codes offering up to 15% off bookings, including codes like GET15 for concert tickets. These tend to be the most consistently active.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">New user offers</span>{" "}
+      <span className="text-[#2C2C40]">
+        — Some viagogo discount codes apply to first-time customers only — check whether the code you have is restricted before you try it at checkout.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Event-specific promotions</span>{" "}
+      <span className="text-[#2C2C40]">
+        — viagogo occasionally runs discounts tied to specific events or categories, like motorsports or theater. These usually have short windows and are worth checking right before you buy.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Cashback portals</span>{" "}
+      <span className="text-[#2C2C40]">
+        — Picodi offers around 1.8% cashback on viagogo purchases, which isn't a code but effectively reduces your total on every order.
+      </span>
+    </li>
+  </ul>
+</div>
 
                 {/* Categories Card */}
                 <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
@@ -435,56 +458,47 @@ export default function ViaggogoCouponsContent() {
                    <Link href="/categories" className="block mt-6 text-[#056bfa] font-black text-[11px] uppercase tracking-widest hover:underline">View All Categories →</Link>
                 </div>
 
-              <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
-  <h3 className="text-black font-black text-lg mb-8">What Can You Buy on Viagogo?</h3>
+                <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
+  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
+    Is Viagogo Legit? What US Buyers Should Know
+  </h3>
 
-  <div className="space-y-8">
-    {[
-      {
-        icon: Music,
-        title: "Concert Tickets",
-        sub: "Find tickets for major music tours, live concerts, arena shows, and performances from popular artists around the world."
-      },
-      {
-        icon: Trophy,
-        title: "Sports Tickets",
-        sub: "Purchase tickets for professional and collegiate sporting events, including football, basketball, baseball, soccer, tennis, motorsports, and more."
-      },
-      {
-        icon: Theater,
-        title: "Theater Tickets",
-        sub: "Browse tickets for Broadway productions, musicals, plays, and performing arts events."
-      },
-      {
-        icon: Tent,
-        title: "Festival Tickets",
-        sub: "Secure access to music festivals, cultural events, and seasonal celebrations."
-      },
-      {
-        icon: Laugh,
-        title: "Comedy Shows",
-        sub: "Discover tickets for stand-up comedy performances and live entertainment events."
-      },
-      {
-        icon: Sparkles,
-        title: "Special Events",
-        sub: "Viagogo also offers tickets for various live experiences, exhibitions, family events, and entertainment attractions."
-      }
-    ].map((item, i) => (
-      <div key={item.title} className="flex gap-4 items-start text-justify">
-        <div className="w-10 h-10 shrink-0 bg-[#e8f6f8] rounded-2xl flex items-center justify-center text-[#056bfa]">
-          <item.icon className="w-5 h-5" />
-        </div>
-        <div>
-          <p className="text-black font-black text-sm leading-tight mb-2">{item.title}</p>
-          <p className="text-gray-500 font-medium text-[11px] leading-relaxed">
-            {item.sub}
-          </p>
-        </div>
-      </div>
-    ))}
+  <div className="space-y-2 text-xs font-semibold text-[#2C2C40] leading-relaxed mb-4">
+    <p>
+      viagogo is a legal, operational ticket resale platform founded in 2006, now part of the same company that owns StubHub. It has a 100% order guarantee — if your tickets are invalid, they will replace them or refund you.
+    </p>
+    <p>
+      That said, buyer experiences vary widely. viagogo holds a 3.4 "Average" rating on Trustpilot, with reviews ranging from smooth transactions to unresolved disputes over invalid tickets and fee transparency.
+    </p>
+    <p className="font-extrabold text-[#1A1A2E] pt-1">
+      Common issues reported by buyers:
+    </p>
   </div>
+
+  <ul className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-disc list-inside mb-4">
+    <li className="leading-relaxed">
+      <span className="text-[#2C2C40]">
+        Tickets arriving close to the event date (sometimes within 24 hours)
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="text-[#2C2C40]">
+        The site can appear to be an official ticket provider, which sometimes misleads buyers into thinking they're purchasing at face value
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="text-[#2C2C40]">
+        Refund disputes when sellers don't deliver
+      </span>
+    </li>
+  </ul>
+
+  <p className="pt-3.5 border-t border-[#E8E8F0] text-xs font-semibold text-[#2C2C40] leading-relaxed">
+    <span className="font-extrabold text-[#1A1A2E]">What works in your favor:</span> viagogo's buyer guarantee does cover invalid tickets. Customer support has been able to source replacement tickets within minutes in some cases. If you need to pursue a refund and support isn't responsive, a chargeback through your card issuer is a documented path that buyers have used successfully.
+  </p>
 </div>
+
+              
               </div>
 
             </div>
@@ -525,206 +539,260 @@ export default function ViaggogoCouponsContent() {
         <section className="py-24 bg-[#f5f5f5]">
   <div className="container mx-auto px-4 max-w-7xl">
     <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
-      {/* Left: Text Content */}
-      <div className="prose max-w-none text-justify">
+
+      {/* Main Content Column */}
+      <div className="prose max-w-none">
+        
+        {/* Main Title - Top Heading in H2 */}
         <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-          Viagogo Coupon Codes, Promo Codes & Event Ticket Deals 2026
+          Viagogo Promo Code (December 2026) — What to Know Before You Buy
         </h2>
 
-        <div className="my-12 overflow-x-auto rounded-[24px] border-2 border-gray-100 bg-white shadow-sm">
-  <table className="w-full text-left border-collapse min-w-[850px]">
-    <thead>
-      <tr className="bg-[#056BFA] rounded-tl-[24px] rounded-tr-[24px] rounded-bl-none rounded-br-none">
-        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider rounded-l-xl">Offer</th>
-        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Discount / Price</th>
-        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Eligibility</th>
-        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Key Conditions</th>
-        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider rounded-r-xl">Applicable On</th>
-      </tr>
-    </thead>
-    <tbody className="text-gray-600 font-bold text-[14px]">
-      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-        <td className="p-5 text-black font-black align-middle max-w-[220px]">Coachella Music Festival Tickets</td>
-        <td className="p-5 text-[#056BFA] font-black align-middle">Starting At $603</td>
-        <td className="p-5 text-gray-500 align-middle">All Users</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Limited-time festival deal</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Coachella at Empire Polo Field, California</td>
-      </tr>
-      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-        <td className="p-5 text-black font-black align-middle max-w-[220px]">Katseye Tickets – Governors Ball Festival</td>
-        <td className="p-5 text-[#056BFA] font-black align-middle">Starting At $332</td>
-        <td className="p-5 text-gray-500 align-middle">All Users</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Valid for event dates June 5–7</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Governors Ball Festival at Corona Park, Flushing Meadows, NY</td>
-      </tr>
-      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-        <td className="p-5 text-black font-black align-middle max-w-[220px]">World Cup Tickets – United States vs Paraguay</td>
-        <td className="p-5 text-[#056BFA] font-black align-middle">Starting At $120</td>
-        <td className="p-5 text-gray-500 align-middle">All Users</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Subject to ticket availability</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[240px]">World Cup match tickets</td>
-      </tr>
-      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-        <td className="p-5 text-black font-black align-middle max-w-[220px]">Westlife Tickets</td>
-        <td className="p-5 text-[#056BFA] font-black align-middle">Starting At $109</td>
-        <td className="p-5 text-gray-500 align-middle">All Users</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Limited seats available</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Westlife concerts in Indonesia, Hong Kong & Singapore</td>
-      </tr>
-      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-        <td className="p-5 text-black font-black align-middle max-w-[220px]">Concert Tickets</td>
-        <td className="p-5 text-[#056BFA] font-black align-middle">Starting At $49</td>
-        <td className="p-5 text-gray-500 align-middle">All Users</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Limited-time concert offer</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Concerts featuring Blackpink, Madonna & Westlife</td>
-      </tr>
-      <tr className="hover:bg-gray-50/50 transition-colors">
-        <td className="p-5 text-black font-black align-middle max-w-[220px]">Madonna Parking Passes</td>
-        <td className="p-5 text-[#056BFA] font-black align-middle">Starting At $65</td>
-        <td className="p-5 text-gray-500 align-middle">All Users</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Garage & underground parking available</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Parking for Madonna concerts</td>
-      </tr>
-    </tbody>
-  </table>
+        <div className="text-gray-600 font-normal leading-relaxed space-y-6">
+          <p>
+            Updated: December 3, 2026 | By Couponsbit
+          </p>
+
+          <p>
+            A viagogo promo code gives you a percentage off your ticket order at checkout. Codes of 10% to 15% off do circulate on third-party sites, and viagogo has an official promo code field at checkout. That said, most codes found online have restrictions — specific event categories, minimum spend, or first-time buyer eligibility — and many expire quickly. Here&apos;s how to use one and what to watch for.
+          </p>
+
+          <div className="my-12 overflow-hidden rounded-[24px] border-2 border-gray-100 bg-white shadow-sm">
+  <div className="overflow-x-auto">
+    <table className="w-full text-left border-collapse min-w-[850px]">
+      <thead>
+        <tr className="bg-[#056BFA]">
+          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Offer</th>
+          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Discount</th>
+          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Eligibility</th>
+          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Key Conditions</th>
+          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Applicable On</th>
+        </tr>
+      </thead>
+      <tbody className="text-gray-600 font-bold text-[14px]">
+        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">Concert Tickets</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">From $49</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
+          <td className="p-5 text-gray-500 align-middle">Starting price; subject to availability</td>
+          <td className="p-5 text-gray-500 align-middle">Selected live concert tickets</td>
+        </tr>
+        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">Madonna Parking Passes</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">From $65</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
+          <td className="p-5 text-gray-500 align-middle">Starting pass price; limited spots</td>
+          <td className="p-5 text-gray-500 align-middle">Event parking passes for Madonna shows</td>
+        </tr>
+        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">Westlife Concert Tickets</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">From $109</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
+          <td className="p-5 text-gray-500 align-middle">Starting price; select dates & seating</td>
+          <td className="p-5 text-gray-500 align-middle">Westlife live concert tickets</td>
+        </tr>
+        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">World Cup Tickets</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">From $120</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
+          <td className="p-5 text-gray-500 align-middle">Starting price; subject to match availability</td>
+          <td className="p-5 text-gray-500 align-middle">International football World Cup tickets</td>
+        </tr>
+        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">Katseye Governors Ball</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">From $332</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
+          <td className="p-5 text-gray-500 align-middle">Starting price; limited festival passes</td>
+          <td className="p-5 text-gray-500 align-middle">Governors Ball music festival tickets</td>
+        </tr>
+        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">Coachella Music Festival</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">From $603</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
+          <td className="p-5 text-gray-500 align-middle">Starting price; subject to pass availability</td>
+          <td className="p-5 text-gray-500 align-middle">Coachella music festival passes</td>
+        </tr>
+        <tr className="hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">Concerts, Festivals & Global Events</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">Special Offers</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
+          <td className="p-5 text-gray-500 align-middle">Limited time; availability varies by event</td>
+          <td className="p-5 text-gray-500 align-middle">Concerts, festivals, sports & global live events</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
-          <p>
-            Looking for the latest <strong>Viagogo coupon codes, promo codes, and ticket deals</strong>? You've come to the right place. At Couponsbit, we help fans save on concert tickets, sports events, theater shows, festivals, and live entertainment experiences with verified Viagogo discounts and promotional offers.
-          </p>
-          <p>
-            Whether you're trying to secure tickets to a sold-out concert, a championship game, a Broadway show, or <Link href="/stores/klook-discount-code" className="text-[#056bfa] hover:underline">a major festival</Link>, Viagogo provides access to a global ticket marketplace where buyers and sellers can connect. Before purchasing your next event ticket, check Couponsbit for the latest Viagogo deals and savings opportunities.
-          </p>
+          <div>
+            <div className="space-y-4 text-slate-700">
+              <h3 className="text-xl font-black text-[#056bfa] mb-4">
+                How to Use a Viagogo Discount Code
+              </h3>
 
-          <div className="space-y-4">
-            <h3 className="text-xl font-black text-[#056bfa] mb-4">Know More About Viagogo</h3>
+              <ol className="list-decimal pl-6 space-y-2">
+                <li>Go to viagogo.com and find the event and tickets you want.</li>
+                <li>Click &quot;Buy&quot; on your selected seats.</li>
+                <li>On the checkout page, look for the promo code or gift code field.</li>
+                <li>Paste your code and click Apply — the discount should appear in your order total.</li>
+                <li>Review the full price, including all fees, before confirming.</li>
+                <li>Complete payment.</li>
+              </ol>
 
-            <p>
-              The marketplace operates in multiple languages and currencies, helping fans access tickets for events around the globe. Viagogo provides a platform where ticket holders can resell tickets they can no longer use, while buyers gain access to a wider inventory of event tickets.
-            </p>
-            <p>
-              Viagogo offers access to millions of event listings and provides customer support, security checks, transparent pricing information, and a buyer guarantee program designed to enhance confidence when purchasing tickets through the platform.
-            </p>
-            <p>
-              At Couponsbit, we help shoppers discover the latest Viagogo coupon codes, promo codes, and ticket deals to make live entertainment more affordable.
-            </p>
-          </div>
+              <p>
+                If a code doesn&apos;t apply, check whether it&apos;s restricted to new accounts, a specific event category (concerts, sports, theater), or a minimum order amount. viagogo typically allows one promotional code per order.
+              </p>
 
+              <hr className="my-6 border-slate-200" />
 
+              <h3 className="text-xl font-black text-[#056bfa] mb-4">
+                Understanding Viagogo&apos;s Fee Structure
+              </h3>
 
-          {/* How to Use Array Map */}
-          <div className="space-y-8 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-12">
-            <h3 className="text-xl font-black text-[#056bfa] mb-8">How to Use a Viagogo Coupon Code</h3>
-            <div className="space-y-6">
-              {[
-                "Step 1: Browse Available Viagogo Deals — Visit the Viagogo page on Couponsbit and explore current discounts, promo codes, and ticket offers.",
-                "Step 2: Select an Offer — Choose the promotion that best fits your ticket purchase.",
-                "Step 3: Copy the Coupon Code — Reveal and copy the coupon code if one is available.",
-                "Step 4: Visit Viagogo — Search for your desired event and select available tickets.",
-                "Step 5: Apply the Promo Code — Enter the coupon code during checkout and confirm that the discount has been applied.",
-                "Step 6: Complete Your Purchase — Finalize your order and prepare for your upcoming event."
-              ].map((step, i) => (
-                <div key={i} className="flex gap-6 items-start">
-                  <div className="w-10 h-10 shrink-0 bg-[#056bfa] text-white font-black rounded-2xl flex items-center justify-center shadow-lg shadow-teal-100 italic">
-                    {i + 1}
-                  </div>
-                  <p className="text-gray-700 font-bold leading-normal mt-2 leading-relaxed">{step}</p>
-                </div>
-              ))}
-            </div>
-          </div>
+              <p>
+                This is the part most coupon pages skip entirely — and it&apos;s the number that actually determines your total.
+              </p>
 
-          <div className="space-y-4">
-            <h3 className="text-xl font-black text-[#056bfa] mb-4">Best Ways to Save on Viagogo</h3>
-            <p><strong>Check Couponsbit Before Buying:</strong> Always browse Couponsbit before purchasing tickets to find the latest Viagogo promo codes and special offers.</p>
-            <p><strong>Compare Seating Options:</strong> Different sections within the same venue may offer significant price differences while still providing a great event experience.</p>
-            <p><strong>Book Early:</strong> For high-demand events, purchasing tickets earlier may help you find better availability and pricing.</p>
-            <p><strong>Monitor Event Pricing:</strong> Ticket prices on resale marketplaces can fluctuate based on demand, availability, and event popularity.</p>
-            <p><strong>Look for Seasonal Promotions:</strong> Watch for savings opportunities during: Black Friday, Cyber Monday, Holiday Promotions, Summer Entertainment Sales, Back-to-School Events, New Year Deals.</p>
-          </div>
+              <p>
+                viagogo is a secondary ticket marketplace, meaning sellers set their own prices on top of the face value. The platform then adds a service fee at checkout. On a ticket priced around €160, buyers have reported fees of approximately €70 added at checkout — a significant addition to the listed price.
+              </p>
 
-          <div className="space-y-4">
-            <h3 className="text-xl font-black text-[#056bfa] mb-4">Why Fans Use Viagogo</h3>
-            <p><strong>Global Ticket Marketplace:</strong> Viagogo operates internationally and offers access to live events around the world.</p>
-            <p><strong>Wide Event Selection:</strong> The platform features tickets for concerts, sports, theater, festivals, and entertainment events.</p>
-            <p><strong>Ticket Resale Flexibility:</strong> Users who can no longer attend an event may have the option to resell their tickets through the marketplace.</p>
-            <p><strong>Multiple Currency and Language Support:</strong> The platform serves customers across numerous regions and countries.</p>
-            <p><strong>Buyer Protection Features:</strong> Viagogo advertises security checks, customer support, transparent pricing, and a 100% order guarantee program.</p>
-          </div>
+              <p>
+                A 10% promo code on a heavily marked-up resale ticket may still leave you paying more than face value elsewhere. Always check the all-in price before applying any code, and compare against the event&apos;s official ticketing source first.
+              </p>
 
-          <div className="space-y-4 bg-amber-50/50 p-8 rounded-[32px] border border-amber-100 my-8">
-            <h3 className="text-xl font-black text-black mb-4">Important Things to Know Before Buying</h3>
-            <p className="text-sm">
-              Because Viagogo operates as a resale marketplace, ticket prices may be above or below the original face value depending on market demand. Buyers should carefully review ticket details, seating information, transfer requirements, and event policies before completing a purchase.
-            </p>
-            <p className="text-sm mt-3">
-              It's also important to understand that experiences with resale marketplaces can vary. While many customers successfully receive valid tickets, consumer organizations and regulators in several countries have raised concerns over pricing transparency and resale practices over the years.
-            </p>
-          </div>
+              <hr className="my-6 border-slate-200" />
 
-          <div className="space-y-4">
-            <h3 className="text-xl font-black text-[#056bfa] mb-4">Why Use Couponsbit for Viagogo Deals?</h3>
-            <p><strong>Verified Discounts:</strong> We regularly update available Viagogo offers to help users find current savings opportunities.</p>
-            <p><strong>Convenient Savings:</strong> Find ticket deals, promo codes, and event discounts in one place.</p>
-            <p><strong>Completely Free:</strong> Couponsbit is free to use and helps shoppers save on travel, entertainment, technology, shopping, and more.</p>
-            <p><strong>Updated Promotions:</strong> Our team continuously monitors available offers to help users discover relevant savings.</p>
-          </div>
+              <h3 className="text-xl font-black text-[#056bfa] mb-4">
+                Viagogo vs. Alternatives: A Practical Comparison
+              </h3>
 
-          <div className="space-y-4">
-            <h3 className="text-xl font-black text-[#056bfa] mb-4">Get More Access to Live Events for Less</h3>
-            <p>Whether you're searching for concert tickets, sports events, theater performances, comedy shows, or major festivals, Viagogo provides access to a wide range of live entertainment experiences around the world.</p>
-            <p>Before completing your purchase, visit Couponsbit to explore the latest Viagogo coupon codes, promo codes, and ticket deals. With verified discounts and regularly updated offers, Couponsbit helps you enjoy more live events while keeping your entertainment budget under control.</p>
-          </div>
-
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
-        </div>
-
-        <button
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-        >
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
-
-        {/* FAQs Accordion */}
-        <div className="faq-section mt-20 space-y-4">
-          <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h3>
-          {[
-            { q: "Does Viagogo offer coupon codes?", a: "Yes. Viagogo occasionally offers promotional discounts, special offers, and event-related savings opportunities." },
-            { q: "Where can I find Viagogo promo codes?", a: "You can find the latest Viagogo coupon codes and ticket deals directly on Couponsbit." },
-            { q: "Is Viagogo a ticket marketplace?", a: "Yes. Viagogo operates as a ticket resale marketplace where buyers and sellers can exchange event tickets." },
-            { q: "What types of events are available on Viagogo?", a: "The platform offers tickets for concerts, sports events, theater productions, comedy shows, festivals, and other live entertainment experiences." },
-            { q: "Does Viagogo provide a buyer guarantee?", a: "Viagogo advertises a 100% order guarantee and customer support for ticket purchases made through its platform." },
-            { q: "Is Couponsbit free to use?", a: "Absolutely. Couponsbit is completely free and helps users discover verified coupon codes, discounts, and promotional offers." }
-          ].map((faq, i) => (
-            <div key={i} className="bg-white rounded-[32px] overflow-hidden border border-[#f0f0f0] shadow-sm transition-all duration-300">
-              <button
-                onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                className="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-[#fcfcfc] transition-colors"
-              >
-                <span className="text-black font-black text-base">{faq.q}</span>
-                <div className={cn("bg-[#f0f0f0] p-2 rounded-xl transition-all", openFaq === i && "bg-[#056bfa] rotate-180")}>
-                  <ChevronDown className={cn("w-4 h-4 text-gray-500", openFaq === i && "text-white")} />
-                </div>
-              </button>
-              <div className={cn("overflow-hidden transition-all duration-300 px-8 bg-white", openFaq === i ? "max-h-60 pb-8 opacity-100" : "max-h-0 opacity-0 pb-0")}>
-                <p className="text-gray-500 font-bold text-sm leading-relaxed pt-2 border-t border-[#f0f0f0]">{faq.a}</p>
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#056bfa] text-white">
+                      <th className="p-4 font-bold">Platform</th>
+                      <th className="p-4 font-bold">Ticket Type</th>
+                      <th className="p-4 font-bold">Buyer Guarantee</th>
+                      <th className="p-4 font-bold">Fee Transparency</th>
+                      <th className="p-4 font-bold">Promo Codes</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">viagogo</td>
+                      <td className="p-4">Resale only</td>
+                      <td className="p-4">Yes (100% guarantee)</td>
+                      <td className="p-4">Fees shown at checkout</td>
+                      <td className="p-4">Yes, limited</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">StubHub</td>
+                      <td className="p-4">Resale only</td>
+                      <td className="p-4">Yes (FanProtect)</td>
+                      <td className="p-4">Full price shown upfront</td>
+                      <td className="p-4">Account-specific</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">SeatGeek</td>
+                      <td className="p-4">Resale + primary</td>
+                      <td className="p-4">Yes</td>
+                      <td className="p-4">All-in pricing displayed</td>
+                      <td className="p-4">Occasional codes</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Ticketmaster</td>
+                      <td className="p-4">Primary + resale</td>
+                      <td className="p-4">Yes</td>
+                      <td className="p-4">Full price shown upfront</td>
+                      <td className="p-4">Rare</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">TickPick</td>
+                      <td className="p-4">Resale only</td>
+                      <td className="p-4">Yes + BestPrice match</td>
+                      <td className="p-4">No buyer fees at all</td>
+                      <td className="p-4">N/A — no fees</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
+
+              <p>
+                If you&apos;re considering viagogo specifically for a US event, check whether the same event is available on StubHub or SeatGeek first. For sold-out or international events where options are limited, viagogo&apos;s global inventory is its main advantage.
+              </p>
             </div>
-          ))}
+          </div>
+
+          <hr className="my-10 border-gray-200" />
+
+          {/* FAQs Section Header in H3 */}
+          <h3 className="text-2xl font-black text-black mt-16 mb-8">
+            Frequently Asked Questions
+          </h3>
+
+          {/* FAQ List */}
+          <div className="space-y-4">
+            
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Does viagogo have a first-time buyer discount?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Some codes are restricted to first-time customers — if you&apos;re a new user, it&apos;s worth trying a first-order code at checkout before assuming it won&apos;t work. These offers aren&apos;t always publicly announced.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Why isn&apos;t my viagogo promo code working?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Some sites list codes that have no active discount field on the viagogo checkout, particularly in certain regions. If the code field isn&apos;t visible or the code doesn&apos;t apply, it may be region-locked, expired, or tied to a specific event category your order doesn&apos;t match.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Does viagogo guarantee my tickets?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Yes. viagogo&apos;s buyer guarantee covers you if tickets are invalid or don&apos;t arrive. If that happens, they will provide replacement tickets or a full refund. Document everything — save confirmation emails and any support chat transcripts if you need to follow up.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Is it safe to buy tickets on viagogo for US events?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                viagogo is a functioning marketplace, not a scam site. The risks are the same as with any secondary market: prices above face value, late ticket delivery, and occasional fulfillment issues. Using a credit card gives you chargeback protection as a backup if the guarantee process stalls.
+              </p>
+            </div>
+
+          </div>
+
+          <hr className="my-10 border-gray-200" />
+
+          <p>
+            A viagogo promo code can take a real amount off a ticket order — 10% to 15% on a $200 ticket is worth having. Just go in knowing the all-in price before the code, and compare it to what the same event costs on the primary market or a competing resale site. That two-step check is what separates a good deal from one that only looks like one.
+          </p>
+
+          <p>
+            Couponsbit tracks active ticket offers for US shoppers. Last verified: December 2026.
+          </p>
+
         </div>
       </div>
 
-      {/* Sidebar */}
+      {/* Sidebar Column */}
       <div className="space-y-10">
-        {/* Box 1: Popular Searches */}
-        <div className="bg-[#e8f6f8] rounded-[40px] p-10 border border-[#056bfa]/5">
-          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">Popular Viagogo Searches</h3>
+        <div className="bg-[#e8f8f6] rounded-[40px] p-10 border border-[#056bfa]/5">
+          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
+            Popular Viagogo Searches
+          </h3>
           <div className="flex flex-wrap gap-2.5">
-            {["Viagogo Concerts", "Viagogo Sports", "Viagogo Theater", "Viagogo Comedy", "Viagogo Promo Code", "Viagogo Ticket Deals", "Viagogo Festivals", "Viagogo Offers"].map(tag => (
+            {["Viagogo Coupons", "Concert Tickets", "Sports Tickets", "Buyer Guarantee", "Resale Tickets", "Event Deals", "CouponsBit Home"].map(tag => (
               <span
                 key={tag}
                 className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#056bfa] uppercase tracking-widest shadow-sm border border-white"
@@ -734,32 +802,11 @@ export default function ViaggogoCouponsContent() {
             ))}
           </div>
         </div>
-
-        {/* Box 2: Today's Top Deals */}
-        <div className="bg-white rounded-[40px] p-10 border-2 border-[#f0f0f0] shadow-sm">
-          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">Today's Top Viagogo Deals</h3>
-          <div className="space-y-6">
-            {VIAGOGO_COUPONS.slice(0, 5).map((coupon, i) => (
-              <div key={i} className="flex items-center gap-4 group cursor-pointer">
-                <div className="w-12 h-12 bg-[#f8fafc] rounded-2xl flex items-center justify-center text-[#056bfa] font-black text-xl italic shadow-inner">V</div>
-                <div className="flex-1 min-w-0">
-                  <p className="text-black font-black text-[11px] uppercase tracking-widest leading-none group-hover:text-[#056bfa] transition-colors">
-                    {coupon.topLabel} {coupon.mainValue} {coupon.offText}
-                  </p>
-                  <p className="text-gray-600 font-medium text-[12px] truncate leading-none mt-0.5 normal-case">{coupon.description}</p>
-                </div>
-                <a href="https://viagogo.prf.hn/click/camref:1100l4aspY/pubref:1015" target="_blank" rel="nofollow noopener noreferrer" aria-label={`Get Viagogo deal: ${coupon.topLabel} ${coupon.mainValue}`} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
-              </div>
-            ))}
-          </div>
-        </div>
       </div>
+
     </div>
   </div>
 </section>
-
-
-
         
       </main>
 

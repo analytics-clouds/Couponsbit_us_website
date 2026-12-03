@@ -125,7 +125,7 @@ export default function StubHubCouponsContent() {
 
       {/* Toast Notification */}
       <div className={cn(
-        "fixed top-20 right-6 z-[60] bg-white rounded-2xl shadow-2xl border border-[#f0f0f0] p-4 flex items-center gap-3 transition-all duration-300 transform",
+        "fixed top-20 right-6 z-[60] bg-white rounded-2xl shadow-2xl border border-[#e8f6f8] p-4 flex items-center gap-3 transition-all duration-300 transform",
         showToast ? "translate-x-0 opacity-100" : "translate-x-10 opacity-0 pointer-events-none"
       )}>
         <div className="bg-[#f0fdf4] p-2 rounded-full">
@@ -140,7 +140,7 @@ export default function StubHubCouponsContent() {
       {/* Main Content Start */}
       <main>
         {/* Section 1: Breadcrumb */}
-        <div className="bg-white border-b border-[#f0f0f0]">
+        <div className="bg-white border-b border-[#e8f6f8]">
           <div className="container mx-auto px-4 max-w-7xl py-3.5">
             <nav className="flex items-center gap-2 text-sm font-medium">
               <Link href="/" className="text-[#056bfa] hover:underline">Home</Link>
@@ -160,7 +160,7 @@ export default function StubHubCouponsContent() {
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
                   <a href="https://stubhub.prf.hn/click/camref:1100l4aspZ/pubref:1015" target="_blank" rel="nofollow noopener noreferrer">
-                    <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
+                    <div className="w-28 h-28 shrink-0 border-2 border-[#e8f6f8] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1781775923/stubhub-coupon-code_fplhay.webp" alt="StubHub" width={112} height={112} className="w-full h-full object-contain" fetchPriority="high" />
                     </div>
                   </a>
@@ -290,7 +290,7 @@ export default function StubHubCouponsContent() {
         </section>
 
         {/* Section 3: Trust Bar */}
-        <section className="hidden md:block bg-[#f5f5f5] py-5 border-y border-[#f0f0f0]">
+        <section className="hidden md:block bg-[#f5f5f5] py-5 border-y border-[#e8f6f8]">
           <div className="container mx-auto px-4 max-w-7xl">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-0">
               {[
@@ -452,32 +452,51 @@ export default function StubHubCouponsContent() {
                 </div>
 
                 {/* About Card */}
-                <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
-                  <h3 className="text-black font-black text-lg mb-6">StubHub Discount Code & StubHub Promo Code
-</h3>
-                  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
-                    A StubHub discount code can help eligible shoppers save on ticket purchases when a promotion is available. StubHub promotions may change depending on the event, campaign, season, or other offer conditions, so it's worth checking for a current deal before checkout.
+                <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
+  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
+    Where to Actually Get a StubHub Coupon Code
+  </h3>
 
-                  </p>
-                  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
-                    If you're specifically searching for a StubHub promo code, CouponsBit brings available offers together in one place. You can browse current promotions, check the terms, and then head to StubHub to purchase your tickets.
+  <p className="text-xs font-semibold text-[#2C2C40] leading-relaxed mb-4">
+    Most codes listed on coupon sites are expired, fake, or account-locked. Here's where real StubHub discount codes come from:
+  </p>
 
-                  </p>
-                  <h3 className="text-black font-black text-lg mb-6">Real StubHub Discount Code Offers</h3>
-                  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
-                    Searching for a real StubHub discount code? Always check the offer details before applying a code. A promotion may have restrictions based on the event, ticket type, purchase amount, expiration date, or other conditions.
-                  </p>
-                  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
-                    Checking CouponsBit before buying gives you an opportunity to find an available StubHub offer before spending on your tickets.
-
-                  </p>
-                  <a href="https://stubhub.prf.hn/click/camref:1100l4aspZ/pubref:1015" target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
-                    Visit Store <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </div>
+  <ul className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-disc list-inside">
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">StubHub promotional emails</span>{" "}
+      <span className="text-[#2C2C40]">
+        — Sign up for StubHub's email list. They occasionally send personalized offers, especially around major events or holidays. These codes are tied to your account and expire quickly.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Your StubHub account dashboard</span>{" "}
+      <span className="text-[#2C2C40]">
+        — Log in and check "My Account" or "Offers." Event-specific or loyalty promotions sometimes appear here without any email notification.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">GovX / military discount</span>{" "}
+      <span className="text-[#2C2C40]">
+        — StubHub offers a $20 off promo code for US military, law enforcement, and fire department members through the GovX verification program.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Credit card travel/entertainment credits</span>{" "}
+      <span className="text-[#2C2C40]">
+        — Certain premium cards (like the Amex Platinum) offer annual entertainment credits that apply to StubHub purchases. These credits are often split into two halves — one available January through June, the other July through December — so timing your ticket buys lets you use both.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Rakuten cashback</span>{" "}
+      <span className="text-[#2C2C40]">
+        — Rakuten offers up to 4% cash back on StubHub purchases when you shop through their portal, which isn't a code but functions like a discount on every order.
+      </span>
+    </li>
+  </ul>
+</div>
 
                 {/* Categories Card */}
-                <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
+                <div className="bg-white rounded-[32px] border border-[#e8f6f8] p-8 shadow-sm">
                   <h3 className="text-black font-black text-lg mb-6">Top Categories</h3>
                   <div className="space-y-1">
                     {[
@@ -487,7 +506,7 @@ export default function StubHubCouponsContent() {
                       { icon: Code, name: "Software & Digital", count: "300+", color: "text-violet-500", href: "/categories/software" },
                       { icon: Zap, name: "Mobile & Telecom", count: "320+", color: "text-green-500", href: "/categories/mobile" }
                     ].map((cat, i) => (
-                      <Link key={i} href={cat.href} className="flex items-center justify-between py-3 border-b border-[#f0f0f0] last:border-0 group cursor-pointer">
+                      <Link key={i} href={cat.href} className="flex items-center justify-between py-3 border-b border-[#e8f6f8] last:border-0 group cursor-pointer">
                         <div className="flex items-center gap-3">
                           <cat.icon className={cn("w-4.5 h-4.5", cat.color)} />
                           <span className="text-gray-600 font-bold text-sm group-hover:text-black transition-colors">{cat.name}</span>
@@ -499,85 +518,58 @@ export default function StubHubCouponsContent() {
                   <Link href="/categories" className="block mt-6 text-[#056bfa] font-black text-[11px] uppercase tracking-widest hover:underline">View All Categories →</Link>
                 </div>
 
-                {/* How to Use Card */}
-                <div className="rounded-[32px] border border-[#f0f0f0] bg-white p-8 shadow-sm">
-                  <div className="mb-8">
-                    <span className="mb-2 inline-block rounded-full bg-[#e8f6f8] px-3 py-1 text-xs font-bold text-[#056bfa]">
-                      CouponsBit Guide
-                    </span>
-                    <h3 className="text-xl font-black text-black sm:text-2xl">
-                      How to Use a StubHub Coupon Code
-                    </h3>
-                    <p className="mt-2 text-sm font-medium text-gray-500">
-                      Using a StubHub coupon code is simple when an eligible promotion is available.
-                    </p>
-                  </div>
+                <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
+  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
+    4 Things Most StubHub Coupon Pages Get Wrong
+  </h3>
 
-                  <div className="relative space-y-6 before:absolute before:left-[19px] before:top-3 before:h-[calc(100%-24px)] before:w-[2px] before:bg-gray-100">
-                    {[
-                      {
-                        step: "01",
-                        icon: Search,
-                        title: "Find a StubHub Coupon Code",
-                        desc: "Visit the StubHub page on CouponsBit and browse available coupon codes, promo offers, and ticket deals.",
-                      },
-                      {
-                        step: "02",
-                        icon: CheckSquare,
-                        title: "Select Your StubHub Deal",
-                        desc: "Choose an offer that matches your planned ticket purchase and read the applicable terms.",
-                      },
-                      {
-                        step: "03",
-                        icon: Copy,
-                        title: "Copy the StubHub Promo Code",
-                        desc: "If the offer requires a code, reveal it and copy the StubHub promo code.",
-                      },
-                      {
-                        step: "04",
-                        icon: Ticket,
-                        title: "Find Your StubHub Tickets",
-                        desc: "Visit StubHub, search for your event, and select the tickets you want to purchase.",
-                      },
-                      {
-                        step: "05",
-                        icon: Tag,
-                        title: "Apply the Discount Code",
-                        desc: "Proceed through checkout and enter the applicable coupon or promotional code in the designated field.",
-                      },
-                      {
-                        step: "06",
-                        icon: CheckCircle2,
-                        title: "Complete Your Purchase",
-                        desc: "Check your order total to confirm that the applicable discount has been reflected before completing your purchase.",
-                      },
-                    ].map((item) => (
-                      <div key={item.step} className="relative flex items-start gap-4">
-                        <div className="relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-[#e8f6f8] text-[#056bfa] ring-4 ring-white">
-                          <item.icon className="h-5 w-5" />
-                        </div>
-                        <div className="pt-1">
-                          <div className="flex items-center gap-2">
-                            <span className="text-xs font-black uppercase tracking-wider text-[#056bfa]">
-                              Step {item.step}
-                            </span>
-                            <h4 className="text-sm font-black text-black">{item.title}</h4>
-                          </div>
-                          <p className="mt-1 text-xs font-medium leading-relaxed text-gray-500">
-                            {item.desc}
-                          </p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </div>
+  <div className="space-y-4 text-xs font-semibold text-[#2C2C40]">
+    <div>
+      <p className="font-extrabold text-[#1A1A2E] mb-1">
+        1. "Exclusive" codes aren't exclusive.
+      </p>
+      <p className="leading-relaxed">
+        Any site claiming an "exclusive" StubHub promo code is using standard affiliate language. StubHub coupon codes are only available directly from StubHub — they create unique codes tied to each user's account. A code on a third-party site was either account-locked from the start or expired long ago.
+      </p>
+    </div>
+
+    <div>
+      <p className="font-extrabold text-[#1A1A2E] mb-1">
+        2. The percentage off applies to the ticket price, not the total.
+      </p>
+      <p className="leading-relaxed">
+        A 20% discount on a $100 ticket saves you $20 — but you're still paying ~$28 in fees. The actual savings against the final checkout total is smaller than the headline suggests.
+      </p>
+    </div>
+
+    <div>
+      <p className="font-extrabold text-[#1A1A2E] mb-1">
+        3. FanProtect doesn't cover everything.
+      </p>
+      <p className="leading-relaxed">
+        StubHub's buyer guarantee (FanProtect) covers you if tickets are invalid or don't arrive. It doesn't refund you if the event is postponed and you can't attend the new date, or if you simply change your mind.
+      </p>
+    </div>
+
+    <div>
+      <p className="font-extrabold text-[#1A1A2E] mb-1">
+        4. Last-minute prices often drop without any code.
+      </p>
+      <p className="leading-relaxed">
+        On StubHub (and most ticket marketplaces), sellers lower prices as the event date approaches — especially for events that haven't sold out. For non-peak events, waiting 24–48 hours before the event can save more than a typical promo code.
+      </p>
+    </div>
+  </div>
+</div>
+
+
               </div>
             </div>
           </div>
         </section>
 
         {/* Section 5: More Stores You'll Love */}
-        <section className="py-20 bg-white border-t border-[#f0f0f0]">
+        <section className="py-20 bg-white border-t border-[#e8f6f8]">
           <div className="container mx-auto px-4 max-w-7xl">
             <h2 className="text-2xl font-black text-black mb-10">More Stores You'll Love</h2>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-5">
@@ -585,7 +577,7 @@ export default function StubHubCouponsContent() {
                 <Link
                   key={i}
                   href={store.href}
-                  className="bg-white border border-[#f0f0f0] rounded-3xl p-6 text-center shadow-sm hover:border-[#056bfa] hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
+                  className="bg-white border border-[#e8f6f8] rounded-3xl p-6 text-center shadow-sm hover:border-[#056bfa] hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group"
                 >
                   <div className="h-14 flex items-center justify-center mx-auto">
                     <img src={store.logo} alt={store.name} width={120} height={48} className="max-h-12 max-w-[120px] w-auto object-contain group-hover:scale-105 transition-transform duration-300" />
@@ -607,390 +599,285 @@ export default function StubHubCouponsContent() {
 
         {/* Section 7: SEO Text Section */}
         <section className="py-24 bg-[#f5f5f5]">
-          <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+  <div className="container mx-auto px-4 max-w-7xl">
+    <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
 
-              {/* Left Column: Main Text Content */}
-              <div className="prose max-w-none text-justify">
-                <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-                  StubHub Discount Codes, Promo Codes & Ticket Deals 2026
-                </h2>
+      {/* Main Content Column */}
+      <div className="prose max-w-none">
+        
+        {/* Main Title - Top Heading in H2 */}
+        <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
+          StubHub Promo Code (December 2026) — What Actually Works
+        </h2>
 
-                <div className="my-12 overflow-hidden rounded-[24px] border-2 border-gray-100 bg-white shadow-sm">
-                  <div className="overflow-x-auto">
-                    <table className="w-full text-left border-collapse min-w-[850px]">
-                      <thead>
-                        <tr className="bg-[#056BFA]">
-                          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Offer</th>
-                          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Discount / Price</th>
-                          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Eligibility</th>
-                          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Key Conditions</th>
-                          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Applicable On</th>
-                        </tr>
-                      </thead>
-                      <tbody className="text-gray-600 font-bold text-[14px]">
-                        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                          <td className="p-5 text-black font-black align-middle max-w-[220px]">Flat 10% OFF Sitewide</td>
-                          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">Flat 10% OFF</td>
-                          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[200px]">Valid on orders above $40</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[240px]">Concerts, sports events, live shows & sitewide bookings</td>
-                        </tr>
-                        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                          <td className="p-5 text-black font-black align-middle max-w-[220px]">NBA Playoffs Tickets – Western Conference Finals</td>
-                          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">Save Up To 5% OFF</td>
-                          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[200px]">Valid for Western Conference Finals – Home Game 2 (May 24)</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[240px]">Oklahoma City Thunder vs San Antonio Spurs tickets</td>
-                        </tr>
-                        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                          <td className="p-5 text-black font-black align-middle max-w-[220px]">Rock Music Tickets</td>
-                          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">Starting From $30</td>
-                          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[200px]">Limited-time pricing</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[240px]">Live rock concerts and music events</td>
-                        </tr>
-                        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                          <td className="p-5 text-black font-black align-middle max-w-[220px]">The Lion King New York Tickets</td>
-                          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">Starting At $171</td>
-                          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[200px]">Subject to seat availability</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[240px]">The Lion King Broadway show in New York</td>
-                        </tr>
-                        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                          <td className="p-5 text-black font-black align-middle max-w-[220px]">Under The Big Sky Festival Tickets</td>
-                          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">Starting At $582</td>
-                          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[200px]">3-day passes available</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[240px]">Under The Big Sky Festival</td>
-                        </tr>
-                        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                          <td className="p-5 text-black font-black align-middle max-w-[220px]">Student Discount</td>
-                          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">Flat $25 OFF</td>
-                          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">Students Only</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[200px]">Student verification/code required</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[240px]">Eligible ticket bookings</td>
-                        </tr>
-                        <tr className="hover:bg-gray-50/50 transition-colors">
-                          <td className="p-5 text-black font-black align-middle max-w-[220px]">New User Offer</td>
-                          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">Flat $20 OFF</td>
-                          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">New Users Only</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[200px]">Valid on first order only</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[240px]">First ticket booking</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
+        
 
-                <div
-                  className={cn(
-                    "text-gray-500 font-bold leading-relaxed space-y-6 relative transition-all duration-500",
-                    !isReadMore && "max-h-[500px] overflow-hidden"
-                  )}
-                >
-                  <p>
-                    Looking for the latest StubHub coupon code, StubHub promo code, or StubHub discount code? CouponsBit helps you find current StubHub offers and ticket deals so you can save on concerts, sports, theater, festivals, comedy shows, and other live events.
-                  </p>
-                  <p>
-                    Whether you're searching for StubHub tickets to see your favorite team, attending a major concert, or planning ahead for a major sporting event, checking for a coupon or promotional offer before you buy can help you get better value.
-                  </p>
-                  <p>
-                    From NFL and NBA games to concerts, <Link href="/stores/vegas-discount-code" className="text-[#056bfa] hover:underline">Broadway shows</Link>, and major international sporting events, StubHub gives fans access to tickets for a wide range of live experiences. Before completing your purchase, check CouponsBit for the latest StubHub deals and available savings.
-                  </p>
+        <div className="text-gray-600 font-normal leading-relaxed space-y-6">
+          <p>
+            Updated: December 3, 2026 | By Couponsbit
+          </p>
 
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                      StubHub Tickets for Sports, Concerts & Live Events
-                    </h3>
-                    <p>
-                      StubHub tickets cover a wide range of live entertainment and sporting events. The marketplace allows fans to browse available tickets and compare options based on event, seating location, and price.
-                    </p>
-                  </div>
+          <p>
+            A StubHub promo code gives you a percentage or dollar amount off your ticket order at checkout. The catch most coupon pages skip: StubHub creates unique codes for each user tied to an account — so a code that worked for someone else likely won&apos;t work for you. Searching Google for a StubHub discount code is largely pointless. The codes that do work come directly from StubHub via email or your account dashboard. Here&apos;s how to find them and use them right.
+          </p>
 
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                      StubHub Sports Tickets
-                    </h3>
-                    <p>
-                      Sports fans can use StubHub to find tickets for major professional and college sporting events across the U.S.
-                    </p>
-                    <p>Popular categories include:</p>
-                    <ul className="list-disc pl-6 space-y-2 text-gray-700">
-                      <li>NFL, NBA, MLB, NHL, MLS</li>
-                      <li>College sports</li>
-                      <li>Golf, Tennis, and Motorsports</li>
-                    </ul>
-                    <p>
-                      Whether you're looking for tickets to a regular-season game, rivalry matchup, playoff game, or championship event, availability and prices can vary based on demand.
-                    </p>
-                  </div>
+          <div className="my-12 overflow-hidden rounded-[24px] border-2 border-gray-100 bg-white shadow-sm">
+  <div className="overflow-x-auto">
+    <table className="w-full text-left border-collapse min-w-[850px]">
+      <thead>
+        <tr className="bg-[#056BFA]">
+          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Offer</th>
+          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Discount</th>
+          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Eligibility</th>
+          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Key Conditions</th>
+          <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Applicable On</th>
+        </tr>
+      </thead>
+      <tbody className="text-gray-600 font-bold text-[14px]">
+        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">Student Ticket Discount</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">Flat $25 OFF</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">Students</td>
+          <td className="p-5 text-gray-500 align-middle">Valid student eligibility; limited time</td>
+          <td className="p-5 text-gray-500 align-middle">Eligible live event tickets</td>
+        </tr>
+        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">First Order Promo</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">Flat $20 OFF</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">New Customers</td>
+          <td className="p-5 text-gray-500 align-middle">First booking only; limited time</td>
+          <td className="p-5 text-gray-500 align-middle">First eligible ticket order</td>
+        </tr>
+        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">Orders Over $40 Code</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">Flat 10% OFF</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
+          <td className="p-5 text-gray-500 align-middle">Min. order $40; instant discount</td>
+          <td className="p-5 text-gray-500 align-middle">Concerts, sports & live shows</td>
+        </tr>
+        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">NBA Playoffs Tickets</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">Up to 5% OFF</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
+          <td className="p-5 text-gray-500 align-middle">Limited time; select playoff games</td>
+          <td className="p-5 text-gray-500 align-middle">NBA Playoffs tickets</td>
+        </tr>
+        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">Rock Concerts & Live Shows</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">From $30</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
+          <td className="p-5 text-gray-500 align-middle">Starting ticket price; subject to availability</td>
+          <td className="p-5 text-gray-500 align-middle">Live rock music shows</td>
+        </tr>
+        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">The Lion King Broadway</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">From $171</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
+          <td className="p-5 text-gray-500 align-middle">Starting ticket price; select dates/seats</td>
+          <td className="p-5 text-gray-500 align-middle">The Lion King theater tickets</td>
+        </tr>
+        <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">Under The Big Sky Festival</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">From $582</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
+          <td className="p-5 text-gray-500 align-middle">Starting ticket price; limited availability</td>
+          <td className="p-5 text-gray-500 align-middle">Under The Big Sky music festival tickets</td>
+        </tr>
+        <tr className="hover:bg-gray-50/50 transition-colors">
+          <td className="p-5 text-black font-black align-middle">General Live Event Deals</td>
+          <td className="p-5 text-[#056BFA] font-black align-middle whitespace-nowrap">Special Offers</td>
+          <td className="p-5 text-gray-500 align-middle whitespace-nowrap">All Users</td>
+          <td className="p-5 text-gray-500 align-middle">Limited time; varies by event</td>
+          <td className="p-5 text-gray-500 align-middle">Concerts, sports, theater & live entertainment</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
 
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                      StubHub Concert Tickets
-                    </h3>
-                    <p>
-                      Looking for StubHub concert tickets? The platform offers tickets for artists and tours across a variety of music genres, including Pop concerts, Rock shows, Country music, Hip-hop and rap, R&B, EDM, Music festivals, and International tours.
-                    </p>
-                    <p>
-                      Ticket prices can vary significantly depending on the artist, venue, seating section, event date, and demand.
-                    </p>
-                  </div>
+          <div>
+            <div className="space-y-4 text-slate-700">
+              <h3 className="text-xl font-black text-[#056bfa] mb-4">
+                How to Apply a StubHub Discount Code at Checkout
+              </h3>
 
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                      StubHub Theater Tickets
-                    </h3>
-                    <p>
-                      StubHub also gives fans an opportunity to find tickets for theater productions, musicals, Broadway shows, comedy performances, and other live entertainment.
-                    </p>
-                    <p>
-                      If you're planning a special night out, comparing available seating and prices can help you find an option that fits your budget.
-                    </p>
-                  </div>
+              <ol className="list-decimal pl-6 space-y-2">
+                <li>Find your tickets — search by artist, team, or venue on StubHub.com.</li>
+                <li>Select your seats and click through to checkout.</li>
+                <li>On the payment screen, look for the field labeled &quot;Add a gift code or promo code.&quot;</li>
+                <li>Paste your code and click Apply — the discount reflects in your order total immediately.</li>
+                <li>Review the full price (fees included) before confirming.</li>
+                <li>Complete your purchase.</li>
+              </ol>
 
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                      StubHub World Cup Tickets
-                    </h3>
-                    <p>
-                      Major international sporting events can generate significant interest in the <Link href="/stores/viagogo-discount-code">ticket marketplace</Link>. Searches for StubHub World Cup tickets and StubHub FIFA World Cup tickets have seen particularly strong interest in the keyword data, making major soccer events an important part of the StubHub search landscape.
-                    </p>
-                    <p>
-                      If you're looking for tickets to a major tournament or international sporting event, check the event details carefully and compare available listings before purchasing.
-                    </p>
-                  </div>
+              <p>
+                Usually, you can only use one StubHub promo code per order. You can often stack a promo code with a sale for extra savings — if you have both, try combining them before you check out.
+              </p>
 
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                      FIFA World Cup Tickets on StubHub
-                    </h3>
-                    <p>
-                      For shoppers searching for FIFA World Cup tickets StubHub, availability can depend heavily on the event, match, location, and demand.
-                    </p>
-                    <p>
-                      Since major sporting events can sell quickly and prices may fluctuate, it's useful to monitor listings and compare different seating options before making a purchase.
-                    </p>
-                  </div>
+              <hr className="my-6 border-slate-200" />
 
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                      StubHub NFL Tickets & Sports Deals
-                    </h3>
-                    <p>
-                      NFL games are among the most popular sporting events searched by ticket buyers, and StubHub offers a marketplace for fans looking for available seats.
-                    </p>
-                    <p>
-                      If you're searching for a StubHub NFL promo code, check CouponsBit before purchasing your football tickets. A promotional offer, when available and applicable, could help reduce your overall ticket cost.
-                    </p>
-                    <p>
-                      Compare the available ticket prices and seating sections along with any applicable promotion rather than focusing only on the coupon amount.
-                    </p>
-                  </div>
+              <h3 className="text-xl font-black text-[#056bfa] mb-4">
+                tubHub Fees: The Number That Actually Matters
+              </h3>
 
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                      StubHub New York Yankees Tickets
-                    </h3>
-                    <p>
-                      Baseball fans searching for StubHub New York Yankees or StubHub NY Yankees tickets can browse available listings for Yankees games.
-                    </p>
-                    <p>
-                      When searching for NY Yankees tickets StubHub, consider both the ticket price and the location of the seats. A slightly different section may offer a better balance between price and viewing experience.
-                    </p>
-                  </div>
+              <p>
+                Before you hunt for a coupon code, understand what you&apos;re working with. StubHub fees often average around 28% on top of the listed ticket price — meaning a $100 ticket costs roughly $128 at checkout.
+              </p>
 
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                      StubHub Concert Deals & Popular Artists
-                    </h3>
-                    <p>
-                      StubHub's concert marketplace includes tickets for some of the biggest artists and tours, such as Bruno Mars and Morgan Wallen. Search interest around artists can change quickly as tours, album releases, and event dates are announced.
-                    </p>
-                    <p>
-                      If you're planning to attend high-demand shows, compare ticket listings and seating sections to find an option that matches your budget.
-                    </p>
-                  </div>
+              <p>
+                That&apos;s why a 10% promo code on StubHub still leaves you paying more than the same ticket on a lower-fee platform. The smartest move is to compare the all-in price across platforms before applying any code.
+              </p>
 
-                  {/* Best Ways to Save Card */}
-                  <div className="space-y-6 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-12">
-                    <h3 className="text-xl font-black text-[#056bfa]">
-                      Best Ways to Save on StubHub Tickets
-                    </h3>
-                    <p className="text-gray-600">
-                      Finding a coupon isn't the only way to save. A few smart shopping strategies can make a difference when buying event tickets:
-                    </p>
-                    <div className="space-y-4 text-gray-700">
-                      <p><strong>Compare StubHub Ticket Prices:</strong> Ticket prices can vary considerably between seating sections and listings. Compare multiple options before choosing your seats.</p>
-                      <p><strong>Check StubHub Deals Before Buying:</strong> Always search for a StubHub coupon code, StubHub promo code, or StubHub discount code before checkout.</p>
-                      <p><strong>Consider Different Seating Sections:</strong> If you're flexible about where you sit, compare different sections. Moving slightly farther from the stage, field, or court can significantly reduce the ticket price.</p>
-                      <p><strong>Look at Different Event Dates:</strong> For tours, sports seasons, and recurring performances, attending a different date may offer more affordable options.</p>
-                      <p><strong>Monitor Prices for High-Demand Events:</strong> Prices can change based on demand and availability. Monitoring ticket listings before purchasing helps you see how prices move.</p>
-                    </div>
-                  </div>
+              <p>
+                Since May 2025, the FTC&apos;s junk fees rule requires Ticketmaster, StubHub, and SeatGeek to display the full price — fees included — before you reach the final payment screen. So you can now compare honestly upfront.
+              </p>
 
-                  {/* Why Choose StubHub Section */}
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                      Why Choose StubHub for Tickets?
-                    </h3>
-                    <p>StubHub is a well-known <Link href="/stores/seatgeek-promo-code">ticket marketplace</Link> where buyers can search for tickets across sports, music, theater, and other live events.</p>
-                    <p><strong>Wide Selection:</strong> Offers tickets across numerous event categories, making it easy to search for concerts, sports, comedy shows, and more.</p>
-                    <p><strong>Access to High-Demand Events:</strong> Provides additional options for events that may have limited availability through primary ticket sellers.</p>
-                    <p><strong>Multiple Seating Options:</strong> Buyers can compare different sections, rows, and price points before selecting their tickets.</p>
-                    <p><strong>Convenient Online Shopping:</strong> Search for an event, compare available listings, select tickets, and complete your purchase online.</p>
-                    <p><strong><Link href="/stores/vivid-seats-promo-code">Ticket Resale Marketplace</Link>:</strong> Provides a space where eligible ticket holders can list tickets they no longer need.</p>
-                  </div>
+              <hr className="my-6 border-slate-200" />
 
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                      Save More With StubHub Coupon Codes & Ticket Deals
-                    </h3>
-                    <p>
-                      Whether you're looking for StubHub tickets to see your favorite team, attending a major concert, planning a theater night, or searching for tickets to a <Link href="/stores/expedia-discount-code" className="text-[#056bfa] hover:underline">major international sporting event</Link>, comparing available offers can help you make a smarter purchase.
-                    </p>
-                    <p>
-                      Before buying, check CouponsBit for the latest StubHub coupon code, StubHub promo code, StubHub discount code, and StubHub ticket deals. Compare ticket prices, review the offer terms, and choose the option that gives you the best overall value.
-                    </p>
-                  </div>
+              <h3 className="text-xl font-black text-[#056bfa] mb-4">
+                StubHub vs. Competitors: All-In Price at a Glance
+              </h3>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
-                </div>
-
-                {/* Read More / Read Less Toggle */}
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline focus:outline-none"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}{" "}
-                  <ChevronDown
-                    className={cn(
-                      "w-4 h-4 transition-transform duration-300",
-                      isReadMore && "rotate-180"
-                    )}
-                  />
-                </button>
-
-                {/* FAQ Accordion */}
-                <div className="faq-section mt-20 space-y-4">
-                  <h3 className="text-2xl font-black text-black mb-8">
-                    StubHub Coupon Code FAQs
-                  </h3>
-                  {[
-                    { q: "Does StubHub Have a Coupon Code?", a: "StubHub may offer promotional codes, discounts, and special offers at different times. Check CouponsBit for currently available StubHub coupon codes before purchasing tickets." },
-                    { q: "Where Can I Find a StubHub Promo Code?", a: "You can check CouponsBit for available StubHub promo codes, discount codes, and ticket offers before completing your order." },
-                    { q: "Is There a Real StubHub Discount Code?", a: "Available promotions can change, so check the current StubHub offers on CouponsBit and review the terms of each deal before using it." },
-                    { q: "What Can I Buy With StubHub Tickets?", a: "StubHub offers tickets for concerts, professional and college sports, theater, comedy, festivals, and other live entertainment events." },
-                    { q: "Can I Find StubHub World Cup Tickets?", a: "StubHub may have listings for major international sporting events, including World Cup-related events. Availability and pricing can vary significantly depending on the match and demand." },
-                    { q: "Can I Find StubHub NFL Tickets?", a: "Yes, StubHub features listings for NFL games. Search by team, matchup, location, or event date to find available tickets." },
-                    { q: "Can I Find StubHub Concert Tickets?", a: "Yes. StubHub offers tickets for numerous concerts, tours, and music events. Availability depends on the artist, venue, date, and current listings." },
-                    { q: "Can I Sell Tickets on StubHub?", a: "Eligible ticket holders may be able to list tickets they can no longer use through StubHub's marketplace, subject to the platform's applicable requirements." },
-                    { q: "Is CouponsBit Free to Use?", a: "Yes. CouponsBit is free to use. You can browse available coupon codes, promotions, and deals across entertainment, travel, fashion, technology, and other categories." }
-                  ].map((faq, i) => (
-                    <div
-                      key={i}
-                      className="bg-white rounded-[32px] overflow-hidden border border-[#f0f0f0] shadow-sm transition-all duration-300"
-                    >
-                      <button
-                        onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                        className="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-[#fcfcfc] transition-colors focus:outline-none"
-                      >
-                        <span className="text-black font-black text-base">{faq.q}</span>
-                        <div
-                          className={cn(
-                            "bg-[#f0f0f0] p-2 rounded-xl transition-all duration-300",
-                            openFaq === i && "bg-[#056bfa]"
-                          )}
-                        >
-                          <ChevronDown
-                            className={cn(
-                              "w-4 h-4 text-gray-500 transition-transform duration-300",
-                              openFaq === i && "text-white rotate-180"
-                            )}
-                          />
-                        </div>
-                      </button>
-                      <div
-                        className={cn(
-                          "overflow-hidden transition-all duration-300 px-8 bg-white",
-                          openFaq === i
-                            ? "max-h-[500px] pb-8 opacity-100"
-                            : "max-h-0 opacity-0 pb-0"
-                        )}
-                      >
-                        <p className="text-gray-500 font-bold text-sm leading-relaxed pt-2 border-t border-[#f0f0f0]">
-                          {faq.a}
-                        </p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#056bfa] text-white">
+                      <th className="p-4 font-bold">Platform</th>
+                      <th className="p-4 font-bold">Buyer Fees (approx.)</th>
+                      <th className="p-4 font-bold">Free-Fee Option</th>
+                      <th className="p-4 font-bold">Buyer Guarantee</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">StubHub</td>
+                      <td className="p-4">~15–28%</td>
+                      <td className="p-4">No</td>
+                      <td className="p-4">Yes (FanProtect)</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Ticketmaster</td>
+                      <td className="p-4">~15–25%</td>
+                      <td className="p-4">Box office only</td>
+                      <td className="p-4">Yes</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">SeatGeek</td>
+                      <td className="p-4">~20–38% (varies)</td>
+                      <td className="p-4">No</td>
+                      <td className="p-4">Yes</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Vivid Seats</td>
+                      <td className="p-4">~15–30%</td>
+                      <td className="p-4">No</td>
+                      <td className="p-4">Yes</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">TickPick</td>
+                      <td className="p-4">$0 buyer fees</td>
+                      <td className="p-4">Yes — always</td>
+                      <td className="p-4">Yes + BestPrice match</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
 
-              {/* Right Column: Sidebar */}
-              <div className="space-y-10">
-                <div className="bg-[#e8f6f8] rounded-[40px] p-10 border border-[#056bfa]/5">
-                  <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
-                    Popular StubHub Searches
-                  </h3>
-                  <div className="flex flex-wrap gap-2.5">
-                    {[
-                      "NFL Tickets",
-                      "World Cup Tickets",
-                      "Concert Tickets",
-                      "Yankees Tickets",
-                      "Broadway Shows",
-                      "Bruno Mars Tour",
-                      "Morgan Wallen",
-                      "StubHub Deals",
-                    ].map((tag) => (
-                      <span
-                        key={tag}
-                        className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#056bfa] uppercase tracking-widest shadow-sm border border-white cursor-pointer hover:bg-[#056bfa] hover:text-white transition-colors"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                </div>
+              <p>
+                TickPick was built specifically to solve the hidden fee problem — $0 buyer fees on every transaction, including concerts, sports, and theater, with a BestPrice Guarantee: if you find the same ticket cheaper elsewhere (including their fees), TickPick will match it.
+              </p>
 
-                <div className="bg-white rounded-[40px] p-10 border-2 border-[#f0f0f0] shadow-sm">
-                  <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
-                    Today's Top StubHub Deals
-                  </h3>
-                  <div className="space-y-6">
-                    {STUBHUB_COUPONS.slice(0, 5).map((coupon, i) => (
-                      <div key={i} className="flex items-center gap-4 group cursor-pointer">
-                        <div className="w-12 h-12 bg-[#f8fafc] rounded-2xl flex items-center justify-center text-[#056bfa] font-black text-xl italic shadow-inner">
-                          S
-                        </div>
-                        <div className="flex-1 min-w-0">
-                          <p className="text-black font-black text-[11px] uppercase tracking-widest leading-none group-hover:text-[#056bfa] transition-colors">
-                            {coupon.topLabel} {coupon.mainValue} {coupon.offText}
-                          </p>
-                          <p className="text-gray-600 font-medium text-[12px] truncate leading-none mt-1 normal-case">
-                            {coupon.description}
-                          </p>
-                        </div>
-                        <a
-                          href="https://stubhub.prf.hn/click/camref:1100l4aspZ/pubref:1015"
-                          target="_blank"
-                          rel="nofollow noopener noreferrer"
-                          className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90"
-                        >
-                          Get Deal
-                        </a>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
+              <p>
+                Bottom line: A StubHub promo code makes most sense when StubHub has tickets other platforms don&apos;t, or when you&apos;ve already compared the all-in total and StubHub still wins on that specific event.
+              </p>
             </div>
           </div>
-        </section>
+
+          <hr className="my-10 border-gray-200" />
+
+          {/* FAQs Section Header in H3 */}
+          <h3 className="text-2xl font-black text-black mt-16 mb-8">
+            Frequently Asked Questions
+          </h3>
+
+          {/* FAQ List */}
+          <div className="space-y-4">
+            
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Does StubHub offer a first-order discount?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Occasionally. StubHub has run first-time buyer promotions in the past, but these aren&apos;t always active. The best way to find one is to create an account and check for a welcome offer in your dashboard or email within the first 24 hours of signing up.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Can I use a StubHub promo code on any event?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Most codes have restrictions — specific event categories, minimum order amounts, or expiration dates. After selecting your tickets and proceeding to payment, look for the field labeled &quot;Add a gift code or promo code&quot; and apply it there to see if the discount applies to your order.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                Is StubHub safe to buy from?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Yes. StubHub is one of the largest ticket resale platforms in the US, operating since 2000. Their FanProtect guarantee means you receive valid tickets or a full refund. Since May 2025, fees are shown upfront before checkout.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                What&apos;s the best alternative if I can&apos;t find a working code?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Compare the all-in price on TickPick (no buyer fees) against StubHub&apos;s total. For the same seats, TickPick&apos;s fee-free pricing often beats StubHub even without a promo code — especially on higher-priced tickets where the fee gap widens.
+              </p>
+            </div>
+
+          </div>
+
+          <hr className="my-10 border-gray-200" />
+
+          <p>
+            Promo codes on StubHub are real, but they&apos;re rarer and more account-specific than most deal sites suggest. Your best moves: sign up for StubHub emails, check your account dashboard before every purchase, and always compare the full checkout price across two or three platforms before you buy.
+          </p>
+
+          <p>
+            Couponsbit tracks active ticket platform offers for US shoppers. Last verified: December 2026.
+          </p>
+
+        </div>
+      </div>
+
+      {/* Sidebar Column */}
+      <div className="space-y-10">
+        <div className="bg-[#e8f8f6] rounded-[40px] p-10 border border-[#056bfa]/5">
+          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
+            Popular StubHub Searches
+          </h3>
+          <div className="flex flex-wrap gap-2.5">
+            {["StubHub Coupons", "Concert Tickets", "Sports Tickets", "FanProtect Guarantee", "Ticket Resale Deals", "No Fee Alternatives", "CouponsBit Home"].map(tag => (
+              <span
+                key={tag}
+                className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#056bfa] uppercase tracking-widest shadow-sm border border-white"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
       </main>
 
       <Footer />
