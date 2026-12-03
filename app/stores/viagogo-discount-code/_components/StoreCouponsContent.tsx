@@ -94,7 +94,7 @@ export default function ViaggogoCouponsContent() {
               <span className="text-[#056bfa] font-black text-2xl font-mono">{activeModalCoupon.code}</span>
             </div>
             <a
-              href="https://viagogo.prf.hn/click/camref:1100l4aspY/pubref:1015"
+              href="https://performance.gotrackier.com/click?campaign_id=3186&pub_id=1015"
               target="_blank"
               rel="nofollow noopener noreferrer"
               onClick={() => setShowModal(false)}
@@ -150,7 +150,7 @@ export default function ViaggogoCouponsContent() {
               {/* Left: Store Info */}
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
-                  <a href="https://viagogo.prf.hn/click/camref:1100l4aspY/pubref:1015" target="_blank" rel="nofollow noopener noreferrer">
+                  <a href="https://performance.gotrackier.com/click?campaign_id=3186&pub_id=1015" target="_blank" rel="nofollow noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1781775923/viagogo-coupon-code_t65aol.webp" alt="Viagogo" width={112} height={112} className="w-full h-full object-contain" fetchPriority="high" />
                     </div>
@@ -169,7 +169,7 @@ export default function ViaggogoCouponsContent() {
                       Save on live entertainment with the latest Viagogo Discount Code and Viagogo Promo Code for December 2026. Book event tickets from just $49 or grab World Cup tickets from $120 and Coachella Music Festival tickets from $603. You can also find deals on Westlife concerts, Katseye Governors Ball, Madonna parking passes, sports events, theater shows, and thousands of live experiences worldwide. Browse verified Viagogo offers to secure your seats before tickets sell out.
                     </p>
                     <a
-                      href="https://viagogo.prf.hn/click/camref:1100l4aspY/pubref:1015"
+                      href="https://performance.gotrackier.com/click?campaign_id=3186&pub_id=1015"
                       target="_blank"
                       rel="nofollow noopener noreferrer"
                       className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors"
@@ -204,21 +204,21 @@ export default function ViaggogoCouponsContent() {
                 <div className="relative rounded-2xl overflow-hidden h-[250px] md:h-[250px] shadow-lg group">
                   {/* Slide 1 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 0 ? 1 : 0 }}>
-                    <a href="https://viagogo.prf.hn/click/camref:1100l4aspY/pubref:1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://performance.gotrackier.com/click?campaign_id=3186&pub_id=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1782128527/viagogo_promo_code_esys0c.webp" alt="Viagogo Discount Code" width={800} height={350} className="w-full h-full object-cover" loading="lazy" />
                     </a>
                   </div>
 
                   {/* Slide 2 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 1 ? 1 : 0 }}>
-                    <a href="https://viagogo.prf.hn/click/camref:1100l4aspY/pubref:1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://performance.gotrackier.com/click?campaign_id=3186&pub_id=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1782128527/viagogo_voucher_code_ufnybk.webp" alt="Viagogo Promo Code" width={800} height={350} className="w-full h-full object-cover" loading="lazy" />
                     </a>
                   </div>
 
                   {/* Slide 3 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 2 ? 1 : 0 }}>
-                    <a href="https://viagogo.prf.hn/click/camref:1100l4aspY/pubref:1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://performance.gotrackier.com/click?campaign_id=3186&pub_id=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1782128527/viagogo_discount_code_vkpkpp.webp" alt="Viagogo Voucher Code" width={800} height={350} className="w-full h-full object-cover" loading="lazy" />
                     </a>
                   </div>
@@ -364,7 +364,7 @@ export default function ViaggogoCouponsContent() {
                               </button>
                             )}
                             <a
-                              href="https://viagogo.prf.hn/click/camref:1100l4aspY/pubref:1015"
+                              href="https://performance.gotrackier.com/click?campaign_id=3186&pub_id=1015"
                               target="_blank"
                               rel="nofollow noopener noreferrer"
                               aria-label={`Get deal: ${coupon.title}`}
@@ -808,6 +808,83 @@ export default function ViaggogoCouponsContent() {
   </div>
 </section>
         
+      {/* Continue Reading */}
+      <section className="bg-white py-16">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <div className="text-center mb-10">
+            <h2 className="text-black font-extrabold text-3xl md:text-4xl mb-3">
+              Continue <span className="text-[#056bfa]">Reading</span>
+            </h2>
+            <p className="text-gray-500 text-base max-w-xl mx-auto">
+              Discover more shopping guides, coupon tips, and seasonal savings from CouponsBit.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {[
+              {
+                href: "/blog/stubhub-vs-viagogo-vs-ticketmaster-best-deal-2026",
+                image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796290800/StubHub_vs_Viagogo_vs_Ticketmaster_Deals.webp",
+                alt: "StubHub vs Viagogo vs Ticketmaster: Best Deal in 2026?",
+                date: "DECEMBER 3, 2026",
+                readTime: "10 MIN READ",
+                title: "StubHub vs Viagogo vs Ticketmaster: Which Site Gives You the Best Deal in 2026?",
+                desc: "Buying tickets in 2026? We compare StubHub, Viagogo & Ticketmaster on fees, buyer protection & deals. Find out which site saves you the most money.",
+              },
+              {
+                href: "/blog/reasons-to-shop-black-friday-sale",
+                image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1794915843/reasons-to-shop-black-friday-sale.webp",
+                alt: "Top 5 Reasons to Shop During the Black Friday Sale",
+                date: "NOVEMBER 17, 2026",
+                readTime: "6 MIN READ",
+                title: "Top 5 Reasons to Shop During the Black Friday Sale",
+                desc: "Discover 5 reasons to shop during the Black Friday sale in the US. Find seasonal deals, save on gifts, compare prices, and use promo codes.",
+              },
+              {
+                href: "/blog/amd-vs-nvidia-ai-chip-war",
+                image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1795154734/amd-vs-nvidia-ai-chip-war.webp",
+                alt: "AMD vs NVIDIA: Is the AI Chip War Changing?",
+                date: "NOVEMBER 20, 2026",
+                readTime: "4 MIN READ",
+                title: "AMD vs NVIDIA: Is the AI Chip War Changing?",
+                desc: "Discover how AMD is challenging NVIDIA in AI chips and what their growing competition could mean for technology and consumers.",
+              },
+            ].map((post) => (
+              <Link key={post.href} href={post.href} className="bg-white rounded-2xl border border-[#f0f0f0] shadow-sm overflow-hidden flex flex-col hover:shadow-md hover:border-[#056bfa] transition-all duration-300 group">
+                <div className="w-full h-[200px] overflow-hidden">
+                  <img
+                    src={post.image}
+                    alt={post.alt}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+                <div className="p-5 flex flex-col flex-1">
+                  <div className="flex items-center gap-3 text-gray-400 text-[11px] mb-3">
+                    <span className="flex items-center gap-1">
+                      <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" strokeWidth="2"/><line x1="3" y1="9" x2="21" y2="9" strokeWidth="2"/></svg>
+                      {post.date}
+                    </span>
+                    <span>•</span>
+                    <span className="flex items-center gap-1">
+                      <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" strokeWidth="2"/><polyline points="12 6 12 12 16 14" strokeWidth="2"/></svg>
+                      {post.readTime}
+                    </span>
+                  </div>
+                  <h3 className="text-[#056bfa] font-bold text-base leading-snug mb-3 group-hover:underline line-clamp-2">
+                    {post.title}
+                  </h3>
+                  <p className="text-gray-500 text-sm leading-relaxed line-clamp-3 flex-1">
+                    {post.desc}
+                  </p>
+                  <div className="mt-4 text-[#056bfa] font-bold text-sm flex items-center gap-1">
+                    READ MORE <span>›</span>
+                  </div>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       </main>
 
       <Footer />

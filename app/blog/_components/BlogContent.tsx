@@ -8,6 +8,17 @@ import { Footer } from "@/components/Footer";
 
 const posts = [
   {
+    href: "/blog/stubhub-vs-viagogo-vs-ticketmaster-best-deal-2026",
+    image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796290800/StubHub_vs_Viagogo_vs_Ticketmaster_Deals.webp",
+    alt: "StubHub vs Viagogo vs Ticketmaster: Best Deal in 2026?",
+    category: "COUPON GUIDES",
+    categoryBg: "bg-[#056bfa]",
+    date: "December 3, 2026",
+    readTime: "10 MIN READ",
+    title: "StubHub vs Viagogo vs Ticketmaster: Which Site Gives You the Best Deal in 2026?",
+    desc: "Buying tickets in 2026? We compare StubHub, Viagogo & Ticketmaster on fees, buyer protection & deals. Find out which site saves you the most money.",
+  },
+  {
     href: "/blog/amd-vs-nvidia-ai-chip-war",
     image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1795154734/amd-vs-nvidia-ai-chip-war.webp",
     alt: "AMD vs NVIDIA: Is the AI Chip War Changing?",
