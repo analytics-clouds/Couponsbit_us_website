@@ -1,0 +1,704 @@
+"use client";
+
+import React, { useState } from "react";
+import Link from "next/link";
+import {
+  Sparkles,
+  ChevronRight,
+  ChevronDown,
+  Gift,
+  Store,
+  Tag,
+  BookOpen,
+  CheckCircle,
+  ExternalLink,
+  Plus,
+  Minus,
+  Send,
+  TrendingUp,
+  HelpCircle,
+  LayoutGrid,
+} from "lucide-react";
+import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
+import { cn } from "@/lib/utils";
+import { NEWYEAR_OFFERS, type NewYearOffer } from "./offers";
+
+interface FaqItem {
+  q: string;
+  a: string;
+}
+
+interface RelatedStore {
+  name: string;
+  logo: string;
+  href: string;
+}
+
+const RELATED_STORES: RelatedStore[] = [
+  {
+    name: "Amazon",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/amazon-logo_vt811s.webp",
+    href: "/stores/amazon-discount-code",
+  },
+  {
+    name: "Walmart",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787571687/walmart-logo_dpz4ux.webp",
+    href: "/stores/walmart-promo-code",
+  },
+  {
+    name: "Nike",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787050069/nike-logo_loaadj.webp",
+    href: "/stores/nike-discount-code",
+  },
+  {
+    name: "Adidas",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1788783181/adidas-logo_brulmo.webp",
+    href: "/stores/adidas-promo-code",
+  },
+  {
+    name: "Apple",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787205138/apple-logo_vrakxu.webp",
+    href: "/stores/apple-discount-code",
+  },
+  {
+    name: "Zara",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787124413/zara-logo_ba1o0i.webp",
+    href: "/stores/zara-discount-code",
+  },
+];
+
+const FAQS: FaqItem[] = [
+  {
+    q: "When is New Year's Eve 2027?",
+    a: "New Year's Eve 2027 will fall on Friday, December 31, 2027. It marks the final day of 2027, with celebrations continuing into New Year's Day on January 1, 2028."
+  },
+  {
+    q: "What are the best things to buy for New Year's Eve celebrations?",
+    a: "Popular New Year's Eve shopping choices include party outfits, footwear, jewellery, beauty products, decorations, speakers, kitchen essentials, and gifts. Your shopping list can depend on whether you're hosting a party, attending an event, or celebrating at home."
+  },
+  {
+    q: "Where can I find New Year 2027 deals and discounts?",
+    a: "You can explore New Year shopping deals and brand-specific promotional offers on CouponsBit. Browse different shopping categories, check available coupon codes, and discover discounts from popular US retailers."
+  },
+  {
+    q: "How can I save money on New Year's Eve shopping?",
+    a: "Compare prices across retailers, look for seasonal promotions, plan your purchases in advance, and apply eligible promo codes at checkout. CouponsBit helps you discover available discount codes and brand offers for different shopping needs."
+  },
+  {
+    q: "What should I wear for a New Year's Eve party?",
+    a: "Popular New Year's Eve outfit choices include sequin dresses, party tops, stylish suits, statement footwear, and festive accessories. Choose an outfit that suits the event, venue, and your personal style."
+  },
+  {
+    q: "What are some affordable New Year's Eve party ideas?",
+    a: "You can host a budget-friendly celebration at home with DIY decorations, homemade snacks, simple party games, music, and a countdown gathering with friends and family. Shopping for party essentials during promotional sales can also help manage expenses."
+  },
+  {
+    q: "Are there New Year promo codes available on CouponsBit?",
+    a: "CouponsBit features brand-specific coupon codes, promotional offers, and discount deals when available. Check individual brand pages for active offers and their applicable terms before making a purchase."
+  },
+  {
+    q: "What is the difference between New Year's Eve and New Year's Day?",
+    a: "New Year's Eve is celebrated on December 31, marking the final evening of the year. New Year's Day falls on January 1 and marks the beginning of the new calendar year. New Year's Eve is generally associated with parties and countdown celebrations, while New Year's Day often focuses on fresh starts and resolutions."
+  }
+];
+
+export default function NewYearOffersContent() {
+  const [expandedOfferId, setExpandedOfferId] = useState<string | null>(null);
+  const [openFaq, setOpenFaq] = useState<number | null>(null);
+  const [showToast, setShowToast] = useState<boolean>(false);
+  const [toastMessage, setToastMessage] = useState<string>("");
+  const [emailInput, setEmailInput] = useState<string>("");
+  const [newsletterSubscribed, setNewsletterSubscribed] = useState<boolean>(false);
+
+  const handleCopyCode = (code: string) => {
+    if (!code) return;
+    navigator.clipboard.writeText(code);
+    setToastMessage(`Copied code: ${code}`);
+    setShowToast(true);
+    setTimeout(() => setShowToast(false), 2500);
+  };
+
+  const handleNewsletterSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!emailInput.trim()) return;
+    setNewsletterSubscribed(true);
+    setToastMessage("Subscribed to New Year Deals!");
+    setShowToast(true);
+    setTimeout(() => setShowToast(false), 3000);
+    setEmailInput("");
+  };
+
+  return (
+    <div className="min-h-screen bg-[#f8f9fc] font-sans selection:bg-[#056BFA] selection:text-white">
+      <Navbar />
+
+      {/* Floating Toast Notification */}
+      {showToast && (
+        <div className="fixed top-20 right-6 z-[70] bg-white rounded-2xl shadow-2xl border border-gray-100 p-4 flex items-center gap-3 animate-in slide-in-from-right duration-300">
+          <div className="bg-emerald-50 p-2 rounded-full">
+            <CheckCircle className="w-5 h-5 text-emerald-600" />
+          </div>
+          <div>
+            <p className="font-extrabold text-gray-900 text-sm">Success!</p>
+            <p className="text-gray-500 text-xs font-semibold">{toastMessage}</p>
+          </div>
+        </div>
+      )}
+
+      {/* Breadcrumb Navigation */}
+      <div className="bg-white border-b border-gray-100">
+        <div className="container mx-auto px-4 max-w-7xl py-3.5">
+          <nav className="flex items-center gap-2 text-sm font-medium text-gray-500">
+            <Link href="/" className="text-[#056BFA] hover:underline">
+              Home
+            </Link>
+            <ChevronRight className="w-4 h-4 text-gray-400" />
+            <Link href="/deals" className="text-[#056BFA] hover:underline">
+              Deals
+            </Link>
+            <ChevronRight className="w-4 h-4 text-gray-400" />
+            <span className="text-gray-900 font-extrabold">New Year Offers</span>
+          </nav>
+        </div>
+      </div>
+
+      <main className="container mx-auto px-4 max-w-7xl py-8 md:py-12 space-y-12">
+        {/* ── Top Hero Banner Section ── */}
+        <section className="bg-white rounded-[32px] p-6 md:p-10 shadow-sm border border-gray-100">
+          <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-8 items-center">
+            {/* Left: Text Summary */}
+            <div className="space-y-4">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-[#056BFA] font-black text-xs uppercase tracking-wider">
+                <Sparkles className="w-3.5 h-3.5 text-[#056BFA]" />
+                New Year Special
+              </div>
+              <h1 className="text-2xl sm:text-3xl md:text-4xl font-black text-gray-900 tracking-tight leading-tight">
+                New Year 2027 — Best New Year Deals on Fitness, Fashion, Tech &amp; More
+              </h1>
+              <p className="text-gray-600 text-sm sm:text-base leading-relaxed text-justify">
+                New Year is January 1 — and if you are shopping for fitness gear, activewear, travel, tech upgrades, and
+                lifestyle essentials, the window between late December and early January is when you want to move. Prices
+                on fitness equipment, sportswear, home organisation, electronics, and travel bookings reach their most
+                competitive levels during the year-end clearance and New Year promotions. This page covers everything:
+                the new year itself, smart savings stacks, which stores offer the best verified discounts, and top offers
+                to maximize your 2027 budget.
+              </p>
+            </div>
+
+            {/* Right: Hero Image */}
+            <div className="relative rounded-[28px] overflow-hidden shadow-xl min-h-[260px]">
+              <img
+                src="https://res.cloudinary.com/zzlsqavg/image/upload/v1796382764/newyear-offers.webp"
+                alt="New Year 2027 Deals & Offers"
+                className="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </section>
+
+        {/* ── Main Layout: Sidebar + Offers Section ── */}
+        <div className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-8 items-start">
+          {/* Left Sidebar */}
+          <aside className="space-y-6">
+            {/* Quick Navigation Card */}
+            <div className="bg-white rounded-[24px] border border-gray-100 p-5 shadow-sm space-y-2">
+              <Link
+                href="/categories"
+                className="flex items-center gap-3.5 px-4 py-3 rounded-xl text-gray-700 font-bold text-sm hover:bg-gray-50 hover:text-[#056BFA] transition-colors"
+              >
+                <Tag className="w-4 h-4 text-gray-400" />
+                Categories
+              </Link>
+              <Link
+                href="/stores"
+                className="flex items-center gap-3.5 px-4 py-3 rounded-xl text-gray-700 font-bold text-sm hover:bg-gray-50 hover:text-[#056BFA] transition-colors"
+              >
+                <Store className="w-4 h-4 text-gray-400" />
+                Stores
+              </Link>
+              <Link
+                href="/blog"
+                className="flex items-center gap-3.5 px-4 py-3 rounded-xl text-gray-700 font-bold text-sm hover:bg-gray-50 hover:text-[#056BFA] transition-colors"
+              >
+                <BookOpen className="w-4 h-4 text-gray-400" />
+                Blog
+              </Link>
+            </div>
+
+            {/* Newsletter Subscribe Card */}
+            <div className="bg-gradient-to-b from-[#eef6ff] to-white rounded-[24px] border border-blue-100 p-6 shadow-sm space-y-4">
+              <div className="w-10 h-10 rounded-2xl bg-blue-100 text-[#056BFA] flex items-center justify-center">
+                <Gift className="w-5 h-5" />
+              </div>
+              <div>
+                <h4 className="text-gray-900 font-black text-base">Never Miss a New Year Deal!</h4>
+                <p className="text-gray-500 font-medium text-xs mt-1 leading-relaxed">
+                  Get the latest offers, deals, and New Year updates delivered directly to your inbox.
+                </p>
+              </div>
+
+              {newsletterSubscribed ? (
+                <div className="p-3 bg-emerald-50 border border-emerald-200 rounded-xl flex items-center gap-2 text-emerald-800 text-xs font-bold">
+                  <CheckCircle className="w-4 h-4 text-emerald-600" />
+                  You are all set for New Year deal alerts!
+                </div>
+              ) : (
+                <form onSubmit={handleNewsletterSubmit} className="space-y-2">
+                  <input
+                    type="email"
+                    value={emailInput}
+                    onChange={(e) => setEmailInput(e.target.value)}
+                    placeholder="Enter your email"
+                    required
+                    className="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-xs text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#056BFA]"
+                  />
+                  <button
+                    type="submit"
+                    className="w-full bg-[#056BFA] hover:bg-[#0452c2] text-white font-black text-xs py-2.5 rounded-xl shadow-sm transition-colors flex items-center justify-center gap-1.5"
+                  >
+                    Subscribe <Send className="w-3 h-3" />
+                  </button>
+                </form>
+              )}
+            </div>
+
+            {/* More Stores Section */}
+            <div className="bg-white rounded-[24px] border border-gray-100 p-5 shadow-sm space-y-4">
+              <div className="flex items-center justify-between pb-1 border-b border-gray-100">
+                <h4 className="text-gray-900 font-black text-sm">More Stores</h4>
+                <Store className="w-4 h-4 text-[#056BFA]" />
+              </div>
+
+              <div className="grid grid-cols-2 gap-3">
+                {RELATED_STORES.map((store, idx) => (
+                  <div
+                    key={idx}
+                    className="p-3 rounded-2xl border border-gray-100 bg-[#fafafa] flex flex-col items-center justify-between hover:border-[#056BFA] hover:shadow-sm transition-all text-center"
+                  >
+                    <div className="h-10 w-full flex items-center justify-center mb-2">
+                      <img
+                        src={store.logo}
+                        alt={store.name}
+                        className="max-h-7 max-w-[75px] w-auto object-contain"
+                        loading="lazy"
+                      />
+                    </div>
+                    <Link
+                      href={store.href}
+                      className="w-full bg-white hover:bg-[#056BFA] text-[#056BFA] hover:text-white border border-[#056BFA]/30 hover:border-[#056BFA] text-[11px] font-bold py-1.5 px-2 rounded-lg transition-colors flex items-center justify-center gap-1"
+                    >
+                      Visit <ExternalLink className="w-3 h-3" />
+                    </Link>
+                  </div>
+                ))}
+              </div>
+
+              <Link
+                href="/stores"
+                className="w-full mt-2 inline-flex items-center justify-center gap-1.5 text-xs font-black text-[#056BFA] hover:text-[#0452c2] py-2.5 border border-[#056BFA]/20 rounded-xl hover:bg-blue-50/50 transition-colors"
+              >
+                <LayoutGrid className="w-3.5 h-3.5" />
+                View More Stores
+              </Link>
+            </div>
+          </aside>
+
+          {/* Right Offers Column */}
+          <section className="space-y-6">
+            <div className="flex items-center gap-2.5 pb-2">
+              <div className="w-7 h-7 rounded-xl bg-blue-50 text-[#056BFA] flex items-center justify-center">
+                <Sparkles className="w-4 h-4" />
+              </div>
+              <div>
+                <h2 className="text-xl sm:text-2xl font-black text-gray-900">Top New Year Offers</h2>
+                <p className="text-gray-500 text-xs font-semibold">
+                  Handpicked New Year deals from top brands to help you save more as you head into 2027.
+                </p>
+              </div>
+            </div>
+
+            {/* Offers List */}
+            <div className="space-y-5">
+              {NEWYEAR_OFFERS.map((offer) => {
+                const isExpanded = expandedOfferId === offer.id;
+                return (
+                  <div
+                    key={offer.id}
+                    id={offer.id}
+                    className="bg-white rounded-[24px] border border-gray-100 shadow-sm overflow-hidden transition-shadow hover:shadow-md"
+                  >
+                    <div className="flex flex-col md:flex-row">
+                      {/* Left Badge Pillar in #056BFA */}
+                      <div className="w-full md:w-[170px] bg-[#056BFA] text-white flex flex-col items-center justify-center p-6 md:p-8 shrink-0 text-center relative">
+                        <span className="text-[10px] font-black uppercase tracking-widest text-blue-100">
+                          {offer.badgeType}
+                        </span>
+                        <div className="text-3xl sm:text-4xl font-black tracking-tight leading-none my-1 text-white">
+                          {offer.discountValue}
+                        </div>
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-blue-100">
+                          {offer.discountUnit}
+                        </span>
+                        <span className="mt-3 text-[9px] font-extrabold uppercase tracking-widest bg-white/15 px-2.5 py-0.5 rounded-full text-white">
+                          {offer.category}
+                        </span>
+                      </div>
+
+                      {/* Center Info Block */}
+                      <div className="flex-1 p-5 sm:p-6 flex flex-col justify-between border-b md:border-b-0 md:border-r border-dashed border-gray-200 min-w-0">
+                        <div>
+                          {/* Tags */}
+                          <div className="flex flex-wrap items-center gap-2 mb-2">
+                            <span className="text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-gray-100 text-gray-700">
+                              {offer.category}
+                            </span>
+                            {offer.verified && (
+                              <span className="text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 flex items-center gap-1">
+                                <CheckCircle className="w-3 h-3 text-emerald-600" />
+                                Verified
+                              </span>
+                            )}
+                          </div>
+
+                          <h3 className="text-base sm:text-lg font-black text-gray-900 leading-snug">
+                            {offer.title}
+                          </h3>
+                          <p className="mt-1.5 text-xs sm:text-sm text-gray-600 font-medium leading-relaxed">
+                            {offer.description}
+                          </p>
+
+                          {/* Toggle Details Button */}
+                          <button
+                            type="button"
+                            onClick={() => setExpandedOfferId(isExpanded ? null : offer.id)}
+                            className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-[#056BFA] hover:text-[#0452c2] transition-colors"
+                          >
+                            <span>{isExpanded ? "Hide Details" : "View Details"}</span>
+                            <ChevronDown
+                              className={cn(
+                                "w-3.5 h-3.5 transition-transform duration-200",
+                                isExpanded && "rotate-180"
+                              )}
+                            />
+                          </button>
+
+                          {/* Collapsible Details */}
+                          <div
+                            className={cn(
+                              "overflow-hidden transition-all duration-300",
+                              isExpanded ? "max-h-96 opacity-100 mt-3 pt-3 border-t border-gray-100" : "max-h-0 opacity-0"
+                            )}
+                          >
+                            <ul className="space-y-1.5 text-xs text-gray-600 font-medium">
+                              {offer.details.map((point, idx) => (
+                                <li key={idx} className="flex items-start gap-2">
+                                  <span className="text-[#056BFA] font-black mt-0.5">•</span>
+                                  <span>{point}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        </div>
+
+                        {/* Optional Promo Code Display */}
+                        {offer.code && (
+                          <div className="mt-4 pt-3 border-t border-gray-100 flex items-center gap-2">
+                            <span className="text-[11px] font-bold text-gray-500">Code:</span>
+                            <button
+                              onClick={() => handleCopyCode(offer.code!)}
+                              className="px-3 py-1 bg-blue-50 hover:bg-blue-100 text-[#056BFA] font-mono text-xs font-black rounded-lg transition-colors inline-flex items-center gap-1.5"
+                            >
+                              <span>{offer.code}</span>
+                              <span className="text-[10px] text-gray-500 font-sans">(Copy)</span>
+                            </button>
+                          </div>
+                        )}
+                      </div>
+
+                      {/* Right Action Block */}
+                      <div className="w-full md:w-[200px] p-5 sm:p-6 flex flex-col items-center justify-center gap-3 shrink-0 bg-white">
+                        {/* Store Logo */}
+                        <div className="h-10 flex items-center justify-center">
+                          <img
+                            src={offer.storeLogo}
+                            alt={offer.storeName}
+                            className="max-h-8 max-w-[110px] w-auto object-contain"
+                            loading="lazy"
+                          />
+                        </div>
+
+                        {/* Primary Deal Action in #056BFA */}
+                        <a
+                          href={offer.affiliateUrl}
+                          target="_blank"
+                          rel="nofollow noopener noreferrer"
+                          className="w-full bg-[#056BFA] hover:bg-[#ea4e30] text-white font-black text-xs sm:text-sm py-3 px-4 rounded-xl text-center shadow-sm transition-colors flex items-center justify-center gap-1"
+                        >
+                          Get Deal →
+                        </a>
+
+                        {/* Visit Store Link */}
+                        <Link
+                          href={offer.storeHref}
+                          className="text-[11px] font-bold text-gray-500 hover:text-gray-900 inline-flex items-center gap-1 transition-colors"
+                        >
+                          Visit Store <ExternalLink className="w-3 h-3" />
+                        </Link>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        </div>
+
+       {/* ── Overview & Savings Stack Grid Section ── */}
+<section className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-8 items-start">
+  {/* Left: Main Editorial & Categories Content */}
+  <div className="bg-white rounded-[32px] p-6 md:p-10 border border-gray-100 shadow-sm space-y-6 text-justify">
+    <div className="border-l-4 border-[#056BFA] pl-3">
+      <span className="text-[10px] font-black uppercase tracking-widest text-[#056BFA]">
+        New Year&apos;s Eve 2027 Overview
+      </span>
+      <h2 className="text-2xl font-black text-gray-900 mt-1">
+        New Year&apos;s Eve 2027: Party Ideas, Shopping Deals &amp; Savings
+      </h2>
+    </div>
+
+    <p className="text-gray-600 text-sm leading-relaxed">
+      It&apos;s time to say goodbye to 2026 and welcome 2027 with new celebrations, exciting plans, and memorable moments. Whether you&apos;re hosting a New Year&apos;s Eve party, heading out with friends, planning a special dinner, or enjoying the countdown at home, the right shopping choices can make the celebration even better.
+    </p>
+
+    <p className="text-gray-600 text-sm leading-relaxed">
+      From party outfits and accessories to home decorations, beauty essentials, electronics, and thoughtful gifts, New Year&apos;s Eve is a great opportunity to prepare for the celebrations. At CouponsBit, discover popular brands, New Year shopping deals, discount codes, and promotional offers to make your festive purchases more rewarding.
+    </p>
+
+    <div className="pt-2 space-y-4">
+      <h3 className="text-xl font-black text-gray-900">
+        Get Ready for New Year&apos;s Eve 2027
+      </h3>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        New Year&apos;s Eve celebrations come in different styles. Some people prefer glamorous parties, while others enjoy intimate gatherings, family dinners, or a quiet evening at home. Whatever your plans, explore shopping categories that can help you prepare for the occasion.
+      </p>
+
+      <ul className="space-y-3 text-sm text-gray-600 text-left">
+        <li className="flex items-start gap-3">
+          <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+          <div>
+            <strong className="text-gray-900">New Year&apos;s Eve Party Outfits:</strong> Find stylish dresses, suits, footwear, handbags, watches, and accessories to complete your celebration look.
+          </div>
+        </li>
+        <li className="flex items-start gap-3">
+          <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+          <div>
+            <strong className="text-gray-900">Beauty and Grooming Essentials:</strong> Explore makeup, skincare, fragrances, haircare, and grooming products to get ready for the countdown.
+          </div>
+        </li>
+        <li className="flex items-start gap-3">
+          <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+          <div>
+            <strong className="text-gray-900">Party Decorations and Supplies:</strong> Discover balloons, LED lights, table decorations, party banners, disposable dinnerware, and other festive essentials.
+          </div>
+        </li>
+        <li className="flex items-start gap-3">
+          <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+          <div>
+            <strong className="text-gray-900">Food and Kitchen Essentials:</strong> Prepare for your New Year&apos;s Eve gathering with kitchen appliances, cookware, serving accessories, and dining essentials.
+          </div>
+        </li>
+        <li className="flex items-start gap-3">
+          <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+          <div>
+            <strong className="text-gray-900">Electronics and Gadgets:</strong> Explore speakers, headphones, smartwatches, cameras, and entertainment gadgets to make your celebrations more exciting.
+          </div>
+        </li>
+        <li className="flex items-start gap-3">
+          <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+          <div>
+            <strong className="text-gray-900">Gifts for New Year Celebrations:</strong> Find thoughtful presents, personalised accessories, lifestyle products, and small surprises for friends and family.
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  {/* Right: New Year Savings Stack Card */}
+  <div className="bg-white rounded-[32px] p-6 md:p-8 border border-gray-100 shadow-sm space-y-5">
+    <div className="flex items-center gap-2">
+      <TrendingUp className="w-5 h-5 text-[#056BFA]" />
+      <h3 className="text-lg font-black text-gray-900">New Year Savings Stack</h3>
+    </div>
+    <p className="text-gray-500 text-xs font-medium leading-relaxed">
+      Combine year-end clearance sales, store loyalty rewards, and coupons for maximum New Year savings.
+    </p>
+
+    {/* 3 Step Stack */}
+    <div className="space-y-3">
+      <div className="p-3.5 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-between">
+        <div>
+          <div className="text-xs font-black text-gray-900">1. Year-End Clearance Sale</div>
+          <div className="text-[11px] text-gray-500 font-medium">Party &amp; Seasonal Markdowns</div>
+        </div>
+        <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-black">
+          ✓
+        </div>
+      </div>
+
+      <div className="p-3.5 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-between">
+        <div>
+          <div className="text-xs font-black text-gray-900">2. Free Shipping Window</div>
+          <div className="text-[11px] text-gray-500 font-medium">No Minimums &amp; Member Perks</div>
+        </div>
+        <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-black">
+          ✓
+        </div>
+      </div>
+
+      <div className="p-3.5 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-between">
+        <div>
+          <div className="text-xs font-black text-gray-900">3. CouponsBit Verified Code</div>
+          <div className="text-[11px] text-gray-500 font-medium">Extra Verified Savings</div>
+        </div>
+        <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-black">
+          ✓
+        </div>
+      </div>
+    </div>
+
+    {/* Combinable footer */}
+    <div className="pt-2 flex items-center justify-between border-t border-gray-100">
+      <span className="text-xs font-bold text-gray-700">Combinable?</span>
+      <span className="text-xs font-black text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">
+        Yes, select items
+      </span>
+    </div>
+  </div>
+</section>
+
+{/* ── Shopping Ideas, Deals & FAQ Section ── */}
+<section className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-8 items-start">
+  {/* Left: Shopping Ideas, Deals & Welcome 2027 */}
+  <div className="bg-white rounded-[32px] p-6 md:p-10 border border-gray-100 shadow-sm space-y-6">
+    <div className="border-l-4 border-[#056BFA] pl-3">
+      <span className="text-[10px] font-black uppercase tracking-widest text-[#056BFA]">
+        Seasonal Shopping Guide
+      </span>
+      <h3 className="text-2xl font-black text-gray-900 mt-1">
+        New Year&apos;s Eve Shopping Ideas for Every Celebration
+      </h3>
+    </div>
+
+    <p className="text-gray-600 text-sm leading-relaxed">
+      Planning a celebration becomes easier when you have everything ready beforehand. Here are some shopping ideas based on how you plan to welcome 2027.
+    </p>
+
+    <ul className="space-y-4 text-sm text-gray-600">
+      <li className="flex items-start gap-3">
+        <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+        <div>
+          <strong className="text-gray-900">For House Parties:</strong> Shop for decorations, lighting, speakers, dinnerware, and party accessories.
+        </div>
+      </li>
+      <li className="flex items-start gap-3">
+        <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+        <div>
+          <strong className="text-gray-900">For a Night Out:</strong> Explore party dresses, footwear, handbags, jewellery, and grooming essentials.
+        </div>
+      </li>
+      <li className="flex items-start gap-3">
+        <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+        <div>
+          <strong className="text-gray-900">For Family Celebrations:</strong> Consider board games, home entertainment products, kitchen essentials, and thoughtful gifts.
+        </div>
+      </li>
+      <li className="flex items-start gap-3">
+        <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+        <div>
+          <strong className="text-gray-900">For Couples:</strong> Find matching accessories, fragrances, personalised gifts, and experience-based presents.
+        </div>
+      </li>
+      <li className="flex items-start gap-3">
+        <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+        <div>
+          <strong className="text-gray-900">For Travel Plans:</strong> Explore luggage, travel accessories, comfortable clothing, and hotel or travel deals.
+        </div>
+      </li>
+    </ul>
+
+    <div className="pt-4 border-t border-gray-100 space-y-4">
+      <h3 className="text-xl font-black text-gray-900">
+        New Year 2027 Deals, Promo Codes and Discounts
+      </h3>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        The New Year shopping season is an opportunity to explore promotional offers across different retail categories. Many brands introduce seasonal campaigns around the holiday period, making it a good time to look for discounts on fashion, electronics, beauty, home essentials, and lifestyle products.
+      </p>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        CouponsBit helps you discover available brand coupon codes, promo codes, discount codes, and New Year shopping offers in one place. Before completing your purchase, check the applicable terms, minimum order value, product eligibility, and expiry date of each offer.
+      </p>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        Whether you&apos;re shopping for a New Year&apos;s Eve party or picking up essentials for the year ahead, using an eligible discount code at checkout can help you make your budget go further.
+      </p>
+    </div>
+
+    <div className="pt-4 border-t border-gray-100 space-y-4">
+      <h3 className="text-xl font-black text-gray-900">
+        Welcome 2027 with More Savings at CouponsBit
+      </h3>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        A new year brings fresh plans, celebrations, and plenty of reasons to shop. Whether you&apos;re preparing for a memorable New Year&apos;s Eve party or purchasing something special for yourself and your loved ones, CouponsBit helps you explore savings across popular US brands.
+      </p>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        Discover the latest deals, compare available promotions, and check for working coupon codes before placing your order. Make your final shopping decisions smarter and start 2027 with more value from every purchase.
+      </p>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        Celebrate the countdown, welcome new beginnings, and enjoy more savings with CouponsBit!
+      </p>
+    </div>
+  </div>
+
+  {/* Right: Collapsible Accordion FAQs */}
+  <div className="bg-white rounded-[32px] p-6 md:p-8 border border-gray-100 shadow-sm space-y-4">
+    <div className="flex items-center gap-2 mb-2">
+      <HelpCircle className="w-5 h-5 text-[#056BFA]" />
+      <h3 className="text-lg font-black text-gray-900">
+        Frequently Asked Questions About New Year&apos;s Eve 2027
+      </h3>
+    </div>
+
+    <div className="space-y-2.5">
+      {FAQS.map((faq, index) => {
+        const isOpen = openFaq === index;
+        return (
+          <div
+            key={index}
+            className="border border-gray-100 rounded-2xl overflow-hidden transition-colors"
+          >
+            <button
+              type="button"
+              onClick={() => setOpenFaq(isOpen ? null : index)}
+              className="w-full flex items-center justify-between p-4 text-left text-xs sm:text-sm font-extrabold text-gray-900 hover:text-[#056BFA] bg-gray-50/50 hover:bg-gray-50 transition-colors"
+            >
+              <span className="pr-4">{faq.q}</span>
+              <span className="w-6 h-6 rounded-full bg-white border border-gray-200 flex items-center justify-center shrink-0 text-gray-500">
+                {isOpen ? <Minus className="w-3.5 h-3.5" /> : <Plus className="w-3.5 h-3.5" />}
+              </span>
+            </button>
+            {isOpen && (
+              <div className="p-4 pt-1 bg-white text-xs text-gray-600 font-medium leading-relaxed border-t border-gray-100">
+                {faq.a}
+              </div>
+            )}
+          </div>
+        );
+      })}
+    </div>
+  </div>
+</section>
+      </main>
+
+      <Footer />
+    </div>
+  );
+}

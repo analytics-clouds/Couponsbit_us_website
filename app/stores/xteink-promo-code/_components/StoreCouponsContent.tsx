@@ -50,7 +50,7 @@ const RELATED_STORES: StoreItem[] = [
   { name: "H&M",        logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787124418/hm-logo_nn4tfs.webp",        dealText: "Up To 77% OFF",  href: "/stores/hm-promo-code" },
 ];
 
-const STORE_URL = "https://www.xteink.com";
+const STORE_URL = "https://performance.gotrackier.com/click?campaign_id=4885&pub_id=1015";
 
 export default function XteinkCouponsContent() {
   const [activeSlide, setActiveSlide] = useState(0);

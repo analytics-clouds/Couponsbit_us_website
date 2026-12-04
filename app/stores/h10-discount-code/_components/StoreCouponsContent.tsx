@@ -61,7 +61,7 @@ const RELATED_STORES: StoreItem[] = [
   { name: "vegas", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1784707355/vegas-logo_sifnax.webp", dealText: "Up To 35% OFF", href: "/stores/vegas-discount-code" },
 ];
 
-const STORE_URL = "https://h10hotels.pxf.io/c/3121737/1055035/13563/?subId1=%7Bpublisher_id%7D&subId2=137&force_deeplink=1&u=https%3A%2F%2Fwww.h10hotels.com%2F%3Fgclid%3D%7Bgclid%7D";
+const STORE_URL = "https://h10hotels.pxf.io/c/4303217/1055035/13563?subId1=1015";
 
 export default function H10CouponsContent() {
   const [showToast, setShowToast] = useState(false);

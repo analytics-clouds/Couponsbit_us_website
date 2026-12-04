@@ -27,6 +27,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
     },
 
+    // Festive offers pages
+    {
+      url: `${BASE_URL}/christmas-offers`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+    },
+    {
+      url: `${BASE_URL}/newyear-offers`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+    },
+
     // High-traffic deal pages
     {
       url: `${BASE_URL}/deals`,
@@ -155,6 +167,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/blog/stubhub-vs-viagogo-vs-ticketmaster-best-deal-2026`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+    },
+    {
+      url: `${BASE_URL}/blog/black-friday-2026-us-shopping-trends`,
       lastModified: new Date(),
       changeFrequency: "monthly",
     },

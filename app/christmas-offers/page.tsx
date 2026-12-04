@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
-import ChristmasOffersContent from "./_components/ChristmasOffersContent";
+import dynamic from "next/dynamic";
 import { CHRISTMAS_OFFERS } from "./_components/offers";
+
+const ChristmasOffersContent = dynamic(
+  () => import("./_components/ChristmasOffersContent"),
+  { ssr: false }
+);
 
 const TITLE = "Christmas Deals & Offers 2026 – Best Holiday Promo Codes | Couponsbit";
 const DESCRIPTION =
@@ -135,50 +139,66 @@ const pageSchema = {
       mainEntity: [
         {
           "@type": "Question",
-          name: "When do Christmas sales 2026 start?",
+          name: "When is Christmas 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Christmas sales begin in late November right after Cyber Monday and peak through mid-December (Green Monday and Super Saturday). Final shipping deadlines typically fall between December 18 and December 21 for guaranteed Christmas Eve arrival.",
+            text: "Christmas 2026 will be celebrated on Friday, December 25, 2026. It is a popular holiday for exchanging gifts, spending time with family, and enjoying festive celebrations.",
           },
         },
         {
           "@type": "Question",
-          name: "Where is the best place to find Christmas gift deals online?",
+          name: "What are the best Christmas gifts to buy in 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Top retailers like Amazon, Walmart, Target, Best Buy, and Macy's offer the widest holiday discounts across electronics, toys, apparel, and home decor. Checking verified coupon codes on Couponsbit ensures you don't miss out on stackable promo codes.",
+            text: "Some popular Christmas gift ideas for 2026 include electronics, fashion accessories, beauty products, fragrances, toys, home décor, and personalised gifts. The best choice depends on the recipient's interests and preferences.",
           },
         },
         {
           "@type": "Question",
-          name: "How can I get free shipping on holiday orders?",
+          name: "Where can I find the best Christmas deals in 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Many retailers offer free holiday shipping with low cart minimums (such as Amazon Prime, Walmart+ orders, or Target orders over $35). Look for special holiday free-shipping promo codes and order before carrier cut-off dates.",
+            text: "You can explore Christmas deals across fashion, electronics, beauty, home, and lifestyle brands on CouponsBit. Check the available brand offers, discount codes, and promotional deals to find savings on your holiday purchases.",
           },
         },
         {
           "@type": "Question",
-          name: "Are Christmas clearance sales better after December 25?",
+          name: "How can I save money on Christmas shopping?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes! Starting December 26 (Boxing Day), retailers heavily discount remaining seasonal inventory, gift sets, winter clothing, and holiday decorations at up to 70% to 90% off to clear shelf space for the new year.",
+            text: "You can save on Christmas shopping by comparing brand offers, planning purchases in advance, looking for seasonal promotions, and applying eligible coupon codes or discount codes at checkout. CouponsBit helps you discover available savings across popular US retailers.",
           },
         },
         {
           "@type": "Question",
-          name: "Can I combine Christmas coupon codes with store sales?",
+          name: "What are some affordable Christmas gift ideas?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "In many cases, yes. While some doorbuster electronics may restrict additional coupons, most apparel, home decor, beauty, and gift retailers allow you to stack sitewide promo codes with existing holiday markdowns.",
+            text: "Affordable Christmas gifts include personalised accessories, skincare products, books, coffee mugs, fashion accessories, small gadgets, and home décor items. You can also look for promotional offers and coupon codes to stay within your budget.",
           },
         },
         {
           "@type": "Question",
-          name: "What are the best days to shop during the Christmas season?",
+          name: "Are there Christmas promo codes available in 2026?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Key shopping dates include Cyber Week (late November), Green Monday (second Monday of December), Free Shipping Day (mid-December), and Super Saturday (the last Saturday before Christmas Eve).",
+            text: "Yes, retailers may offer Christmas-specific promo codes, holiday discounts, and seasonal promotions during the 2026 shopping season. Visit CouponsBit to explore available brand coupon codes and check their validity before using them.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What should I buy during the Christmas sales in 2026?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Christmas sales are a good opportunity to shop for winter clothing, electronics, beauty products, toys, home essentials, and gifts. Prioritise products you need, compare available offers, and use applicable discount codes to make the most of your shopping budget.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How early should I start Christmas shopping?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Starting your Christmas shopping a few weeks before December 25 gives you more time to compare products, explore deals, and arrange deliveries. Shopping early can also help you avoid last-minute stock shortages and shipping delays.",
           },
         },
       ],
@@ -195,9 +215,7 @@ export default function ChristmasOffersPage() {
           __html: JSON.stringify(pageSchema),
         }}
       />
-      <Suspense fallback={null}>
-        <ChristmasOffersContent />
-      </Suspense>
+      <ChristmasOffersContent />
     </>
   );
 }

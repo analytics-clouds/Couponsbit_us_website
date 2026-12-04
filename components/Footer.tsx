@@ -91,12 +91,9 @@ export const Footer = () => {
     { name: "Feedback", href: "/feedback" },
   ];
 
-  const topCategories = [
-    { name: "Electronics",        href: "/categories/electronics" },
-    { name: "Travel",             href: "/categories/travel" },
-    { name: "Entertainment",      href: "/categories/entertainment" },
-    { name: "Software & Digital", href: "/categories/software" },
-    { name: "Mobile & Telecom",   href: "/categories/mobile" },
+  const festiveOffers = [
+    { name: "Christmas Offers", href: "/christmas-offers" },
+    { name: "New Year Offers",  href: "/newyear-offers" },
   ];
   const topStores = [
     { name: "StubHub",        href: "/stores/stubhub-discount-code" },
@@ -229,18 +226,18 @@ export const Footer = () => {
               </ul>
             </div>
 
-            {/* Column 3: Top Categories */}
+            {/* Column 3: Festive Offers */}
             <div>
               <h4 className="text-white font-bold text-lg mb-6 flex flex-col gap-2">
-                Top Categories
+                Festive Offers
                 <span className="w-10 h-0.5 bg-brand-primary rounded-full"></span>
               </h4>
               <ul className="flex flex-col gap-3">
-                {topCategories.map((cat) => (
-                  <li key={cat.name}>
-                    <Link href={cat.href} className="text-gray-400 font-medium hover:text-brand-primary transition-colors flex items-center gap-2 group">
+                {festiveOffers.map((offer) => (
+                  <li key={offer.name}>
+                    <Link href={offer.href} className="text-gray-400 font-medium hover:text-brand-primary transition-colors flex items-center gap-2 group">
                       <span className="w-1.5 h-1.5 rounded-full bg-brand-primary scale-0 group-hover:scale-100 transition-transform"></span>
-                      {cat.name}
+                      {offer.name}
                     </Link>
                   </li>
                 ))}

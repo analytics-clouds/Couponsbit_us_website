@@ -48,7 +48,7 @@ const RELATED_STORES: StoreItem[] = [
   { name: "Airalo",   logo: "https://res.cloudinary.com/couponsbit/image/upload/v1784895740/airalo-logo_fc6u6p.webp",               dealText: "USA eSIM From $4.50", href: "/stores/airalo-discount-code" },
 ];
 
-const STORE_URL = "https://www.ferrariworldabudhabi.com";
+const STORE_URL = "https://performance.gotrackier.com/click?campaign_id=3499&pub_id=1015";
 
 export default function FerrariWorldCouponsContent() {
   const [activeSlide, setActiveSlide] = useState(0);

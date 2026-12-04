@@ -48,7 +48,7 @@ const RELATED_STORES: StoreItem[] = [
   { name: "Libas",       logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782112887/libas-coupon-code_m7hqcv.jpg",         dealText: "Up To 70% OFF", href: "/stores/libas-discount-code" },
 ];
 
-const STORE_URL = "https://www.biba.in";
+const STORE_URL = "https://performance.gotrackier.com/click?campaign_id=1131&pub_id=1015";
 
 export default function BibaCouponsContent() {
   const [activeSlide, setActiveSlide] = useState(0);

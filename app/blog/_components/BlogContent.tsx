@@ -8,6 +8,17 @@ import { Footer } from "@/components/Footer";
 
 const posts = [
   {
+    href: "/blog/black-friday-2026-us-shopping-trends",
+    image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796370602/black-friday-2026-us-shopping-trends.webp",
+    alt: "Black Friday 2026: US Shopping Trends and Insights",
+    category: "DEAL ALERTS",
+    categoryBg: "bg-orange-500",
+    date: "December 4, 2026",
+    readTime: "8 MIN READ",
+    title: "Black Friday 2026: US Shopping Trends and Insights",
+    desc: "Explore Black Friday 2026 US sales, popular shopping categories, AI-driven retail trends and changing consumer behaviour.",
+  },
+  {
     href: "/blog/stubhub-vs-viagogo-vs-ticketmaster-best-deal-2026",
     image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796290800/StubHub_vs_Viagogo_vs_Ticketmaster_Deals.webp",
     alt: "StubHub vs Viagogo vs Ticketmaster: Best Deal in 2026?",

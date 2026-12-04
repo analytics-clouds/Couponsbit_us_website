@@ -48,7 +48,7 @@ const RELATED_STORES: StoreItem[] = [
   { name: "Flixbus",  logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782113994/flixbus-logo_qr1civ.webp",              dealText: "Up To 20% OFF",    href: "/stores/flixbus-discount-code" },
 ];
 
-const STORE_URL = "https://www.airpaz.com";
+const STORE_URL = "https://performance.gotrackier.com/click?campaign_id=4668&pub_id=1015";
 
 export default function AirpazCouponsContent() {
   const [activeSlide, setActiveSlide] = useState(0);

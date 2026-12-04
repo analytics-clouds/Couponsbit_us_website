@@ -48,7 +48,7 @@ const RELATED_STORES: StoreItem[] = [
   { name: "Expedia",  logo: "https://res.cloudinary.com/couponsbit/image/upload/v1783502778/Expedia-coupon-code_k8dosy.jpg",          dealText: "Up To 30% OFF",    href: "/stores/expedia-discount-code" },
 ];
 
-const STORE_URL = "https://www.travala.com";
+const STORE_URL = "https://performance.gotrackier.com/click?campaign_id=3152&pub_id=1015";
 
 export default function TravalaContent() {
   const [activeSlide, setActiveSlide] = useState(0);

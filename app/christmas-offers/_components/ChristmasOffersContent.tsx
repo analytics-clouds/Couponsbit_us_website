@@ -44,12 +44,12 @@ const RELATED_STORES: RelatedStore[] = [
   },
   {
     name: "Walmart",
-    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782200389/walmart-logo_qdux4f.webp",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787571687/walmart-logo_dpz4ux.webp",
     href: "/stores/walmart-promo-code",
   },
   {
     name: "Target",
-    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782200389/target-logo_rwnjcx.webp",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787124413/target-logo_ycjzpz.webp",
     href: "/stores/target-discount-code",
   },
   {
@@ -59,40 +59,48 @@ const RELATED_STORES: RelatedStore[] = [
   },
   {
     name: "Adidas",
-    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782200389/adidas-logo_mivjdx.webp",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1788783181/adidas-logo_brulmo.webp",
     href: "/stores/adidas-promo-code",
   },
   {
     name: "Zara",
-    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782200389/zara-logo_o7dfrp.webp",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787124413/zara-logo_ba1o0i.webp",
     href: "/stores/zara-discount-code",
   },
 ];
 
 const FAQS: FaqItem[] = [
   {
-    q: "When do Christmas sales 2026 start?",
-    a: "Christmas sales begin in late November right after Cyber Monday and peak through mid-December (Green Monday and Super Saturday). Final shipping deadlines typically fall between December 18 and December 21 for guaranteed Christmas Eve arrival.",
+    q: "When is Christmas 2026?",
+    a: "Christmas 2026 will be celebrated on Friday, December 25, 2026. It is a popular holiday for exchanging gifts, spending time with family, and enjoying festive celebrations.",
   },
   {
-    q: "Where is the best place to find Christmas gift deals online?",
-    a: "Top retailers like Amazon, Walmart, Target, Best Buy, and Macy's offer the widest holiday discounts across electronics, toys, apparel, and home decor. Checking verified coupon codes on Couponsbit ensures you don't miss out on stackable promo codes.",
+    q: "What are the best Christmas gifts to buy in 2026?",
+    a: "Some popular Christmas gift ideas for 2026 include electronics, fashion accessories, beauty products, fragrances, toys, home décor, and personalised gifts. The best choice depends on the recipient's interests and preferences.",
   },
   {
-    q: "How can I get free shipping on holiday orders?",
-    a: "Many retailers offer free holiday shipping with low cart minimums (such as Amazon Prime, Walmart+ orders, or Target orders over $35). Look for special holiday free-shipping promo codes and order before carrier cut-off dates.",
+    q: "Where can I find the best Christmas deals in 2026?",
+    a: "You can explore Christmas deals across fashion, electronics, beauty, home, and lifestyle brands on CouponsBit. Check the available brand offers, discount codes, and promotional deals to find savings on your holiday purchases.",
   },
   {
-    q: "Are Christmas clearance sales better after December 25?",
-    a: "Yes! Starting December 26 (Boxing Day), retailers heavily discount remaining seasonal inventory, gift sets, winter clothing, and holiday decorations at up to 70% to 90% off to clear shelf space for the new year.",
+    q: "How can I save money on Christmas shopping?",
+    a: "You can save on Christmas shopping by comparing brand offers, planning purchases in advance, looking for seasonal promotions, and applying eligible coupon codes or discount codes at checkout. CouponsBit helps you discover available savings across popular US retailers.",
   },
   {
-    q: "Can I combine Christmas coupon codes with store sales?",
-    a: "In many cases, yes. While some doorbuster electronics may restrict additional coupons, most apparel, home decor, beauty, and gift retailers allow you to stack sitewide promo codes with existing holiday markdowns.",
+    q: "What are some affordable Christmas gift ideas?",
+    a: "Affordable Christmas gifts include personalised accessories, skincare products, books, coffee mugs, fashion accessories, small gadgets, and home décor items. You can also look for promotional offers and coupon codes to stay within your budget.",
   },
   {
-    q: "What are the best days to shop during the Christmas season?",
-    a: "Key shopping dates include Cyber Week (late November), Green Monday (second Monday of December), Free Shipping Day (mid-December), and Super Saturday (the last Saturday before Christmas Eve).",
+    q: "Are there Christmas promo codes available in 2026?",
+    a: "Yes, retailers may offer Christmas-specific promo codes, holiday discounts, and seasonal promotions during the 2026 shopping season. Visit CouponsBit to explore available brand coupon codes and check their validity before using them.",
+  },
+  {
+    q: "What should I buy during the Christmas sales in 2026?",
+    a: "Christmas sales are a good opportunity to shop for winter clothing, electronics, beauty products, toys, home essentials, and gifts. Prioritise products you need, compare available offers, and use applicable discount codes to make the most of your shopping budget.",
+  },
+  {
+    q: "How early should I start Christmas shopping?",
+    a: "Starting your Christmas shopping a few weeks before December 25 gives you more time to compare products, explore deals, and arrange deliveries. Shopping early can also help you avoid last-minute stock shortages and shipping delays.",
   },
 ];
 
@@ -179,35 +187,13 @@ export default function ChristmasOffersContent() {
               </p>
             </div>
 
-            {/* Right: Festive Banner Graphic with #056BFA Branding */}
-            <div className="relative rounded-[28px] overflow-hidden bg-gradient-to-tr from-[#023e8a] via-[#056BFA] to-[#0096c7] p-8 md:p-10 text-white shadow-xl min-h-[260px] flex flex-col justify-between">
-              <div className="space-y-2">
-                <span className="bg-white/20 backdrop-blur-md text-white text-[11px] font-black uppercase tracking-wider px-3 py-1 rounded-full inline-block">
-                  Merry Christmas & Happy Holidays
-                </span>
-                <h3 className="text-2xl sm:text-3xl font-black tracking-tight leading-snug">
-                  Unwrap Massive Festive Savings
-                </h3>
-                <p className="text-white/90 text-xs sm:text-sm font-medium">
-                  Verified Christmas promo codes and holiday deals updated daily for 2026.
-                </p>
-              </div>
-
-              <div className="flex items-center gap-4 pt-4 border-t border-white/20 mt-6">
-                <div>
-                  <div className="text-2xl sm:text-3xl font-black text-amber-300">Up to 84%</div>
-                  <div className="text-[10px] uppercase font-bold tracking-wider text-white/80">
-                    Holiday Markdowns
-                  </div>
-                </div>
-                <div className="h-8 w-px bg-white/30" />
-                <div>
-                  <div className="text-2xl sm:text-3xl font-black text-white">100%</div>
-                  <div className="text-[10px] uppercase font-bold tracking-wider text-white/80">
-                    Verified Deals
-                  </div>
-                </div>
-              </div>
+            {/* Right: Hero Image */}
+            <div className="relative rounded-[28px] overflow-hidden shadow-xl min-h-[260px]">
+              <img
+                src="https://res.cloudinary.com/zzlsqavg/image/upload/v1796382763/christmas-offers.webp"
+                alt="Christmas 2026 Deals & Offers"
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </section>
@@ -470,178 +456,247 @@ export default function ChristmasOffersContent() {
         </div>
 
         {/* ── Overview & Savings Stack Grid Section ── */}
-        <section className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-8 items-start">
-          {/* Left: About Christmas Editorial Content */}
-          <div className="bg-white rounded-[32px] p-6 md:p-10 border border-gray-100 shadow-sm space-y-6 text-justify">
-            <div className="border-l-4 border-[#056BFA] pl-3">
-              <span className="text-[10px] font-black uppercase tracking-widest text-[#056BFA]">
-                Christmas 2026 Overview
+<section className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-8 items-start">
+  {/* Left: Main Editorial & Gift Ideas Content */}
+  <div className="bg-white rounded-[32px] p-6 md:p-10 border border-gray-100 shadow-sm space-y-6 text-justify">
+    <div className="border-l-4 border-[#056BFA] pl-3">
+      <span className="text-[10px] font-black uppercase tracking-widest text-[#056BFA]">
+        Christmas 2026 Overview
+      </span>
+      <h2 className="text-2xl font-black text-gray-900 mt-1">
+        Christmas 2026: Find the Best Gifts, Deals &amp; Holiday Savings
+      </h2>
+    </div>
+
+    <p className="text-gray-600 text-sm leading-relaxed">
+      Christmas is the perfect time to celebrate, exchange gifts, and make memories with family and friends. From thoughtful presents and festive decorations to fashion, electronics, beauty products, and home essentials, the holiday shopping season brings plenty of opportunities to find something special.
+    </p>
+
+    <p className="text-gray-600 text-sm leading-relaxed">
+      Whether you&apos;re shopping for your loved ones or getting your home ready for the celebrations, CouponsBit helps you discover Christmas gift ideas, popular brands, holiday deals, and discount codes in one place. Explore exciting offers for Christmas 2026 and make your festive shopping more rewarding.
+    </p>
+
+    <div className="pt-2 space-y-4">
+      <h3 className="text-xl font-black text-gray-900">
+        Christmas Gift Ideas for Everyone
+      </h3>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        Finding the right Christmas present becomes easier when you know where to look. Whether you&apos;re shopping for family, friends, your partner, or colleagues, explore gift ideas that suit different interests and personalities.
+      </p>
+
+      <ul className="space-y-3 text-sm text-gray-600 text-left">
+        <li className="flex items-start gap-3">
+          <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+          <div>
+            <strong className="text-gray-900">Christmas Gifts for Her:</strong> Explore jewellery, handbags, beauty products, fragrances, fashion accessories, and personalised presents.
+          </div>
+        </li>
+        <li className="flex items-start gap-3">
+          <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+          <div>
+            <strong className="text-gray-900">Christmas Gifts for Him:</strong> Find watches, grooming kits, electronics, wallets, clothing, and everyday essentials.
+          </div>
+        </li>
+        <li className="flex items-start gap-3">
+          <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+          <div>
+            <strong className="text-gray-900">Christmas Gifts for Kids:</strong> Discover toys, games, books, creative kits, and fun accessories that make Christmas exciting for children.
+          </div>
+        </li>
+        <li className="flex items-start gap-3">
+          <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+          <div>
+            <strong className="text-gray-900">Christmas Gifts for Couples:</strong> Consider matching accessories, personalised keepsakes, home décor, and experience-based gifts.
+          </div>
+        </li>
+        <li className="flex items-start gap-3">
+          <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+          <div>
+            <strong className="text-gray-900">Christmas Gifts for Family and Friends:</strong> Choose thoughtful presents such as lifestyle products, kitchen essentials, accessories, and festive hampers.
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  {/* Right: Christmas Savings Stack Card */}
+  <div className="bg-white rounded-[32px] p-6 md:p-8 border border-gray-100 shadow-sm space-y-5">
+    <div className="flex items-center gap-2">
+      <TrendingUp className="w-5 h-5 text-[#056BFA]" />
+      <h3 className="text-lg font-black text-gray-900">Christmas Savings Stack</h3>
+    </div>
+    <p className="text-gray-500 text-xs font-medium leading-relaxed">
+      Combine early-December sales, store loyalty rewards, and coupons for maximum holiday savings.
+    </p>
+
+    {/* 3 Step Stack */}
+    <div className="space-y-3">
+      <div className="p-3.5 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-between">
+        <div>
+          <div className="text-xs font-black text-gray-900">1. Early-December Sale</div>
+          <div className="text-[11px] text-gray-500 font-medium">Full Selection &amp; Pre-Clearance</div>
+        </div>
+        <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-black">
+          ✓
+        </div>
+      </div>
+
+      <div className="p-3.5 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-between">
+        <div>
+          <div className="text-xs font-black text-gray-900">2. Free Shipping Window</div>
+          <div className="text-[11px] text-gray-500 font-medium">No Minimums &amp; Member Perks</div>
+        </div>
+        <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-black">
+          ✓
+        </div>
+      </div>
+
+      <div className="p-3.5 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-between">
+        <div>
+          <div className="text-xs font-black text-gray-900">3. CouponsBit Verified Code</div>
+          <div className="text-[11px] text-gray-500 font-medium">Extra Verified Savings</div>
+        </div>
+        <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-black">
+          ✓
+        </div>
+      </div>
+    </div>
+
+    {/* Combinable footer */}
+    <div className="pt-2 flex items-center justify-between border-t border-gray-100">
+      <span className="text-xs font-bold text-gray-700">Combinable?</span>
+      <span className="text-xs font-black text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">
+        Yes, select items
+      </span>
+    </div>
+  </div>
+</section>
+
+{/* ── Shopping Categories, Deals & FAQ Section ── */}
+<section className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-8 items-start">
+  {/* Left: Categories, Holiday Deals & Rewarding Shopping */}
+  <div className="bg-white rounded-[32px] p-6 md:p-10 border border-gray-100 shadow-sm space-y-6">
+    <div className="border-l-4 border-[#056BFA] pl-3">
+      <span className="text-[10px] font-black uppercase tracking-widest text-[#056BFA]">
+        Seasonal Shopping Guide
+      </span>
+      <h3 className="text-2xl font-black text-gray-900 mt-1">
+        Explore Christmas Shopping Categories
+      </h3>
+    </div>
+
+    <p className="text-gray-600 text-sm leading-relaxed">
+      Christmas shopping is not limited to gifts. It&apos;s also the time to refresh your wardrobe, decorate your home, upgrade your gadgets, and prepare for holiday gatherings.
+    </p>
+
+    <ul className="space-y-4 text-sm text-gray-600">
+      <li className="flex items-start gap-3">
+        <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+        <div>
+          <strong className="text-gray-900">Fashion and Accessories:</strong> Shop for winter clothing, footwear, handbags, watches, and accessories for festive occasions and everyday wear.
+        </div>
+      </li>
+      <li className="flex items-start gap-3">
+        <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+        <div>
+          <strong className="text-gray-900">Electronics and Gadgets:</strong> Explore smartphones, headphones, smartwatches, gaming accessories, speakers, and other popular tech gifts.
+        </div>
+      </li>
+      <li className="flex items-start gap-3">
+        <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+        <div>
+          <strong className="text-gray-900">Beauty and Personal Care:</strong> Discover skincare sets, makeup collections, fragrances, grooming essentials, and self-care products.
+        </div>
+      </li>
+      <li className="flex items-start gap-3">
+        <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+        <div>
+          <strong className="text-gray-900">Home and Kitchen:</strong> Get your home Christmas-ready with decorative accessories, lighting, kitchen appliances, furniture, and festive essentials.
+        </div>
+      </li>
+      <li className="flex items-start gap-3">
+        <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+        <div>
+          <strong className="text-gray-900">Toys and Games:</strong> Find board games, educational toys, gaming products, and creative activities for children and families.
+        </div>
+      </li>
+      <li className="flex items-start gap-3">
+        <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
+        <div>
+          <strong className="text-gray-900">Travel and Experiences:</strong> Explore travel deals, hotel offers, and experience-based gifts for those who prefer making memories over receiving material presents.
+        </div>
+      </li>
+    </ul>
+
+    <div className="pt-4 border-t border-gray-100 space-y-4">
+      <h3 className="text-xl font-black text-gray-900">
+        Christmas Holiday Deals and Discounts 2026
+      </h3>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        The Christmas shopping season is a great time to look for special promotions across popular brands. From fashion and electronics to beauty, lifestyle, and home essentials, many retailers introduce holiday promotions and seasonal discounts.
+      </p>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        At CouponsBit, you can explore available Christmas deals, verified coupon codes, promo codes, and brand-specific discounts to make your holiday shopping more affordable.
+      </p>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        Before completing your purchase, check the available offers on CouponsBit and review their terms, minimum order requirements, eligible products, and expiry dates. Applying the right discount code at checkout can help you save on gifts and other Christmas essentials.
+      </p>
+    </div>
+
+    <div className="pt-4 border-t border-gray-100 space-y-4">
+      <h3 className="text-xl font-black text-gray-900">
+        Make Christmas 2026 Shopping More Rewarding with CouponsBit
+      </h3>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        From finding the perfect Christmas gift to preparing for festive celebrations, holiday shopping can involve several purchases. CouponsBit makes it easier to discover savings opportunities across different shopping categories and popular US brands.
+      </p>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        Explore the latest Christmas offers, compare available discounts, and use eligible promo codes before checking out. Whether you&apos;re shopping early or completing your last-minute Christmas purchases, make every order count.
+      </p>
+      <p className="text-gray-600 text-sm leading-relaxed">
+        Celebrate the season, find thoughtful gifts, and enjoy more holiday savings with CouponsBit this Christmas 2026!
+      </p>
+    </div>
+  </div>
+
+  {/* Right: Collapsible Accordion FAQs */}
+  <div className="bg-white rounded-[32px] p-6 md:p-8 border border-gray-100 shadow-sm space-y-4">
+    <div className="flex items-center gap-2 mb-2">
+      <HelpCircle className="w-5 h-5 text-[#056BFA]" />
+      <h3 className="text-lg font-black text-gray-900">Christmas FAQ 2026</h3>
+    </div>
+
+    <div className="space-y-2.5">
+      {FAQS.map((faq, index) => {
+        const isOpen = openFaq === index;
+        return (
+          <div
+            key={index}
+            className="border border-gray-100 rounded-2xl overflow-hidden transition-colors"
+          >
+            <button
+              type="button"
+              onClick={() => setOpenFaq(isOpen ? null : index)}
+              className="w-full flex items-center justify-between p-4 text-left text-xs sm:text-sm font-extrabold text-gray-900 hover:text-[#056BFA] bg-gray-50/50 hover:bg-gray-50 transition-colors"
+            >
+              <span className="pr-4">{faq.q}</span>
+              <span className="w-6 h-6 rounded-full bg-white border border-gray-200 flex items-center justify-center shrink-0 text-gray-500">
+                {isOpen ? <Minus className="w-3.5 h-3.5" /> : <Plus className="w-3.5 h-3.5" />}
               </span>
-              <h2 className="text-2xl font-black text-gray-900 mt-1">About Christmas</h2>
-            </div>
-
-            <p className="text-gray-600 text-sm leading-relaxed">
-              Christmas is an annual festival commemorating the birth of Jesus Christ, observed primarily on December 25
-              as a religious and cultural celebration among billions of people around the world. Over centuries,
-              Christmas has evolved into the year's largest global gift-giving and retail holiday, bringing together
-              traditions from winter solstice celebrations, Saint Nicholas gift-giving, and festive family reunions.
-            </p>
-
-            <p className="text-gray-600 text-sm leading-relaxed">
-              Modern holiday customs include exchanging gifts, decorating Christmas trees, stringing outdoor holiday
-              lights, hanging stockings by the hearth, sharing festive feasts with loved ones, and waiting for Santa
-              Claus. From an economic perspective, Christmas and the wider holiday shopping season represent up to 20% to
-              30% of annual retail revenue across the United States, United Kingdom, and global retail markets.
-            </p>
-
-            <p className="text-gray-600 text-sm leading-relaxed">
-              <strong>Christmas Worldwide & Online:</strong> Whether you are shopping for family gifts, international
-              holiday packages, winter travel, or digital entertainment, holiday deals extend across online marketplaces,
-              fashion brands, tech innovators, and home retailers worldwide. Couponsbit gathers tested holiday deals,
-              exclusive promo codes, and timing advice to ensure you get top value for every dollar spent.
-            </p>
-          </div>
-
-          {/* Right: Christmas Savings Stack Card */}
-          <div className="bg-white rounded-[32px] p-6 md:p-8 border border-gray-100 shadow-sm space-y-5">
-            <div className="flex items-center gap-2">
-              <TrendingUp className="w-5 h-5 text-[#056BFA]" />
-              <h3 className="text-lg font-black text-gray-900">Christmas Savings Stack</h3>
-            </div>
-            <p className="text-gray-500 text-xs font-medium leading-relaxed">
-              Combine early-December sales, store loyalty rewards, and coupons for maximum holiday savings.
-            </p>
-
-            {/* 3 Step Stack */}
-            <div className="space-y-3">
-              <div className="p-3.5 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-between">
-                <div>
-                  <div className="text-xs font-black text-gray-900">1. Early-December Sale</div>
-                  <div className="text-[11px] text-gray-500 font-medium">Full Selection & Pre-Clearance</div>
-                </div>
-                <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-black">
-                  ✓
-                </div>
+            </button>
+            {isOpen && (
+              <div className="p-4 pt-1 bg-white text-xs text-gray-600 font-medium leading-relaxed border-t border-gray-100">
+                {faq.a}
               </div>
-
-              <div className="p-3.5 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-between">
-                <div>
-                  <div className="text-xs font-black text-gray-900">2. Free Shipping Window</div>
-                  <div className="text-[11px] text-gray-500 font-medium">No Minimums & Member Perks</div>
-                </div>
-                <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-black">
-                  ✓
-                </div>
-              </div>
-
-              <div className="p-3.5 rounded-2xl bg-gray-50 border border-gray-100 flex items-center justify-between">
-                <div>
-                  <div className="text-xs font-black text-gray-900">3. Couponsbit Verified Code</div>
-                  <div className="text-[11px] text-gray-500 font-medium">Extra Verified Savings</div>
-                </div>
-                <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-black">
-                  ✓
-                </div>
-              </div>
-            </div>
-
-            {/* Combinable footer */}
-            <div className="pt-2 flex items-center justify-between border-t border-gray-100">
-              <span className="text-xs font-bold text-gray-700">Combinable?</span>
-              <span className="text-xs font-black text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">
-                Yes, select items
-              </span>
-            </div>
+            )}
           </div>
-        </section>
+        );
+      })}
+    </div>
+  </div>
+</section>
 
-        {/* ── Shopping Guide & FAQ Section ── */}
-        <section className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-8 items-start">
-          {/* Left: Reasons to Shop During Christmas Guide */}
-          <div className="bg-white rounded-[32px] p-6 md:p-10 border border-gray-100 shadow-sm space-y-6">
-            <div className="border-l-4 border-[#056BFA] pl-3">
-              <span className="text-[10px] font-black uppercase tracking-widest text-[#056BFA]">
-                Seasonal Shopping Guide
-              </span>
-              <h2 className="text-2xl font-black text-gray-900 mt-1">
-                Reasons to Shop During Christmas
-              </h2>
-            </div>
 
-            <p className="text-gray-600 text-sm leading-relaxed">
-              Christmas is the premier shopping window of the year. Here is why it pays to track discounts and shop
-              strategically:
-            </p>
-
-            <ul className="space-y-4 text-sm text-gray-600">
-              <li className="flex items-start gap-3">
-                <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
-                <div>
-                  <strong className="text-gray-900">Deep Storewide Clearance:</strong> Retailers aggressively
-                  discount remaining winter inventory, electronics, and seasonal merchandise before annual inventory
-                  audits in January.
-                </div>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
-                <div>
-                  <strong className="text-gray-900">Free Gift Bundles & Upgrades:</strong> Brands like Apple, Sephora,
-                  and Ulta offer free promotional gift cards, complimentary holiday sample sets, and bonus loyalty points.
-                </div>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
-                <div>
-                  <strong className="text-gray-900">Extended Holiday Return Windows:</strong> Almost all major stores
-                  extend their standard 14–30 day return policies until mid or late January, allowing stress-free gifting.
-                </div>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="w-2 h-2 rounded-full bg-[#056BFA] mt-2 shrink-0" />
-                <div>
-                  <strong className="text-gray-900">Guaranteed Holiday Delivery Deals:</strong> Merchants offer
-                  upgraded express shipping tiers and curbside order pickup up through Christmas Eve afternoon.
-                </div>
-              </li>
-            </ul>
-          </div>
-
-          {/* Right: Collapsible Accordion FAQs */}
-          <div className="bg-white rounded-[32px] p-6 md:p-8 border border-gray-100 shadow-sm space-y-4">
-            <div className="flex items-center gap-2 mb-2">
-              <HelpCircle className="w-5 h-5 text-[#056BFA]" />
-              <h3 className="text-lg font-black text-gray-900">Christmas FAQ 2026</h3>
-            </div>
-
-            <div className="space-y-2.5">
-              {FAQS.map((faq, index) => {
-                const isOpen = openFaq === index;
-                return (
-                  <div
-                    key={index}
-                    className="border border-gray-100 rounded-2xl overflow-hidden transition-colors"
-                  >
-                    <button
-                      type="button"
-                      onClick={() => setOpenFaq(isOpen ? null : index)}
-                      className="w-full flex items-center justify-between p-4 text-left text-xs sm:text-sm font-extrabold text-gray-900 hover:text-[#056BFA] bg-gray-50/50 hover:bg-gray-50 transition-colors"
-                    >
-                      <span className="pr-4">{faq.q}</span>
-                      <span className="w-6 h-6 rounded-full bg-white border border-gray-200 flex items-center justify-center shrink-0 text-gray-500">
-                        {isOpen ? <Minus className="w-3.5 h-3.5" /> : <Plus className="w-3.5 h-3.5" />}
-                      </span>
-                    </button>
-                    {isOpen && (
-                      <div className="p-4 pt-1 bg-white text-xs text-gray-600 font-medium leading-relaxed border-t border-gray-100">
-                        {faq.a}
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        </section>
       </main>
 
       <Footer />
