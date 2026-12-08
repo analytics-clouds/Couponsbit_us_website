@@ -53,7 +53,7 @@ export function ChristmasDecoration() {
           setIsPlaying(true);
         })
         .catch(() => {
-          setIsPlaying(false);
+          // browser blocked autoplay — music will start on first interaction
         });
     };
 
@@ -155,39 +155,15 @@ export function ChristmasDecoration() {
             />
           </div>
 
-          {/* Laptop Right Decoration (70% height from bottom) */}
+          {/* Mobile Right Decoration (full viewport height from top) */}
           <div
             aria-hidden="true"
-            className="pointer-events-none select-none fixed right-0 bottom-0 z-40 hidden lg:block"
-          >
-            <img
-              src={RIGHT_LAPTOP_IMAGE}
-              alt=""
-              className="h-[70vh] w-auto object-contain object-bottom"
-            />
-          </div>
-
-          {/* Mobile Left Decoration (100% height, shifted left so text stays readable) */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none select-none fixed -left-12 bottom-0 z-40 lg:hidden"
-          >
-            <img
-              src={LEFT_MOBILE_IMAGE}
-              alt=""
-              className="h-[100dvh] w-auto object-contain object-bottom"
-            />
-          </div>
-
-          {/* Mobile Right Decoration (100% height) */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none select-none fixed right-0 bottom-0 z-40 lg:hidden"
+            className="pointer-events-none select-none fixed right-0 top-0 z-40 lg:hidden"
           >
             <img
               src={RIGHT_MOBILE_IMAGE}
               alt=""
-              className="h-[100dvh] w-auto object-contain object-bottom"
+              className="h-screen w-auto object-cover object-top"
             />
           </div>
         </>

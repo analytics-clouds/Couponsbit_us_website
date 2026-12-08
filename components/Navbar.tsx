@@ -42,7 +42,7 @@ import { allStores } from "@/lib/stores-data";
 
 export const Logo = () => (
   <Image
-    src="/logo.png"
+    src="/logo-christmas.webp"
     alt="Couponsbit Logo"
     width={556}
     height={224}
