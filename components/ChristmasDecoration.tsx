@@ -32,7 +32,7 @@ export function ChristmasDecoration() {
   const [effectsActive, setEffectsActive] = useState(true);
   const [showSanta, setShowSanta] = useState(true);
   const [widgetDismissed, setWidgetDismissed] = useState(false);
-  const [isPlaying, setIsPlaying] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(true);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const userPausedRef = useRef(false);
@@ -64,15 +64,21 @@ export function ChristmasDecoration() {
         tryPlay();
       }
       window.removeEventListener("pointerdown", handleFirstInteraction);
+      window.removeEventListener("touchstart", handleFirstInteraction);
       window.removeEventListener("keydown", handleFirstInteraction);
+      window.removeEventListener("scroll", handleFirstInteraction);
     };
 
     window.addEventListener("pointerdown", handleFirstInteraction, { once: true });
+    window.addEventListener("touchstart", handleFirstInteraction, { once: true });
     window.addEventListener("keydown", handleFirstInteraction, { once: true });
+    window.addEventListener("scroll", handleFirstInteraction, { once: true });
 
     return () => {
       window.removeEventListener("pointerdown", handleFirstInteraction);
+      window.removeEventListener("touchstart", handleFirstInteraction);
       window.removeEventListener("keydown", handleFirstInteraction);
+      window.removeEventListener("scroll", handleFirstInteraction);
       audio.pause();
       audioRef.current = null;
     };
