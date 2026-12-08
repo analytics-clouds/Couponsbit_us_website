@@ -38,6 +38,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "weekly",
     },
+    {
+      url: `${BASE_URL}/superbowl-offers`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+    },
+    {
+      url: `${BASE_URL}/valentinesday-offers`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+    },
+    {
+      url: `${BASE_URL}/easter-offers`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+    },
+    {
+      url: `${BASE_URL}/mothersday-offers`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+    },
+    {
+      url: `${BASE_URL}/memorialday-offers`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+    },
 
     // High-traffic deal pages
     {

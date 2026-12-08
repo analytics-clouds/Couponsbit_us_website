@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import Script from "next/script";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { CookieConsent } from "@/components/CookieConsent";
+import { ChristmasDecoration } from "@/components/ChristmasDecoration";
 // import { AmazonBlackFridayPopup } from "@/components/AmazonBlackFridayPopup";
 import Season from "@/components/ui/Season";
 import Music from "@/components/ui/Music";
@@ -93,6 +94,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.variable} font-sans antialiased`}>
+        <ChristmasDecoration />
         {/* HALLOWEEN_HIDDEN — uncomment to re-enable: <Season season="halloween" /> */}
         {/* HALLOWEEN_HIDDEN — uncomment to re-enable: <Music src="/horror-sound.mp3" volume={0.3} /> */}
         {children}

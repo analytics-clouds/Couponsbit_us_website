@@ -45,7 +45,7 @@ export const NEWYEAR_OFFERS: NewYearOffer[] = [
     category: "ELECTRONICS",
     verified: true,
     storeName: "Walmart",
-    storeLogo: "https://res.cloudinary.com/couponsbit/image/upload/v1787571687/walmart-logo_dpz4ux.webp",
+    storeLogo: "https://res.cloudinary.com/couponsbit/image/upload/v1787037375/walamrt-logo_upfxvc.webp",
     storeHref: "/stores/walmart-promo-code",
     affiliateUrl: "https://www.walmart.com",
     title: "Walmart New Year Deals – Up to 65% Off Electronics, Smart TVs & Tablets",

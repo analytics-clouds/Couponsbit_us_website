@@ -94,6 +94,11 @@ export const Footer = () => {
   const festiveOffers = [
     { name: "Christmas Offers", href: "/christmas-offers" },
     { name: "New Year Offers",  href: "/newyear-offers" },
+    { name: "Super Bowl Offers", href: "/superbowl-offers" },
+    { name: "Valentine's Day Offers", href: "/valentinesday-offers" },
+    { name: "Easter Offers", href: "/easter-offers" },
+    { name: "Mother's Day Offers", href: "/mothersday-offers" },
+    { name: "Memorial Day Offers", href: "/memorialday-offers" },
   ];
   const topStores = [
     { name: "StubHub",        href: "/stores/stubhub-discount-code" },

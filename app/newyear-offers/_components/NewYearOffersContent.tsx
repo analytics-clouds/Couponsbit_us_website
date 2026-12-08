@@ -43,7 +43,7 @@ const RELATED_STORES: RelatedStore[] = [
   },
   {
     name: "Walmart",
-    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787571687/walmart-logo_dpz4ux.webp",
+    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787037375/walamrt-logo_upfxvc.webp",
     href: "/stores/walmart-promo-code",
   },
   {
