@@ -20,7 +20,7 @@ import {
   Plane,
   Glasses, Sun, Monitor, Maximize, Smile,
   Tv,
-  Code, LayoutGrid,
+  Code, LayoutGrid, Copy,
   BookOpen,
   Zap
 } from "lucide-react";
@@ -307,7 +307,7 @@ export default function FytooCouponsContent() {
                               </ul>
                             </div>
                           </div>
-                          <div className="w-full lg:w-[210px] flex items-center justify-center px-3 sm:px-5 py-3 sm:py-6">
+                          <div className="w-full lg:w-[210px] flex flex-col items-center justify-center gap-2 px-3 sm:px-5 py-3 sm:py-6">
                             <a
                               href="http://fytoo.sjv.io/c/4303217/1383992/16551?subid=1016b"
                               target="_blank"
@@ -317,6 +317,16 @@ export default function FytooCouponsContent() {
                             >
                               Get Deal
                             </a>
+                            {coupon.code && (
+                              <button
+                                type="button"
+                                onClick={() => handleCopy(coupon)}
+                                className="w-full flex items-center justify-center gap-2 border-2 border-dashed border-[#056bfa] text-[#056bfa] hover:bg-[#e8f6f8] font-bold text-[13px] px-4 py-2 rounded-xl transition-all duration-200"
+                              >
+                                <Copy className="w-3.5 h-3.5" />
+                                {coupon.code}
+                              </button>
+                            )}
                           </div>
                         </div>
                       </div>
@@ -347,16 +357,59 @@ export default function FytooCouponsContent() {
                   </a>
                 </div>
 
-                {/* About Card */}
-                <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
-                  <h3 className="text-black font-black text-lg mb-6">About Fytoo</h3>
-                  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
-                    FYTOO is a global online eyewear retailer that specializes in affordable prescription glasses, sunglasses, and reading glasses. The brand was created with a simple vision: make quality eyewear accessible, stylish, and budget-friendly for everyone.
-                  </p>
-                  <a href="http://fytoo.sjv.io/c/4303217/1383992/16551?subid=1016b" target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
-                    Visit Store <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </div>
+                <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
+  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
+    Explore FYTOO's Eyewear Collection
+  </h3>
+
+  <div className="space-y-2 text-xs font-semibold text-[#2C2C40] leading-relaxed mb-4">
+    <p>
+      FYTOO offers different eyewear styles and lens options for shoppers looking for a combination of comfort, functionality and personal style.
+    </p>
+    <p className="font-extrabold text-[#1A1A2E] pt-1">
+      Here are some of the categories you can explore:
+    </p>
+  </div>
+
+  <ul className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-disc list-inside">
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Prescription Glasses:</span>{" "}
+      <span className="text-[#2C2C40]">
+        Find everyday frames in different shapes, colors and designs to suit your prescription and personal preferences.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Sunglasses:</span>{" "}
+      <span className="text-[#2C2C40]">
+        Explore fashionable sunglasses for outdoor activities, travel and everyday styling.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Blue Light Glasses:</span>{" "}
+      <span className="text-[#2C2C40]">
+        Browse eyewear options designed for people who spend extended periods using digital screens.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Reading Glasses:</span>{" "}
+      <span className="text-[#2C2C40]">
+        Discover practical options for everyday reading and close-up activities.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Contact Lenses:</span>{" "}
+      <span className="text-[#2C2C40]">
+        Explore contact lens options for vision correction and everyday convenience.
+      </span>
+    </li>
+    <li className="leading-relaxed">
+      <span className="font-extrabold text-[#1A1A2E]">Lens Upgrades:</span>{" "}
+      <span className="text-[#2C2C40]">
+        Check available lens options, including Clear Pro and Gilded lenses, to customize your eyewear purchase.
+      </span>
+    </li>
+  </ul>
+</div>
 
                 {/* Categories Card */}
                 <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
@@ -381,60 +434,21 @@ export default function FytooCouponsContent() {
                    <Link href="/categories" className="block mt-6 text-[#056bfa] font-black text-[11px] uppercase tracking-widest hover:underline">View All Categories →</Link>
                 </div>
 
-                {/* Why Shop Card */}
-              <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
-  <div className="mb-8">
-    <h3 className="text-black font-black text-lg mb-2">What Can You Buy at FYTOO?</h3>
-    <p className="text-gray-500 font-medium text-sm leading-relaxed">
-      FYTOO offers a diverse collection of eyewear designed to meet a variety of vision and fashion needs.
-    </p>
-  </div>
+<div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
+  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
+    Why Shop FYTOO with CouponsBit?
+  </h3>
 
-  <div className="space-y-8">
-    {[
-      {
-        icon: Glasses,
-        title: "Prescription Glasses",
-        sub: "Choose from a wide selection of prescription eyeglasses available in various shapes, colors, and frame materials."
-      },
-      {
-        icon: Sun,
-        title: "Sunglasses",
-        sub: "Protect your eyes while elevating your style with fashionable sunglasses for everyday wear and outdoor activities."
-      },
-      {
-        icon: BookOpen,
-        title: "Reading Glasses",
-        sub: "FYTOO offers comfortable reading glasses designed for work, leisure, and everyday use."
-      },
-      {
-        icon: Monitor,
-        title: "Blue Light Blocking Glasses",
-        sub: "For those who spend long hours in front of digital screens, blue-light-filtering lenses can help improve visual comfort."
-      },
-      {
-        icon: Maximize,
-        title: "Progressive Lenses",
-        sub: "Customers requiring multifocal vision correction can explore progressive lens options tailored to their prescription needs."
-      },
-      {
-        icon: Smile,
-        title: "Low Bridge Fit Frames",
-        sub: "FYTOO also provides specialized frame designs that offer a more comfortable fit for specific facial structures."
-      }
-    ].map((item, i) => (
-      <div key={item.title} className="flex gap-4 items-start text-justify">
-        <div className="w-10 h-10 shrink-0 bg-[#e8f6f8] rounded-2xl flex items-center justify-center text-[#056bfa]">
-          <item.icon className="w-5 h-5" />
-        </div>
-        <div>
-          <p className="text-black font-black text-sm leading-tight mb-2">{item.title}</p>
-          <p className="text-gray-500 font-medium text-[11px] leading-relaxed">
-            {item.sub}
-          </p>
-        </div>
-      </div>
-    ))}
+  <div className="space-y-3.5 text-xs font-semibold text-[#2C2C40] leading-relaxed">
+    <p>
+      Buying eyewear is about finding the right balance between style, vision requirements and budget. FYTOO offers a variety of frames and lens options, giving shoppers the flexibility to explore different eyewear styles.
+    </p>
+    <p>
+      With CouponsBit, you can discover available FYTOO promo codes, coupon codes and seasonal discounts before placing your order. From the Christmas discount to the Holiday Lenses Upgrade Sale, these offers make it easier to find savings while shopping for your preferred eyewear.
+    </p>
+    <p>
+      Whether you're replacing your everyday prescription glasses, looking for fashionable sunglasses or planning a lens upgrade, check CouponsBit for the latest FYTOO deals before checkout.
+    </p>
   </div>
 </div>
 
@@ -481,233 +495,520 @@ export default function FytooCouponsContent() {
   <div className="container mx-auto px-4 max-w-7xl">
     <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
 
-      {/* Left: Text Content */}
-      <div className="prose max-w-none text-justify">
+      {/* Main Content Column */}
+      <div className="prose max-w-none">
+        
+        {/* Main Title - Top Heading in H2 */}
         <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-          FYTOO Coupon Codes, Promo Codes &amp; Eyewear Deals
+          FYTOO Promo Code: Get 15% Off Orders Over $90 + Holiday Lens Deals
         </h2>
 
-        <div className="my-12 overflow-x-auto rounded-[24px] border-2 border-gray-100 bg-white shadow-sm">
-  <table className="w-full text-left border-collapse min-w-[850px]">
+        <div className="text-gray-600 font-normal leading-relaxed space-y-6">
+          <p>
+            Looking for stylish eyewear that complements your personality without stretching your budget? FYTOO offers a wide selection of eyeglasses, prescription frames, sunglasses and contact lenses designed for different styles and everyday needs. Whether you prefer classic frames for work, trendy designs for casual outings or prescription eyewear for daily use, FYTOO makes it easier to find options that match your personal style.
+          </p>
+
+          <p>
+            Shopping for new eyewear becomes even more rewarding with the latest FYTOO promo codes and deals on CouponsBit. Celebrate the holiday season with the Holiday Lenses Upgrade Sale, featuring 30% off Clear Pro lenses and 20% off Gilded lenses. You can also use the Christmas promo code XMAS15 to get 15% off orders over $90. Explore these seasonal offers and find your favorite eyewear at better prices.
+          </p>
+
+          <div className="my-12 overflow-x-auto rounded-[24px] border-2 border-gray-100 bg-white shadow-sm">
+  <table className="w-full min-w-[960px] border-collapse text-left">
     <thead>
       <tr className="bg-[#056BFA] rounded-tl-[24px] rounded-tr-[24px] rounded-bl-none rounded-br-none">
-        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider rounded-l-xl">Offer</th>
-        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Discount / Price</th>
-        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Eligibility</th>
-        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Key Conditions</th>
-        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider rounded-r-xl">Applicable On</th>
+        <th className="p-5 text-[15px] font-black uppercase tracking-wider text-white rounded-l-xl">
+          Offer
+        </th>
+        <th className="p-5 text-[15px] font-black uppercase tracking-wider text-white">
+          Discount / Price
+        </th>
+        <th className="p-5 text-[15px] font-black uppercase tracking-wider text-white">
+          Coupon Code
+        </th>
+        <th className="p-5 text-[15px] font-black uppercase tracking-wider text-white">
+          Eligibility
+        </th>
+        <th className="p-5 text-[15px] font-black uppercase tracking-wider text-white">
+          Key Conditions
+        </th>
+        <th className="p-5 text-[15px] font-black uppercase tracking-wider text-white rounded-r-xl">
+          Applicable On
+        </th>
       </tr>
     </thead>
-    <tbody className="text-gray-600 font-bold text-[14px]">
-      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-        <td className="p-5 text-black font-black align-middle max-w-[220px]">Fytoo Eyewear Offer</td>
-        <td className="p-5 text-[#056BFA] font-black align-middle">Buy 1, Get 2nd at 50% OFF</td>
-        <td className="p-5 text-gray-500 align-middle">All Users</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[200px]">A perfect opportunity to own multiple looks for less</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Prescription glasses &amp; eyewear frames</td>
+    <tbody className="text-[14px] font-bold text-gray-600">
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Fytoo Christmas Promo Code – 30% Off High-Index Lenses
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          30% OFF
+        </td>
+        <td className="p-5 align-middle">
+          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
+            XMAS15
+          </span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Selected High-Index Lenses during Christmas Sale; valid till 30 Dec 2026
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Selected High-Index Lenses
+        </td>
       </tr>
-      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-        <td className="p-5 text-black font-black align-middle max-w-[220px]">Premium Series Collection</td>
-        <td className="p-5 text-[#056BFA] font-black align-middle">Starts At $109</td>
-        <td className="p-5 text-gray-500 align-middle">All Users</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Comfort, durability and timeless style</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Premium Series luxury eyewear</td>
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Fytoo Christmas Promo Code – 20% Off Gilded Lenses
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          20% OFF
+        </td>
+        <td className="p-5 align-middle">
+          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
+            XMAS15
+          </span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Selected Gilded Lenses during Christmas Sale; limited time till 30 Dec 2026
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Selected Gilded Lenses
+        </td>
       </tr>
-      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-        <td className="p-5 text-black font-black align-middle max-w-[220px]">Bestselling Frames</td>
-        <td className="p-5 text-[#056BFA] font-black align-middle">Special Prices</td>
-        <td className="p-5 text-gray-500 align-middle">All Users</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Selected bestselling styles at exclusive prices</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Bestselling eyewear frames</td>
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Fytoo Christmas Discount Code – 15% Off Orders Over $90
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          15% OFF
+        </td>
+        <td className="p-5 align-middle">
+          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
+            XMAS15
+          </span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Orders over $90 during Christmas promotion; check terms for exclusions
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Qualifying orders over $90
+        </td>
       </tr>
-      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-        <td className="p-5 text-black font-black align-middle max-w-[220px]">Fytoo Flash Sale</td>
-        <td className="p-5 text-[#056BFA] font-black align-middle">Starting At $1</td>
-        <td className="p-5 text-gray-500 align-middle">All Users</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Limited quantities available</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Selected eyewear styles</td>
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Fytoo Discount Code – Buy 1 Frame, Get the 2nd at 50% Off
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          50% OFF 2nd Pair
+        </td>
+        <td className="p-5 align-middle">
+          <span className="text-gray-400">No code needed</span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Buy one frame and get the second at 50% off; valid till 30 Nov 2026
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Eligible eyewear styles
+        </td>
       </tr>
-      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-        <td className="p-5 text-black font-black align-middle max-w-[220px]">Fytoo Clearance Sale</td>
-        <td className="p-5 text-[#056BFA] font-black align-middle">Starting At $1</td>
-        <td className="p-5 text-gray-500 align-middle">All Users</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Available while stocks last</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Clearance eyewear collection</td>
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Fytoo Discount Code – Premium Frames from $109
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          From $109
+        </td>
+        <td className="p-5 align-middle">
+          <span className="text-gray-400">No code needed</span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Premium eyewear starting at $109; valid till 30 Nov 2026
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Premium eyewear frames
+        </td>
       </tr>
-      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-        <td className="p-5 text-black font-black align-middle max-w-[220px]">Prescription Glasses Offer</td>
-        <td className="p-5 text-[#056BFA] font-black align-middle">Flat 20% OFF</td>
-        <td className="p-5 text-gray-500 align-middle">All Users</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Ideal for students, professionals &amp; everyday wear</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Prescription glasses (frames + lenses)</td>
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Fytoo Promo Code – Bestselling Frames
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          Top Picks
+        </td>
+        <td className="p-5 align-middle">
+          <span className="text-gray-400">No code needed</span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Customer-favorite styles for men and women; valid till 30 Nov 2026
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Bestselling eyewear frames
+        </td>
       </tr>
-      <tr className="hover:bg-gray-50/50 transition-colors">
-        <td className="p-5 text-black font-black align-middle max-w-[220px]">Weekly Savings Event</td>
-        <td className="p-5 text-[#056BFA] font-black align-middle">Up To 40% OFF</td>
-        <td className="p-5 text-gray-500 align-middle">All Users</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[200px]">New deals return regularly</td>
-        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Selected eyewear collections</td>
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Fytoo Promo Code – Flash Sale Frames from $1
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          From $1
+        </td>
+        <td className="p-5 align-middle">
+          <span className="text-gray-400">No code needed</span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Select Flash Sale styles while stock lasts; valid till 30 Nov 2026
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Select Flash Sale frames
+        </td>
+      </tr>
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Fytoo Voucher Code – Clearance Frames from $1
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          From $1
+        </td>
+        <td className="p-5 align-middle">
+          <span className="text-gray-400">No code needed</span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Clearance collection on select styles while stock lasts; valid till 30 Nov 2026
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Clearance eyewear styles
+        </td>
+      </tr>
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Fytoo Voucher Code – Flat 20% Off on Prescription Glasses
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          Flat 20% OFF
+        </td>
+        <td className="p-5 align-middle">
+          <span className="text-gray-400">No code needed</span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Flat 20% off prescription glasses; valid till 30 Nov 2026
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Prescription glasses &amp; frames
+        </td>
+      </tr>
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Fytoo Coupon Code – Weekly Savings Event, Up to 40% Off
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          Up to 40% OFF
+        </td>
+        <td className="p-5 align-middle">
+          <span className="text-gray-400">No code needed</span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Weekly sale on selected frames for a limited time; valid till 30 Nov 2026
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Selected eyewear frames
+        </td>
+      </tr>
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Fytoo Coupon Code – Latest Eyewear Deals
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          SPECIAL OFFERS
+        </td>
+        <td className="p-5 align-middle">
+          <span className="text-gray-400">No code needed</span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Seasonal and new-arrival promotions for a limited time; valid till 30 Nov 2026
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Selected eyewear collections
+        </td>
+      </tr>
+      <tr className="transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Fytoo Referral Code – Stylish Eyewear Savings
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          EXCLUSIVE SAVINGS
+        </td>
+        <td className="p-5 align-middle">
+          <span className="text-gray-400">No code needed</span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Selected collections and modern frame styles; valid till 30 Nov 2026
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Selected eyewear collections
+        </td>
       </tr>
     </tbody>
   </table>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
-          <h3 className="text-xl font-black text-[#056bfa] mb-4">Save on Stylish Eyewear with FYTOO Coupon Codes</h3>
-          <p>
-            Looking for fashionable eyewear without paying premium prices? With the latest <strong>FYTOO coupon codes, promo codes, and eyewear deals</strong>, shoppers can enjoy savings on prescription glasses, <Link href="/stores/sungait-discount-code">sunglasses</Link>, reading glasses, and lens upgrades while staying on trend. At Couponsbit, we help customers discover verified promo offers and exclusive discounts that make upgrading their eyewear more affordable.
-          </p>
-          <p>
-            Whether you need a new pair of prescription glasses for everyday wear, blue-light-blocking lenses for screen time, or stylish sunglasses for your next vacation, FYTOO offers a wide range of options designed to fit different lifestyles and budgets. Before checking out, be sure to browse Couponsbit for the latest deals and savings opportunities.
-          </p>
+          <div>
+            <div className="space-y-4 text-slate-700">
+              <h3 className="text-xl font-black text-[#056bfa] mb-4">
+                Latest FYTOO Promo Codes and Offers
+              </h3>
 
-          <div className="space-y-4">
-            <h3 className="text-xl font-black text-[#056bfa] mb-4">About FYTOO</h3>
+              <p>
+                Planning to upgrade your eyewear collection this holiday season? Check out the latest FYTOO promotional offers available for US shoppers.
+              </p>
 
-            <p>
-              Unlike traditional eyewear retailers that often involve multiple layers of distribution, FYTOO works closely with manufacturers to streamline the supply chain. This direct-to-consumer approach helps reduce costs while giving customers access to fashionable frames at competitive prices.
-            </p>
-            <p>
-              Today, FYTOO offers thousands of eyewear styles for students, professionals, fashion-conscious shoppers, and anyone looking for functional yet stylish glasses. The brand encourages customers to view eyewear not just as a necessity but as an accessory that can complement different outfits, occasions, and personal styles.
-            </p>
-          </div>
-
-          <div className="space-y-4">
-            <h3 className="text-xl font-black text-[#056bfa] mb-4">Why Shoppers Choose FYTOO</h3>
-            <p><strong>Affordable Pricing:</strong> By selling directly to consumers, FYTOO is able to offer stylish eyewear at accessible price points.</p>
-            <p><strong>Wide Variety of Styles:</strong> From classic designs to modern trends, customers can choose from thousands of frame options.</p>
-            <p><strong>Custom Lens Options:</strong> Shoppers can personalize their eyewear with prescription lenses, blue-light protection, progressive lenses, and other upgrades.</p>
-            <p><strong>Fashion Meets Function:</strong> FYTOO combines practical vision solutions with fashion-forward designs suitable for different occasions.</p>
-            <p><strong>Convenient Online Shopping:</strong> Customers can browse collections, customize lenses, and place orders from the comfort of home.</p>
-          </div>
-
-          {/* How to Use Steps */}
-          <div className="space-y-8 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-12">
-            <h3 className="text-xl font-black text-[#056bfa] mb-8">How to Use a FYTOO Coupon Code</h3>
-            <p className="text-gray-700 font-bold -mt-4">Saving money on your next eyewear purchase is simple.</p>
-            <div className="space-y-6">
-              {[
-                "Step 1: Visit Couponsbit — Browse the latest FYTOO coupon codes and promotional offers available on Couponsbit.",
-                "Step 2: Select an Offer — Choose the deal that best fits your purchase.",
-                "Step 3: Copy the Coupon Code — Copy the available promo code before visiting the FYTOO website.",
-                "Step 4: Shop Your Favorite Styles — Select your preferred frames and customize your lens options.",
-                "Step 5: Apply the Discount — Enter the coupon code during checkout if applicable.",
-                "Step 6: Complete Your Purchase — Finalize your order and enjoy your new eyewear while saving on your purchase."
-              ].map((step, i) => (
-                <div key={i} className="flex gap-6 items-start">
-                  <div className="w-10 h-10 shrink-0 bg-[#056bfa] text-white font-black rounded-2xl flex items-center justify-center shadow-lg shadow-teal-100 italic">
-                    {i + 1}
-                  </div>
-                  <p className="text-gray-700 font-bold leading-relaxed mt-2">{step}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div className="space-y-4">
-            <h3 className="text-xl font-black text-[#056bfa] mb-4">Smart Ways to Save More at FYTOO</h3>
-            <p className="text-gray-700 font-bold">Looking to maximize your savings? Consider these practical shopping tips.</p>
-            <p><strong>Check Couponsbit Before Every Purchase:</strong> New FYTOO promo codes and offers may become available throughout the year.</p>
-            <p><strong>Watch for Seasonal Sales:</strong> Holiday promotions and seasonal events often provide opportunities for additional savings.</p>
-            <p><strong>Purchase Multiple Pairs:</strong> Since eyewear can complement different outfits and occasions, owning multiple pairs may offer greater long-term value.</p>
-            <p><strong>Explore Lens Packages:</strong> Some lens upgrades may provide added convenience and functionality for daily use.</p>
-            <p><strong>Sign Up for Brand Updates:</strong> Retailers often notify subscribers about upcoming promotions and special offers.</p>
-          </div>
-
-          <div className="space-y-4">
-            <h3 className="text-xl font-black text-[#056bfa] mb-4">Why Buy Eyewear Online?</h3>
-            <p className="text-gray-700 font-bold">Online eyewear shopping has become increasingly popular because it offers convenience, selection, and affordability.</p>
-            <p><strong>More Style Choices:</strong> Online retailers often carry a broader selection than many traditional stores.</p>
-            <p><strong>Convenient Shopping Experience:</strong> Browse and compare styles anytime without visiting a physical location.</p>
-            <p><strong>Competitive Pricing:</strong> Direct-to-consumer brands often offer better value by reducing traditional retail costs.</p>
-            <p><strong>Easy Product Comparison:</strong> Customers can compare frames, features, and lens options before making a decision.</p>
-            <p><strong>Modern Shopping Tools:</strong> Features such as virtual try-ons help shoppers visualize how frames may look before purchasing.</p>
-          </div>
-
-          <div className="space-y-4">
-            <h3 className="text-xl font-black text-[#056bfa] mb-4">Why Use Couponsbit for FYTOO Deals?</h3>
-            <p className="text-gray-700 font-bold">At Couponsbit, we help shoppers discover savings opportunities from trusted brands across fashion, lifestyle, technology, travel, and more.</p>
-            <p><strong>Updated Offers:</strong> We regularly update promotions to help users find relevant discounts.</p>
-            <p><strong>Easy Access to Savings:</strong> Browse coupon codes, deals, and promotional offers in one place.</p>
-            <p><strong>Completely Free:</strong> Couponsbit is free to use and available whenever you're ready to shop.</p>
-            <p><strong>Trusted Savings Resource:</strong> Our mission is to help consumers spend less while enjoying more value from their purchases.</p>
-          </div>
-
-          <div className="space-y-4">
-            <h3 className="text-xl font-black text-[#056bfa] mb-4">Upgrade Your Eyewear for Less</h3>
-            <p>Whether you're shopping for <Link href="/stores/vooglam-discount-code" className="text-[#056bfa] hover:underline">prescription glasses</Link>, reading glasses, stylish sunglasses, or specialized lens options, FYTOO makes it easier to find fashionable eyewear at affordable prices.</p>
-            <p>Browse the latest FYTOO coupon codes, promo offers, and eyewear deals on Couponsbit today and discover smarter ways to save on your next pair of glasses.</p>
-          </div>
-
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
-        </div>
-
-        <button
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-        >
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
-
-        {/* FAQs Accordion */}
-        <div className="faq-section mt-20 space-y-4">
-          <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h3>
-          {[
-            { q: "What is FYTOO?", a: "FYTOO is an online eyewear retailer that offers affordable prescription glasses, sunglasses, reading glasses, and customized lens options." },
-            { q: "Does FYTOO sell prescription glasses?", a: "Yes. Customers can purchase prescription eyeglasses and customize lenses according to their vision requirements." },
-            { q: "What types of lenses does FYTOO offer?", a: "FYTOO offers several lens options, including prescription lenses, progressive lenses, blue-light-blocking lenses, and other customized solutions." },
-            { q: "Where can I find FYTOO coupon codes?", a: "You can find the latest FYTOO coupon codes and promotional offers on Couponsbit." },
-            { q: "Does FYTOO offer sunglasses?", a: "Yes. FYTOO offers a variety of sunglasses in different styles and frame designs." },
-            { q: "Is Couponsbit free to use?", a: "Absolutely. Couponsbit is completely free and helps shoppers discover discounts, promo codes, and special offers from popular brands." }
-          ].map((faq, i) => (
-            <div key={i} className="bg-white rounded-[32px] overflow-hidden border border-[#f0f0f0] shadow-sm transition-all duration-300">
-              <button
-                onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                className="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-[#fcfcfc] transition-colors"
-              >
-                <span className="text-black font-black text-base">{faq.q}</span>
-                <div className={cn("bg-[#f0f0f0] p-2 rounded-xl transition-all", openFaq === i && "bg-[#056bfa] rotate-180")}>
-                  <ChevronDown className={cn("w-4 h-4 text-gray-500", openFaq === i && "text-white")} />
-                </div>
-              </button>
-              <div className={cn("overflow-hidden transition-all duration-300 px-8 bg-white", openFaq === i ? "max-h-60 pb-8 opacity-100" : "max-h-0 opacity-0 pb-0")}>
-                <p className="text-gray-500 font-bold text-sm leading-relaxed pt-2 border-t border-[#f0f0f0]">{faq.a}</p>
+              <div className="overflow-x-auto my-8">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
+                  <thead>
+                    <tr className="bg-[#056bfa] text-white">
+                      <th className="p-4 font-bold">FYTOO Promo Code / Offer</th>
+                      <th className="p-4 font-bold">Discount Benefit</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
+                    <tr>
+                      <td className="p-4 font-semibold">Christmas Promo Code: XMAS15</td>
+                      <td className="p-4">Get 15% off orders over $90</td>
+                    </tr>
+                    <tr className="bg-gray-50/50">
+                      <td className="p-4 font-semibold">Clear Pro Lens Upgrade Sale</td>
+                      <td className="p-4">Get 30% off Clear Pro lenses</td>
+                    </tr>
+                    <tr>
+                      <td className="p-4 font-semibold">Gilded Lens Upgrade Sale</td>
+                      <td className="p-4">Get 20% off Gilded lenses</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
+
+              <p>
+                Whether you&apos;re shopping for everyday prescription glasses or upgrading your lenses, these FYTOO deals offer different ways to save. Check the applicable terms and conditions before checkout.
+              </p>
+
+              <hr className="my-6 border-slate-200" />
+
+              <h3 className="text-xl font-black text-[#056bfa] mb-4">
+                Get 15% Off with FYTOO Christmas Promo Code XMAS15
+              </h3>
+
+              <p>
+                Christmas is a great time to refresh your everyday essentials, and a new pair of stylish glasses can be a practical addition to your shopping list. FYTOO makes seasonal shopping more affordable with its Christmas discount offer.
+              </p>
+
+              <p>
+                Use the exclusive CouponsBit promo code XMAS15 to get 15% off orders over $90. Simply browse FYTOO&apos;s eyewear collection, add your preferred products to the cart and apply the code during checkout.
+              </p>
+
+              <p>
+                Whether you&apos;re looking for prescription frames, sunglasses or new eyewear for everyday use, this Christmas promo code can help you save on qualifying purchases.
+              </p>
+
+              <hr className="my-6 border-slate-200" />
+
+              <h3 className="text-xl font-black text-[#056bfa] mb-4">
+                Explore FYTOO Holiday Lens Upgrade Deals
+              </h3>
+
+              <p>
+                Want to upgrade your lenses along with your frames? FYTOO&apos;s Holiday Lenses Upgrade Sale brings additional savings on selected lens options.
+              </p>
+
+              <p>
+                Here are the available lens upgrade offers:
+              </p>
+
+              <ul className="list-disc pl-6 space-y-2">
+                <li>Clear Pro Lenses – 30% Off: Upgrade to Clear Pro lenses and enjoy a 30% discount during the holiday sale.</li>
+                <li>Gilded Lenses – 20% Off: Get 20% off Gilded lenses and explore another lens upgrade option for your eyewear.</li>
+              </ul>
+
+              <p>
+                These offers are worth checking out if you&apos;re planning to purchase new prescription glasses or upgrade your existing eyewear. Review the available lens features and offer eligibility before selecting your preferred option.
+              </p>
+
+              <hr className="my-6 border-slate-200" />
+
+              <h3 className="text-xl font-black text-[#056bfa] mb-4">
+                How to Use a FYTOO Promo Code on CouponsBit
+              </h3>
+
+              <p>
+                Applying a FYTOO discount code is simple. Follow these steps to redeem your Christmas offer:
+              </p>
+
+              <ol className="list-decimal pl-6 space-y-2">
+                <li>Visit the FYTOO store page on CouponsBit.</li>
+                <li>Find the Christmas promo code XMAS15.</li>
+                <li>Visit the FYTOO website and browse the available eyewear collection.</li>
+                <li>Select your preferred frames, lenses or other eligible products.</li>
+                <li>Add your items to the shopping cart and proceed to checkout.</li>
+                <li>Enter XMAS15 in the promotional code field.</li>
+                <li>Apply the code and check that the 15% discount is reflected on eligible orders over $90.</li>
+                <li>Complete your purchase after reviewing the final order total.</li>
+              </ol>
+
+              <p>
+                If you&apos;re interested in the Holiday Lenses Upgrade Sale, check the Clear Pro and Gilded lens offers on the relevant product pages before completing your order.
+              </p>
             </div>
-          ))}
+          </div>
+
+          <hr className="my-10 border-gray-200" />
+
+          {/* FAQs Section Header in H3 */}
+          <h3 className="text-2xl font-black text-black mt-16 mb-8">
+            Frequently Asked Questions About FYTOO Promo Codes
+          </h3>
+
+          {/* FAQ List */}
+          <div className="space-y-4">
+            
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                1. What is the FYTOO Christmas promo code?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                The FYTOO Christmas promo code is XMAS15. Use this code to get 15% off eligible orders over $90.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                2. How can I get 15% off at FYTOO?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Visit CouponsBit, copy the FYTOO promo code XMAS15 and apply it during checkout on the FYTOO website. The offer provides 15% off qualifying orders over $90.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                3. Does FYTOO offer discounts on lens upgrades?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Yes. FYTOO&apos;s Holiday Lenses Upgrade Sale offers 30% off Clear Pro lenses and 20% off Gilded lenses.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                4. How much discount can I get on Clear Pro lenses?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                You can get 30% off Clear Pro lenses as part of FYTOO&apos;s Holiday Lenses Upgrade Sale, subject to the applicable offer terms.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                5. Does FYTOO offer a discount on Gilded lenses?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                Yes. You can enjoy 20% off Gilded lenses during the Holiday Lenses Upgrade Sale.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                6. Can I use the XMAS15 promo code on orders below $90?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                No. The Christmas promo code XMAS15 is applicable to qualifying orders over $90. Your cart must meet the minimum purchase requirement to redeem the offer.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                7. What products can I shop for at FYTOO?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                FYTOO offers a selection of eyewear, including prescription glasses, sunglasses, reading glasses, blue light glasses, contact lenses and different lens options.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
+              <h3 className="font-black text-black text-base">
+                8. Where can I find the latest FYTOO promo codes?
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed">
+                You can visit the FYTOO store page on CouponsBit to discover available promo codes, coupon codes, seasonal discounts and lens upgrade offers before placing your order.
+              </p>
+            </div>
+
+          </div>
+
+          <hr className="my-10 border-gray-200" />
+
+          <h3 className="text-xl font-black text-[#056bfa] mb-4">
+            Upgrade Your Eyewear and Save More with FYTOO
+          </h3>
+
+          <p>
+            From everyday prescription glasses to fashionable sunglasses and customized lens options, FYTOO offers plenty of ways to refresh your eyewear collection. And with its holiday promotions, you can make your purchase more affordable this festive season.
+          </p>
+
+          <p>
+            Before checking out, visit CouponsBit to explore the latest FYTOO promo codes and offers. Use XMAS15 for 15% off orders over $90, get 30% off Clear Pro lenses or enjoy 20% off Gilded lenses through the Holiday Lenses Upgrade Sale. Find the eyewear that suits your style, take advantage of the available discounts and make your holiday shopping more rewarding.
+          </p>
+
         </div>
       </div>
 
-      {/* Sidebar */}
+      {/* Sidebar Column */}
       <div className="space-y-10">
-        <div className="bg-[#e8f6f8] rounded-[40px] p-10 border border-[#056bfa]/5">
-          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">Popular FYTOO Searches</h3>
+        <div className="bg-[#E8F6FA] rounded-[40px] p-10 border border-[#056bfa]/5">
+          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
+            Popular FYTOO Searches
+          </h3>
           <div className="flex flex-wrap gap-2.5">
-            {["Prescription Glasses", "Reading Glasses", "Blue Light Lenses", "Progressive Lenses", "FYTOO Promo Code", "Cat Eye Frames", "Aviator Sunglasses", "Virtual Try-On"].map(tag => (
+            {["FYTOO Coupons", "XMAS15 Code", "Prescription Glasses", "Clear Pro Lenses", "Gilded Lenses Sale", "Sunglasses Deals", "CouponsBit Home"].map(tag => (
               <span
                 key={tag}
                 className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#056bfa] uppercase tracking-widest shadow-sm border border-white"
               >
                 {tag}
               </span>
-            ))}
-          </div>
-        </div>
-
-        <div className="bg-white rounded-[40px] p-10 border-2 border-[#f0f0f0] shadow-sm">
-          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">Today's Top FYTOO Deals</h3>
-          <div className="space-y-6">
-            {FYTOO_COUPONS.slice(0, 5).map((coupon, i) => (
-              <div key={i} className="flex items-center gap-4 group cursor-pointer">
-                <div className="w-12 h-12 bg-[#f8fafc] rounded-2xl flex items-center justify-center text-[#056bfa] font-black text-xl italic shadow-inner">F</div>
-                <div className="flex-1 min-w-0">
-                  <p className="text-black font-black text-[11px] uppercase tracking-widest leading-none group-hover:text-[#056bfa] transition-colors">{`${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim()}</p>
-                  <p className="text-gray-600 font-medium text-[12px] truncate leading-none mt-0.5 normal-case">{coupon.description}</p>
-                </div>
-                <a href="https://www.fytoo.com" target="_blank" rel="nofollow noopener noreferrer" aria-label={`Get FYTOO deal: ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim()} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
-              </div>
             ))}
           </div>
         </div>

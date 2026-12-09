@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import Factor75CouponsContent from "./_components/StoreCouponsContent";
 import { FACTOR75_COUPONS } from "./_components/offers";
 
-const TITLE = "Factor75 Discount Code: Get 70% OFF + $130 OFF | Dec 2026";
+const TITLE = "Factor Promo Code: 50% Off + Free Greens | Dec 2026";
 const DESCRIPTION =
-  "Get the latest Factor75 Discount Code and Factor75 Promo Code for December 2026. Save 70% OFF meal plans or enjoy up to $130 OFF plus free breakfast for 1 year.";
+  "Use Factor Promo Code CB50FG for 50% off your first box plus a free 3-pack Daily Greens with subscription. Get verified Factor Discount Code savings in Dec 2026.";
 
 export const metadata: Metadata = {
   title: {

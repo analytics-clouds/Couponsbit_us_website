@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import FytooCouponsContent from "./_components/StoreCouponsContent";
 import { FYTOO_COUPONS } from "./_components/offers";
 
-const TITLE = "Fytoo Discount Code: 50% OFF 2nd Frame + $1 Sale | Dec 2026";
+const TITLE = "Fytoo Promo Code: Get 50% Off + 15% Extra | Dec 2026";
 const DESCRIPTION =
-  "Get the latest Fytoo Discount Code and Fytoo Promo Code for December 2026. Enjoy Buy 1, Get 1 50% OFF or save up to 40% OFF stylish eyewear.";
+  "Use Fytoo Promo Code XMAS15 to get 15% off orders over $90, plus enjoy Buy 1 Frame, Get the 2nd 50% Off during the Christmas Sale. Verified Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
