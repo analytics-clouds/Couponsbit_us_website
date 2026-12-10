@@ -36,7 +36,7 @@ const Hero = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isMobile, setIsMobile] = useState(false);
 
-  const slides = [
+  const slides = [  
     {
       id: 2,
       image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144790/1_p1m23a.webp",
@@ -212,6 +212,8 @@ const Hero = () => {
 };
 
 const TOP_BRANDS = [
+  { name: "Factor75", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1782288848/factor75-coupon-code_a7lrym.webp", discount: "Up To 50% OFF", href: "/stores/factor75-discount-code" },
+  { name: "Fytoo", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1782114026/fytoo-logo_pp9aoo.webp", discount: "Buy 1 Get 2nd 50% OFF", href: "/stores/fytoo-discount-code" },
   { name: "Sungait", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1785130842/sungait-logo_tfolql.webp", discount: "Up To 50% OFF", href: "/stores/sungait-discount-code" },
   { name: "Bluetti", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1785130842/bluetti-power-logo_osmets.webp", discount: "Save Up To $200", href: "/stores/bluetti-discount-code" },
   { name: "OGLmove", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1788434147/ogl-logo_p8i400.webp", discount: "Up To 13% OFF", href: "/stores/oglmove-discount-code" },
@@ -345,6 +347,9 @@ export default function HomePageContent() {
   const [timeLeft, setTimeLeft] = useState(43200);
   const [toast, setToast] = useState<{ show: boolean, code: string }>({ show: false, code: "" });
   const [openFeatured, setOpenFeatured] = useState<number | null>(null);
+  const festivalRef = useRef<HTMLDivElement>(null);
+  const scrollFestival = (dir: number) =>
+    festivalRef.current?.scrollBy({ left: dir * 420, behavior: "smooth" });
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
 
   // Amazon category carousel
@@ -878,6 +883,76 @@ export default function HomePageContent() {
                     </Link>
                   </div>
                 </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Section: Festival Offers */}
+        <section className="bg-[#f8fafc] py-14">
+          <div className="container mx-auto px-4 max-w-7xl mb-7 flex justify-between items-center">
+            <div>
+              <span className="inline-flex items-center gap-2 bg-[#e8f6f8] text-[#056bfa] text-[11px] font-black uppercase tracking-widest px-4 py-1.5 rounded-full mb-2">
+                🎁 Festival Offers
+              </span>
+              <h2 className="text-black font-extrabold text-2xl mt-1">Celebrate Every Festival with Big Savings!</h2>
+              <p className="text-gray-500 text-sm mt-0.5">Grab exclusive coupons and enjoy amazing deals this festive season.</p>
+            </div>
+          </div>
+
+          <div className="container mx-auto px-4 max-w-7xl relative">
+            <button
+              onClick={() => scrollFestival(-1)}
+              aria-label="Scroll left"
+              className="absolute -left-2 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg border border-[#f0f0f0] flex items-center justify-center hover:bg-[#e8f6f8] transition-all"
+            >
+              <ChevronLeft className="w-5 h-5 text-[#056bfa]" />
+            </button>
+            <button
+              onClick={() => scrollFestival(1)}
+              aria-label="Scroll right"
+              className="absolute -right-2 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg border border-[#f0f0f0] flex items-center justify-center hover:bg-[#e8f6f8] transition-all"
+            >
+              <ChevronRight className="w-5 h-5 text-[#056bfa]" />
+            </button>
+
+            <div
+              ref={festivalRef}
+              className="flex gap-5 overflow-x-auto scroll-smooth pb-2"
+              style={{ scrollbarWidth: "none", msOverflowStyle: "none" } as React.CSSProperties}
+            >
+              {[
+                { title: "Christmas Offers", badge: "🎄 Holiday Deals", href: "/christmas-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796382763/christmas-offers.webp", desc: "Shop more, save more this Christmas!" },
+                { title: "New Year Offers", badge: "🎆 New Year Deals", href: "/newyear-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796382764/newyear-offers.webp", desc: "Start the year with bigger savings!" },
+                { title: "Super Bowl Offers", badge: "🏈 Super Bowl Deals", href: "/superbowl-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796731190/5.webp", desc: "Score big deals on game day!" },
+                { title: "Valentine's Day Offers", badge: "💝 Valentine's Deals", href: "/valentinesday-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796731184/1.webp", desc: "Show love with amazing savings!" },
+                { title: "Easter Offers", badge: "🐣 Easter Deals", href: "/easter-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796731239/2.webp", desc: "Hunt for the best Easter deals!" },
+                { title: "Mother's Day Offers", badge: "💐 Mother's Day Deals", href: "/mothersday-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796731222/3.webp", desc: "Celebrate mom with special offers!" },
+                { title: "Memorial Day Offers", badge: "🇺🇸 Memorial Day Deals", href: "/memorialday-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796731205/4.webp", desc: "Honour the day with big savings!" },
+              ].map((fest, i) => (
+                <Link
+                  key={i}
+                  href={fest.href}
+                  className="group relative rounded-[20px] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 block shrink-0"
+                  style={{ width: "calc(33.333% - 14px)", aspectRatio: "4/3" }}
+                >
+                  <img
+                    src={fest.img}
+                    alt={fest.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+                  <div className="absolute top-3 left-3">
+                    <span className="bg-white/90 text-black text-[10px] font-black px-3 py-1 rounded-full">
+                      {fest.badge}
+                    </span>
+                  </div>
+                  <div className="absolute bottom-0 left-0 right-0 p-4">
+                    <h3 className="text-white font-extrabold text-lg leading-tight">{fest.title}</h3>
+                    <p className="text-white/80 text-[12px] mt-0.5">{fest.desc}</p>
+                    <span className="inline-block mt-2 text-[#56cfed] font-bold text-[12px]">Explore Deals →</span>
+                  </div>
+                </Link>
               ))}
             </div>
           </div>
