@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -111,6 +111,23 @@ export default function ChristmasOffersContent() {
   const [toastMessage, setToastMessage] = useState<string>("");
   const [emailInput, setEmailInput] = useState<string>("");
   const [newsletterSubscribed, setNewsletterSubscribed] = useState<boolean>(false);
+  const [selectedStore, setSelectedStore] = useState<string | null>(null);
+  const offersRef = useRef<HTMLElement>(null);
+
+  const uniqueStores = Array.from(
+    new Map(CHRISTMAS_OFFERS.map(o => [o.storeName, { name: o.storeName, logo: o.storeLogo }])).values()
+  );
+
+  const visibleOffers = selectedStore
+    ? CHRISTMAS_OFFERS.filter(o => o.storeName === selectedStore)
+    : CHRISTMAS_OFFERS;
+
+  const handleStoreFilter = (name: string | null) => {
+    setSelectedStore(name);
+    setTimeout(() => {
+      offersRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 50);
+  };
 
   const handleCopyCode = (code: string) => {
     if (!code) return;
@@ -202,29 +219,44 @@ export default function ChristmasOffersContent() {
         <div className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-8 items-start">
           {/* Left Sidebar */}
           <aside className="space-y-6">
-            {/* Quick Navigation Card (Removed Product Deals & Festival Offers) */}
+            {/* Christmas Offers Brand Filter */}
             <div className="bg-white rounded-[24px] border border-gray-100 p-5 shadow-sm space-y-2">
-              <Link
-                href="/categories"
-                className="flex items-center gap-3.5 px-4 py-3 rounded-xl text-gray-700 font-bold text-sm hover:bg-gray-50 hover:text-[#056BFA] transition-colors"
+              <div className="flex items-center gap-2 pb-2 border-b border-gray-100">
+                <Sparkles className="w-4 h-4 text-[#056BFA]" />
+                <h4 className="text-gray-900 font-black text-sm">Christmas Offers</h4>
+              </div>
+
+              <button
+                onClick={() => handleStoreFilter(null)}
+                className={cn(
+                  "w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-bold transition-colors",
+                  selectedStore === null
+                    ? "bg-[#056BFA] text-white"
+                    : "text-gray-700 hover:bg-gray-50 hover:text-[#056BFA]"
+                )}
               >
-                <Tag className="w-4 h-4 text-gray-400" />
-                Categories
-              </Link>
-              <Link
-                href="/stores"
-                className="flex items-center gap-3.5 px-4 py-3 rounded-xl text-gray-700 font-bold text-sm hover:bg-gray-50 hover:text-[#056BFA] transition-colors"
-              >
-                <Store className="w-4 h-4 text-gray-400" />
-                Stores
-              </Link>
-              <Link
-                href="/blog"
-                className="flex items-center gap-3.5 px-4 py-3 rounded-xl text-gray-700 font-bold text-sm hover:bg-gray-50 hover:text-[#056BFA] transition-colors"
-              >
-                <BookOpen className="w-4 h-4 text-gray-400" />
-                Blog
-              </Link>
+                All Brands
+              </button>
+
+              {uniqueStores.map(store => (
+                <button
+                  key={store.name}
+                  onClick={() => handleStoreFilter(store.name)}
+                  className={cn(
+                    "w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-bold transition-colors",
+                    selectedStore === store.name
+                      ? "bg-[#056BFA] text-white"
+                      : "text-gray-700 hover:bg-gray-50 hover:text-[#056BFA]"
+                  )}
+                >
+                  <img
+                    src={store.logo}
+                    alt={store.name}
+                    className={cn("h-5 w-auto max-w-[60px] object-contain", selectedStore === store.name && "brightness-0 invert")}
+                  />
+                  <span>{store.name}</span>
+                </button>
+              ))}
             </div>
 
             {/* Newsletter Subscribe Card */}
@@ -306,7 +338,7 @@ export default function ChristmasOffersContent() {
           </aside>
 
           {/* Right Offers Column */}
-          <section className="space-y-6">
+          <section ref={offersRef} className="space-y-6">
             <div className="flex items-center gap-2.5 pb-2">
               <div className="w-7 h-7 rounded-xl bg-blue-50 text-[#056BFA] flex items-center justify-center">
                 <Sparkles className="w-4 h-4" />
@@ -314,14 +346,16 @@ export default function ChristmasOffersContent() {
               <div>
                 <h2 className="text-xl sm:text-2xl font-black text-gray-900">Top Christmas Offers</h2>
                 <p className="text-gray-500 text-xs font-semibold">
-                  Handpicked Christmas deals from top brands to help you save more this festive season.
+                  {selectedStore
+                    ? `${visibleOffers.length} offer${visibleOffers.length !== 1 ? "s" : ""} from ${selectedStore}`
+                    : "Handpicked Christmas deals from top brands to help you save more this festive season."}
                 </p>
               </div>
             </div>
 
             {/* Offers List */}
             <div className="space-y-5">
-              {CHRISTMAS_OFFERS.map((offer) => {
+              {visibleOffers.map((offer) => {
                 const isExpanded = expandedOfferId === offer.id;
                 return (
                   <div

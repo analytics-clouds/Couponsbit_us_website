@@ -104,7 +104,7 @@ export default function OutlnCouponsContent() {
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
                   <a href={AFFILIATE_URL} target="_blank" rel="nofollow noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
-                      <Image src="https://res.cloudinary.com/zzlsqavg/image/upload/v1796889554/outln-logo.webp" alt="Outln" width={112} height={112} sizes="112px" className="w-full h-full object-contain" fetchPriority="high" />
+                      <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1796889554/outln-logo.webp" alt="Outln" width={112} height={112} className="w-full h-full object-contain" />
                     </div>
                   </a>
                   <div>
