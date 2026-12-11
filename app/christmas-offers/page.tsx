@@ -7,9 +7,9 @@ const ChristmasOffersContent = dynamic(
   { ssr: false }
 );
 
-const TITLE = "Christmas Deals & Offers 2026 – Best Holiday Promo Codes | Couponsbit";
+const TITLE = "Christmas Offers: Up to 70% Off + ₹3,000 Extra Savings | Dec 2026";
 const DESCRIPTION =
-  "Celebrate Christmas 2026 with verified holiday deals, promo codes, and massive discounts on gifts, Christmas trees, tech gadgets, fashion, and toys. Save up to 84% today.";
+  "Explore Christmas Offers with up to 70% off sports gear, winter essentials, and gifts. Get extra savings up to ₹3,000 with verified Christmas Deals in Dec 2026.";
 
 export const metadata: Metadata = {
   title: {

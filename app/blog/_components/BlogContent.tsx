@@ -8,6 +8,17 @@ import { Footer } from "@/components/Footer";
 
 const posts = [
   {
+    href: "/blog/christmas-gift-ideas-2026",
+    image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796986478/Christmas_2026_Gift_Ideas_for_Everyone_on_Your_List.webp",
+    alt: "Christmas Gift Ideas 2026: Best Presents for Everyone on Your List",
+    category: "SHOPPING TIPS",
+    categoryBg: "bg-teal-500",
+    date: "December 11, 2026",
+    readTime: "5 MIN READ",
+    title: "Christmas Gift Ideas 2026: Best Presents for Everyone on Your List",
+    desc: "Looking for the perfect Christmas gift? Explore gift ideas for parents, partners, kids, friends, and coworkers with options for every budget.",
+  },
+  {
     href: "/blog/black-friday-2026-us-shopping-trends",
     image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796370602/black-friday-2026-us-shopping-trends.webp",
     alt: "Black Friday 2026: US Shopping Trends and Insights",

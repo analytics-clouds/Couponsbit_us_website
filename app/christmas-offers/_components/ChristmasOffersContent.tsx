@@ -192,15 +192,10 @@ export default function ChristmasOffersContent() {
                 Holiday Season Special
               </div>
               <h1 className="text-2xl sm:text-3xl md:text-4xl font-black text-gray-900 tracking-tight leading-tight">
-                Christmas 2026 — Best Christmas Deals on Gifts, Trees, Decorations & More
+                Christmas Offers: Up to 70% Off on Holiday Deals & Gifts
               </h1>
               <p className="text-gray-600 text-sm sm:text-base leading-relaxed text-justify">
-                Christmas is December 25 — and if you are shopping for holiday gifts, festive decorations, and winter
-                treats, the window between early December and December 20 is when you want to move. Prices on holiday
-                decorations, Christmas trees, tech gadgets, fashion, and toys reach their most competitive levels during
-                mid-December. By December 21, shipping cut-offs take effect and whatever remains sells out quickly. This
-                page covers everything: the holiday itself, smart savings stacks, which stores offer the best verified
-                discounts, and top offers to maximize your holiday budget.
+                Find the best Christmas Offers for holiday shopping with savings of up to 70% off on sports gear, winter essentials, gifts, and everyday products. Enjoy festive discounts, bank offers up to ₹3,000, and special seasonal promotions across popular categories. These Christmas Deals include budget-friendly gifts under ₹1,999, clothing, accessories, and outdoor essentials for everyone on your list. Verified offers are available in Dec 2026 and help shoppers save more while completing their holiday purchases before the festive sale ends.
               </p>
             </div>
 
@@ -661,6 +656,172 @@ export default function ChristmasOffersContent() {
         </div>
       </li>
     </ul>
+
+    <div className="space-y-8 text-gray-600 font-normal leading-relaxed">
+  
+  <div className="space-y-4">
+    <h3 className="text-2xl font-black text-black">
+      Christmas Holiday Deals and Discounts 2026
+    </h3>
+    <p>
+      The Christmas shopping season is a great time to look for special promotions across popular brands. From fashion and electronics to beauty, lifestyle, eyewear, sportswear, and home essentials, retailers introduce holiday promotions and seasonal discounts.
+    </p>
+    <p>
+      Here are some Christmas 2026 offers worth exploring on CouponsBit.
+    </p>
+  </div>
+
+  <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-4">
+    <h3 className="text-xl font-black text-[#056bfa]">
+      1. Fytoo Christmas Sale – Save on Eyewear
+    </h3>
+    <h3 className="text-base font-black text-black">
+      Christmas Special Offers
+    </h3>
+    <ul className="list-disc pl-6 space-y-2 text-slate-700">
+      <li>30% off selected High-Index Lenses</li>
+      <li>20% off selected Gilded Lenses</li>
+      <li>Extra 15% off orders over $90</li>
+    </ul>
+    <p>
+      Use promo code XMAS15 to get an additional 15% off qualifying orders above $90.
+    </p>
+    <p>
+      Explore selected high-index and gilded lens options during the Christmas promotion. The high-index lens promotion runs until December 30.
+    </p>
+    <p className="font-semibold text-[#056bfa]">
+      Check out Fytoo Christmas deals and promo codes to explore the available offers.
+    </p>
+  </div>
+
+  <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-4">
+    <h3 className="text-xl font-black text-[#056bfa]">
+      2. Factor Christmas Offer – 50% Off Your First Box
+    </h3>
+    <h3 className="text-base font-black text-black">
+      Christmas Special Offer: 50% Off + Free Daily Greens
+    </h3>
+    <p>
+      Make the holiday season a little easier with Factor&apos;s meal subscription offer.
+    </p>
+    <ul className="list-disc pl-6 space-y-2 text-slate-700">
+      <li>Get 50% off your first Factor box.</li>
+      <li>Receive one free 3-pack of Daily Greens per box with an active subscription.</li>
+      <li>The free Daily Greens offer is available while supplies last.</li>
+    </ul>
+    <p>
+      Use code CB50FG at checkout.
+    </p>
+    <p>
+      This offer is worth considering if you want convenient, chef-prepared meals during the busy holiday season.
+    </p>
+    <p className="font-semibold text-[#056bfa]">
+      Explore Factor coupon codes and Christmas offers.
+    </p>
+  </div>
+
+  <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-4">
+    <h3 className="text-xl font-black text-[#056bfa]">
+      3. OutIn Christmas Sale – Gifts for Coffee Lovers
+    </h3>
+    <h3 className="text-base font-black text-black">
+      Christmas Special Offers
+    </h3>
+    <p>
+      If someone on your Christmas list loves coffee, OutIn&apos;s holiday offers are worth checking out.
+    </p>
+    <ul className="list-disc pl-6 space-y-2 text-slate-700">
+      <li>20% off coffee machines: Save on selected coffee machines.</li>
+      <li>15% off accessories: Get discounts on qualifying coffee accessories.</li>
+      <li>Up to 15% off gift sets: Explore exclusive coffee gift bundles.</li>
+    </ul>
+    <p>
+      Whether you&apos;re upgrading your coffee setup or buying a present for someone who enjoys brewing their own coffee, these offers make Christmas shopping more rewarding.
+    </p>
+    <p className="font-semibold text-[#056bfa]">
+      Explore OutIn Christmas deals and discounts.
+    </p>
+  </div>
+
+  <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-4">
+    <h3 className="text-xl font-black text-[#056bfa]">
+      4. ANTA Christmas Deals – Up to 60% Off
+    </h3>
+    <h3 className="text-base font-black text-black">
+      Christmas Special Offers
+    </h3>
+    <p>
+      Give sportswear and footwear enthusiasts something they can actually use. ANTA&apos;s Christmas promotion includes discounts on selected apparel, shoes, and accessories.
+    </p>
+    <ul className="list-disc pl-6 space-y-2 text-slate-700">
+      <li>Up to 60% off selected holiday products.</li>
+      <li>Extra 15% off orders of $150 or more.</li>
+      <li>Extra 20% off orders of $250 or more.</li>
+      <li>Extra 25% off orders of $350 or more.</li>
+    </ul>
+    <p>
+      These spend-based discounts are particularly useful when shopping for multiple gifts or refreshing your activewear collection.
+    </p>
+    <p className="font-semibold text-[#056bfa]">
+      Explore ANTA Christmas offers and promo codes.
+    </p>
+  </div>
+
+  <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-4">
+    <h3 className="text-xl font-black text-[#056bfa]">
+      5. Decathlon Christmas Sale – Enjoy Up to 70% Off
+    </h3>
+    <h3 className="text-base font-black text-black">
+      Christmas and New Year Special Offers
+    </h3>
+    <p>
+      Make this Christmas more active with Decathlon&apos;s festive shopping offers. Whether you&apos;re shopping for sports enthusiasts, preparing for winter adventures, or planning to kick-start your fitness goals in the New Year, Decathlon has something for everyone.
+    </p>
+    <p>
+      Explore these exciting seasonal offers:
+    </p>
+    <ul className="list-disc pl-6 space-y-2 text-slate-700">
+      <li>Gifting Joy: Discover Christmas gifting options with up to 70% off.</li>
+      <li>Complete Your Winter Kit: Shop winter essentials and get up to 70% off.</li>
+      <li>Discover the Joy of Sports: Explore sportswear, equipment, and accessories with up to 70% off.</li>
+      <li>New Year Resolution: Get ready for your fitness goals with up to 70% off.</li>
+    </ul>
+    <p>
+      From winter clothing and sports accessories to fitness essentials, explore Decathlon&apos;s seasonal offers and make your holiday shopping more rewarding.
+    </p>
+    <p className="font-semibold text-[#056bfa]">
+      Explore Decathlon&apos;s Christmas offers.
+    </p>
+  </div>
+
+  <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-4">
+    <h3 className="text-xl font-black text-[#056bfa]">
+      6. Jackery Christmas Deals – Gifts for Power and Outdoor Enthusiasts
+    </h3>
+    <h3 className="text-base font-black text-black">
+      Christmas Special Offers
+    </h3>
+    <p>
+      Looking for something practical and different this Christmas? Jackery&apos;s holiday campaign features portable power solutions, solar generators, and promotional rewards.
+    </p>
+    <p>
+      Here are some offers to explore:
+    </p>
+    <ul className="list-disc pl-6 space-y-2 text-slate-700">
+      <li>5% off orders over $1,500: Participate in the Holiday Wishlist campaign to receive a qualifying 5% coupon.</li>
+      <li>Win gift cards worth up to $1,000: The campaign also features $500 and $200 gift card prizes. Eligible entrants get a 5% coupon.</li>
+      <li>HomePower 3600 Plus: Get the solar generator at a promotional price of $2,729.</li>
+      <li>FridgeGuard + Battery Pack: Explore the discounted combination at $1,359.</li>
+    </ul>
+    <p>
+      The featured power products include warranty coverage and financing options on qualifying purchases. Check the applicable terms before ordering.
+    </p>
+    <p className="font-semibold text-[#056bfa]">
+      Explore Jackery Christmas deals and discount offers.
+    </p>
+  </div>
+
+</div>
 
     <div className="pt-4 border-t border-gray-100 space-y-4">
       <h3 className="text-xl font-black text-gray-900">

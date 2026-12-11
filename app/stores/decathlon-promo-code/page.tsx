@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import DecathlonCouponsContent from "./_components/StoreCouponsContent";
 import { DECATHLON_COUPONS } from "./_components/offers";
 
-const TITLE = "Decathlon Promo Code: Up to 70% Off Sports Gear | Dec 2026";
+const TITLE = "Decathlon Promo Code: Up to 75% Off + ₹3,000 Savings | Dec 2026";
 const DESCRIPTION =
-  "Use a Decathlon promo code to save up to 70% on women's topwear and shop the Kiprun Running Hat from $16.99 with the latest discount code deals in Dec 2026.";
+  "Use a Decathlon Promo Code to save up to 75% on sports shoes, fitness gear, and outdoor essentials. Grab a verified Decathlon Discount Code in Dec 2026.";
 
 export const metadata: Metadata = {
   title: {

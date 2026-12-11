@@ -48,7 +48,7 @@ const RELATED_STORES: StoreItem[] = [
   { name: "Major Fitness", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1789640583/major-fitness_aum53e.webp",   dealText: "Save Up To $250", href: "/stores/major-fitness-discount-code" },
 ];
 
-const STORE_URL = "https://www.decathlon.com";
+const STORE_URL = "https://performance.gotrackier.com/click?campaign_id=4927&pub_id=1015";
 
 export default function DecathlonCouponsContent() {
   const [activeSlide, setActiveSlide] = useState(0);
@@ -140,7 +140,7 @@ export default function DecathlonCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(3,100+ Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
-                      Save on quality sports essentials with a Decathlon promo code in Dec 2026. Verified offers include up to 70% off selected women's topwear, up to 40% off sports gear during the Cyber Monday Sale, and the Kiprun Warm+ V2 Adult Running Hat for $16.99. Looking for a discount code? Explore deals on running, cycling, hiking, winter sports equipment, apparel, and accessories with regularly updated offers to help you get more value on your next purchase.
+                      Save more on your next order with a Decathlon Promo Code offering up to 75% off selected sports shoes, fitness equipment, winter essentials, and outdoor gear. You can also enjoy up to ₹3,000 instant bank savings on eligible card EMI purchases, plus 2X membership points on orders above ₹1,999. These verified offers are live in Dec 2026, making it a great time to shop for quality sports products. Use a Decathlon Discount Code to maximize your savings before these limited-time deals end.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors">
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
