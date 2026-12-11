@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     },
   },
 
-  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
+  other: { "geo.region": "UK", "geo.country": "UK", language: "en-UK" },
 };
 
 const feelgoodOffers = FEELGOOD_COUPONS.map((coupon) => ({

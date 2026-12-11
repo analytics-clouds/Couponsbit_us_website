@@ -40,12 +40,12 @@ interface StoreItem {
 }
 
 const RELATED_STORES: StoreItem[] = [
-  { name: "Myntra",      logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782112887/myntra-coupon-code_q5bpma.jpg",          dealText: "Up To 80% OFF", href: "/stores/myntra-discount-code" },
-  { name: "AJIO",        logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782112890/ajio-coupon-code_cbqhom.jpg",           dealText: "Up To 70% OFF", href: "/stores/ajio-discount-code" },
-  { name: "Fabindia",    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782112887/fabindia-coupon-code_xvqtgg.jpg",       dealText: "Up To 50% OFF", href: "/stores/fabindia-discount-code" },
-  { name: "W for Woman", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782112887/w-for-woman-coupon-code_nmaxgt.jpg",    dealText: "Up To 60% OFF", href: "/stores/w-for-woman-discount-code" },
-  { name: "Global Desi", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782113017/global-desi-coupon-code_xm7rfb.jpg",   dealText: "Up To 60% OFF", href: "/stores/global-desi-discount-code" },
-  { name: "Libas",       logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782112887/libas-coupon-code_m7hqcv.jpg",         dealText: "Up To 70% OFF", href: "/stores/libas-discount-code" },
+  { name: "Nike",     logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787050069/nike-logo_loaadj.webp",           dealText: "Up To 60% OFF",  href: "/stores/nike-discount-code" },
+  { name: "Zara",     logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787124413/zara-logo_ba1o0i.webp",           dealText: "Up To 80% OFF",  href: "/stores/zara-discount-code" },
+  { name: "H&M",      logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787124418/hm-logo_nn4tfs.webp",            dealText: "Up To 77% OFF",  href: "/stores/hm-promo-code" },
+  { name: "Shein",    logo: "https://res.cloudinary.com/couponsbit/image/upload/v1786949026/shein-logo_nukqfb.webp",         dealText: "Up To 90% OFF",  href: "/stores/shein-coupon-code" },
+  { name: "Halara",   logo: "https://res.cloudinary.com/couponsbit/image/upload/v1789535819/halara_coupon_code_ujuwnv.webp", dealText: "Up To 80% OFF",  href: "/stores/halara-coupon-code" },
+  { name: "Farfetch", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1788951742/farfetch-logo_c4ik3i.webp",      dealText: "Up To 75% OFF",  href: "/stores/farfetch-promo-code" },
 ];
 
 const STORE_URL = "https://performance.gotrackier.com/click?campaign_id=1131&pub_id=1015";

@@ -40,12 +40,12 @@ interface StoreItem {
 }
 
 const RELATED_STORES: StoreItem[] = [
-  { name: "Adidas",       logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782112890/adidas-coupon-code_cbqhom.jpg",        dealText: "Up To 50% OFF", href: "/stores/adidas-discount-code" },
-  { name: "Nike",         logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782112887/nike-coupon-code_qvibih.jpg",          dealText: "Up To 40% OFF", href: "/stores/nike-discount-code" },
-  { name: "Under Armour", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782113017/under-armour-coupon-code_xm7rfb.jpg",  dealText: "Up To 30% OFF", href: "/stores/under-armour-discount-code" },
-  { name: "Reebok",       logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782112887/reebok-coupon-code_nmaxgt.jpg",        dealText: "Up To 50% OFF", href: "/stores/reebok-discount-code" },
-  { name: "Puma",         logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782112887/puma-coupon-code_m7hqcv.jpg",         dealText: "Up To 50% OFF", href: "/stores/puma-discount-code" },
-  { name: "Columbia",     logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782113017/columbia-coupon-code_xvqtgg.jpg",     dealText: "Up To 40% OFF", href: "/stores/columbia-discount-code" },
+  { name: "Nike",          logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787050069/nike-logo_loaadj.webp",       dealText: "Up To 60% OFF",   href: "/stores/nike-discount-code" },
+  { name: "Adidas",        logo: "https://res.cloudinary.com/couponsbit/image/upload/v1788783181/adidas-logo_brulmo.webp",     dealText: "Up To 50% OFF",   href: "/stores/adidas-promo-code" },
+  { name: "Gymshark",      logo: "https://res.cloudinary.com/couponsbit/image/upload/v1792648467/gymshark-logo_hvljlf.webp",   dealText: "Up To 50% OFF",   href: "/stores/gymshark-discount-code" },
+  { name: "HOKA",          logo: "https://res.cloudinary.com/couponsbit/image/upload/v1789994531/hoka-logo_zrq4ot.webp",       dealText: "Up To 50% OFF",   href: "/stores/hoka-coupon-code" },
+  { name: "JD Sports",     logo: "https://res.cloudinary.com/couponsbit/image/upload/v1791446502/jD-logo_lfuzxu.webp",         dealText: "Up To 50% OFF",   href: "/stores/jdsports-discount-code" },
+  { name: "Major Fitness", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1789640583/major-fitness_aum53e.webp",   dealText: "Save Up To $250", href: "/stores/major-fitness-discount-code" },
 ];
 
 const STORE_URL = "https://www.decathlon.com";

@@ -32,7 +32,7 @@ export const NUAGE_COUPONS: Coupon[] = [
       "Covers bras, shapewear, and everyday essentials.",
       "Check the shipping terms for excluded countries or items.",
     ],
-    url: "go.sjv.io/c/4303217/3232402/41026?subId1=1015",
+    url: "https://go.sjv.io/c/4303217/3232402/41026?subId1=1015",
     ariaLabel: "Get NuageWears Free Worldwide Shipping Over $60",
   },
   {
@@ -52,7 +52,7 @@ export const NUAGE_COUPONS: Coupon[] = [
       "Works as an everyday basic.",
       "Check the size chart before you order.",
     ],
-    url: "go.sjv.io/c/4303217/3232402/41026?subId1=1015",
+    url: "https://go.sjv.io/c/4303217/3232402/41026?subId1=1015",
     ariaLabel: "Get NuageWears Commando Chic Shorts for $49",
   },
   {
@@ -72,7 +72,7 @@ export const NUAGE_COUPONS: Coupon[] = [
       "Available at a reduced price for a limited time.",
       "Check the size chart before you order.",
     ],
-    url: "go.sjv.io/c/4303217/3232402/41026?subId1=1015",
+    url: "https://go.sjv.io/c/4303217/3232402/41026?subId1=1015",
     ariaLabel: "Get NuageWears Wireless Soft Stay-Put Bra 39% Off",
   },
   {
@@ -92,7 +92,7 @@ export const NUAGE_COUPONS: Coupon[] = [
       "Made for daily wear.",
       "Check the size chart before you order.",
     ],
-    url: "go.sjv.io/c/4303217/3232402/41026?subId1=1015",
+    url: "https://go.sjv.io/c/4303217/3232402/41026?subId1=1015",
     ariaLabel: "Get NuageWears Daily Cover Comfort Guard Bra 35% Off",
   },
   {
@@ -112,7 +112,7 @@ export const NUAGE_COUPONS: Coupon[] = [
       "Available at a reduced price for a limited time.",
       "Check the size chart before you order.",
     ],
-    url: "go.sjv.io/c/4303217/3232402/41026?subId1=1015",
+    url: "https://go.sjv.io/c/4303217/3232402/41026?subId1=1015",
     ariaLabel: "Get NuageWears Perfect Coverage Push-Up Bra 33% Off",
   },
   {
@@ -132,7 +132,7 @@ export const NUAGE_COUPONS: Coupon[] = [
       "Made with mesh fabric.",
       "A way to stock up on daily basics.",
     ],
-    url: "go.sjv.io/c/4303217/3232402/41026?subId1=1015",
+    url: "https://go.sjv.io/c/4303217/3232402/41026?subId1=1015",
     ariaLabel: "Get NuageWears NuAir Mesh Pivot+ 5-Pack 12% Off",
   },
   {
@@ -152,7 +152,7 @@ export const NUAGE_COUPONS: Coupon[] = [
       "Available for a limited time.",
       "Check the size chart before you order.",
     ],
-    url: "go.sjv.io/c/4303217/3232402/41026?subId1=1015",
+    url: "https://go.sjv.io/c/4303217/3232402/41026?subId1=1015",
     ariaLabel: "Get NuageWears NuCloud Red Holiday Bra Set 33% Off",
   },
   {
@@ -172,7 +172,7 @@ export const NUAGE_COUPONS: Coupon[] = [
       "Works as an everyday basic.",
       "Price varies by size and color.",
     ],
-    url: "go.sjv.io/c/4303217/3232402/41026?subId1=1015",
+    url: "https://go.sjv.io/c/4303217/3232402/41026?subId1=1015",
     ariaLabel: "Get NuageWears NuAir Mesh Flex Brief From $16",
   },
   {
@@ -192,7 +192,7 @@ export const NUAGE_COUPONS: Coupon[] = [
       "Lets you stock up on everyday basics.",
       "Check the size chart before you order.",
     ],
-    url: "go.sjv.io/c/4303217/3232402/41026?subId1=1015",
+    url: "https://go.sjv.io/c/4303217/3232402/41026?subId1=1015",
     ariaLabel: "Get NuageWears NuAir Mesh Flex Brief 5-Pack 10% Off",
   },
   {
@@ -212,7 +212,7 @@ export const NUAGE_COUPONS: Coupon[] = [
       "Works as an everyday basic.",
       "Check the size chart before you order.",
     ],
-    url: "go.sjv.io/c/4303217/3232402/41026?subId1=1015",
+    url: "https://go.sjv.io/c/4303217/3232402/41026?subId1=1015",
     ariaLabel: "Get NuageWears NuAir Mesh FlexShield Thong for $18",
   },
   {
@@ -232,7 +232,7 @@ export const NUAGE_COUPONS: Coupon[] = [
       "Price varies by size and color.",
       "A low-priced basic.",
     ],
-    url: "go.sjv.io/c/4303217/3232402/41026?subId1=1015",
+    url: "https://go.sjv.io/c/4303217/3232402/41026?subId1=1015",
     ariaLabel: "Get NuageWears NuCloud Original Bikini From $14",
   },
   {
@@ -252,7 +252,7 @@ export const NUAGE_COUPONS: Coupon[] = [
       "Available for a limited time.",
       "Check the size chart before you order.",
     ],
-    url: "go.sjv.io/c/4303217/3232402/41026?subId1=1015",
+    url: "https://go.sjv.io/c/4303217/3232402/41026?subId1=1015",
     ariaLabel: "Get NuageWears NuBloom Bra 37% Off",
   },
 ];

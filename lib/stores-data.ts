@@ -204,6 +204,8 @@ export const allStores: StoreEntry[] = [
   { name: "Starbucks",         id: "starbucks-promo-code",             category: "Food & Dining", coupons: 8,  logo: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796107716/starbucks-logo.webp",                     discount: "Up To 20% OFF",       popular: false },
   { name: "One8",              id: "one8-promo-code",                  category: "Fashion",       coupons: 8,  logo: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796129839/one8-logo.webp",                           discount: "Up To 30% OFF",       popular: false },
   { name: "Outln",             id: "outln-promo-code",                 category: "Fashion",       coupons: 8,  logo: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796889554/outln-logo.webp",                           discount: "Up To 30% OFF",       popular: false },
+  { name: "Anta",              id: "anta-promo-code",                  category: "Fashion",       coupons: 8,  logo: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796904710/anta-logo.webp",                           discount: "Up To 30% OFF",       popular: false },
+  { name: "Jackery",           id: "jackery-promo-code",               category: "Electronics",   coupons: 8,  logo: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796904960/jackery-logo.webp",                         discount: "Up To 30% OFF",       popular: false },
 ];
 
 
