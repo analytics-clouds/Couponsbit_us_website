@@ -137,9 +137,7 @@ export default function IkeaCouponsContent() {
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
                   <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
-                    <div className="w-full h-full bg-gradient-to-br from-[#0058A3] via-[#006EBF] to-[#FFDA1A] flex items-center justify-center">
-                      <Image src="https://res.cloudinary.com/couponsbit/image/upload/v1793614081/ikea-logo_suwglk.webp" alt="IKEA Discount Code" width={280} height={120} className="max-h-32 w-auto object-contain" fetchPriority="high" />
-                    </div>
+                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797242574/Ikea-creative.webp" alt="IKEA Discount Code" width={800} height={350} className="w-full h-full object-cover" fetchPriority="high" />
                   </a>
                 </div>
               </div>

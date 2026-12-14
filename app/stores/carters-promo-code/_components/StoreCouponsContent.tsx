@@ -179,11 +179,11 @@ export default function CartersCouponsContent() {
                     >
                       <a href="https://www.carters.com" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
                         <img
-                          src="https://res.cloudinary.com/couponsbit/image/upload/v1793338496/carters-logo_fcvfdh.webp"
+                          src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797241629/carters-creartive.webp"
                           alt="Carter's Promo Code"
                           width={800}
                           height={350}
-                          className="w-full h-full object-contain bg-[#f5f5f5]"
+                          className="w-full h-full object-cover"
                           fetchPriority={idx === 0 ? "high" : undefined}
                           loading={idx === 0 ? undefined : "lazy"}
                         />

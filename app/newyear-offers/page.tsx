@@ -3,8 +3,7 @@ import dynamic from "next/dynamic";
 import { NEWYEAR_OFFERS } from "./_components/offers";
 
 const NewYearOffersContent = dynamic(
-  () => import("./_components/NewYearOffersContent"),
-  { ssr: false }
+  () => import("./_components/NewYearOffersContent")
 );
 
 const TITLE = "New Year 2027 Deals & Offers – Best Promo Codes | Couponsbit";

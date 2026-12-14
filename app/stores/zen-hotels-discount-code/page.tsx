@@ -16,12 +16,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.couponsbit.us/stores/zen-hotels-discount-code",
     languages: {
-      "en-US": "https://www.couponsbit.us/stores/zen-hotels-discount-code",
-      "tr-TR": "https://www.couponsbit.us/stores/zen-hotels-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/zen-hotels-discount-code",
-      "de-DE": "https://www.couponsbit.us/stores/zen-hotels-discount-code",
-      "en-GB": "https://www.couponsbit.us/stores/zen-hotels-discount-code",
-      "en-PK": "https://www.couponsbit.us/stores/zen-hotels-discount-code",
+      "en": "https://www.couponsbit.us/stores/zen-hotels-discount-code",
       "x-default": "https://www.couponsbit.us/stores/zen-hotels-discount-code",
     },
   },

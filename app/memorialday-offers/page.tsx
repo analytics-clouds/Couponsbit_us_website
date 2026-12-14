@@ -3,8 +3,7 @@ import dynamic from "next/dynamic";
 import { MEMORIALDAY_OFFERS } from "./_components/offers";
 
 const MemorialDayOffersContent = dynamic(
-  () => import("./_components/MemorialDayOffersContent"),
-  { ssr: false }
+  () => import("./_components/MemorialDayOffersContent")
 );
 
 const TITLE = "Memorial Day Deals & Offers 2027 – Best Weekend Promo Codes | Couponsbit";

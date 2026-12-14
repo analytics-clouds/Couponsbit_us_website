@@ -3,8 +3,7 @@ import dynamic from "next/dynamic";
 import { VALENTINESDAY_OFFERS } from "./_components/offers";
 
 const ValentinesDayOffersContent = dynamic(
-  () => import("./_components/ValentinesDayOffersContent"),
-  { ssr: false }
+  () => import("./_components/ValentinesDayOffersContent")
 );
 
 const TITLE = "Valentine's Day Deals & Offers 2027 – Best Gift Promo Codes | Couponsbit";

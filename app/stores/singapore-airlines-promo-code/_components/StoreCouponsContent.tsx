@@ -179,11 +179,11 @@ export default function SingaporeAirlinesCouponsContent() {
                     >
                       <a href="https://performance.gotrackier.com/click?campaign_id=5047&pub_id=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
                         <img
-                          src="https://res.cloudinary.com/couponsbit/image/upload/v1793169709/Singapore_Airlines_logo_an5s0z.webp"
+                          src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797241630/singapurairlines-creartive.webp"
                           alt="Singapore Airlines Promo Code"
                           width={800}
                           height={350}
-                          className="w-full h-full object-contain bg-[#f5f5f5]"
+                          className="w-full h-full object-cover"
                           fetchPriority={idx === 0 ? "high" : undefined}
                           loading={idx === 0 ? undefined : "lazy"}
                         />

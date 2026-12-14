@@ -16,13 +16,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.couponsbit.us/stores/talkpal-discount-code",
     languages: {
-      "en-US": "https://www.couponsbit.us/stores/talkpal-discount-code",
-      "de-DE": "https://www.couponsbit.us/stores/talkpal-discount-code",
-      "ja-JP": "https://www.couponsbit.us/stores/talkpal-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/talkpal-discount-code",
-      "en-AU": "https://www.couponsbit.us/stores/talkpal-discount-code",
-      "en-GB": "https://www.couponsbit.us/stores/talkpal-discount-code",
-      "en-PK": "https://www.couponsbit.us/stores/talkpal-discount-code",
+      "en": "https://www.couponsbit.us/stores/talkpal-discount-code",
       "x-default": "https://www.couponsbit.us/stores/talkpal-discount-code",
     },
   },

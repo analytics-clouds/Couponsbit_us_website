@@ -13,13 +13,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.couponsbit.us/stores/h10-discount-code",
     languages: {
-      "en-JM": "https://www.couponsbit.us/stores/h10-discount-code",
-      "en-GB": "https://www.couponsbit.us/stores/h10-discount-code",
-      "es-ES": "https://www.couponsbit.us/stores/h10-discount-code",
-      "it-IT": "https://www.couponsbit.us/stores/h10-discount-code",
-      "de-DE": "https://www.couponsbit.us/stores/h10-discount-code",
-      "es-MX": "https://www.couponsbit.us/stores/h10-discount-code",
-      "pt-PT": "https://www.couponsbit.us/stores/h10-discount-code",
+      "en": "https://www.couponsbit.us/stores/h10-discount-code",
       "x-default": "https://www.couponsbit.us/stores/h10-discount-code",
     },
   },

@@ -3,8 +3,7 @@ import dynamic from "next/dynamic";
 import { SUPERBOWL_OFFERS } from "./_components/offers";
 
 const SuperBowlOffersContent = dynamic(
-  () => import("./_components/SuperBowlOffersContent"),
-  { ssr: false }
+  () => import("./_components/SuperBowlOffersContent")
 );
 
 const TITLE = "Super Bowl Deals & Offers 2027 – Best Game Day Promo Codes | Couponsbit";

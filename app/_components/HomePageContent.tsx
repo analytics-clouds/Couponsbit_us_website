@@ -38,28 +38,34 @@ const Hero = () => {
 
   const slides = [  
     {
-      id: 2,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144790/1_p1m23a.webp",
+      id: 1,
+      image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797236545/2.webp",
       alt: "OGL Moves Discount Code & Promo Deals",
-      href: "https://eastriseinternationalgrouplimited.pxf.io/QYv3Yz"
+      href: "https://factorus.sjv.io/c/4303217/3278845/41435?subId1=1016"
+    },
+    {
+      id: 2,
+      image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797236545/3.webp",
+      alt: "OGL Moves Discount Code & Promo Deals",
+      href: "https://www.awin1.com/cread.php?awinmid=36144&awinaffid=3180917"
     },
     {
       id: 3,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144790/2_mlqozl.webp",
+      image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797236545/4.webp",
       alt: "Helium 10 Discount Code & Promo Deals",
-      href: "https://i.helium10.com/c/4303217/3054775/37271?subId1=1015"
+      href: "https://anta.com/"
     },
     {
       id: 4,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144790/3_vu214r.webp",
+      image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797236544/5.webp",
       alt: "Beelink Discount Code & Promo Deals",
-      href: "https://beelink.sjv.io/c/4303217/2840092/32821?subId1=1015"
+      href: "https://ca.jackery.com/"
     },
     {
       id: 5,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144790/4_hlcmu9.webp",
+      image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797236544/1.webp",
       alt: "iSinwheel Discount Code & Promo Deals",
-      href: "https://isinwheel.pxf.io/c/4303217/1289264/15800?subId1=1015"
+      href: "http://fytoo.sjv.io/c/4303217/1383992/16551?subid=1016b"
     },
     {
       id: 6,

@@ -25,16 +25,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.couponsbit.us/stores/flixbus-discount-code",
     languages: {
-      "en-AU": "https://www.couponsbit.us/stores/flixbus-discount-code",
-      "en-US": "https://www.couponsbit.us/stores/flixbus-discount-code",
-      "en-CA": "https://www.couponsbit.us/stores/flixbus-discount-code",
-      "en-GB": "https://www.couponsbit.us/stores/flixbus-discount-code",
-      "de-DE": "https://www.couponsbit.us/stores/flixbus-discount-code",
-      "fr-FR": "https://www.couponsbit.us/stores/flixbus-discount-code",
-      "pt-BR": "https://www.couponsbit.us/stores/flixbus-discount-code",
-      "tr-TR": "https://www.couponsbit.us/stores/flixbus-discount-code",
-      "it-IT": "https://www.couponsbit.us/stores/flixbus-discount-code",
-      "pl-PL": "https://www.couponsbit.us/stores/flixbus-discount-code",
+      "en": "https://www.couponsbit.us/stores/flixbus-discount-code",
       "x-default": "https://www.couponsbit.us/stores/flixbus-discount-code",
     },
   },

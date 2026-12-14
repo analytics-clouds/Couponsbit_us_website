@@ -3,8 +3,7 @@ import dynamic from "next/dynamic";
 import { CHRISTMAS_OFFERS } from "./_components/offers";
 
 const ChristmasOffersContent = dynamic(
-  () => import("./_components/ChristmasOffersContent"),
-  { ssr: false }
+  () => import("./_components/ChristmasOffersContent")
 );
 
 const TITLE = "Christmas Offers: Up to 70% Off + ₹3,000 Extra Savings | Dec 2026";

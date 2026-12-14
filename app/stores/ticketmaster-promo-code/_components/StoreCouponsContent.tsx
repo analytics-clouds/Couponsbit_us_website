@@ -117,9 +117,7 @@ export default function TicketmasterCouponsContent() {
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
                   <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
-                    <div className="w-full h-full bg-gradient-to-br from-[#026CDF] via-[#003A82] to-[#001F5B] flex items-center justify-center">
-                      <Image src="https://res.cloudinary.com/couponsbit/image/upload/v1793614081/ticketmaster-logo_boxlia.webp" alt="Ticketmaster Promo Code" width={280} height={120} className="max-h-32 w-auto object-contain" fetchPriority="high" />
-                    </div>
+                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797242574/ticketmaster-creative.webp" alt="Ticketmaster Promo Code" width={800} height={350} className="w-full h-full object-cover" fetchPriority="high" />
                   </a>
                 </div>
               </div>

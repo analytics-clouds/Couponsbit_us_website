@@ -3,8 +3,7 @@ import dynamic from "next/dynamic";
 import { MOTHERSDAY_OFFERS } from "./_components/offers";
 
 const MothersDayOffersContent = dynamic(
-  () => import("./_components/MothersDayOffersContent"),
-  { ssr: false }
+  () => import("./_components/MothersDayOffersContent")
 );
 
 const TITLE = "Mother's Day Deals & Offers 2027 – Best Gift Promo Codes | Couponsbit";

@@ -181,11 +181,11 @@ export default function MixtilesCouponsContent() {
                     >
                       <a href="https://www.mixtiles.com" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
                         <img
-                          src="https://res.cloudinary.com/couponsbit/image/upload/v1793338496/mixtiles-logo_xrh8pf.webp"
+                          src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797242080/mixtiles-creative.webp"
                           alt="Mixtiles Promo Code"
                           width={800}
                           height={350}
-                          className="w-full h-full object-contain bg-[#f5f5f5]"
+                          className="w-full h-full object-cover"
                           fetchPriority={idx === 0 ? "high" : undefined}
                           loading={idx === 0 ? undefined : "lazy"}
                         />

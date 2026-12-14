@@ -3,8 +3,7 @@ import dynamic from "next/dynamic";
 import { EASTER_OFFERS } from "./_components/offers";
 
 const EasterOffersContent = dynamic(
-  () => import("./_components/EasterOffersContent"),
-  { ssr: false }
+  () => import("./_components/EasterOffersContent")
 );
 
 const TITLE = "Easter Deals & Offers 2027 – Best Spring & Gift Promo Codes | Couponsbit";

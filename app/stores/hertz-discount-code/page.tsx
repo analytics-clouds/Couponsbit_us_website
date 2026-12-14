@@ -13,16 +13,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.couponsbit.us/stores/hertz-discount-code",
     languages: {
-      "en-US": "https://www.couponsbit.us/stores/hertz-discount-code",
-      "en-GB": "https://www.couponsbit.us/stores/hertz-discount-code",
-      "fr-FR": "https://www.couponsbit.us/stores/hertz-discount-code",
-      "es-ES": "https://www.couponsbit.us/stores/hertz-discount-code",
-      "it-IT": "https://www.couponsbit.us/stores/hertz-discount-code",
-      "de-DE": "https://www.couponsbit.us/stores/hertz-discount-code",
-      "cs-CZ": "https://www.couponsbit.us/stores/hertz-discount-code",
-      "nl-NL": "https://www.couponsbit.us/stores/hertz-discount-code",
-      "nl-BE": "https://www.couponsbit.us/stores/hertz-discount-code",
-      "fr-BE": "https://www.couponsbit.us/stores/hertz-discount-code",
+      "en": "https://www.couponsbit.us/stores/hertz-discount-code",
       "x-default": "https://www.couponsbit.us/stores/hertz-discount-code",
     },
   },
