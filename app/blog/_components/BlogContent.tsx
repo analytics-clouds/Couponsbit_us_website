@@ -8,6 +8,17 @@ import { Footer } from "@/components/Footer";
 
 const posts = [
   {
+    href: "/blog/best-christmas-offers-2026",
+    image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797330379/CouponsBit_Christmas_Deals_Banner.webp",
+    alt: "Christmas 2026 Deals: Best Holiday Offers and Promo Codes",
+    category: "DEAL ALERTS",
+    categoryBg: "bg-red-500",
+    date: "December 15, 2026",
+    readTime: "4 MIN READ",
+    title: "Christmas 2026 Deals: Best Holiday Offers and Promo Codes from Top Brands",
+    desc: "Explore Christmas 2026 deals from Fytoo, Factor, OutIn, ANTA and Jackery. Find holiday discounts, promo codes and limited-time offers.",
+  },
+  {
     href: "/blog/christmas-gift-ideas-2026",
     image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796986478/Christmas_2026_Gift_Ideas_for_Everyone_on_Your_List.webp",
     alt: "Christmas Gift Ideas 2026: Best Presents for Everyone on Your List",

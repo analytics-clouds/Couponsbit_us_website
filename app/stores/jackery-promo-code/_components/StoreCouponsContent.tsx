@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import {
   ChevronRight,
@@ -47,17 +47,9 @@ const RELATED_STORES: StoreItem[] = [
 ];
 
 export default function JackeryCouponsContent() {
-  const [activeSlide, setActiveSlide] = useState(0);
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setActiveSlide((prev) => (prev + 1) % 3);
-    }, 4000);
-    return () => clearInterval(timer);
-  }, []);
 
   return (
     <div className="min-h-screen bg-white font-sans selection:bg-[#056bfa] selection:text-white">
@@ -145,32 +137,19 @@ export default function JackeryCouponsContent() {
                 </div>
               </div>
 
-              {/* Banner Slider */}
+              {/* Banner */}
               <div className="hidden md:block flex-1">
-                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg group bg-gradient-to-br from-[#056bfa]/10 to-[#056bfa]/5 flex items-center justify-center">
-                  {[0, 1, 2].map((slide) => (
-                    <div key={slide} className="absolute inset-0 transition-opacity duration-500 flex items-center justify-center" style={{ opacity: activeSlide === slide ? 1 : 0 }}>
-                      <a href={AFFILIATE_URL} target="_blank" rel="nofollow noopener noreferrer" className="flex flex-col items-center justify-center w-full h-full gap-6">
-                        <div className="w-40 h-40 bg-white rounded-3xl shadow-lg flex items-center justify-center overflow-hidden border-2 border-[#f0f0f0]">
-                          <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1796904960/jackery-logo.webp" alt="Jackery" className="w-full h-full object-contain" />
-                        </div>
-                        <span className="text-[#056bfa] font-black text-lg">
-                          {slide === 0 ? "Up To 30% OFF Power Stations" : slide === 1 ? "Free Shipping on Orders" : "Solar Generator Deals"}
-                        </span>
-                      </a>
-                    </div>
-                  ))}
-                  <button onClick={() => setActiveSlide((prev) => (prev - 1 + 3) % 3)} className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/10 hover:bg-black/20 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                    <ChevronRight className="w-5 h-5 text-[#056bfa] rotate-180" />
-                  </button>
-                  <button onClick={() => setActiveSlide((prev) => (prev + 1) % 3)} className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/10 hover:bg-black/20 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                    <ChevronRight className="w-5 h-5 text-[#056bfa]" />
-                  </button>
-                  <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-1.5">
-                    {[0, 1, 2].map(i => (
-                      <button key={i} onClick={() => setActiveSlide(i)} className={cn("w-1.5 h-1.5 rounded-full transition-all", activeSlide === i ? "bg-[#056bfa] w-4" : "bg-[#056bfa]/30")} />
-                    ))}
-                  </div>
+                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
+                  <a href={AFFILIATE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <img
+                      src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797332257/jackery-promo-code.webp"
+                      alt="Jackery Promo Code"
+                      width={800}
+                      height={350}
+                      className="w-full h-full object-cover"
+                      fetchPriority="high"
+                    />
+                  </a>
                 </div>
               </div>
             </div>

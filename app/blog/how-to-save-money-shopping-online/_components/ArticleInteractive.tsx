@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { FloatingShareButton } from "@/components/FloatingShareButton";
 import { cn } from "@/lib/utils";
 
 export default function ArticleInteractive() {
@@ -531,6 +532,7 @@ purchase. </p>
         </section>
 
       </main>
+      <FloatingShareButton />
       <Footer />
     </div>
   );

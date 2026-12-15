@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { FloatingShareButton } from "@/components/FloatingShareButton";
 
 export default function ArticleInteractive() {
   const [showToast, setShowToast] = useState(false);
@@ -428,6 +429,7 @@ export default function ArticleInteractive() {
         </section>
 
       </main>
+      <FloatingShareButton />
       <Footer />
     </div>
   );

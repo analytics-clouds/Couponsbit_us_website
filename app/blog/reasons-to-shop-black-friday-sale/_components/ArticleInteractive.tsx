@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { FloatingShareButton } from "@/components/FloatingShareButton";
 import { cn } from "@/lib/utils";
 
 export default function ArticleInteractive() {
@@ -480,6 +481,7 @@ export default function ArticleInteractive() {
           </div>
         </section>
       </main>
+      <FloatingShareButton />
       <Footer />
     </div>
   );
