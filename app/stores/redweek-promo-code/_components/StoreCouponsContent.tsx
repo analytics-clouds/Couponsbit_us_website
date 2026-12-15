@@ -106,7 +106,7 @@ export default function RedWeekCouponsContent() {
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
                   <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
-                      <Image src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797330318/redweek-logo.webp" alt="RedWeek" width={112} height={112} sizes="112px" className="w-full h-full object-contain p-2" fetchPriority="high" />
+                      <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797330318/redweek-logo.webp" alt="RedWeek" width={112} height={112} className="w-full h-full object-contain p-2" fetchPriority="high" />
                     </div>
                   </a>
                   <div>
@@ -155,16 +155,16 @@ export default function RedWeekCouponsContent() {
               {/* Right: Banner */}
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
-                  <div className="w-full h-full bg-gradient-to-br from-[#056bfa] to-[#056bfa] flex items-center justify-center">
-                    <Image
-                      src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797330318/redweek-logo.webp"
+                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <img
+                      src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797341184/us_website.webp"
                       alt="RedWeek Promo Code"
-                      width={280}
-                      height={120}
-                      className="object-contain max-h-[120px] brightness-0 invert"
+                      width={800}
+                      height={350}
+                      className="w-full h-full object-cover"
                       fetchPriority="high"
                     />
-                  </div>
+                  </a>
                 </div>
               </div>
             </div>

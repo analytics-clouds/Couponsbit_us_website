@@ -151,7 +151,7 @@ export const NEWYEAR_OFFERS: NewYearOffer[] = [
     verified: true,
     storeName: "Booking.com",
     storeLogo: "https://res.cloudinary.com/couponsbit/image/upload/v1787639269/booking-logo_dtnn30.webp",
-    storeHref: "/stores/booking-discount-code",
+    storeHref: "/stores/booking-promo-code",
     affiliateUrl: "https://www.booking.com",
     title: "Booking.com New Year Travel Deals – Up to 30% Off Hotels & Stays for 2027",
     description: "Plan your 2027 travels early and save up to 30% on hotels, resorts, and holiday stays across top destinations worldwide.",

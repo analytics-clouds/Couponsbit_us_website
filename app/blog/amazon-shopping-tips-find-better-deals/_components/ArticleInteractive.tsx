@@ -108,7 +108,7 @@ export default function ArticleInteractive() {
 
                 <div className="rounded-2xl overflow-hidden w-full h-[220px] md:h-[420px]">
                   <img
-                    src="/blog/amazon-shopping-tips-find-better-deals.webp"
+                    src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797341424/amazon-shopping-tips-find-better-deals.webp"
                     alt="Shopping on Amazon – Tips to find better deals and save more"
                     width={800}
                     height={420}

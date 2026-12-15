@@ -107,7 +107,7 @@ export default function ArticleInteractive() {
 
                 <div className="rounded-2xl overflow-hidden w-full h-[220px] md:h-[420px]">
                   <img
-                    src="/blog/reasons-to-use-promo-code-before-buying.webp"
+                    src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797341423/reasons-to-use-promo-code-before-buying.webp"
                     alt="Top 5 Reasons to Use a Promo Code Before Buying Anything"
                     width={800}
                     height={420}

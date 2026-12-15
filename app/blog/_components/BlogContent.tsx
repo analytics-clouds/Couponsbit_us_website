@@ -75,7 +75,7 @@ const posts = [
   },
   {
     href: "/blog/reasons-to-use-promo-code-before-buying",
-    image: "/blog/reasons-to-use-promo-code-before-buying.webp",
+    image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797341423/reasons-to-use-promo-code-before-buying.webp",
     alt: "Top 5 Reasons to Use a Promo Code Before Buying Anything",
     category: "COUPON GUIDES",
     categoryBg: "bg-[#056bfa]",
@@ -97,7 +97,7 @@ const posts = [
   },
   {
     href: "/blog/amazon-shopping-tips-find-better-deals",
-    image: "/blog/amazon-shopping-tips-find-better-deals.webp",
+    image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797341424/amazon-shopping-tips-find-better-deals.webp",
     alt: "Shopping on Amazon? Find Better Deals and Save More",
     category: "SHOPPING TIPS",
     categoryBg: "bg-teal-500",

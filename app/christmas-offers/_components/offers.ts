@@ -119,7 +119,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "OutIn",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796889554/outln-logo.webp",
-    storeHref: "/stores/outin-discount-code",
+    storeHref: "/stores/outln-promo-code",
     affiliateUrl: "https://www.awin1.com/cread.php?awinmid=36144&awinaffid=3180917",
     title: "OutIn Christmas Promo Code: 20% Off Coffee Machines",
     description:
@@ -142,7 +142,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "OutIn",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796889554/outln-logo.webp",
-    storeHref: "/stores/outin-discount-code",
+    storeHref: "/stores/outln-promo-code",
     affiliateUrl: "https://www.awin1.com/cread.php?awinmid=36144&awinaffid=3180917",
     title: "OutIn Christmas Discount Code: 15% Off Accessories",
     description:
@@ -165,7 +165,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "OutIn",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796889554/outln-logo.webp",
-    storeHref: "/stores/outin-discount-code",
+    storeHref: "/stores/outln-promo-code",
     affiliateUrl: "https://www.awin1.com/cread.php?awinmid=36144&awinaffid=3180917",
     title: "OutIn Christmas Coupon Code: Up to 15% Off Gift Sets",
     description:
@@ -188,7 +188,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "ANTA",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796904710/anta-logo.webp",
-    storeHref: "/stores/anta-discount-code",
+    storeHref: "/stores/anta-promo-code",
     affiliateUrl: "https://anta.com/",
     title: "ANTA Christmas Promo Code: Up to 60% Off Holiday Gifts",
     description:
@@ -211,7 +211,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "ANTA",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796904710/anta-logo.webp",
-    storeHref: "/stores/anta-discount-code",
+    storeHref: "/stores/anta-promo-code",
     affiliateUrl: "https://anta.com/",
     title: "ANTA Christmas Discount Code: Extra 15% Off Orders of $150+",
     description:
@@ -234,7 +234,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "ANTA",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796904710/anta-logo.webp",
-    storeHref: "/stores/anta-discount-code",
+    storeHref: "/stores/anta-promo-code",
     affiliateUrl: "https://anta.com/",
     title: "ANTA Christmas Coupon Code: Extra 20% Off Orders of $250+",
     description:
@@ -257,7 +257,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "ANTA",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796904710/anta-logo.webp",
-    storeHref: "/stores/anta-discount-code",
+    storeHref: "/stores/anta-promo-code",
     affiliateUrl: "https://anta.com/",
     title: "ANTA Christmas Voucher Code: Extra 25% Off Orders of $350+",
     description:
@@ -280,7 +280,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "Jackery",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796904960/jackery-logo.webp",
-    storeHref: "/stores/jackery-discount-code",
+    storeHref: "/stores/jackery-promo-code",
     affiliateUrl: "https://ca.jackery.com/",
     title: "Jackery Christmas Promo Code: 5% Off Orders Over $1,500",
     description:
@@ -303,7 +303,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "Jackery",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796904960/jackery-logo.webp",
-    storeHref: "/stores/jackery-discount-code",
+    storeHref: "/stores/jackery-promo-code",
     affiliateUrl: "https://ca.jackery.com/",
     title: "Jackery Christmas Deals: Win Gift Cards in the Holiday Event",
     description:
@@ -326,7 +326,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "Jackery",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796904960/jackery-logo.webp",
-    storeHref: "/stores/jackery-discount-code",
+    storeHref: "/stores/jackery-promo-code",
     affiliateUrl: "https://ca.jackery.com/",
     title: "Jackery Christmas Offers: Solar Generator HomePower 3600 Plus",
     description:
@@ -349,7 +349,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "Jackery",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796904960/jackery-logo.webp",
-    storeHref: "/stores/jackery-discount-code",
+    storeHref: "/stores/jackery-promo-code",
     affiliateUrl: "https://ca.jackery.com/",
     title: "Jackery Christmas Deals: FridgeGuard + Battery Pack",
     description:
@@ -372,7 +372,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "Decathlon",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796032887/decathlon-logo.webp",
-    storeHref: "/stores/decathlon-coupon-code",
+    storeHref: "/stores/decathlon-promo-code",
     affiliateUrl:
       "https://performance.gotrackier.com/click?campaign_id=4927&pub_id=1015",
     title: "Decathlon Christmas Deals: Up to 70% Off Sports Collection",
@@ -396,7 +396,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "Decathlon",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796032887/decathlon-logo.webp",
-    storeHref: "/stores/decathlon-coupon-code",
+    storeHref: "/stores/decathlon-promo-code",
     affiliateUrl:
       "https://performance.gotrackier.com/click?campaign_id=4927&pub_id=1015",
     title: "Decathlon Christmas Offers: Up to ₹3,000 Bank Discount",
@@ -420,7 +420,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "Decathlon",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796032887/decathlon-logo.webp",
-    storeHref: "/stores/decathlon-coupon-code",
+    storeHref: "/stores/decathlon-promo-code",
     affiliateUrl:
       "https://performance.gotrackier.com/click?campaign_id=4927&pub_id=1015",
     title: "Decathlon Christmas Deals: Winter Kit Up to 70% Off",
@@ -444,7 +444,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "Decathlon",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796032887/decathlon-logo.webp",
-    storeHref: "/stores/decathlon-coupon-code",
+    storeHref: "/stores/decathlon-promo-code",
     affiliateUrl:
       "https://performance.gotrackier.com/click?campaign_id=4927&pub_id=1015",
     title: "Decathlon Christmas Offers: Gifts Under ₹1,999",
@@ -468,7 +468,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "Decathlon",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796032887/decathlon-logo.webp",
-    storeHref: "/stores/decathlon-coupon-code",
+    storeHref: "/stores/decathlon-promo-code",
     affiliateUrl:
       "https://performance.gotrackier.com/click?campaign_id=4927&pub_id=1015",
     title: "Decathlon Christmas Deal: Women's Trainer Shoes for ₹799",
@@ -492,7 +492,7 @@ export const CHRISTMAS_OFFERS: ChristmasOffer[] = [
     storeName: "Decathlon",
     storeLogo:
       "https://res.cloudinary.com/zzlsqavg/image/upload/v1796032887/decathlon-logo.webp",
-    storeHref: "/stores/decathlon-coupon-code",
+    storeHref: "/stores/decathlon-promo-code",
     affiliateUrl:
       "https://performance.gotrackier.com/click?campaign_id=4927&pub_id=1015",
     title: "Decathlon Christmas Offer: Women's Walking Shoes for ₹799",
