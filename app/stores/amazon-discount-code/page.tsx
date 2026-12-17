@@ -171,10 +171,9 @@ const amazonSchema = {
     },
 
     {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://www.couponsbit.us/stores/amazon-discount-code#faq",
-  "mainEntity": [
+      "@type": "FAQPage",
+      "@id": "https://www.couponsbit.us/stores/amazon-discount-code#faq",
+      mainEntity: [
     {
       "@type": "Question",
       "name": "Where can I find Amazon promo codes?",
@@ -255,8 +254,8 @@ const amazonSchema = {
         "text": "AWS, or Amazon Web Services, is Amazon's cloud computing platform. It provides businesses and developers with services for computing, storage, databases, networking, analytics, and more."
       }
     }
-  ]
-},
+      ],
+    },
   ],
 };
 

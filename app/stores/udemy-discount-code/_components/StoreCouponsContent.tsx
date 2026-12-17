@@ -223,16 +223,7 @@ export default function UdemyCouponsContent() {
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
                   <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
-                    <div className="w-full h-full bg-gradient-to-br from-[#056bfa] via-[#8710e0] to-[#5c0f8b] flex items-center justify-center">
-                      <Image
-                        src="https://res.cloudinary.com/zzlsqavg/image/upload/v1793879483/udmey_logo.webp"
-                        alt="Udemy Discount Code"
-                        width={280}
-                        height={120}
-                        className="max-h-32 w-auto object-contain filter brightness-0 invert"
-                        fetchPriority="high"
-                      />
-                    </div>
+                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797512091/udmey-promo-code.webp" alt="Udemy Promo Code" className="w-full h-full object-cover" />
                   </a>
                 </div>
               </div>

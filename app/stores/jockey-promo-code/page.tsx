@@ -106,10 +106,9 @@ const jockeySchema = {
       ],
     },
     {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://www.couponsbit.us/stores/jockey-promo-code#faq",
-  "mainEntity": [
+      "@type": "FAQPage",
+      "@id": "https://www.couponsbit.us/stores/jockey-promo-code#faq",
+      mainEntity: [
     {
       "@type": "Question",
       "name": "Where can I find the latest Jockey coupon codes?",
@@ -182,8 +181,8 @@ const jockeySchema = {
         "text": "Jockey advertises free returns and exchanges every day. However, product eligibility and other conditions may apply. Review the official returns policy before initiating a return."
       }
     }
-  ]
-},
+      ],
+    },
   ],
 };
 

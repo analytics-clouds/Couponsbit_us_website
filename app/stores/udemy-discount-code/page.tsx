@@ -128,10 +128,9 @@ const udemySchema = {
       itemListElement: udemyOffers,
     },
     {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://www.couponsbit.us/stores/udemy-discount-code#faq",
-  "mainEntity": [
+      "@type": "FAQPage",
+      "@id": "https://www.couponsbit.us/stores/udemy-discount-code#faq",
+      mainEntity: [
     {
       "@type": "Question",
       "name": "Where can I find a Udemy promo code?",
@@ -196,8 +195,8 @@ const udemySchema = {
         "text": "Eligible individual marketplace course purchases may qualify for a refund within 30 days, subject to Udemy's refund policy. Subscription purchases follow separate conditions and may not qualify for the same guarantee."
       }
     }
-  ]
-},
+      ],
+    },
   ],
 };
 

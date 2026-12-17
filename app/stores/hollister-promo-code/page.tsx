@@ -106,10 +106,9 @@ const hollisterSchema = {
       ],
     },
     {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://www.couponsbit.us/stores/hollister-promo-code#faq",
-  "mainEntity": [
+      "@type": "FAQPage",
+      "@id": "https://www.couponsbit.us/stores/hollister-promo-code#faq",
+      mainEntity: [
     {
       "@type": "Question",
       "name": "Where can I find Hollister promo codes?",
@@ -166,8 +165,8 @@ const hollisterSchema = {
         "text": "Yes. Hollister offers clothing collections for both men and women, including jeans, tops, hoodies, jackets, swimwear, and other everyday essentials."
       }
     }
-  ]
-},
+      ],
+    },
   ],
 };
 

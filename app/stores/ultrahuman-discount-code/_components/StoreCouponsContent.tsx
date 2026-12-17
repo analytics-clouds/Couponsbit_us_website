@@ -227,16 +227,7 @@ export default function UltrahumanCouponsContent() {
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
                   <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
-                    <div className="w-full h-full bg-gradient-to-br from-[#056bfa] via-[#222222] to-[#333333] flex items-center justify-center">
-                      <Image
-                        src="https://res.cloudinary.com/zzlsqavg/image/upload/v1793879483/Ultrahuman_logo.webp"
-                        alt="Ultrahuman Discount Code"
-                        width={280}
-                        height={120}
-                        className="max-h-32 w-auto object-contain filter brightness-0 invert"
-                        fetchPriority="high"
-                      />
-                    </div>
+                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797512091/ultrahuman-promo-code.webp" alt="Ultrahuman Promo Code" className="w-full h-full object-cover" />
                   </a>
                 </div>
               </div>

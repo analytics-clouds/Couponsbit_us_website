@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import {
   ChevronRight,
@@ -49,7 +49,6 @@ const RELATED_STORES: StoreItem[] = [
 const STORE_URL = "https://performance.gotrackier.com/click?campaign_id=4671&pub_id=1015";
 
 export default function PelagoCouponsContent() {
-  const [activeSlide, setActiveSlide] = useState(0);
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
@@ -57,13 +56,6 @@ export default function PelagoCouponsContent() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [showModal, setShowModal] = useState(false);
   const [activeModalCoupon, setActiveModalCoupon] = useState<Coupon | null>(null);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setActiveSlide((prev) => (prev + 1) % 3);
-    }, 4000);
-    return () => clearInterval(timer);
-  }, []);
 
   const handleCopy = (coupon: Coupon) => {
     navigator.clipboard.writeText(coupon.code);
@@ -163,40 +155,10 @@ export default function PelagoCouponsContent() {
               </div>
 
               <div className="hidden md:block flex-1">
-                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg group bg-gradient-to-br from-[#056bfa] to-[#056bfa] flex items-center justify-center">
-                  <div className="absolute inset-0 transition-opacity duration-500 flex items-center justify-center p-8" style={{ opacity: activeSlide === 0 ? 1 : 0 }}>
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-center text-white">
-                      <p className="text-xs font-bold uppercase tracking-widest opacity-80 mb-2">Travel Experiences</p>
-                      <p className="text-6xl font-black">30%</p>
-                      <p className="text-2xl font-bold mt-1">OFF Experiences</p>
-                      <p className="text-sm opacity-80 mt-3">Tours, activities & more</p>
-                    </a>
-                  </div>
-                  <div className="absolute inset-0 transition-opacity duration-500 flex items-center justify-center p-8" style={{ opacity: activeSlide === 1 ? 1 : 0 }}>
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-center text-white">
-                      <p className="text-xs font-bold uppercase tracking-widest opacity-80 mb-2">Singapore Deals</p>
-                      <p className="text-6xl font-black">20%</p>
-                      <p className="text-2xl font-bold mt-1">OFF Singapore</p>
-                      <p className="text-sm opacity-80 mt-3">Attractions & activities</p>
-                    </a>
-                  </div>
-                  <div className="absolute inset-0 transition-opacity duration-500 flex items-center justify-center p-8" style={{ opacity: activeSlide === 2 ? 1 : 0 }}>
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-center text-white">
-                      <p className="text-xs font-bold uppercase tracking-widest opacity-80 mb-2">Asia Experiences</p>
-                      <p className="text-6xl font-black">25%</p>
-                      <p className="text-2xl font-bold mt-1">OFF Asia Tours</p>
-                      <p className="text-sm opacity-80 mt-3">Thailand, Japan & more</p>
-                    </a>
-                  </div>
-                  <button onClick={() => setActiveSlide((prev) => (prev - 1 + 3) % 3)} className="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-black/20 hover:bg-black/40 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                    <ChevronRight className="w-5 h-5 text-white rotate-180" />
-                  </button>
-                  <button onClick={() => setActiveSlide((prev) => (prev + 1) % 3)} className="absolute right-4 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-black/20 hover:bg-black/40 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                    <ChevronRight className="w-5 h-5 text-white" />
-                  </button>
-                  <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-1.5 z-10">
-                    {[0, 1, 2].map((i) => (<button key={i} onClick={() => setActiveSlide(i)} className={cn("w-2 h-2 rounded-full transition-all", activeSlide === i ? "bg-white w-5" : "bg-white/50")} />))}
-                  </div>
+                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
+                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797512246/palago-promo-code.webp" alt="Pelago Promo Code" className="w-full h-full object-cover" />
+                  </a>
                 </div>
               </div>
             </div>

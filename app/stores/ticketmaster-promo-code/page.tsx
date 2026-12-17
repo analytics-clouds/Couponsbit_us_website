@@ -136,10 +136,9 @@ const ticketmasterSchema = {
     },
 
     {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": "https://www.couponsbit.us/stores/ticketmaster-promo-code#faq",
-      "mainEntity": [
+      mainEntity: [
         {
           "@type": "Question",
           "name": "Where can I find a Ticketmaster promo code?",

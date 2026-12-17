@@ -106,10 +106,9 @@ const firestoneSchema = {
       ],
     },
     {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://www.couponsbit.us/stores/firestone-promo-code#faq",
-  "mainEntity": [
+      "@type": "FAQPage",
+      "@id": "https://www.couponsbit.us/stores/firestone-promo-code#faq",
+      mainEntity: [
     {
       "@type": "Question",
       "name": "Where can I find Firestone promo codes?",
@@ -174,8 +173,8 @@ const firestoneSchema = {
         "text": "You can explore Firestone Transforce AT2 tires through Firestone's official tire listings and check available sizes for your vehicle. Make sure to verify fitment before purchasing."
       }
     }
-  ]
-},
+      ],
+    },
   ],
 };
 

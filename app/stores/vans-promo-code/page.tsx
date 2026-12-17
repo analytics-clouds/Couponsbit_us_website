@@ -106,10 +106,9 @@ const vansSchema = {
       ],
     },
     {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://www.couponsbit.us/stores/vans-promo-code#faq",
-  "mainEntity": [
+      "@type": "FAQPage",
+      "@id": "https://www.couponsbit.us/stores/vans-promo-code#faq",
+      mainEntity: [
     {
       "@type": "Question",
       "name": "Where can I find Vans coupon codes?",
@@ -158,8 +157,8 @@ const vansSchema = {
         "text": "It depends on the individual promotion. Some promo codes may apply to selected sale products, while others have exclusions. Always check the offer terms before checkout."
       }
     }
-  ]
-},
+      ],
+    },
   ],
 };
 

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import {
   ChevronRight,
@@ -51,7 +51,6 @@ const RELATED_STORES: StoreItem[] = [
 const STORE_URL = "https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3022101&clickref=1015";
 
 export default function SimbyeCouponsContent() {
-  const [activeSlide, setActiveSlide] = useState(0);
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
@@ -59,13 +58,6 @@ export default function SimbyeCouponsContent() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [showModal, setShowModal] = useState(false);
   const [activeModalCoupon, setActiveModalCoupon] = useState<Coupon | null>(null);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setActiveSlide((prev) => (prev + 1) % 3);
-    }, 4000);
-    return () => clearInterval(timer);
-  }, []);
 
   const handleCopy = (coupon: Coupon) => {
     navigator.clipboard.writeText(coupon.code);
@@ -198,77 +190,11 @@ export default function SimbyeCouponsContent() {
                 </div>
               </div>
 
-              {/* Right: Featured Banner Slider */}
               <div className="hidden md:block flex-1">
-                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg group bg-gradient-to-br from-[#0057e7] to-[#003a9e] flex items-center justify-center">
-
-                  {/* Slide 1 */}
-                  <div
-                    className="absolute inset-0 transition-opacity duration-500 flex items-center justify-center p-8"
-                    style={{ opacity: activeSlide === 0 ? 1 : 0 }}
-                  >
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-center text-white">
-                      <p className="text-xs font-bold uppercase tracking-widest opacity-80 mb-2">vs Standard Roaming</p>
-                      <p className="text-6xl font-black">85%</p>
-                      <p className="text-2xl font-bold mt-1">OFF Travel eSIM</p>
-                      <p className="text-sm opacity-80 mt-3">190+ countries covered</p>
-                    </a>
-                  </div>
-
-                  {/* Slide 2 */}
-                  <div
-                    className="absolute inset-0 transition-opacity duration-500 flex items-center justify-center p-8"
-                    style={{ opacity: activeSlide === 1 ? 1 : 0 }}
-                  >
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-center text-white">
-                      <p className="text-xs font-bold uppercase tracking-widest opacity-80 mb-2">Country eSIM Plans</p>
-                      <p className="text-6xl font-black">€1.95</p>
-                      <p className="text-2xl font-bold mt-1">Plans From</p>
-                      <p className="text-sm opacity-80 mt-3">No contract, instant delivery</p>
-                    </a>
-                  </div>
-
-                  {/* Slide 3 */}
-                  <div
-                    className="absolute inset-0 transition-opacity duration-500 flex items-center justify-center p-8"
-                    style={{ opacity: activeSlide === 2 ? 1 : 0 }}
-                  >
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-center text-white">
-                      <p className="text-xs font-bold uppercase tracking-widest opacity-80 mb-2">App Reward</p>
-                      <p className="text-6xl font-black">5%</p>
-                      <p className="text-2xl font-bold mt-1">App Cashback</p>
-                      <p className="text-sm opacity-80 mt-3">Every eSIM order via the app</p>
-                    </a>
-                  </div>
-
-                  {/* Controls */}
-                  <button
-                    onClick={() => setActiveSlide((prev) => (prev - 1 + 3) % 3)}
-                    className="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-black/20 hover:bg-black/40 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
-                  >
-                    <ChevronRight className="w-5 h-5 text-white rotate-180" />
-                  </button>
-
-                  <button
-                    onClick={() => setActiveSlide((prev) => (prev + 1) % 3)}
-                    className="absolute right-4 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-black/20 hover:bg-black/40 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
-                  >
-                    <ChevronRight className="w-5 h-5 text-white" />
-                  </button>
-
-                  {/* Dots */}
-                  <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-1.5 z-10">
-                    {[0, 1, 2].map((i) => (
-                      <button
-                        key={i}
-                        onClick={() => setActiveSlide(i)}
-                        className={cn(
-                          "w-2 h-2 rounded-full transition-all",
-                          activeSlide === i ? "bg-white w-5" : "bg-white/50"
-                        )}
-                      />
-                    ))}
-                  </div>
+                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
+                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797512091/simbye-promo-code.webp" alt="Simbye Promo Code" className="w-full h-full object-cover" />
+                  </a>
                 </div>
               </div>
             </div>
