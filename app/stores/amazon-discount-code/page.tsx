@@ -3,8 +3,8 @@ import { Suspense } from "react";
 import AmazonCouponsContent from "./_components/StoreCouponsContent";
 import { AMAZON_COUPONS } from "./_components/offers";
 
-const TITLE = "Amazon Promo Code: get up to 74% Off | Dec 2026";
-const DESCRIPTION = "Use the latest Amazon promo code and discount code to save up to 74% on Cole Haan Men's Collection and 69% off KARL LAGERFELD. Verified offers for Dec 2026.";
+const TITLE = "Amazon Promo Code: 70% Off COOLNUT Power Banks | Dec 2026";
+const DESCRIPTION = "Use an Amazon Promo Code and Amazon Discount Code to get up to 70% off COOLNUT Power Banks and 50% off eligible products. Verified deals for Dec 2026.";
 
 export const metadata: Metadata = {
   title: {
@@ -171,75 +171,92 @@ const amazonSchema = {
     },
 
     {
-      "@type": "FAQPage",
-      "@id": "https://www.couponsbit.us/stores/amazon-discount-code#faq",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Where can I find a verified Amazon discount code?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "You can find the latest Amazon discount code, Amazon promo code, Amazon coupon code, and exclusive shopping offers on CouponsBit. We regularly update available promotions to help shoppers save on eligible Amazon purchases.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Does Amazon offer coupon codes?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Amazon occasionally offers promotional codes for eligible products, brands, and shopping events. In addition, many products feature digital coupons that can be activated directly on the product page before checkout.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "How do Amazon digital coupons work?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Digital coupons can usually be redeemed by selecting the \"Apply Coupon\" option on eligible product pages. The discount is automatically applied during checkout, provided your purchase meets the promotion's requirements.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Can I combine an Amazon discount code with other offers?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "This depends on the promotion. Some offers may be combined with existing discounts or Lightning Deals, while others may have restrictions. Always review the offer terms before completing your purchase.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Does Amazon Prime help you save money?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. Prime members can enjoy benefits such as fast shipping, exclusive shopping events, Prime Day access, and member-only deals that may help reduce overall shopping costs.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What are Amazon Lightning Deals?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Lightning Deals are limited-time promotions available on selected products for a short period or until inventory runs out. These offers are updated throughout the day and often feature significant discounts.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Does Amazon have sales throughout the year?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. In addition to Prime Day, Amazon hosts major shopping events during Black Friday, Cyber Monday, Big Spring Sale, Back-to-School season, and various holiday promotions, along with year-round daily deals.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Is CouponsBit free to use?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Absolutely. CouponsBit is completely free and helps shoppers discover verified discount codes, promo codes, vouchers, and deals from Amazon and hundreds of other leading brands.",
-          },
-        },
-      ],
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.couponsbit.us/stores/amazon-discount-code#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where can I find Amazon promo codes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can visit CouponsBit to explore available Amazon promo codes, discount codes, and product-specific offers. Check each listing for eligible products, discount conditions, and expiry details."
+      }
     },
+    {
+      "@type": "Question",
+      "name": "Does Amazon offer discounts during Christmas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Amazon features holiday shopping promotions and seasonal deals across categories such as electronics, toys, fashion, home, and gifts. Discounts and availability vary throughout the holiday season."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Amazon Prime Day?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Amazon Prime Day is an annual shopping event featuring special deals and discounts for Prime members. It covers multiple product categories, including electronics, home, fashion, beauty, and everyday essentials."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is included with Amazon Prime shopping?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Amazon Prime combines eligible delivery benefits, exclusive shopping offers, entertainment, music, gaming, and other membership features. The exact benefits depend on the membership and location."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use Amazon promo codes on all products?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Amazon promo codes may apply only to selected products, categories, sellers, or qualifying orders. Review the promotion's terms and confirm the discount at checkout."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Amazon Music?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Amazon Music is a digital streaming service offering music, playlists, and podcasts. Some listening benefits are included with Prime, while additional features are available through Amazon Music Unlimited."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between Amazon Business and regular Amazon shopping?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Regular Amazon shopping is designed primarily for individual consumers, while Amazon Business provides purchasing tools and features tailored to organizations and professional buyers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Amazon Associates?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Amazon Associates is Amazon's affiliate marketing program. It allows eligible website owners, publishers, and content creators to earn advertising fees by referring customers to qualifying products through affiliate links."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Amazon offer gift cards?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Amazon offers physical and digital gift cards in different denominations. Eligible gift card balances can be redeemed toward qualifying purchases on Amazon.com."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is AWS cloud computing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AWS, or Amazon Web Services, is Amazon's cloud computing platform. It provides businesses and developers with services for computing, storage, databases, networking, analytics, and more."
+      }
+    }
+  ]
+},
   ],
 };
 

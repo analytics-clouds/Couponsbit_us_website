@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://www.couponsbit.us/og-image.png",
+        url: "https://www.couponsbit.us/Career.webp",
         width: 1200,
         height: 630,
         alt: "Careers – Join the Couponsbit Team",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     title: "Careers – Join the Couponsbit Team",
     description:
       "Join the Couponsbit team and help millions of shoppers save money. View open positions and grow with a fast-moving coupon platform.",
-    images: ["https://www.couponsbit.us/og-image.png"],
+    images: ["https://www.couponsbit.us/Career.webp"],
     site: "@couponsbit",
   },
 

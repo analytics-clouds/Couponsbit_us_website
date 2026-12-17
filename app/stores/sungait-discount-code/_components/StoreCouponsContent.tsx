@@ -111,7 +111,7 @@ export default function SungaitCouponsContent() {
                 <span className="text-gray-500 font-bold text-sm">No code needed – discount applied automatically</span>
               </div>
             )}
-            <a href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=986" target="_blank" rel="nofollow noopener noreferrer" className="w-full bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-base px-6 py-4 rounded-2xl shadow-md transition-all duration-300 text-center flex items-center justify-center gap-2">
+            <a href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="w-full bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-base px-6 py-4 rounded-2xl shadow-md transition-all duration-300 text-center flex items-center justify-center gap-2">
               Visit Store <ExternalLink className="w-4 h-4" />
             </a>
           </div>
@@ -154,7 +154,7 @@ export default function SungaitCouponsContent() {
               {/* Left: Store Info */}
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
-                  <a href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=986" target="_blank" rel="nofollow noopener noreferrer">
+                  <a href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=1015" target="_blank" rel="nofollow noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <Image src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1785130842/sungait-logo_tfolql.webp" alt="Sungait" width={112} height={112} sizes="112px" className="w-full h-full object-contain" fetchPriority="high" />
                     </div>
@@ -173,7 +173,7 @@ export default function SungaitCouponsContent() {
                       Upgrade your everyday eyewear with the latest SUNGAIT promo code and save up to 50% on Polygon Aviator Sunglasses, now available for just $14.99. Use code CLOUDS15 at checkout to get an extra 15% off eligible orders and enjoy even bigger savings. These verified discount code offers are regularly updated for Dec 2026, helping you spend less on polarized sunglasses, aviators, driving glasses, and other stylish eyewear designed for daily comfort and UV protection.
                     </p>
                     <a
-                      href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=986"
+                      href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=1015"
                       target="_blank"
                       rel="nofollow noopener noreferrer"
                       className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors"
@@ -208,21 +208,21 @@ export default function SungaitCouponsContent() {
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg group">
                   {/* Slide 1 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 0 ? 1 : 0 }}>
-                    <a href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=986" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/v1785148962/sungait-promo-code_gj3nf9.webp" alt="Sungait Discount Code" width={800} height={350} className="w-full h-full object-contain bg-[#f5f5f5]" fetchPriority="high" />
                     </a>
                   </div>
 
                   {/* Slide 2 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 1 ? 1 : 0 }}>
-                    <a href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=986" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/v1785148962/sungait-voucher-code_wsc1sa.webp" alt="Sungait Promo Code" width={800} height={350} className="w-full h-full object-contain bg-[#f5f5f5]" loading="lazy" />
                     </a>
                   </div>
 
                   {/* Slide 3 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 2 ? 1 : 0 }}>
-                    <a href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=986" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/v1785148961/sungait-discount-code_s8t5pc.webp" alt="Sungait Voucher Code" width={800} height={350} className="w-full h-full object-contain bg-[#f5f5f5]" loading="lazy" />
                     </a>
                   </div>
@@ -370,7 +370,7 @@ export default function SungaitCouponsContent() {
                    <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
                     Whether you're looking for fashion-forward frames or practical eye protection, Sungait offers options designed to balance style, durability, and value.
                   </p>
-                  <a href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=986" target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
+                  <a href="https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
                     Visit Store <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>

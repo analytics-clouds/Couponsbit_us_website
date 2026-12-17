@@ -99,7 +99,7 @@ export default function EmergentCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Use a verified Emergent discount code to get the Starter plan at just $2.63/mo — saving $14.79. Pro plan starts at $146.10/mo with free deployment, custom domain, analytics & Beast Thinking AI. Updated December 2026.
+                      Get the best value with the latest Emergent promo code, featuring 85% off the 7-Day Standard Pass and 20% off the Pro Plan in Dec 2026. You can also start with the Monthly Trial Plan from Rs. 249, subscribe to the Standard Plan for Rs. 1,649 per month, or save Rs. 1,000 with eligible card offers. Looking for an Emergent discount code? We regularly verify working deals to help you save on subscriptions with confidence.
                     </p>
                     <a
                       href="https://emergent.sjv.io/zz9jDe"

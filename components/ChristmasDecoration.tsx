@@ -14,8 +14,12 @@ const LEFT_MOBILE_IMAGE =
 const RIGHT_MOBILE_IMAGE =
   "https://res.cloudinary.com/zzlsqavg/image/upload/v1796729509/christmas-mobile-right.png";
 
-const SANTA_POPUP_IMAGE =
-  "https://res.cloudinary.com/zzlsqavg/image/upload/v1796730974/Gemini_Generated_Image_16it2f16it2f16it.png";
+// const SANTA_POPUP_IMAGE =
+//   "https://res.cloudinary.com/zzlsqavg/image/upload/v1796730974/Gemini_Generated_Image_16it2f16it2f16it.png";
+const DECATHLON_POPUP_IMAGE =
+  "https://res.cloudinary.com/zzlsqavg/image/upload/v1797499673/Decathlon.webp";
+const DECATHLON_POPUP_LINK =
+  "https://performance.gotrackier.com/click?campaign_id=4927&pub_id=1015";
 const MUSIC_SRC = "/christmasmusic.mpeg";
 
 const SNOWFLAKES = Array.from({ length: 36 }, (_, i) => ({
@@ -45,12 +49,23 @@ export function ChristmasDecoration() {
     audio.volume = 0.35;
     audioRef.current = audio;
 
+    let stopTimer: ReturnType<typeof setTimeout> | null = null;
+
+    const stopAfter10s = () => {
+      stopTimer = setTimeout(() => {
+        audio.pause();
+        userPausedRef.current = true;
+        setIsPlaying(false);
+      }, 10000);
+    };
+
     const tryPlay = () => {
       if (userPausedRef.current) return;
       audio
         .play()
         .then(() => {
           setIsPlaying(true);
+          stopAfter10s();
         })
         .catch(() => {
           // browser blocked autoplay — music will start on first interaction
@@ -75,6 +90,7 @@ export function ChristmasDecoration() {
     window.addEventListener("scroll", handleFirstInteraction, { once: true });
 
     return () => {
+      if (stopTimer) clearTimeout(stopTimer);
       window.removeEventListener("pointerdown", handleFirstInteraction);
       window.removeEventListener("touchstart", handleFirstInteraction);
       window.removeEventListener("keydown", handleFirstInteraction);
@@ -146,7 +162,8 @@ export function ChristmasDecoration() {
           {/* Laptop Left Decoration (70% height from bottom) */}
           <div
             aria-hidden="true"
-            className="pointer-events-none select-none fixed left-0 bottom-0 z-40 hidden lg:block"
+            className="pointer-events-none select-none fixed bottom-0 z-40 hidden lg:block"
+            style={{ left: "-160px" }}
           >
             <img
               src={LEFT_LAPTOP_IMAGE}
@@ -169,7 +186,7 @@ export function ChristmasDecoration() {
         </>
       )}
 
-      {/* ── Centered Bouncing Santa Popup (dismissible with X) ── */}
+      {/* ── Centered Bouncing Popup (dismissible with X) ── */}
       <AnimatePresence>
         {showSanta && (
           <motion.div
@@ -195,21 +212,37 @@ export function ChristmasDecoration() {
               <button
                 type="button"
                 onClick={() => setShowSanta(false)}
-                aria-label="Close Santa popup"
+                aria-label="Close popup"
                 className="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-black/60 hover:bg-black/80 text-white flex items-center justify-center transition-colors shadow-md"
               >
                 <X className="w-5 h-5" />
               </button>
 
-              <img
-                src={SANTA_POPUP_IMAGE}
-                alt="Merry Christmas"
-                className="w-full h-auto object-cover block"
-              />
+              <a
+                href={DECATHLON_POPUP_LINK}
+                target="_blank"
+                rel="nofollow noopener noreferrer"
+              >
+                <img
+                  src={DECATHLON_POPUP_IMAGE}
+                  alt="Decathlon Deal"
+                  className="w-full h-auto object-cover block"
+                />
+              </a>
             </motion.div>
           </motion.div>
         )}
       </AnimatePresence>
+
+      {/* Santa popup — temporarily hidden
+      <AnimatePresence>
+        {showSanta && (
+          <motion.div ... >
+            <img src={SANTA_POPUP_IMAGE} alt="Merry Christmas" ... />
+          </motion.div>
+        )}
+      </AnimatePresence>
+      */}
 
       {/* ── Bottom Floating Controls (Music + Christmas Season Bar) ── */}
       {!widgetDismissed && (

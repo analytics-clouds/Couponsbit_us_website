@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import EmergentCouponsContent from "./_components/StoreCouponsContent";
 import { EMERGENT_PLANS } from "./_components/offers";
 
-const TITLE = "Emergent Promo Code: 85% OFF Standard Pass | Dec 2026";
+const TITLE = "Emergent Promo Code: 85% Off Standard Pass | Dec 2026";
 const DESCRIPTION =
-  "Emergent Promo Code saves 85% on the 7-Day Standard Pass and 20% on Pro Plans. Find Emergent Discount Code deals with verified Dec 2026 savings.";
+  "se the latest Emergent promo code and Emergent discount code to get 85% off the 7-Day Standard Pass plus 20% off the Pro Plan. Verified offers, Dec 2026.";
 
 export const metadata: Metadata = {
   title: {

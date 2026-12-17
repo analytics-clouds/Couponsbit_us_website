@@ -1,0 +1,218 @@
+export interface Coupon {
+  id: string;
+  topLabel?: string;
+  mainValue?: string;
+  offText?: string;
+  label?: string;
+  value?: string;
+  title: string;
+  desc?: string;
+  description: string;
+  code?: string;
+  points: string[];
+  bullets?: string[];
+  verified?: string;
+  userType?: string;
+  validTill?: string;
+}
+
+export const FIRESTONE_COUPONS: Coupon[] = [
+  {
+    id: "firestone1",
+    topLabel: "SAVE",
+    mainValue: "10%",
+    offText: "OFF",
+    title: "Firestone Tire Promo Code: Save 10% on Your Order",
+    description: "Pick up extra savings on eligible Firestone products and services.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Take 10% off qualifying purchases for a limited time.",
+      "Shop tires, automotive products, and maintenance services.",
+      "The discount applies to eligible orders only.",
+      "Savings are available while the promotion runs.",
+    ],
+  },
+  {
+    id: "firestone2",
+    topLabel: "SAVE",
+    mainValue: "10%",
+    offText: "OFF",
+    title: "Firestone Tire Promo Code: Save 10% on Your First Order",
+    description: "First-time Firestone shoppers can enjoy a welcome discount.",
+    code: "",
+    verified: "Verified",
+    userType: "New Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "New customers can get 10% off their first eligible order.",
+      "Valid on qualifying Firestone purchases.",
+      "A good moment to save on tires and auto care.",
+      "This introductory offer is available for a short time.",
+    ],
+  },
+  {
+    id: "firestone3",
+    topLabel: "UP TO",
+    mainValue: "$40",
+    offText: "OFF",
+    title: "Firestone Tire Discount Code: Up to $40 Off Auto Services",
+    description: "Spend less on professional vehicle maintenance and repairs.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Receive up to $40 off eligible auto services.",
+      "Applies to qualifying maintenance and repair work.",
+      "Redeem it at participating Firestone locations.",
+      "The service offer is time-limited.",
+    ],
+  },
+  {
+    id: "firestone4",
+    topLabel: "SAVE",
+    mainValue: "25%",
+    offText: "OFF",
+    title: "Firestone Tire Discount Code: Save 25% on Select Tires",
+    description: "Replace your tires and pay less with a discount on selected Firestone models.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Take 25% off chosen Firestone tires.",
+      "Pick from eligible tire models.",
+      "A timely deal if your current tires are worn.",
+      "The offer lasts for a limited period.",
+    ],
+  },
+  {
+    id: "firestone5",
+    topLabel: "UP TO",
+    mainValue: "30%",
+    offText: "OFF",
+    title: "Firestone Tire Coupon Code: Save Up to 30%",
+    description: "Special seasonal savings can take up to 30% off your Firestone order.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Save as much as 30% on eligible products and services.",
+      "Look at selected tires and automotive essentials.",
+      "The discount is available for a short time.",
+      "Applies to qualifying purchases.",
+    ],
+  },
+  {
+    id: "firestone6",
+    topLabel: "SHOP",
+    mainValue: "TIRES",
+    offText: "DEAL",
+    title: "Firestone Tire Coupon Code: Shop Tires & Car Batteries",
+    description: "Get good value on two key automotive essentials.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Browse a broad selection of tires and car batteries.",
+      "Select products built for dependable performance.",
+      "Shop trusted Firestone automotive solutions.",
+      "Available while supplies last.",
+    ],
+  },
+  {
+    id: "firestone7",
+    topLabel: "GET",
+    mainValue: "FREE",
+    offText: "CHECK",
+    title: "Firestone Tire Offers Code: Free Battery Check",
+    description: "Keep your battery in good shape at no additional cost.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Receive a complimentary battery health check.",
+      "Available at participating Firestone service centers.",
+      "Spot battery trouble before it leaves you stranded.",
+      "No purchase is needed where applicable.",
+    ],
+  },
+  {
+    id: "firestone8",
+    topLabel: "BOOK",
+    mainValue: "ONLINE",
+    offText: "DEAL",
+    title: "Firestone Tire Offers Code: Schedule Service Online",
+    description: "Book your next vehicle service without the hassle.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Make an appointment at a nearby Firestone location.",
+      "Choose from a range of maintenance services.",
+      "Book conveniently online.",
+      "Available at participating service centers.",
+    ],
+  },
+  {
+    id: "firestone9",
+    topLabel: "SAVE",
+    mainValue: "SERVICE",
+    offText: "DEAL",
+    title: "Firestone Tire Voucher Code: Save on Tire Services",
+    description: "Get more value when your vehicle needs service.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Look at discounts on qualifying tire services.",
+      "Save on installation and maintenance offers.",
+      "Rely on professional service from Firestone technicians.",
+      "Promotional savings are available for a limited time.",
+    ],
+  },
+  {
+    id: "firestone10",
+    topLabel: "SAVE",
+    mainValue: "SEASONAL",
+    offText: "DEAL",
+    title: "Firestone Tire Voucher Code: Seasonal Auto Care Savings",
+    description: "Make use of limited-time automotive deals this season.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Save on selected Firestone services.",
+      "Check seasonal offers on tires and vehicle care.",
+      "A good chance to lower your maintenance costs.",
+      "The offers don't last long.",
+    ],
+  },
+  {
+    id: "firestone11",
+    topLabel: "SAVE",
+    mainValue: "AUTO",
+    offText: "DEAL",
+    title: "Firestone Tire Sales: Automotive Deals & Savings",
+    description: "See ongoing savings across Firestone products and services.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Shop tires, batteries, and vehicle maintenance offers.",
+      "Browse seasonal discounts on selected services.",
+      "Find deals that fit everyday automotive needs.",
+      "New promotions are added during the year.",
+    ],
+  },
+];

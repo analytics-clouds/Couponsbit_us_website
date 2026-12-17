@@ -1,0 +1,218 @@
+export interface Coupon {
+  id: string;
+  topLabel?: string;
+  mainValue?: string;
+  offText?: string;
+  label?: string;
+  value?: string;
+  title: string;
+  desc?: string;
+  description: string;
+  code?: string;
+  points: string[];
+  bullets?: string[];
+  verified?: string;
+  userType?: string;
+  validTill?: string;
+}
+
+export const VANS_COUPONS: Coupon[] = [
+  {
+    id: "vans1",
+    topLabel: "EXTRA",
+    mainValue: "50%",
+    offText: "OFF",
+    title: "Vans Promo Code: Extra 50% Off Sale Styles",
+    description: "Take another 50% off already-marked-down styles for a limited time.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Get an extra 50% off eligible sale items.",
+      "The deal is available online while supplies last.",
+      "Final sale terms apply to selected products.",
+      "Browse clothing, shoes, and accessories at lower prices.",
+    ],
+  },
+  {
+    id: "vans2",
+    topLabel: "GET",
+    mainValue: "30%",
+    offText: "OFF",
+    title: "Vans Promo Code: 30% Off Almost Everything",
+    description: "Vans' latest sale takes 30% off nearly the whole store.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "See 30% off eligible items right in your cart.",
+      "Look through shoes, apparel, and accessories.",
+      "The discount is applied automatically at checkout.",
+      "The online promotion lasts for a short time.",
+    ],
+  },
+  {
+    id: "vans3",
+    topLabel: "GET",
+    mainValue: "30%",
+    offText: "OFF",
+    title: "Vans Discount Code: 30% Off Sk8-Hi GORE-TEX Shoes",
+    description: "Save on premium Vans footwear built for all kinds of weather.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Take 30% off the Sk8-Hi GORE-TEX Insulated Shoe.",
+      "GORE-TEX construction keeps water out.",
+      "Made for all-weather, multi-terrain wear.",
+      "The discount shows up in your cart.",
+    ],
+  },
+  {
+    id: "vans4",
+    topLabel: "GET",
+    mainValue: "30%",
+    offText: "OFF",
+    title: "Vans Discount Code: 30% Off Sk8-Hi Waterproof Shoes",
+    description: "Step into winter with a markdown on the Sk8-Hi Waterproof Insulated Shoe.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Get 30% off these insulated, waterproof shoes.",
+      "Pick from selected colors and styles.",
+      "Lightweight cushioning supports everyday comfort.",
+      "The discount is applied automatically at checkout.",
+    ],
+  },
+  {
+    id: "vans5",
+    topLabel: "FROM",
+    mainValue: "$89.95",
+    offText: "DEAL",
+    title: "Vans Coupon Code: Holiday Steals From $89.95",
+    description: "Check out featured holiday footwear at special prices.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Buy the Crosspath XC GORE-TEX Shoe for $89.95.",
+      "Waterproof design suits all-weather adventures.",
+      "Lightweight cushioning keeps your feet comfortable.",
+      "The price is available for a short time.",
+    ],
+  },
+  {
+    id: "vans6",
+    topLabel: "EXTRA",
+    mainValue: "50%",
+    offText: "OFF",
+    title: "Vans Coupon Code: Extra 50% Off Crosspath XC GORE-TEX Shoes",
+    description: "One of Vans' deepest footwear discounts is on the Crosspath XC GORE-TEX Shoe.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Take an extra 50% off final sale pairs.",
+      "The price falls from $144.98 to $72.49.",
+      "Waterproof build makes them a good outdoor choice.",
+      "Get a pair while inventory lasts.",
+    ],
+  },
+  {
+    id: "vans7",
+    topLabel: "GET",
+    mainValue: "40%",
+    offText: "OFF",
+    title: "Vans Offers Code: 40% Off Apparel",
+    description: "Update your wardrobe with seasonal savings on Vans clothing.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Get 40% off the Cut Your Own Long Sleeve T-Shirt.",
+      "Save on other selected apparel as well.",
+      "The discount appears in your cart.",
+      "The fashion offer is available for a limited time.",
+    ],
+  },
+  {
+    id: "vans8",
+    topLabel: "GET",
+    mainValue: "30%",
+    offText: "OFF",
+    title: "Vans Offers Code: 30% Off Kids Collection",
+    description: "Save on exclusive Vans clothing for kids.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Take 30% off the KPop Demon Hunters Kids Sweatpant.",
+      "A comfy pick for everyday wear.",
+      "The discount is automatically applied in your cart.",
+      "Available for a short period.",
+    ],
+  },
+  {
+    id: "vans9",
+    topLabel: "EXTRA",
+    mainValue: "50%",
+    offText: "OFF",
+    title: "Vans Voucher Code: Extra 50% Off Jackets",
+    description: "Stay warm this season while saving more on a Vans jacket.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Get an extra 50% off the Queens High Pile Jacket.",
+      "The final sale price drops to $42.49.",
+      "High-pile warmth helps in colder weather.",
+      "Offer lasts while supplies do.",
+    ],
+  },
+  {
+    id: "vans10",
+    topLabel: "GET",
+    mainValue: "40%",
+    offText: "OFF",
+    title: "Vans Voucher Code: 40% Off Backpacks",
+    description: "Pick up an everyday essential from Vans at a lower price.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Take 40% off the Off The Wall Backpack.",
+      "Choose from selected colors.",
+      "A fit for school, travel, or day-to-day use.",
+      "The discount is applied in your cart.",
+    ],
+  },
+  {
+    id: "vans11",
+    topLabel: "GET",
+    mainValue: "40%",
+    offText: "OFF",
+    title: "Vans Sales: 40% Off Socks",
+    description: "Finish your look with discounted accessories.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Get 40% off Slated Canoodle Socks.",
+      "Choose from several colors.",
+      "A comfortable option for everyday and casual wear.",
+      "The Vans sale is available for a limited time.",
+    ],
+  },
+];

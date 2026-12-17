@@ -1,5 +1,5 @@
 "use client";
-import React, { useState } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import { 
   Search, 
@@ -42,6 +42,22 @@ import { allStores } from "@/lib/stores-data";
 export default function StoresPageContent() {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("All Stores (2000+)");
+  const [showDropdown, setShowDropdown] = useState(false);
+  const searchBoxRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      if (searchBoxRef.current && !searchBoxRef.current.contains(e.target as Node)) {
+        setShowDropdown(false);
+      }
+    };
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
+
+  const dropdownResults = searchQuery.length > 0
+    ? allStores.filter(s => s.name.toLowerCase().includes(searchQuery.toLowerCase())).slice(0, 8)
+    : [];
   // Render the full catalog in the initial server-rendered HTML so every
   // store page has a real, crawlable <a href> path from /stores — the
   // previous 24-item cap + JS-only "Show More" button (no href fallback)
@@ -98,25 +114,51 @@ export default function StoresPageContent() {
               </p>
 
               {/* Search Bar */}
-              <div className="w-full max-w-xl mt-6">
+              <div className="w-full max-w-xl mt-6 relative" ref={searchBoxRef}>
                 <div className="flex bg-white items-center border-2 border-gray-100 rounded-2xl p-1 shadow-sm focus-within:border-[#056bfa] focus-within:shadow-md transition-all">
                   <div className="pl-4 pr-2 text-gray-400">
                     <Search className="w-5 h-5 pointer-events-none" />
                   </div>
-                  <input 
-                    type="text" 
-                    placeholder="Search for stores or brands..." 
+                  <input
+                    type="text"
+                    placeholder="Search for stores or brands..."
                     value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
+                    onChange={(e) => { setSearchQuery(e.target.value); setShowDropdown(true); }}
+                    onFocus={() => setShowDropdown(true)}
                     className="flex-grow bg-transparent text-black text-sm outline-none placeholder:text-gray-400 py-3 block w-full font-medium"
                   />
-                  <button 
+                  <button
                     onClick={() => {}}
                     className="bg-[#056bfa] hover:bg-[#0451c4] text-white font-extrabold text-sm rounded-xl px-6 py-3 transition-colors shrink-0"
                   >
                     Search
                   </button>
                 </div>
+
+                {/* Live Search Dropdown */}
+                {showDropdown && searchQuery.length > 0 && (
+                  <div className="absolute top-full left-0 right-0 mt-2 bg-white rounded-2xl shadow-2xl border border-gray-100 z-50 overflow-hidden">
+                    {dropdownResults.length > 0 ? (
+                      <div className="py-2 px-2">
+                        {dropdownResults.map(store => (
+                          <Link
+                            key={store.id}
+                            href={`/stores/${store.id}`}
+                            onClick={() => { setShowDropdown(false); setSearchQuery(""); }}
+                            className="flex items-center gap-3 py-2.5 px-2 rounded-xl hover:bg-gray-50 transition-colors"
+                          >
+                            <span className="text-sm font-semibold text-black flex-1">{store.name}</span>
+                            <span className="text-xs text-gray-400 font-medium">{store.discount}</span>
+                          </Link>
+                        ))}
+                      </div>
+                    ) : (
+                      <div className="py-6 px-4 text-center text-sm text-gray-400 font-medium">
+                        No stores found for &quot;{searchQuery}&quot;
+                      </div>
+                    )}
+                  </div>
+                )}
               </div>
 
               {/* Stat Badges */}
