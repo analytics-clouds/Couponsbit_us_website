@@ -69,9 +69,9 @@ const Hero = () => {
     },
     {
       id: 6,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144790/5_xmdpqq.webp",
+      image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797502282/decathlon-banner.webp",
       alt: "Epic Discount Code & Promo Deals",
-      href: "https://epic.pxf.io/c/4303217/3763127/47834?adnetwork=1&trafsrc=2"
+      href: "https://performance.gotrackier.com/click?campaign_id=4927&pub_id=1015"
     },
     {
       id: 7,

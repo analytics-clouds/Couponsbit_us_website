@@ -8,6 +8,17 @@ import { Footer } from "@/components/Footer";
 
 const posts = [
   {
+    href: "/blog/decathlon-winter-sale-deals",
+    image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797505607/decathlon-winter-sale-deals.webp",
+    alt: "Decathlon Winter Sale 2026: Up to 40% OFF on Outdoor Gear and More",
+    category: "DEAL ALERTS",
+    categoryBg: "bg-blue-500",
+    date: "December 17, 2026",
+    readTime: "4 MIN READ",
+    title: "Decathlon Winter Sale 2026: Up to 40% OFF on Outdoor Gear & More",
+    desc: "Shop Decathlon Winter Sale deals and save up to 40% on selected outdoor gear, winter jackets, running shoes, cycling equipment and more.",
+  },
+  {
     href: "/blog/best-christmas-offers-2026",
     image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797330379/CouponsBit_Christmas_Deals_Banner.webp",
     alt: "Christmas 2026 Deals: Best Holiday Offers and Promo Codes",

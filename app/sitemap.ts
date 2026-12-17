@@ -206,6 +206,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
     },
     {
+      url: `${BASE_URL}/blog/decathlon-winter-sale-deals`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+    },
+    {
       url: `${BASE_URL}/blog/christmas-gift-ideas-2026`,
       lastModified: new Date(),
       changeFrequency: "monthly",

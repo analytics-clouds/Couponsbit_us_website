@@ -166,42 +166,14 @@ export default function DecathlonCouponsContent() {
               </div>
 
               <div className="hidden md:block flex-1">
-                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg group bg-gradient-to-br from-[#0082c3] to-[#005f8e] flex items-center justify-center">
-                  <div className="absolute inset-0 transition-opacity duration-500 flex items-center justify-center p-8" style={{ opacity: activeSlide === 0 ? 1 : 0 }}>
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-center text-white">
-                      <p className="text-xs font-bold uppercase tracking-widest opacity-80 mb-2">On Selected Products</p>
-                      <p className="text-6xl font-black">50%</p>
-                      <p className="text-2xl font-bold mt-1">OFF Sports & Outdoors</p>
-                      <p className="text-sm opacity-80 mt-3">Top brands all in one place</p>
-                    </a>
-                  </div>
-                  <div className="absolute inset-0 transition-opacity duration-500 flex items-center justify-center p-8" style={{ opacity: activeSlide === 1 ? 1 : 0 }}>
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-center text-white">
-                      <p className="text-xs font-bold uppercase tracking-widest opacity-80 mb-2">Clearance Sale</p>
-                      <p className="text-6xl font-black">$5</p>
-                      <p className="text-2xl font-bold mt-1">Gear From</p>
-                      <p className="text-sm opacity-80 mt-3">Huge savings on selected items</p>
-                    </a>
-                  </div>
-                  <div className="absolute inset-0 transition-opacity duration-500 flex items-center justify-center p-8" style={{ opacity: activeSlide === 2 ? 1 : 0 }}>
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-center text-white">
-                      <p className="text-xs font-bold uppercase tracking-widest opacity-80 mb-2">New Arrivals</p>
-                      <p className="text-6xl font-black">SAVE</p>
-                      <p className="text-2xl font-bold mt-1">On New Arrivals</p>
-                      <p className="text-sm opacity-80 mt-3">Fresh gear every season</p>
-                    </a>
-                  </div>
-                  <button onClick={() => setActiveSlide((prev) => (prev - 1 + 3) % 3)} className="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-black/20 hover:bg-black/40 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                    <ChevronRight className="w-5 h-5 text-white rotate-180" />
-                  </button>
-                  <button onClick={() => setActiveSlide((prev) => (prev + 1) % 3)} className="absolute right-4 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-black/20 hover:bg-black/40 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                    <ChevronRight className="w-5 h-5 text-white" />
-                  </button>
-                  <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-1.5 z-10">
-                    {[0, 1, 2].map((i) => (
-                      <button key={i} onClick={() => setActiveSlide(i)} className={cn("w-2 h-2 rounded-full transition-all", activeSlide === i ? "bg-white w-5" : "bg-white/50")} />
-                    ))}
-                  </div>
+                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
+                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <img
+                      src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797502282/decathlon-promo-code.webp"
+                      alt="Decathlon Promo Code"
+                      className="w-full h-full object-cover"
+                    />
+                  </a>
                 </div>
               </div>
             </div>

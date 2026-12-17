@@ -1,0 +1,218 @@
+export interface Coupon {
+  id: string;
+  topLabel?: string;
+  mainValue?: string;
+  offText?: string;
+  label?: string;
+  value?: string;
+  title: string;
+  desc?: string;
+  description: string;
+  code?: string;
+  points: string[];
+  bullets?: string[];
+  verified?: string;
+  userType?: string;
+  validTill?: string;
+}
+
+export const JOCKEY_COUPONS: Coupon[] = [
+  {
+    id: "jockey1",
+    topLabel: "UP TO",
+    mainValue: "40%",
+    offText: "OFF",
+    title: "Jockey Promo Code: Save Up to 40% on Your Order",
+    description: "Get up to 40% off eligible Jockey products.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Take 40% off selected clothing and essentials.",
+      "Browse innerwear, activewear, sleepwear, and more.",
+      "The discount applies to qualifying purchases.",
+      "This promotional offer is available for a short time.",
+    ],
+  },
+  {
+    id: "jockey2",
+    topLabel: "SAVE",
+    mainValue: "40%",
+    offText: "OFF",
+    title: "Jockey Promo Code: 40% Off Plus Free Shipping",
+    description: "Combine a big discount with free delivery.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Save 40% on eligible merchandise.",
+      "Get free standard shipping on qualifying orders.",
+      "A smart way to save more when you shop online.",
+      "The shopping offer lasts for a limited period.",
+    ],
+  },
+  {
+    id: "jockey3",
+    topLabel: "SAVE",
+    mainValue: "25%",
+    offText: "OFF",
+    title: "Jockey Discount Code: Save 25% on Your Purchase",
+    description: "Update your wardrobe at a lower price.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Take 25% off eligible Jockey products.",
+      "Shop innerwear, clothing, and accessories.",
+      "The discount covers qualifying purchases.",
+      "Available for a limited time.",
+    ],
+  },
+  {
+    id: "jockey4",
+    topLabel: "SAVE",
+    mainValue: "25%",
+    offText: "OFF",
+    title: "Jockey Discount Code: Save 25% on Orders Over $100",
+    description: "Larger orders earn extra savings.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Get 25% off when your order reaches $100 or more.",
+      "Ideal for stocking up on daily basics.",
+      "The discount applies to qualifying purchases.",
+      "The promotional offer is limited in time.",
+    ],
+  },
+  {
+    id: "jockey5",
+    topLabel: "SAVE",
+    mainValue: "20%",
+    offText: "OFF",
+    title: "Jockey Coupon Code: Save 20% on Your Order",
+    description: "Enjoy instant savings on eligible items.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Receive 20% off qualifying purchases.",
+      "Buy premium Jockey essentials for less.",
+      "Valid on eligible products.",
+      "An online deal that won't last long.",
+    ],
+  },
+  {
+    id: "jockey6",
+    topLabel: "SAVE",
+    mainValue: "15%",
+    offText: "OFF",
+    title: "Jockey Coupon Code: Save 15% on Your Purchase",
+    description: "Pick up added savings across selected products.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Take 15% off eligible Jockey merchandise.",
+      "Shop clothing, underwear, and activewear.",
+      "The discount is applied at checkout.",
+      "The offer is available for a limited time.",
+    ],
+  },
+  {
+    id: "jockey7",
+    topLabel: "EXTRA",
+    mainValue: "15%",
+    offText: "OFF",
+    title: "Jockey Offers Code: Extra 15% Off Clearance",
+    description: "Save more on styles that are already marked down.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Get an extra 15% off clearance products.",
+      "There's no minimum purchase.",
+      "A chance to push your savings even further.",
+      "Available as long as clearance stock lasts.",
+    ],
+  },
+  {
+    id: "jockey8",
+    topLabel: "FROM",
+    mainValue: "₹1,099",
+    offText: "DEAL",
+    title: "Jockey Offers Code: Marvel Collection From ₹1,099",
+    description: "Browse officially licensed Marvel clothing.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Buy Marvel Doctor Doom Graphic Printed T-Shirts from ₹1,099.",
+      "Shop Marvel Avengers Graphic Printed styles from ₹1,099.",
+      "The Marvel French Terry Hoodie Sweatshirt is ₹2,299.",
+      "This collection is limited, while stocks last.",
+    ],
+  },
+  {
+    id: "jockey9",
+    topLabel: "KIDS",
+    mainValue: "DEALS",
+    offText: "OFFER",
+    title: "Jockey Voucher Code: Kids Collection Deals",
+    description: "Save on comfortable clothes for children.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "The Boy's Super Combed Cotton Graphic Jacket starts at ₹1,399.",
+      "The Boy's French Terry Graphic Hoodie Jacket starts at ₹1,209.",
+      "Made for daily comfort and durability.",
+      "Available for a short time.",
+    ],
+  },
+  {
+    id: "jockey10",
+    topLabel: "FROM",
+    mainValue: "₹529",
+    offText: "DEAL",
+    title: "Jockey Voucher Code: Everyday Essentials",
+    description: "Shop daily comfort basics at friendly prices.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "The Tactel Microfiber Period Panty starts at ₹599.",
+      "A pack of 3 Cotton Hipsters starts at ₹529.",
+      "Comfortable essentials for everyday wear.",
+      "Shop while stocks last.",
+    ],
+  },
+  {
+    id: "jockey11",
+    topLabel: "SALE",
+    mainValue: "DEAL",
+    offText: "OFFER",
+    title: "Jockey Sales: Apparel, Innerwear & Marvel Collection",
+    description: "Find ongoing savings across Jockey's collections.",
+    code: "",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Dec 2026",
+    points: [
+      "Shop Marvel apparel, essentials, kidswear, and innerwear.",
+      "Save on selected clothing and accessories.",
+      "Browse new arrivals alongside everyday favorites.",
+      "Limited-time offers are available while supplies last.",
+    ],
+  },
+];

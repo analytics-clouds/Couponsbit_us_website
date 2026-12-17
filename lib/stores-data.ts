@@ -212,6 +212,7 @@ export const allStores: StoreEntry[] = [
   { name: "Hollister",         id: "hollister-promo-code",             category: "Fashion",       coupons: 10, logo: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797415763/hollister-logo.webp",                         discount: "Up to 30% OFF",       popular: false },
   { name: "Carhartt",          id: "carhartt-promo-code",              category: "Fashion",       coupons: 10, logo: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797415763/carhatt-logo.webp",                           discount: "Up to 25% OFF",       popular: false },
   { name: "Puma",              id: "puma-promo-code",                  category: "Sports",        coupons: 10, logo: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797415763/puma-logo.webp",                             discount: "Up to 40% OFF",       popular: false },
+  { name: "Jockey",            id: "jockey-promo-code",                category: "Fashion",       coupons: 10, logo: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797507705/jockey-logo.webp",                           discount: "Up to 40% OFF",       popular: false },
 ];
 
 
