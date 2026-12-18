@@ -82,6 +82,7 @@ export const metadata: Metadata = {
     yandex: "89a5dbaf5c105e41",
     other: {
       "naver-site-verification": "dab552cf9eb135ddea1cb4cd4a07c0b92ff7f355",
+      "google-adsense-account": "ca-pub-7016039013517591",
     },
   },
 };
