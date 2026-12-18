@@ -100,6 +100,18 @@ export default function RootLayout({
         {/* HALLOWEEN_HIDDEN — uncomment to re-enable: <Music src="/horror-sound.mp3" volume={0.3} /> */}
         {children}
         <Script
+          id="gtm-script"
+          strategy="afterInteractive"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-NVZL5CHP"
+        />
+        <Script
+          id="gtm-init"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`,
+          }}
+        />
+        <Script
           id="microsoft-clarity"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{

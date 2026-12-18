@@ -106,19 +106,76 @@ const pumaSchema = {
       ],
     },
     {
-      "@type": "FAQPage",
-      "@id": "https://www.couponsbit.us/stores/puma-promo-code#faq",
-      mainEntity: [
-        { "@type": "Question", name: "What is Puma?", acceptedAnswer: { "@type": "Answer", text: "Puma is a German sportswear brand founded in 1948. It designs athletic footwear, apparel, and accessories for sports including football, running, training, golf, and motorsport, as well as lifestyle and streetwear collections." } },
-        { "@type": "Question", name: "Where can I find a Puma Promo Code?", acceptedAnswer: { "@type": "Answer", text: "You can find verified Puma Promo Codes on CouponsBit. Our team regularly updates the available deals so you can save on footwear, apparel, and accessories at puma.com." } },
-        { "@type": "Question", name: "Does Puma offer a student discount?", acceptedAnswer: { "@type": "Answer", text: "Yes, Puma offers a 15% student discount through UNiDAYS. Verify your student status on their website to unlock the discount on full-price purchases. The discount is usable once per month." } },
-        { "@type": "Question", name: "How do I use a Puma discount code?", acceptedAnswer: { "@type": "Answer", text: "Add items to your cart at puma.com, proceed to checkout, and enter your discount code in the promo code field. The discount will be applied to qualifying items automatically." } },
-        { "@type": "Question", name: "Does Puma offer free shipping?", acceptedAnswer: { "@type": "Answer", text: "Yes, Puma offers free standard shipping on orders of $50 or more within the United States. No promotional code is required — the shipping discount is applied automatically at checkout." } },
-        { "@type": "Question", name: "What is Puma's return policy?", acceptedAnswer: { "@type": "Answer", text: "Puma accepts returns on unused items in original packaging within 30 days of delivery. Returns are free — initiate the process through the Puma website and use the prepaid return label provided." } },
-        { "@type": "Question", name: "What are the most popular Puma shoe models?", acceptedAnswer: { "@type": "Answer", text: "Some of the most popular Puma models include the Suede, RS-X, Velocity Nitro, Future Rider, and Mayze. The brand also releases frequent collaborations with athletes and designers." } },
-        { "@type": "Question", name: "How often are Puma deals updated on CouponsBit?", acceptedAnswer: { "@type": "Answer", text: "CouponsBit updates Puma deals and promo codes regularly. Check back frequently, especially before major sports seasons, back-to-school periods, and key shopping events like Black Friday." } },
-      ],
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.couponsbit.us/stores/puma-promo-code#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does PUMA offer a first-order discount?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. PUMA offers a one-time 20% discount to shoppers who sign up for its email and SMS updates. New PUMA RED members can also receive a 20% welcome discount. Check the applicable terms and exclusions before using either offer."
+      }
     },
+    {
+      "@type": "Question",
+      "name": "How can I get a PUMA discount code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can find available PUMA coupon codes on CouponsBit, sign up for PUMA email and SMS updates, or join PUMA RED to access member-only discounts and rewards."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does PUMA have a student discount?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PUMA's official US website does not currently advertise a dedicated student discount. Students can still explore available coupon codes, sale offers, and PUMA RED membership benefits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does PUMA offer free shipping?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. PUMA RED members receive free shipping on eligible US orders over $50. Non-members can qualify for free shipping on orders over $75. Check the shipping terms at checkout for applicable conditions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use more than one PUMA promo code on an order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PUMA's promotional terms generally restrict combining a coupon with other promotional offers. Check the terms of your selected discount before checkout."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does PUMA have a sale section?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. PUMA has a dedicated sale section where shoppers can find reduced prices on selected footwear, clothing, and accessories. Product availability and discounts vary."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is PUMA RED?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PUMA RED is PUMA's free membership program. Members can earn points on eligible purchases, access selected offers, receive birthday and welcome discounts, and enjoy other shopping benefits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is PUMA's return policy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PUMA US generally accepts returns of eligible items within 30 days of delivery. Some products, including final-sale merchandise and selected exclusive releases, may have different return conditions. Check the product and return policy before purchasing."
+      }
+    }
+  ]
+},
   ],
 };
 

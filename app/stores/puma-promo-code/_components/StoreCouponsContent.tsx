@@ -203,39 +203,78 @@ export default function PumaCouponsContent() {
                   </a>
                 </div>
                 <div className="space-y-6">
+
                   <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
-                    <h3 className="text-black font-black text-lg mb-6">What Is Puma?</h3>
-                    <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
-                      Puma is a German multinational sportswear brand founded in 1948. It designs and manufactures athletic footwear, apparel, and accessories for a wide range of sports including football, running, training, golf, and motorsport.
-                    </p>
-                    <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
-                      Beyond performance sport, Puma has a strong presence in streetwear and lifestyle fashion. The brand collaborates with athletes, celebrities, and designers to produce limited-edition collections that appeal to both sports enthusiasts and casual shoppers.
-                    </p>
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
-                      Visit Store <ExternalLink className="w-3.5 h-3.5" />
-                    </a>
-                  </div>
-                  <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
-                    <h3 className="text-black font-black text-lg mb-2">Why Shop at Puma?</h3>
-                    <p className="text-gray-500 font-medium text-xs mb-8">Reasons shoppers choose Puma:</p>
-                    <div className="space-y-8">
-                      {[
-                        { icon: Zap,       title: "Performance Gear",     sub: "Nitro foam running shoes and dryCELL training wear." },
-                        { icon: Shirt,     title: "Sportswear & Lifestyle",sub: "Football kits, tracksuits, and casual streetwear." },
-                        { icon: Truck,     title: "Free Shipping",         sub: "Free delivery on orders over $50." },
-                        { icon: RotateCcw, title: "30-Day Returns",        sub: "Shop risk-free with free returns within 30 days." },
-                        { icon: Award,     title: "Student Discounts",     sub: "15% off via UNiDAYS for verified students." },
-                      ].map((item) => (
-                        <div key={item.title} className="flex gap-4 items-start text-left">
-                          <div className="w-10 h-10 shrink-0 bg-red-50 rounded-2xl flex items-center justify-center text-[#056bfa]"><item.icon className="w-5 h-5" /></div>
-                          <div>
-                            <p className="text-black font-black text-sm leading-tight mb-2">{item.title}</p>
-                            <p className="text-gray-500 font-medium text-[11px] leading-relaxed">{item.sub}</p>
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
+  <h3 className="text-black font-black text-lg mb-6">Latest PUMA Deals and Offers</h3>
+  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
+    Before placing your order, check these available PUMA savings opportunities. Offers and eligibility can change, so review the terms on the official website before checkout.
+  </p>
+
+  <h4 className="text-black font-black text-base mb-2">20% Off Your First Purchase</h4>
+  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
+    Sign up for PUMA email and SMS updates to receive a unique, one-time 20% discount code. Exclusions apply.
+  </p>
+
+  <h4 className="text-black font-black text-base mb-2">PUMA RED Welcome Discount</h4>
+  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
+    Join the free PUMA RED membership program to receive a one-time 20% welcome discount.
+  </p>
+
+  <h4 className="text-black font-black text-base mb-2">Birthday Discount</h4>
+  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
+    PUMA RED members can receive a 20% birthday discount, subject to program terms.
+  </p>
+
+  <h4 className="text-black font-black text-base mb-2">Sale and Clearance Deals</h4>
+  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
+    Browse the PUMA sale section for markdowns on selected sneakers, apparel, and accessories.
+  </p>
+
+  <h4 className="text-black font-black text-base mb-2">Free Shipping</h4>
+  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
+    PUMA RED members get free shipping on eligible US orders over $50. Non-members can qualify for free shipping on orders over $75.
+  </p>
+
+  <h4 className="text-black font-black text-base mb-2">Member Rewards</h4>
+  <p className="text-gray-500 font-bold text-sm leading-relaxed text-justify">
+    Earn one point for every eligible dollar spent. Every 150 points can be redeemed for a $5 reward voucher.
+  </p>
+</div>
+
+<div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
+  <h3 className="text-black font-black text-lg mb-6">Shop Popular PUMA Collections</h3>
+
+  <h4 className="text-black font-black text-base mb-2">PUMA Shoes and Sneakers</h4>
+  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
+    PUMA offers footwear for sports, workouts, and everyday wear. Explore running shoes, training sneakers, football boots, basketball footwear, and lifestyle designs. Collections such as Suede and Speedcat are popular choices for shoppers who want a sporty look beyond the gym.
+  </p>
+
+  <h4 className="text-black font-black text-base mb-2">PUMA Running Shoes</h4>
+  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
+    Whether you're training for a race or building a regular running routine, PUMA's running collection includes options designed for different distances and performance needs. Explore NITRO-powered styles, including the Deviate NITRO range, alongside everyday running shoes.
+  </p>
+
+  <h4 className="text-black font-black text-base mb-2">PUMA Clothing and Sportswear</h4>
+  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
+    Refresh your activewear collection with PUMA T-shirts, track pants, leggings, shorts, hoodies, sweatshirts, and jackets. These pieces work for training sessions, casual outings, and comfortable everyday outfits.
+  </p>
+
+  <h4 className="text-black font-black text-base mb-2">PUMA Football and Training Gear</h4>
+  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
+    PUMA's sports collections include football jerseys, cleats, training apparel, and performance accessories. You can explore gear inspired by professional teams and athletes, along with products designed for practice and competitive play.
+  </p>
+
+  <h4 className="text-black font-black text-base mb-2">PUMA Bags and Accessories</h4>
+  <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
+    Complete your sportswear setup with backpacks, duffel bags, caps, socks, and other accessories. These products are useful for carrying workout essentials, travel, and everyday activities.
+  </p>
+
+  <h4 className="text-black font-black text-base mb-2">PUMA Kids' Collection</h4>
+  <p className="text-gray-500 font-bold text-sm leading-relaxed text-justify">
+    Shop sneakers, clothing, and sportswear for kids. PUMA's children's range includes everyday footwear, activewear, and sporty styles for different ages.
+  </p>
+</div>
+
                 </div>
               </div>
             </div>
@@ -266,131 +305,528 @@ export default function PumaCouponsContent() {
         </section>
 
         <section className="py-24 bg-[#f5f5f5]">
-          <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
-              <div className="prose max-w-none text-justify">
-                <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">Puma Promo Code, Sportswear Deals & Footwear Discounts</h2>
-                <div className="my-12 overflow-x-auto rounded-[24px] border-2 border-gray-100 bg-white shadow-sm">
-                  <table className="w-full text-left border-collapse min-w-[850px]">
-                    <thead>
-                      <tr className="bg-[#056bfa]">
-                        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider rounded-tl-[20px]">Offer</th>
-                        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Savings</th>
-                        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Eligibility</th>
-                        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Key Conditions</th>
-                        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider rounded-tr-[20px]">Applicable On</th>
-                      </tr>
-                    </thead>
-                    <tbody className="text-gray-600 font-bold text-[14px]">
-                      {[
-                        ["Sale Styles", "Up to 40% OFF", "All users", "Selected items; auto-applied", "Footwear & Apparel"],
-                        ["Free Shipping", "Free", "All users", "Orders over $50; U.S. standard", "Any Order $50+"],
-                        ["First Order", "10% OFF", "New customers", "Email sign-up required", "First Purchase"],
-                        ["Outlet Extra Off", "Extra 30% OFF", "All users", "Stackable on outlet prices", "Outlet Items"],
-                        ["Running Shoes", "Up to 50% OFF", "All users", "Selected Nitro & Velocity styles", "Running Footwear"],
-                        ["Student Discount", "15% OFF", "Students", "Via UNiDAYS verification", "Full-Price Items"],
-                        ["Sportswear Apparel", "Up to 45% OFF", "All users", "Training & lifestyle collections", "Men's & Women's Apparel"],
-                        ["$20 Off $80+", "$20 OFF", "All users", "Min. spend $80; one per order", "Full-Price Items"],
-                        ["Free Returns", "Free", "All users", "Within 30 days; original packaging", "All Online Orders"],
-                        ["Training Gear", "Up to 35% OFF", "All users", "dryCELL & compression styles", "Training & Gym Gear"],
-                      ].map(([offer, savings, elig, cond, on], i, arr) => (
-                        <tr key={i} className={`hover:bg-gray-50/50 transition-colors ${i !== arr.length - 1 ? "border-b border-gray-200" : ""}`}>
-                          <td className="p-5 text-black font-black align-middle max-w-[220px]">{offer}</td>
-                          <td className="p-5 text-[#056bfa] font-black align-middle">{savings}</td>
-                          <td className="p-5 text-gray-500 align-middle">{elig}</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[200px]">{cond}</td>
-                          <td className="p-5 text-gray-500 align-middle max-w-[240px]">{on}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
-                  <p>
-                    Puma has been at the forefront of athletic footwear and sportswear since 1948. From the iconic Suede sneaker to the performance-focused Nitro running line, Puma offers products for sport, training, and everyday lifestyle use. At CouponsBit, you can explore verified Puma Promo Codes and Discount Codes to save on your next pair of shoes or training kit.
-                  </p>
-                  <div className="space-y-8 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-12">
-                    <h3 className="text-xl font-black text-[#056bfa] mb-8">How to Save at Puma?</h3>
-                    <div className="space-y-6">
-                      {[
-                        "Check the Puma sale section — savings reach up to 50% on selected footwear and apparel.",
-                        "Sign up to the Puma newsletter to receive 10% off your first purchase.",
-                        "Verify your student status through UNiDAYS to unlock 15% off full-price items.",
-                        "Shop the outlet section and look for extra discount promotions on already-reduced prices.",
-                        "Visit CouponsBit to find the latest Puma Promo Codes before you check out.",
-                      ].map((step, i) => (
-                        <div key={i} className="flex gap-6 items-start">
-                          <div className="w-10 h-10 shrink-0 text-white font-black rounded-2xl flex items-center justify-center shadow-lg italic" style={{ backgroundColor: BRAND }}>{i + 1}</div>
-                          <p className="text-gray-700 font-bold leading-relaxed mt-2">{step}</p>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-black text-[#056bfa] mb-4">Train and Play in Puma for Less</h3>
-                    <p>Whether you're picking up running shoes for your next race, upgrading your training gear, or adding a fresh pair of lifestyle sneakers to your rotation, using a Puma Discount Code from CouponsBit helps you save on every purchase. Check CouponsBit regularly for the most up-to-date Puma deals and promotional codes.</p>
-                  </div>
-                  {!isReadMore && <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />}
-                </div>
-                <button onClick={() => setIsReadMore(!isReadMore)} className="mt-10 flex items-center gap-2 text-[#056bfa] font-black text-xs uppercase tracking-widest hover:underline">
-                  {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
-                <div className="faq-section mt-20 space-y-4">
-                  <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions About Puma</h3>
-                  {[
-                    { q: "1. What is Puma?", a: "Puma is a German sportswear brand founded in 1948. It designs athletic footwear, apparel, and accessories for sports including football, running, training, golf, and motorsport, as well as lifestyle and streetwear collections." },
-                    { q: "2. Where can I find a Puma Promo Code?", a: "You can find verified Puma Promo Codes on CouponsBit. Our team regularly updates the available deals so you can save on footwear, apparel, and accessories at puma.com." },
-                    { q: "3. Does Puma offer a student discount?", a: "Yes, Puma offers a 15% student discount through UNiDAYS. Verify your student status on their website to unlock the discount on full-price purchases. The discount is usable once per month." },
-                    { q: "4. How do I use a Puma discount code?", a: "Add items to your cart at puma.com, proceed to checkout, and enter your discount code in the promo code field. The discount will be applied to qualifying items automatically." },
-                    { q: "5. Does Puma offer free shipping?", a: "Yes, Puma offers free standard shipping on orders of $50 or more within the United States. No promotional code is required — the shipping discount is applied automatically at checkout." },
-                    { q: "6. What is Puma's return policy?", a: "Puma accepts returns on unused items in original packaging within 30 days of delivery. Returns are free — initiate the process through the Puma website and use the prepaid return label provided." },
-                    { q: "7. What are the most popular Puma shoe models?", a: "Some of the most popular Puma models include the Suede, RS-X, Velocity Nitro, Future Rider, and Mayze. The brand also releases frequent collaborations with athletes and designers." },
-                    { q: "8. How often are Puma deals updated on CouponsBit?", a: "CouponsBit updates Puma deals and promo codes regularly. Check back frequently, especially before major sports seasons, back-to-school periods, and key shopping events like Black Friday." },
-                  ].map((faq, i) => (
-                    <div key={i} className="bg-white rounded-[32px] overflow-hidden border border-[#f0f0f0] shadow-sm transition-all duration-300">
-                      <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-[#fcfcfc] transition-colors">
-                        <span className="text-black font-black text-base">{faq.q}</span>
-                        <div className={cn("bg-[#f0f0f0] p-2 rounded-xl transition-all", openFaq === i && "rotate-180")} style={openFaq === i ? { backgroundColor: BRAND } : {}}>
-                          <ChevronDown className={cn("w-4 h-4 text-gray-500", openFaq === i && "text-white")} />
-                        </div>
-                      </button>
-                      <div className={cn("overflow-hidden transition-all duration-300 px-8 bg-white", openFaq === i ? "max-h-60 pb-8 opacity-100" : "max-h-0 opacity-0 pb-0")}>
-                        <p className="text-gray-500 font-bold text-sm leading-relaxed pt-2 border-t border-[#f0f0f0]">{faq.a}</p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
+  <div className="container mx-auto px-4 max-w-7xl">
+    <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-12 lg:gap-20">
+
+      {/* Left Column */}
+      <div className="max-w-none">
+        <h2 className="text-3xl sm:text-4xl font-black text-black mb-8 leading-tight italic tracking-tight">
+          PUMA Coupon Code: Save on Sneakers, Sportswear, Clothing &amp; More
+        </h2>
+
+        <div
+          className={cn(
+            "text-gray-600 font-semibold leading-relaxed space-y-6 relative transition-all duration-300",
+            !isReadMore && "max-h-[540px] overflow-hidden"
+          )}
+        >
+          <p>
+            Looking for a PUMA coupon code to save on your next pair of sneakers or sportswear essentials? PUMA offers athletic footwear, performance apparel, and lifestyle clothing that combine sporty designs with everyday comfort. Whether you need running shoes, training gear, casual sneakers, or team-inspired apparel, you can explore PUMA deals and use available discounts to make your purchase more affordable.
+          </p>
+          <p>
+            At CouponsBit, you can check the latest PUMA promo codes, discount offers, and sale deals before shopping. Find savings on popular collections for men, women, and kids, and make your next PUMA purchase count.
+          </p>
+
+          <div className="my-12 overflow-x-auto rounded-[24px] border border-slate-200 bg-white shadow-md">
+  <table className="w-full text-left border-collapse min-w-[900px]">
+    <thead>
+      <tr className="bg-[#056bfa]">
+        <th className="p-5 text-[14px] font-black text-white uppercase tracking-wider rounded-tl-[20px]">
+          Offer
+        </th>
+        <th className="p-5 text-[14px] font-black text-white uppercase tracking-wider">
+          Savings
+        </th>
+        <th className="p-5 text-[14px] font-black text-white uppercase tracking-wider">
+          Eligibility
+        </th>
+        <th className="p-5 text-[14px] font-black text-white uppercase tracking-wider">
+          Key Conditions
+        </th>
+        <th className="p-5 text-[14px] font-black text-white uppercase tracking-wider rounded-tr-[20px]">
+          Valid Till
+        </th>
+      </tr>
+    </thead>
+    <tbody className="text-[14px]">
+      {[
+        {
+          id: "puma1",
+          title: "Puma Promo Code: Buy 2 and Get an Extra 10% Off",
+          savings: "EXTRA 10% OFF",
+          userType: "All Users",
+          condition: "Add any 2 eligible shoes, apparel, or accessories.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma2",
+          title: "Puma Promo Code: Extra 10% Off First Order",
+          savings: "EXTRA 10% OFF",
+          userType: "New Users",
+          condition: "Valid on eligible first-time Puma orders.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma3",
+          title: "Puma Discount Code: Extra 5% Off Prepaid Orders",
+          savings: "EXTRA 5% OFF",
+          userType: "All Users",
+          condition: "Online prepaid orders; save up to ₹400 on qualifying buys.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma4",
+          title: "Puma Discount Code: Save 30% on FAST-R NITRO™ Elite",
+          savings: "30% OFF DEAL",
+          userType: "All Users",
+          condition: "Applies to men's and women's Ekiden running editions.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma5",
+          title: "Puma Coupon Code: Save 50% on Glidepacer Pro",
+          savings: "50% OFF DEAL",
+          userType: "All Users",
+          condition: "Available on eligible Glidepacer Pro running shoes.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma6",
+          title: "Puma Coupon Code: Save 55% on Club Kayzer Sneakers",
+          savings: "55% OFF DEAL",
+          userType: "All Users",
+          condition: "Valid while supplies last on Club Kayzer Sneakers.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma7",
+          title: "Puma Offers Code: Save 50% on PROFOAM Galactic",
+          savings: "50% OFF DEAL",
+          userType: "All Users",
+          condition: "Applies to PROFOAM Galactic Sneakers for a limited time.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma8",
+          title: "Puma Offers Code: Save 53% on R78 Soft Sneakers",
+          savings: "53% OFF DEAL",
+          userType: "All Users",
+          condition: "Available while stock lasts on R78 Soft Cushioned Sneakers.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma9",
+          title: "Puma Voucher Code: Running Shoes Sale",
+          savings: "RUNNING DEAL",
+          userType: "All Users",
+          condition: "Includes selected performance and NITRO™ running models.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma10",
+          title: "Puma Voucher Code: Footwear Deals",
+          savings: "FOOTWEAR DEAL",
+          userType: "All Users",
+          condition: "Selected sneakers and trainers while sizes remain in stock.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma11",
+          title: "Puma Sales: Up to 55% Off Shoes",
+          savings: "UP TO 55% OFF",
+          userType: "All Users",
+          condition: "Covers selected running and lifestyle footwear.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma12",
+          title: "Puma Promo Code: Save 45% on Polo T-Shirts",
+          savings: "45% OFF DEAL",
+          userType: "All Users",
+          condition: "Applies to Men's Slim Fit Polo T-Shirts in select colors.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma13",
+          title: "Puma Promo Code: Save 40% on Sport Tees",
+          savings: "40% OFF DEAL",
+          userType: "All Users",
+          condition: "Valid on Sport Men's Relaxed Colourblocked Tee while stock lasts.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma14",
+          title: "Puma Discount Code: Save 55% on Men's Hoodie",
+          savings: "55% OFF DEAL",
+          userType: "All Users",
+          condition: "Covers Essentials No. 1 Logo Men's Hoodie in select colors.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma15",
+          title: "Puma Discount Code: Apparel Deals",
+          savings: "APPAREL DEAL",
+          userType: "All Users",
+          condition: "Selected men's tees, polos, hoodies, and collections.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma16",
+          title: "Puma Coupon Code: Running Collection Deals",
+          savings: "COLLECTION DEAL",
+          userType: "All Users",
+          condition: "Includes selected NITRO™ training and race-day shoes.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma17",
+          title: "Puma Coupon Code: Lifestyle Sneakers Sale",
+          savings: "SNEAKERS DEAL",
+          userType: "All Users",
+          condition: "Marked-down casual sneakers across select colors and sizes.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma18",
+          title: "Puma Offers Code: Activewear Savings",
+          savings: "ACTIVEWEAR DEAL",
+          userType: "All Users",
+          condition: "Discounts on sportswear tees, hoodies, and training gear.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma19",
+          title: "Puma Offers Code: Everyday Essentials",
+          savings: "ESSENTIALS DEAL",
+          userType: "All Users",
+          condition: "Selected clothing and footwear markdowns online.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma20",
+          title: "Puma Voucher Code: Fashion & Sportswear Deals",
+          savings: "SPORTWEAR DEAL",
+          userType: "All Users",
+          condition: "Promotional pricing across apparel, shoes, and accessories.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma21",
+          title: "Puma Voucher Code: Best Value Collection",
+          savings: "BEST VALUE DEAL",
+          userType: "All Users",
+          condition: "Best-selling casual, sport, and lifestyle styles.",
+          validTill: "31 Dec 2026",
+        },
+        {
+          id: "puma22",
+          title: "Puma Sales: Apparel & Footwear Sale",
+          savings: "APPAREL & SHOES",
+          userType: "All Users",
+          condition: "Eligible promotions may stack on select styles while supplies last.",
+          validTill: "31 Dec 2026",
+        },
+      ].map((item, i, arr) => {
+        const isLast = i === arr.length - 1;
+        const borderClass = !isLast ? "border-b border-slate-100" : "";
+        const zebraClass = i % 2 === 1 ? "bg-slate-50/40" : "bg-white";
+
+        return (
+          <tr
+            key={item.id}
+            className={`${zebraClass} ${borderClass} hover:bg-blue-50/40 transition-colors`}
+          >
+            {/* Spanning Underwriting Left Accent Bar + Title */}
+            <td className="p-5 align-middle max-w-[260px] relative">
+              <div className="flex items-center gap-3">
+                <span
+                  aria-hidden="true"
+                  className="h-6 w-1 rounded-full bg-[#056bfa]/70 shrink-0"
+                />
+                <span className="text-slate-950 font-black tracking-tight">
+                  {item.title}
+                </span>
               </div>
-              <div className="space-y-10">
-                <div className="bg-red-50 rounded-[40px] p-10 border border-[#056bfa]/10">
-                  <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">Popular Puma Searches</h3>
-                  <div className="flex flex-wrap gap-2.5">
-                    {["Puma Running Shoes", "Puma Suede", "Puma Sale", "Puma Promo Code", "Puma Student Discount", "Puma Training Gear", "Puma Outlet", "Puma RS-X"].map(tag => (
-                      <span key={tag} className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#056bfa] uppercase tracking-widest shadow-sm border border-white">{tag}</span>
-                    ))}
-                  </div>
-                </div>
-                <div className="bg-white rounded-[40px] p-10 border-2 border-[#f0f0f0] shadow-sm">
-                  <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">Today&apos;s Top Puma Deals</h3>
-                  <div className="space-y-6">
-                    {PUMA_COUPONS.slice(0, 5).map((coupon, i) => (
-                      <div key={i} className="flex items-center gap-4 group cursor-pointer">
-                        <div className="w-12 h-12 bg-red-50 rounded-2xl flex items-center justify-center text-[#056bfa] font-black text-xl italic shadow-inner">P</div>
-                        <div className="flex-1 min-w-0">
-                          <p className="text-black font-black text-[11px] uppercase tracking-widest leading-none group-hover:text-[#056bfa] transition-colors">{coupon.topLabel} {coupon.mainValue}</p>
-                          <p className="text-gray-600 font-medium text-[12px] truncate leading-none mt-0.5 normal-case">{coupon.title}</p>
-                        </div>
-                        <button onClick={() => handleCopy(coupon)} aria-label={`Get Puma deal: ${coupon.topLabel} ${coupon.mainValue}`} className="bg-red-50 text-[#056bfa] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">
-                          Get Deal
-                        </button>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
+            </td>
+
+            {/* Highlighted Savings Pill */}
+            <td className="p-5 align-middle whitespace-nowrap">
+              <span className="inline-flex items-center rounded-full bg-[#056bfa]/10 px-3 py-1 text-[13px] font-black text-[#056bfa]">
+                {item.savings}
+              </span>
+            </td>
+
+            {/* Eligibility */}
+            <td className="p-5 align-middle font-bold text-slate-700 whitespace-nowrap">
+              {item.userType}
+            </td>
+
+            {/* Key Conditions */}
+            <td className="p-5 align-middle font-semibold text-slate-600 max-w-[240px]">
+              {item.condition}
+            </td>
+
+            {/* Valid Till */}
+            <td className="p-5 align-middle font-semibold text-slate-600 whitespace-nowrap">
+              {item.validTill}
+            </td>
+          </tr>
+        );
+      })}
+    </tbody>
+  </table>
+</div>
+
+          <div className="space-y-4">
+            <h3 className="text-2xl font-black text-black">
+              About PUMA
+            </h3>
+            <p>
+              PUMA is a global sportswear brand known for its athletic footwear, apparel, and accessories. Its collections bring together sports performance and streetwear style, serving athletes and everyday shoppers alike.
+            </p>
+            <p>
+              From running and training shoes to football-inspired gear and casual sneakers, PUMA offers products across several sports and lifestyle categories. Popular collections include Suede, Speedcat, Deviate NITRO, and PUMA Essentials, alongside collaborations and limited-edition releases.
+            </p>
+            <p>
+              Whether you&apos;re upgrading your workout wardrobe or looking for versatile everyday footwear, PUMA has options for different styles and activities.
+            </p>
           </div>
-        </section>
+
+          <div className="space-y-4 bg-white p-8 sm:p-10 rounded-[36px] border border-[#ececec] shadow-sm my-8">
+            <h3 className="text-xl font-black text-[#056bfa]">
+              How to Use a PUMA Coupon Code
+            </h3>
+            <p className="text-gray-700 font-bold text-sm sm:text-base">
+              Follow these steps to apply a PUMA promo code to your order:
+            </p>
+            <ol className="list-decimal list-inside space-y-2 text-gray-700 font-bold text-sm sm:text-base">
+              <li>Visit CouponsBit and open the PUMA store page.</li>
+              <li>Browse the available PUMA coupon codes and offers.</li>
+              <li>Select a suitable deal and copy its coupon code, if required.</li>
+              <li>Visit the official PUMA US website and add your preferred products to the shopping bag.</li>
+              <li>Proceed to checkout and look for the promo code or discount code field.</li>
+              <li>Paste your copied code and apply it.</li>
+              <li>Check that the discount has been applied before completing your purchase.</li>
+            </ol>
+            <p className="text-gray-600 font-semibold text-sm sm:text-base">
+              Some PUMA offers are applied automatically, while others require a code. Always review the offer&apos;s terms, exclusions, and minimum purchase requirements.
+            </p>
+          </div>
+
+          <div className="space-y-4 bg-white p-8 sm:p-10 rounded-[36px] border border-[#ececec] shadow-sm my-8">
+            <h3 className="text-2xl font-black text-black">
+              Join PUMA RED for Extra Benefits
+            </h3>
+            <p className="text-gray-600 font-semibold text-sm sm:text-base">
+              PUMA RED is PUMA&apos;s free membership program for shoppers on PUMA.com. Members can access special discounts, earn points, and receive selected shopping benefits.
+            </p>
+            <p className="text-gray-700 font-bold text-sm sm:text-base">
+              Here are some of the benefits available:
+            </p>
+            <ul className="list-disc list-inside space-y-1.5 text-gray-700 font-bold text-sm sm:text-base">
+              <li>Welcome Discount: Get a one-time 20% discount after joining.</li>
+              <li>Birthday Offer: Receive a 20% discount for your birthday.</li>
+              <li>Points on Purchases: Earn one point for every eligible $1 spent.</li>
+              <li>Reward Vouchers: Redeem 150 points for a $5 voucher.</li>
+              <li>Free Shipping: Get free shipping on eligible US orders over $50.</li>
+              <li>Early Access: Get access to selected sales, product drops, and offers.</li>
+              <li>Extended Returns: Members can receive a 45-day return period, subject to program terms.</li>
+            </ul>
+            <p className="text-gray-600 font-semibold text-sm sm:text-base">
+              Joining PUMA RED is free. Create an account on the official website and check your membership section for available rewards and offers.
+            </p>
+          </div>
+
+          <div className="space-y-4">
+            <h3 className="text-xl font-black text-[#056bfa]">
+              Shop PUMA and Save with CouponsBit
+            </h3>
+            <p>
+              From performance running shoes and football gear to everyday sneakers and comfortable sportswear, PUMA offers plenty of ways to bring athletic style into your wardrobe. Before you check out, visit CouponsBit to explore the latest PUMA coupon codes, promo offers, and sale deals.
+            </p>
+            <p>
+              Choose an eligible discount, apply it to your order when required, and enjoy your next PUMA purchase with added savings.
+            </p>
+          </div>
+
+          {!isReadMore && (
+            <div className="absolute bottom-0 left-0 w-full h-36 bg-gradient-to-t from-[#f5f5f5] via-[#f5f5f5]/80 to-transparent pointer-events-none" />
+          )}
+        </div>
+
+        <button
+          type="button"
+          onClick={() => setIsReadMore(!isReadMore)}
+          className="mt-8 flex items-center gap-2 text-[#056bfa] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
+        >
+          {isReadMore ? "Read Less" : "Read More"}
+          <ChevronDown
+            className={cn(
+              "w-4 h-4 transition-transform duration-200",
+              isReadMore && "rotate-180"
+            )}
+          />
+        </button>
+
+        {/* FAQ Section */}
+        <div className="faq-section mt-20 space-y-4">
+          <h3 className="text-2xl font-black text-black mb-8">
+            Frequently Asked Questions About PUMA Coupon Codes
+          </h3>
+
+          {[
+            {
+              q: "Does PUMA offer a first-order discount?",
+              a: "Yes. PUMA offers a one-time 20% discount to shoppers who sign up for its email and SMS updates. New PUMA RED members can also receive a 20% welcome discount. Check the applicable terms and exclusions before using either offer.",
+            },
+            {
+              q: "How can I get a PUMA discount code?",
+              a: "You can find available PUMA coupon codes on CouponsBit, sign up for PUMA email and SMS updates, or join PUMA RED to access member-only discounts and rewards.",
+            },
+            {
+              q: "Does PUMA have a student discount?",
+              a: "PUMA's official US website does not currently advertise a dedicated student discount. Students can still explore available coupon codes, sale offers, and PUMA RED membership benefits.",
+            },
+            {
+              q: "Does PUMA offer free shipping?",
+              a: "Yes. PUMA RED members receive free shipping on eligible US orders over $50. Non-members can qualify for free shipping on orders over $75. Check the shipping terms at checkout for applicable conditions.",
+            },
+            {
+              q: "Can I use more than one PUMA promo code on an order?",
+              a: "PUMA's promotional terms generally restrict combining a coupon with other promotional offers. Check the terms of your selected discount before checkout.",
+            },
+            {
+              q: "Does PUMA have a sale section?",
+              a: "Yes. PUMA has a dedicated sale section where shoppers can find reduced prices on selected footwear, clothing, and accessories. Product availability and discounts vary.",
+            },
+            {
+              q: "What is PUMA RED?",
+              a: "PUMA RED is PUMA's free membership program. Members can earn points on eligible purchases, access selected offers, receive birthday and welcome discounts, and enjoy other shopping benefits.",
+            },
+            {
+              q: "What is PUMA's return policy?",
+              a: "PUMA US generally accepts returns of eligible items within 30 days of delivery. Some products, including final-sale merchandise and selected exclusive releases, may have different return conditions. Check the product and return policy before purchasing.",
+            },
+          ].map((faq, i) => {
+            const isOpen = openFaq === i;
+            return (
+              <div
+                key={i}
+                className="bg-white rounded-[28px] overflow-hidden border border-[#ececec] shadow-sm transition-all duration-200"
+              >
+                <button
+                  type="button"
+                  onClick={() => setOpenFaq(isOpen ? null : i)}
+                  className="w-full px-6 sm:px-8 py-5 flex items-center justify-between gap-4 text-left hover:bg-[#fcfcfc] transition-colors cursor-pointer"
+                >
+                  <span className="text-black font-black text-sm sm:text-base">
+                    {faq.q}
+                  </span>
+                  <div
+                    className={cn(
+                      "bg-[#f0f0f0] p-2 rounded-xl shrink-0 transition-all duration-200",
+                      isOpen && "rotate-180"
+                    )}
+                    style={isOpen ? { backgroundColor: BRAND } : undefined}
+                  >
+                    <ChevronDown
+                      className={cn(
+                        "w-4 h-4 text-gray-500",
+                        isOpen && "text-white"
+                      )}
+                    />
+                  </div>
+                </button>
+
+                <div
+                  className={cn(
+                    "grid transition-all duration-300 px-6 sm:px-8 bg-white",
+                    isOpen ? "grid-rows-[1fr] pb-6 opacity-100" : "grid-rows-[0fr] opacity-0"
+                  )}
+                >
+                  <div className="overflow-hidden">
+                    <p className="text-gray-600 font-semibold text-sm leading-relaxed pt-3 border-t border-[#f2f2f2]">
+                      {faq.a}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Right Sidebar */}
+      <aside className="space-y-8">
+        <div className="bg-red-50/90 rounded-[36px] p-8 sm:p-10 border border-[#056bfa]/15">
+          <h3 className="text-black font-black text-base mb-6 uppercase tracking-widest">
+            Popular PUMA Searches
+          </h3>
+          <div className="flex flex-wrap gap-2.5">
+            {[
+              "PUMA Coupon Code",
+              "PUMA Suede",
+              "PUMA Speedcat",
+              "Deviate NITRO",
+              "PUMA Essentials",
+              "PUMA RED",
+              "PUMA Sale",
+              "PUMA Promo Code",
+            ].map((tag) => (
+              <span
+                key={tag}
+                className="bg-white px-4 py-2 rounded-full text-[11px] font-black text-[#056bfa] uppercase tracking-wider shadow-sm border border-white"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        <div className="bg-white rounded-[36px] p-8 sm:p-10 border-2 border-[#f0f0f0] shadow-sm">
+          <h3 className="text-black font-black text-base mb-6 uppercase tracking-widest">
+            Today&apos;s Top PUMA Deals
+          </h3>
+          <div className="space-y-5">
+            {PUMA_COUPONS.slice(0, 5).map((coupon, i) => (
+              <div
+                key={i}
+                onClick={() => handleCopy(coupon)}
+                className="flex items-center gap-4 group cursor-pointer p-2 -mx-2 rounded-2xl hover:bg-[#fafafa] transition-colors"
+              >
+                <div className="w-12 h-12 bg-red-50 rounded-2xl flex items-center justify-center text-[#056bfa] font-black text-xl italic shrink-0">
+                  P
+                </div>
+                <div className="flex-1 min-w-0">
+                  <p className="text-black font-black text-xs uppercase tracking-wider leading-tight group-hover:text-[#056bfa] transition-colors truncate">
+                    {coupon.topLabel} {coupon.mainValue}
+                  </p>
+                  <p className="text-gray-600 font-medium text-xs truncate leading-snug mt-0.5">
+                    {coupon.title}
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    handleCopy(coupon);
+                  }}
+                  aria-label={`Get PUMA deal: ${coupon.topLabel} ${coupon.mainValue}`}
+                  className="bg-red-50 text-[#056bfa] px-3.5 py-2 rounded-xl text-[11px] font-black uppercase tracking-wider hover:bg-[#056bfa] hover:text-white transition-all active:scale-95 shrink-0 cursor-pointer"
+                >
+                  Get Deal
+                </button>
+              </div>
+            ))}
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+
       </main>
       <Footer />
     </div>

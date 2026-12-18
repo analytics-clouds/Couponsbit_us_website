@@ -22,6 +22,8 @@ export const metadata: Metadata = {
     url: "https://www.couponsbit.us/stores/carhartt-promo-code",
     title: TITLE,
     description: DESCRIPTION,
+
+    
     siteName: "Couponsbit",
     locale: "en_US",
     images: [{ url: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797415763/carhatt-logo.webp", width: 1200, height: 630, alt: "Carhartt Discount Code & Promo Codes – Couponsbit" }],
@@ -106,19 +108,92 @@ const carharttSchema = {
       ],
     },
     {
-      "@type": "FAQPage",
-      "@id": "https://www.couponsbit.us/stores/carhartt-promo-code#faq",
-      mainEntity: [
-        { "@type": "Question", name: "What is Carhartt?", acceptedAnswer: { "@type": "Answer", text: "Carhartt is an American workwear brand founded in 1889. It is known for durable, purpose-built clothing including duck canvas jackets, work pants, bibs, and thermal outerwear designed for demanding work environments." } },
-        { "@type": "Question", name: "Where can I find a Carhartt Promo Code?", acceptedAnswer: { "@type": "Answer", text: "You can find verified Carhartt Promo Codes on CouponsBit. Our team regularly updates the available deals so you can save on workwear, outerwear, and accessories at carhartt.com." } },
-        { "@type": "Question", name: "Does Carhartt offer a military discount?", acceptedAnswer: { "@type": "Answer", text: "Yes, Carhartt offers a 20% discount to active military members, veterans, and first responders. Eligibility is verified through ID.me or SheerID on the Carhartt website." } },
-        { "@type": "Question", name: "Does Carhartt offer free shipping?", acceptedAnswer: { "@type": "Answer", text: "Yes, Carhartt offers free standard shipping on orders of $50 or more within the contiguous United States. No promotional code is required — the discount is applied automatically at checkout." } },
-        { "@type": "Question", name: "What is the Carhartt loyalty programme?", acceptedAnswer: { "@type": "Answer", text: "Carhartt offers a loyalty programme where members earn points on qualifying purchases. Points can be redeemed for discounts on future orders. Members also receive access to exclusive offers and early sale access." } },
-        { "@type": "Question", name: "Is Carhartt good for everyday wear?", acceptedAnswer: { "@type": "Answer", text: "Yes. While Carhartt was built for workwear, its sturdy construction and clean designs make it popular for everyday use. The Carhartt WIP (Work In Progress) line is particularly well-regarded in streetwear and fashion communities." } },
-        { "@type": "Question", name: "What is Carhartt's return policy?", acceptedAnswer: { "@type": "Answer", text: "Carhartt accepts returns on unworn, unwashed items within their standard return window. Check the Carhartt website for the most current return policy details, as conditions may vary for sale and clearance items." } },
-        { "@type": "Question", name: "How often are Carhartt deals updated on CouponsBit?", acceptedAnswer: { "@type": "Answer", text: "CouponsBit updates Carhartt deals and promo codes regularly. Check back frequently, especially before seasonal sales events, back-to-school periods, and winter workwear preparation." } },
-      ],
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.couponsbit.us/stores/carhartt-promo-code#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where can I find the latest Carhartt coupon codes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can visit CouponsBit's Carhartt store page to explore the latest available coupon codes, promotional offers, and sale deals. Check the offer conditions before applying a discount at checkout."
+      }
     },
+    {
+      "@type": "Question",
+      "name": "Does Carhartt offer a military discount?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Carhartt offers a 15% discount to eligible military members, first responders, and nursing professionals through its ID.me verification programme. The discount applies to qualifying apparel and accessories, with certain exclusions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Carhartt offer a student discount?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Carhartt does not currently advertise a dedicated student discount on its official US website. Students can explore seasonal promotions, clearance deals, and other available offers to save on eligible products."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Carhartt have a sale section?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Carhartt has dedicated sale and clearance sections featuring discounts on selected men's and women's apparel, jackets, sweatshirts, work pants, footwear, and accessories."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Carhartt known for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Carhartt is known for durable workwear, including duck canvas jackets, overalls, work pants, heavyweight hoodies, work shirts, and footwear. The brand also offers casual clothing and outdoor apparel."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Carhartt Groundbreakers Loyalty Program?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Groundbreakers is Carhartt's free loyalty programme. Members earn 1 point for every $1 spent on qualifying purchases and receive a $5 reward for every 100 points. Other benefits include free shipping, early access to selected products, and extended returns."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Carhartt offer free shipping?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Groundbreakers members receive free US ground shipping on every order placed through Carhartt.com, with no minimum purchase requirement. Non-members may have different shipping thresholds and conditions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use multiple Carhartt coupon codes on one order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. According to Carhartt's official FAQ, only one promotional code can be applied to an order. Other exclusions and promotional conditions may also apply."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Carhartt sell women's workwear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Carhartt has a dedicated women's collection featuring work pants, jackets, overalls, shirts, hoodies, sweatshirts, and other functional clothing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Carhartt Reworked?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Carhartt Reworked is the brand's resale programme, offering pre-owned and gently used Carhartt gear. It gives shoppers another way to find Carhartt products while supporting the brand's efforts to reduce clothing waste."
+      }
+    }
+  ]
+},
   ],
 };
 
