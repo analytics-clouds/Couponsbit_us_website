@@ -23,7 +23,7 @@ const RELATED_STORES: StoreItem[] = [
   { name: "Jockey",    logo: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797507705/jockey-logo.webp",    dealText: "Up to 40% OFF", href: "/stores/jockey-promo-code" },
 ];
 
-const STORE_URL = "https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3180917";
+const STORE_URL = "https://performance.gotrackier.com/click?campaign_id=5098&pub_id=1015";
 const BRAND = "#056bfa";
 
 export default function TideweCouponsContent() {
