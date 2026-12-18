@@ -107,6 +107,9 @@ const nextConfig = {
 
       // zenni-optical-promo-code → zenni-discount-code
       { source: '/stores/zenni-optical-promo-code', destination: '/stores/zenni-discount-code', permanent: true },
+
+      // tp-link-discount-code → tplink-promo-code
+      { source: '/stores/tp-link-discount-code', destination: '/stores/tplink-promo-code', permanent: true },
     ];
   },
   async headers() {
