@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import ViaggogoCouponsContent from "./_components/StoreCouponsContent";
-import { VIAGOGO_COUPONS } from "./_components/offers";
 
 const TITLE = "Viagogo Discount Code: Tickets From $49 | Nov 2026";
 const DESCRIPTION =
@@ -34,7 +33,7 @@ export const metadata: Metadata = {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775923/viagogo-coupon-code_t65aol.webp",
         width: 1200,
         height: 630,
-        alt: "Viagogo Coupon Code & Promo Codes – Couponsbit",
+        alt: "Viagogo Coupon Code & Promo Codes â€“ Couponsbit",
       },
     ],
   },
@@ -58,20 +57,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const viagogoOffers = VIAGOGO_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Viagogo ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/viagogo-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "Viagogo",
-    url: "https://www.viagogo.com",
-  },
-}));
-
 const viagogoSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -83,6 +68,7 @@ const viagogoSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
+      datePublished: "2026-11-01",
       dateModified: "2026-11-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
@@ -92,60 +78,9 @@ const viagogoSchema = {
       },
     },
 
-    // Brand Organization schema for Viagogo
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/viagogo-discount-code#brand",
-      name: "Viagogo",
-      url: "https://www.viagogo.com",
-    },
 
-    // ItemList — dynamic from VIAGOGO_COUPONS
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/viagogo-discount-code#offerlist",
-      name: "Viagogo Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Viagogo coupon codes, promo codes and discount codes for tickets.",
-      url: "https://www.couponsbit.us/stores/viagogo-discount-code",
-      numberOfItems: VIAGOGO_COUPONS.length,
-      itemListElement: viagogoOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
     {
       "@type": "BreadcrumbList",
@@ -180,7 +115,7 @@ const viagogoSchema = {
       "name": "Does viagogo have a first-time buyer discount?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Some codes are restricted to first-time customers — if you're a new user, it's worth trying a first-order code at checkout before assuming it won't work. These offers aren't always publicly announced."
+        "text": "Some codes are restricted to first-time customers â€” if you're a new user, it's worth trying a first-order code at checkout before assuming it won't work. These offers aren't always publicly announced."
       }
     },
     {
@@ -196,7 +131,7 @@ const viagogoSchema = {
       "name": "Does viagogo guarantee my tickets?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. viagogo's buyer guarantee covers you if tickets are invalid or don't arrive. If that happens, they will provide replacement tickets or a full refund. Document everything — save confirmation emails and any support chat transcripts if you need to follow up."
+        "text": "Yes. viagogo's buyer guarantee covers you if tickets are invalid or don't arrive. If that happens, they will provide replacement tickets or a full refund. Document everything â€” save confirmation emails and any support chat transcripts if you need to follow up."
       }
     },
     {

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import RayneoCouponsContent from "./_components/StoreCouponsContent";
-import { RAYNEO_COUPONS } from "./_components/offers";
 
 const TITLE = "RayNeo Promo Code: Up to 30% Off Sitewide | Dec 2026";
 const DESCRIPTION =
@@ -36,7 +35,7 @@ export const metadata: Metadata = {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775923/reyneo-coupon-code_q3crak.webp",
         width: 1200,
         height: 630,
-        alt: "Rayneo Coupon Code & Promo Codes – Couponsbit",
+        alt: "Rayneo Coupon Code & Promo Codes â€“ Couponsbit",
       },
     ],
   },
@@ -60,20 +59,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const rayneoOffers = RAYNEO_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Rayneo ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/rayneo-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "Rayneo",
-    url: "https://www.rayneo.com",
-  },
-}));
-
 const rayneoSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -85,6 +70,7 @@ const rayneoSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
+      datePublished: "2026-12-02",
       dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
@@ -94,60 +80,9 @@ const rayneoSchema = {
       },
     },
 
-    // Brand Organization schema for Rayneo
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/rayneo-discount-code#brand",
-      name: "Rayneo",
-      url: "https://www.rayneo.com",
-    },
 
-    // ItemList — dynamic from RAYNEO_COUPONS
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/rayneo-discount-code#offerlist",
-      name: "Rayneo Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Rayneo coupon codes, promo codes and discount codes for AR glasses and smart devices.",
-      url: "https://www.couponsbit.us/stores/rayneo-discount-code",
-      numberOfItems: RAYNEO_COUPONS.length,
-      itemListElement: rayneoOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
     {
       "@type": "BreadcrumbList",

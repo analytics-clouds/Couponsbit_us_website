@@ -61,18 +61,14 @@ const articleSchema = {
     {
       "@type": "BlogPosting",
       "@id": "https://www.couponsbit.us/blog/how-to-use-gamsgo-discount-code#article",
-      headline: "GamsGo Discount Code: Save More on Digital Subscriptions",
+      headline: "Get More Savings With a GamsGo Promo Code",
       description:
         "Looking for a GamsGo discount code? Discover how to find and apply GamsGo promo codes and save more on digital subscriptions, gaming, AI tools and software.",
       url: "https://www.couponsbit.us/blog/how-to-use-gamsgo-discount-code",
       inLanguage: "en-US",
       datePublished: "2026-09-14T00:00:00.000Z",
       dateModified: "2026-09-14T00:00:00.000Z",
-      author: {
-        "@type": "Organization",
-        name: "Couponsbit",
-        url: "https://www.couponsbit.us",
-      },
+      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
       publisher: {
         "@id": "https://www.couponsbit.us/#organization",
       },
@@ -82,7 +78,8 @@ const articleSchema = {
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: "https://www.couponsbit.us/blog/how-to-use-gamsgo-discount-code",
+      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/how-to-use-gamsgo-discount-code" },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       citation: [
         { "@type": "WebPage", name: "GamsGo — Official Website", url: "https://www.gamsgo.com" },
       ],
@@ -100,18 +97,6 @@ const articleSchema = {
           item: "https://www.couponsbit.us/blog/how-to-use-gamsgo-discount-code",
         },
       ],
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
     },
   ],
 };

@@ -61,18 +61,14 @@ const articleSchema = {
     {
       "@type": "BlogPosting",
       "@id": "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties#article",
-      headline: "Halloween Is Almost Here: Fun Ideas for Everyone",
+      headline: "Halloween Is Here! Get Ready for a Spooktacular Time",
       description:
         "Get ready for Halloween with fun costume ideas, trick-or-treating, spooky decorations, party games, and last-minute shopping tips from CouponsBit.",
       url: "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties",
       inLanguage: "en-US",
       datePublished: "2026-10-30T00:00:00.000Z",
       dateModified: "2026-10-30T00:00:00.000Z",
-      author: {
-        "@type": "Organization",
-        name: "Couponsbit",
-        url: "https://www.couponsbit.us",
-      },
+      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
       publisher: {
         "@id": "https://www.couponsbit.us/#organization",
       },
@@ -82,7 +78,8 @@ const articleSchema = {
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties",
+      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties" },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
     },
     {
       "@type": "BreadcrumbList",
@@ -97,18 +94,6 @@ const articleSchema = {
           item: "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties",
         },
       ],
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
     },
   ],
 };

@@ -61,18 +61,14 @@ const articleSchema = {
     {
       "@type": "BlogPosting",
       "@id": "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026#article",
-      headline: "Holiday Shopping Calendar 2026 | Best USA Shopping Holidays & Sales",
+      headline: "Holiday Shopping Calendar 2026: The Best Times to Shop & Save Money in the USA",
       description:
         "Discover the complete Holiday Shopping Calendar 2026 for the USA. Learn the best time to buy electronics, fashion, furniture and more while saving with coupon codes and promo codes.",
       url: "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026",
       inLanguage: "en-US",
       datePublished: "2026-07-09T00:00:00.000Z",
       dateModified: "2026-07-09T00:00:00.000Z",
-      author: {
-        "@type": "Organization",
-        name: "Couponsbit",
-        url: "https://www.couponsbit.us",
-      },
+      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
       publisher: {
         "@id": "https://www.couponsbit.us/#organization",
       },
@@ -82,7 +78,8 @@ const articleSchema = {
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026",
+      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026" },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       citation: [
         { "@type": "WebPage", name: "National Retail Federation — Holiday Spending", url: "https://nrf.com" },
         { "@type": "WebPage", name: "Adobe Analytics Holiday Forecast", url: "https://business.adobe.com/resources/holiday-shopping.html" },
@@ -101,18 +98,6 @@ const articleSchema = {
           item: "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026",
         },
       ],
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
     },
   ],
 };

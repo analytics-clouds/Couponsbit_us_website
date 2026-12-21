@@ -79,11 +79,7 @@ const articleSchema = {
       inLanguage: "en-US",
       datePublished: "2026-12-03T00:00:00.000Z",
       dateModified: "2026-12-03T00:00:00.000Z",
-      author: {
-        "@type": "Organization",
-        name: "Couponsbit",
-        url: BASE,
-      },
+      author: { "@type": "Organization", "@id": `${BASE}/#organization` },
       publisher: {
         "@id": `${BASE}/#organization`,
       },
@@ -93,7 +89,8 @@ const articleSchema = {
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: CANONICAL,
+      mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
+      isPartOf: { "@id": `${BASE}/#website` },
     },
     {
       "@type": "BreadcrumbList",
@@ -108,18 +105,6 @@ const articleSchema = {
           item: CANONICAL,
         },
       ],
-    },
-    {
-      "@type": "Organization",
-      "@id": `${BASE}/#organization`,
-      name: "Couponsbit",
-      url: BASE,
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
     },
   ],
 };

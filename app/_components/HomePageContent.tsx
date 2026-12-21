@@ -75,60 +75,49 @@ const Hero = () => {
     },
     {
       id: 7,
+      image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797834965/tribesign-discount-code.webp",
+      alt: "Epic Discount Code & Promo Deals",
+      href: "https://performance.gotrackier.com/click?campaign_id=5101&pub_id=1015"
+    },
+    {
+      id: 8,
       image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144791/6_dh8e1i.webp",
       alt: "Airalo Discount Code & Promo Deals",
       href: "https://www.airalo.com/?code=AC10ALL"
     },
-    {
-      id: 8,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144791/7_b7mwm4.webp",
-      alt: "Blue Cypress Discount Code & Promo Deals",
-      href: "https://bluecypress.sjv.io/3kOgBX"
-    },
+    
     {
       id: 9,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144791/8_dblfhb.webp",
-      alt: "LovesJerkyCo Discount Code & Promo Deals",
-      href: "https://lovesjerkyco.pxf.io/VOV7Ja"
-    },
-    {
-      id: 10,
       image: "https://res.cloudinary.com/couponsbit/image/upload/v1791809730/5_ihwcho.webp",
       alt: "Bluehost Discount Code & Promo Deals",
       href: "https://bluehost.sjv.io/c/4303217/795082/11352?subId1=1015"
     },
     {
-      id: 11,
+      id: 10,
       image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144791/9_qkjxk7.webp",
       alt: "Bluetti Discount Code & Promo Deals",
       href: "http://bluettius.sjv.io/c/6434050/1439830/17108?subId1=pubid&subId2=1015"
     },
     {
-      id: 12,
+      id: 11,
       image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144792/11_uedwgr.webp",
       alt: "Sungait Discount Code & Promo Deals",
       href: "https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=986"
     },
     {
-      id: 13,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144791/12_nvvkly.webp",
-      alt: "Factor 75 Discount Code & Promo Deals",
-      href: "https://factorus.sjv.io/c/4303217/3278845/41435?subId1=1015"
-    },
-    {
-      id: 14,
+      id: 12,
       image: "https://res.cloudinary.com/couponsbit/image/upload/v1791809731/7_ymlcxp.webp",
       alt: "Major Fitness Discount Code & Promo Deals",
       href: "https://majorfitness.sjv.io/c/4303217/1835793/21930?subId1=1015"
     },
     {
-      id: 15,
+      id: 13,
       image: "https://res.cloudinary.com/couponsbit/image/upload/v1791809731/8_dzfhxz.webp",
       alt: "Fytoo Discount Code & Promo Deals",
       href: "https://fytoo.sjv.io/c/4303217/1383992/16551?subId1=1015"
     },
     {
-      id: 16,
+      id: 14,
       image: "https://res.cloudinary.com/couponsbit/image/upload/v1791809731/6_arunqx.webp",
       alt: "Dreame Discount Code & Promo Deals",
       href: "https://dreame.sjv.io/c/4303217/1700990/19782?subId1=1015"

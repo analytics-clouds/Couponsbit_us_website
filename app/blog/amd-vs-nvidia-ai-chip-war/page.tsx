@@ -61,18 +61,14 @@ const articleSchema = {
     {
       "@type": "BlogPosting",
       "@id": "https://www.couponsbit.us/blog/amd-vs-nvidia-ai-chip-war#article",
-      headline: "AMD vs NVIDIA: Is the AI Chip War Changing?",
+      headline: "AMD vs NVIDIA: Is the AI Chip War About to Change?",
       description:
         "Discover how AMD is challenging NVIDIA in AI chips and what their growing competition could mean for technology and consumers.",
       url: "https://www.couponsbit.us/blog/amd-vs-nvidia-ai-chip-war",
       inLanguage: "en-US",
       datePublished: "2026-11-20T00:00:00.000Z",
       dateModified: "2026-11-20T00:00:00.000Z",
-      author: {
-        "@type": "Organization",
-        name: "Couponsbit",
-        url: "https://www.couponsbit.us",
-      },
+      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
       publisher: {
         "@id": "https://www.couponsbit.us/#organization",
       },
@@ -82,7 +78,8 @@ const articleSchema = {
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: "https://www.couponsbit.us/blog/amd-vs-nvidia-ai-chip-war",
+      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/amd-vs-nvidia-ai-chip-war" },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
     },
     {
       "@type": "BreadcrumbList",
@@ -97,18 +94,6 @@ const articleSchema = {
           item: "https://www.couponsbit.us/blog/amd-vs-nvidia-ai-chip-war",
         },
       ],
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
     },
   ],
 };

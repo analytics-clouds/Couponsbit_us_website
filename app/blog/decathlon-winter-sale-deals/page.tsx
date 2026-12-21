@@ -80,11 +80,7 @@ const articleSchema = {
       inLanguage: "en-US",
       datePublished: "2026-12-17T00:00:00.000Z",
       dateModified: "2026-12-17T00:00:00.000Z",
-      author: {
-        "@type": "Organization",
-        name: "Couponsbit",
-        url: "https://www.couponsbit.us",
-      },
+      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
       publisher: {
         "@id": "https://www.couponsbit.us/#organization",
       },
@@ -94,7 +90,8 @@ const articleSchema = {
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: "https://www.couponsbit.us/blog/decathlon-winter-sale-deals",
+      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/decathlon-winter-sale-deals" },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
     },
     {
       "@type": "BreadcrumbList",
@@ -109,18 +106,6 @@ const articleSchema = {
           item: "https://www.couponsbit.us/blog/decathlon-winter-sale-deals",
         },
       ],
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
     },
   ],
 };

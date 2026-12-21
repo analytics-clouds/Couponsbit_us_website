@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import LatamCouponsContent from "./_components/StoreCouponsContent";
-import { LATAM_COUPONS } from "./_components/offers";
 
 const TITLE = "LATAM Airlines Discount Code: 40% OFF Deals | Dec 2026";
 const DESCRIPTION =
@@ -36,7 +35,7 @@ export const metadata: Metadata = {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/latam-airlines-coupon-code_pvcsml.webp",
         width: 1200,
         height: 630,
-        alt: "LATAM Airlines Coupon Code & Promo Codes – Couponsbit",
+        alt: "LATAM Airlines Coupon Code & Promo Codes â€“ Couponsbit",
       },
     ],
   },
@@ -60,20 +59,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const latamOffers = LATAM_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `LATAM Airlines ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/latam-airlines-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "LATAM Airlines",
-    url: "https://www.latamairlines.com",
-  },
-}));
-
 const latamSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -85,6 +70,7 @@ const latamSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
+      datePublished: "2026-12-02",
       dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
@@ -94,60 +80,9 @@ const latamSchema = {
       },
     },
 
-    // Brand Organization schema for LATAM Airlines
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/latam-airlines-discount-code#brand",
-      name: "LATAM Airlines",
-      url: "https://www.latamairlines.com",
-    },
 
-    // ItemList — dynamic from LATAM_COUPONS
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/latam-airlines-discount-code#offerlist",
-      name: "LATAM Airlines Coupon Codes & Promo Codes",
-      description:
-        "Latest verified LATAM Airlines coupon codes, promo codes and discount codes for flight bookings.",
-      url: "https://www.couponsbit.us/stores/latam-airlines-discount-code",
-      numberOfItems: LATAM_COUPONS.length,
-      itemListElement: latamOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
     {
       "@type": "BreadcrumbList",

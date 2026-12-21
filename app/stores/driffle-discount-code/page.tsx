@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import DriffleCouponsContent from "./_components/StoreCouponsContent";
-import { DRIFFLE_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -35,7 +34,7 @@ export const metadata: Metadata = {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775923/driffle-coupon-code_n2upgl.webp",
         width: 1200,
         height: 630,
-        alt: "Driffle Coupon Code & Promo Codes – Couponsbit",
+        alt: "Driffle Coupon Code & Promo Codes â€“ Couponsbit",
       },
     ],
   },
@@ -72,6 +71,7 @@ const driffleSchema = {
         "Get the latest Driffle Discount Code and Driffle Promo Code for December 2026. Save up to 95% OFF on XCOM 2 and up to 81% OFF EA SPORTS FC 26.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
+      datePublished: "2026-12-02",
       dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
@@ -81,61 +81,9 @@ const driffleSchema = {
       },
     },
 
-    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/driffle-discount-code#brand", name: "Driffle", url: "https://www.driffle.com" },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/driffle-discount-code#offerlist",
-      name: "Driffle Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Driffle coupon codes, promo codes and discount codes for game keys, software and subscriptions.",
-      url: "https://www.couponsbit.us/stores/driffle-discount-code",
-      numberOfItems: DRIFFLE_COUPONS.length,
-      itemListElement: DRIFFLE_COUPONS.map((coupon, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: {
-          "@type": "Offer",
-          name: `Driffle ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-          description: coupon.description,
-          url: `https://www.couponsbit.us/stores/driffle-discount-code#${coupon.id}`,
-          priceCurrency: "USD",
-          availability: "https://schema.org/InStock",
-          seller: { "@type": "Organization", name: "Driffle", url: "https://www.driffle.com" },
-        },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775923/couponsbit-logo_n2upgl.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
     {
       "@type": "BreadcrumbList",

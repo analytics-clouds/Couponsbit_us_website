@@ -68,11 +68,7 @@ const articleSchema = {
       inLanguage: "en-US",
       datePublished: "2026-07-03T00:00:00.000Z",
       dateModified: "2026-07-03T00:00:00.000Z",
-      author: {
-        "@type": "Organization",
-        name: "Couponsbit",
-        url: "https://www.couponsbit.us",
-      },
+      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
       publisher: {
         "@id": "https://www.couponsbit.us/#organization",
       },
@@ -82,7 +78,8 @@ const articleSchema = {
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: "https://www.couponsbit.us/blog/how-to-save-money-shopping-online",
+      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/how-to-save-money-shopping-online" },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       citation: [
         { "@type": "WebPage", name: "Consumer Financial Protection Bureau — Saving Money", url: "https://www.consumerfinance.gov" },
         { "@type": "WebPage", name: "NerdWallet — Money Saving Tips", url: "https://www.nerdwallet.com" },
@@ -101,18 +98,6 @@ const articleSchema = {
           item: "https://www.couponsbit.us/blog/how-to-save-money-shopping-online",
         },
       ],
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
     },
   ],
 };

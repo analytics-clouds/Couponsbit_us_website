@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import SignalRingCouponsContent from "./_components/StoreCouponsContent";
-import { SIGNALRING_COUPONS } from "./_components/offers";
 
-const TITLE = "SignalRing Promo Code: Get 15% Off + $399 off on Smart Ring | Dec 2026";
-const DESCRIPTION = "Use a SignalRing Promo Code and SignalRing Discount Code to save 15% storewide or get the Smart Ring for $399. Verified Dec 2026. Shop now.";
+const TITLE = "SignalRing Promo Code: Get 15% Off + $399 off on Smart Ring | Nov 2026";
+const DESCRIPTION = "Use a SignalRing Promo Code and SignalRing Discount Code to save 15% storewide or get the Smart Ring for $399. Verified Nov 2026. Shop now.";
 
 export const metadata: Metadata = {
-  title: {
+  title: {  
     absolute: TITLE,
   },
   description: DESCRIPTION,
@@ -75,56 +74,10 @@ const signalRingSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
-      dateModified: "2026-12-02",
+      datePublished: "2026-11-01",
+      dateModified: "2026-12-21",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/signalring-discount-code#breadcrumb" },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/signalring-discount-code#offerlist",
-      name: "SignalRing Discount Codes & Coupon Codes",
-      description: "Latest SignalRing discount codes and offers for the Signal Ring blood pressure monitor.",
-      url: "https://www.couponsbit.us/stores/signalring-discount-code",
-      numberOfItems: SIGNALRING_COUPONS.length,
-      itemListElement: SIGNALRING_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: "https://www.couponsbit.us/stores/signalring-discount-code",
-          seller: { "@type": "Organization", name: "SignalRing", url: "https://vitalsignals.com" },
-        },
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/signalring-discount-code#brand",
-      name: "SignalRing",
-      url: "https://vitalsignals.com",
     },
 
     {
@@ -186,7 +139,7 @@ const signalRingSchema = {
       "name": "When Will Signal Ring Ship?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Signal Ring is currently available for pre-order, with the company expecting shipments to begin in December 2026."
+        "text": "Signal Ring is currently available for pre-order, with the company expecting shipments to begin in November 2026."
       }
     },
     {

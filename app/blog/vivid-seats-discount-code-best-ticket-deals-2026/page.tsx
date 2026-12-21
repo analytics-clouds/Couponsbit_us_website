@@ -68,11 +68,7 @@ const articleSchema = {
       inLanguage: "en-US",
       datePublished: "2026-10-13T00:00:00.000Z",
       dateModified: "2026-10-13T00:00:00.000Z",
-      author: {
-        "@type": "Organization",
-        name: "Couponsbit",
-        url: "https://www.couponsbit.us",
-      },
+      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
       publisher: {
         "@id": "https://www.couponsbit.us/#organization",
       },
@@ -82,7 +78,8 @@ const articleSchema = {
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: "https://www.couponsbit.us/blog/vivid-seats-discount-code-best-ticket-deals-2026",
+      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/vivid-seats-discount-code-best-ticket-deals-2026" },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       citation: [
         { "@type": "WebPage", name: "Vivid Seats — Official Ticket Marketplace", url: "https://www.vividseats.com" },
       ],
@@ -100,18 +97,6 @@ const articleSchema = {
           item: "https://www.couponsbit.us/blog/vivid-seats-discount-code-best-ticket-deals-2026",
         },
       ],
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
     },
   ],
 };

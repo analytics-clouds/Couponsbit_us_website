@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import BluehostCouponsContent from "./_components/StoreCouponsContent";
-import { BLUEHOST_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -71,68 +70,13 @@ const bluehostSchema = {
         "Get the latest Bluehost Discount Code and Bluehost Promo Code for December 2026. Save 69% OFF hosting plans or get WordPress Hosting from $1.99/month.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
+      datePublished: "2026-12-02",
       dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/bluehost-discount-code#breadcrumb",
-      },
-    },
-
-    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/bluehost-discount-code#brand", name: "Bluehost", url: "https://www.bluehost.com" },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/bluehost-discount-code#offerlist",
-      name: "Bluehost Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Bluehost coupon codes, promo codes and discount codes for web hosting, domains and WordPress hosting plans.",
-      url: "https://www.couponsbit.us/stores/bluehost-discount-code",
-      numberOfItems: BLUEHOST_COUPONS.length,
-      itemListElement: BLUEHOST_COUPONS.map((coupon, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: {
-          "@type": "Offer",
-          name: `Bluehost ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-          description: coupon.description,
-          url: `https://www.couponsbit.us/stores/bluehost-discount-code#${coupon.id}`,
-          priceCurrency: "USD",
-          availability: "https://schema.org/InStock",
-          seller: { "@type": "Organization", name: "Bluehost", url: "https://www.bluehost.com" },
-        },
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

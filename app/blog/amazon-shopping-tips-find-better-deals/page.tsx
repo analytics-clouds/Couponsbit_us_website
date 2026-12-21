@@ -70,8 +70,7 @@ const articleSchema = {
       dateModified: "2026-11-04T00:00:00.000Z",
       author: {
         "@type": "Organization",
-        name: "Couponsbit",
-        url: "https://www.couponsbit.us",
+        "@id": "https://www.couponsbit.us/#organization",
       },
       publisher: {
         "@id": "https://www.couponsbit.us/#organization",
@@ -82,7 +81,11 @@ const articleSchema = {
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: "https://www.couponsbit.us/blog/amazon-shopping-tips-find-better-deals",
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": "https://www.couponsbit.us/blog/amazon-shopping-tips-find-better-deals",
+      },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
     },
     {
       "@type": "BreadcrumbList",
@@ -93,22 +96,10 @@ const articleSchema = {
         {
           "@type": "ListItem",
           position: 3,
-          name: "Shopping on Amazon? Find Better Deals and Save More",
+          name: "Shopping on Amazon? Here's How to Find Better Deals and Make Every Purchase Count",
           item: "https://www.couponsbit.us/blog/amazon-shopping-tips-find-better-deals",
         },
       ],
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
     },
   ],
 };

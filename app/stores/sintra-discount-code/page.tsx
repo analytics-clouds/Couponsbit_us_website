@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import SintraCouponsContent from "./_components/StoreCouponsContent";
-import { SINTRA_COUPONS } from "./_components/offers";
 
 const TITLE = "Sintra Discount Code: Get 70% OFF on Plans | Dec 2026";
 const DESCRIPTION =
@@ -63,15 +62,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const sintraOffers = SINTRA_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Sintra ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/sintra-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Sintra", url: "https://sintra.ai" },
-}));
 
 const sintraSchema = {
   "@context": "https://schema.org",
@@ -84,65 +74,13 @@ const sintraSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
+      datePublished: "2026-12-02",
       dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/sintra-discount-code#breadcrumb",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/sintra-discount-code#brand",
-      name: "Sintra",
-      url: "https://sintra.ai",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/sintra-discount-code#offerlist",
-      name: "Sintra Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Sintra coupon codes, promo codes and discount codes for AI business automation plans and subscriptions.",
-      url: "https://www.couponsbit.us/stores/sintra-discount-code",
-      numberOfItems: SINTRA_COUPONS.length,
-      itemListElement: sintraOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

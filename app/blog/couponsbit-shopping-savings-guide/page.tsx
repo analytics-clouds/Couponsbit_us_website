@@ -61,18 +61,14 @@ const articleSchema = {
     {
       "@type": "BlogPosting",
       "@id": "https://www.couponsbit.us/blog/couponsbit-shopping-savings-guide#article",
-      headline: "CouponsBit Shopping Savings Guide",
+      headline: "What Is CouponsBit? Why Smart Shoppers Use It",
       description:
         "Discover how CouponsBit helps shoppers find coupon codes, promo codes and online deals to save money on travel, fashion, software and more.",
       url: "https://www.couponsbit.us/blog/couponsbit-shopping-savings-guide",
       inLanguage: "en-US",
       datePublished: "2026-06-23T00:00:00.000Z",
       dateModified: "2026-06-23T00:00:00.000Z",
-      author: {
-        "@type": "Organization",
-        name: "Couponsbit",
-        url: "https://www.couponsbit.us",
-      },
+      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
       publisher: {
         "@id": "https://www.couponsbit.us/#organization",
       },
@@ -82,7 +78,8 @@ const articleSchema = {
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: "https://www.couponsbit.us/blog/couponsbit-shopping-savings-guide",
+      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/couponsbit-shopping-savings-guide" },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       citation: [
         { "@type": "WebPage", name: "US Census Bureau — E-Commerce Data", url: "https://www.census.gov/retail/" },
       ],
@@ -100,18 +97,6 @@ const articleSchema = {
           item: "https://www.couponsbit.us/blog/couponsbit-shopping-savings-guide",
         },
       ],
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
     },
   ],
 };

@@ -5,8 +5,6 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { CookieConsent } from "@/components/CookieConsent";
 import { ChristmasDecoration } from "@/components/ChristmasDecoration";
 // import { AmazonBlackFridayPopup } from "@/components/AmazonBlackFridayPopup";
-import Season from "@/components/ui/Season";
-import Music from "@/components/ui/Music";
 import "./globals.css";
 
 const inter = Inter({
@@ -16,53 +14,44 @@ const inter = Inter({
   display: "swap",
 });
 
-export const metadata: Metadata = { 
-  metadataBase: new URL("https://www.couponsbit.us"),
+const SITE_URL = "https://www.couponsbit.us";
+const SITE_TITLE = "Couponsbit | Coupon Codes, Promo Codes & Deals for US Shoppers";
+const SITE_DESCRIPTION =
+  "Find coupon codes, promo codes and deals for popular stores in the US, across travel, electronics, fashion, software, food and more.";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Couponsbit — India's #1 Verified Coupon & Deal Platform",
+    default: SITE_TITLE,
     template: "%s | Couponsbit",
   },
-  description:
-    "Find verified coupons, promo codes and deals for 2000+ top stores in India. Save money on fashion, electronics, travel, food & more. Updated daily.",
-  keywords: [
-    "coupons",
-    "coupon codes",
-    "deals",
-    "promo codes",
-    "discount codes",
-    "India coupons",
-    "Amazon coupons",
-    "Flipkart coupons",
-    "Myntra coupons",
-    "online shopping deals",
-    "cashback offers",
-  ],
+  description: SITE_DESCRIPTION,
+  applicationName: "Couponsbit",
   authors: [{ name: "Couponsbit" }],
   creator: "Couponsbit",
   publisher: "Couponsbit",
   openGraph: {
     type: "website",
-    locale: "en_IN",
-    url: "https://www.couponsbit.us",
+    locale: "en_US",
+    url: SITE_URL,
     siteName: "Couponsbit",
-    title: "Couponsbit — India's #1 Verified Coupon & Deal Platform",
-    description:
-      "Find verified coupons, promo codes and deals for 2000+ top stores in India. Save money on fashion, electronics, travel, food & more.",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Couponsbit — India's #1 Coupon Platform",
+        alt: "Couponsbit – coupon codes and deals for US shoppers",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Couponsbit — India's #1 Verified Coupon & Deal Platform",
-    description:
-      "Find verified coupons, promo codes and deals for 2000+ top stores in India.",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
     images: ["/og-image.jpg"],
+    site: "@couponsbit",
   },
   robots: {
     index: true,
@@ -87,28 +76,65 @@ export const metadata: Metadata = {
   },
 };
 
+// Sitewide schema: sirf yahin rakho, store pages me WebSite/Organization mat rakho
+const siteSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: "Couponsbit",
+      description: SITE_DESCRIPTION,
+      inLanguage: "en-US",
+      publisher: { "@id": `${SITE_URL}/#organization` },
+    },
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: "Couponsbit",
+      url: SITE_URL,
+      logo: {
+        "@type": "ImageObject",
+        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
+        width: 200,
+        height: 60,
+      },
+      email: "support.couponsbit@gmail.com",
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "customer support",
+        email: "support.couponsbit@gmail.com",
+        availableLanguage: "English",
+        areaServed: "US",
+      },
+      // TODO: apne asli social profiles confirm kar ke daal
+      sameAs: ["https://twitter.com/couponsbit"],
+    },
+  ],
+};
+
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en-US">
       <body className={`${inter.variable} font-sans antialiased`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(siteSchema).replace(/</g, "\\u003c"),
+          }}
+        />
         <ChristmasDecoration />
-        {/* HALLOWEEN_HIDDEN — uncomment to re-enable: <Season season="halloween" /> */}
-        {/* HALLOWEEN_HIDDEN — uncomment to re-enable: <Music src="/horror-sound.mp3" volume={0.3} /> */}
         {children}
         <Script
-          id="gtm-script"
-          strategy="afterInteractive"
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-NVZL5CHP"
-        />
-        <Script
-          id="gtm-init"
+          id="gtm"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
-            __html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`,
+            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NVZL5CHP');`,
           }}
         />
         <Script

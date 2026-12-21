@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import LycaCouponsContent from "./_components/StoreCouponsContent";
-import { LYCA_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -70,68 +69,13 @@ const lycaSchema = {
         "Get the latest Lyca Mobile Discount Code and Lyca Mobile Promo Code for December 2026. Save 50% OFF mobile plans plus an extra 10% OFF with code LYCA10.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
+      datePublished: "2026-12-02",
       dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/lyca-mobile-discount-code#breadcrumb",
-      },
-    },
-
-    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/lyca-mobile-discount-code#brand", name: "Lyca Mobile", url: "https://www.lycamobile.us" },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/lyca-mobile-discount-code#offerlist",
-      name: "Lyca Mobile Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Lyca Mobile coupon codes, promo codes and discount codes for recharge, SIM plans and international calling.",
-      url: "https://www.couponsbit.us/stores/lyca-mobile-discount-code",
-      numberOfItems: LYCA_COUPONS.length,
-      itemListElement: LYCA_COUPONS.map((coupon, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: {
-          "@type": "Offer",
-          name: `Lyca Mobile ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-          description: coupon.description,
-          url: `https://www.couponsbit.us/stores/lyca-mobile-discount-code#${coupon.id}`,
-          priceCurrency: "USD",
-          availability: "https://schema.org/InStock",
-          seller: { "@type": "Organization", name: "Lyca Mobile", url: "https://www.lycamobile.us" },
-        },
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 
