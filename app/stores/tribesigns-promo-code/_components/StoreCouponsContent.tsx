@@ -5,6 +5,7 @@ import Link from "next/link";
 import {
   ChevronRight, Star, Tag, Percent, Users, BadgeCheck, ExternalLink,
   ShieldCheck, PiggyBank, RefreshCw, ChevronDown, CheckCircle, LayoutGrid,
+  Copy, Check,
 } from "lucide-react";
 import Image from "next/image";
 import { Navbar } from "@/components/Navbar";
@@ -29,6 +30,7 @@ const BRAND = "#056bfa";
 export default function TribesignsCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
+  const [copiedId, setCopiedId] = useState<string | null>(null);
   const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
@@ -39,9 +41,8 @@ export default function TribesignsCouponsContent() {
       setToastCode(coupon.code);
       setShowToast(true);
       setTimeout(() => setShowToast(false), 2000);
-    } else {
-      window.open(STORE_URL, "_blank", "noopener,noreferrer");
     }
+    window.open(STORE_URL, "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -90,7 +91,7 @@ export default function TribesignsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(18.6k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Refresh your home for less with the latest Tribesigns promo code, featuring up to 80% off clearance furniture and décor plus 54% off Striped Easy Jute Area Rugs in Dec 2026. You can also enjoy 25% off decorative wall light fixtures, 20% off the L-Shaped Executive Desk, 23% off farmhouse dining tables, and 27% off rustic sofa tables. Looking for a Tribesigns discount code? We regularly verify and update working offers, making it easy to save on furniture, lighting, rugs, storage solutions, and stylish home décor for every room.
+                      Refresh your living space with the latest Tribesigns promo code CB12, offering extra savings alongside up to 60% OFF during the Christmas Sale in Dec 2026. Apply CB12 at checkout on eligible orders and save on furniture, lighting, rugs, home décor, executive desks, dining tables, wall lights, and more. Looking for a Tribesigns discount code? We regularly verify working offers so you can shop confidently and enjoy genuine savings across Tribesigns' bestselling home and office furniture collections.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: BRAND }}>
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -183,10 +184,25 @@ export default function TribesignsCouponsContent() {
                               </ul>
                             </div>
                           </div>
-                          <div className="w-full lg:w-[210px] flex items-center justify-center px-3 sm:px-5 py-3 sm:py-6">
-                            <button onClick={() => handleCopy(coupon)} aria-label={`Get Tribesigns deal: ${coupon.title}`} className="w-full lg:w-auto text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block" style={{ backgroundColor: BRAND }}>
+                          <div className="w-full lg:w-[210px] flex flex-col items-center justify-center gap-3 px-3 sm:px-5 py-3 sm:py-6">
+                            <button onClick={() => handleCopy(coupon)} aria-label={`Get Tribesigns deal: ${coupon.title}`} className="w-full text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block" style={{ backgroundColor: BRAND }}>
                               Get Deal
                             </button>
+                            {coupon.code && (
+                              <button
+                                onClick={() => {
+                                  navigator.clipboard.writeText(coupon.code!);
+                                  setCopiedId(coupon.id);
+                                  setTimeout(() => setCopiedId(null), 2000);
+                                }}
+                                className="w-full border-2 border-dashed border-[#056bfa] bg-white hover:bg-blue-50 text-[#056bfa] font-extrabold text-xs sm:text-sm py-2 px-3 rounded-xl flex items-center justify-between transition-colors uppercase tracking-wider"
+                              >
+                                <span>{coupon.code}</span>
+                                <span className="flex items-center gap-1 text-[11px] uppercase">
+                                  {copiedId === coupon.id ? <><Check size={14} /><span className="text-green-600">Copied</span></> : <><Copy size={14} />Copy</>}
+                                </span>
+                              </button>
+                            )}
                           </div>
                         </div>
                       </div>
