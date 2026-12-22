@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import TribesignsCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Tribesigns Promo Code CB12: Up to 60% OFF + Extra Savings | Dec 2026";
+const TITLE = "Tribesigns Promo Code CB12: Extra 12% OFF + Up to 80% OFF | Dec 2026";
 const DESCRIPTION =
-  "Use the latest Tribesigns promo code CB12 to save on furniture and home décor, with up to 60% OFF Christmas Sale. Verified deals for Dec 2026. Shop now.";
+  "Use Tribesigns promo code CB12 to get an extra 12% OFF eligible orders, plus up to 80% OFF clearance and up to 60% OFF Christmas Sale. Verified deals for Dec 2026.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
