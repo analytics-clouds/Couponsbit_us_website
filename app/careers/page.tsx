@@ -1,118 +1,69 @@
 import type { Metadata } from "next";
 import CareersContent from "./_components/CareersContent";
 
+const PAGE_URL = "https://www.couponsbit.us/careers";
+const TITLE = "Careers – Join the Couponsbit Team";
+// TODO: "open positions" tabhi likh jab real opening ho
+const DESCRIPTION =
+  "Join the Couponsbit team. Learn about working with us on our coupon and deals website for US shoppers.";
+// TODO: file ka naam (Career.webp) aur size (1200x630) check kar, naam case-sensitive hota hai
+const OG_IMAGE = "https://www.couponsbit.us/Career.webp";
+
 export const metadata: Metadata = {
-  title: "Careers – Join the Couponsbit Team",
-  description:
-    "Join the Couponsbit team and help millions of shoppers save money. View open positions and grow with a fast-moving coupon platform.",
+  title: TITLE,
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/careers",
-    languages: {
-      "en-US": "https://www.couponsbit.us/careers",
-      "x-default": "https://www.couponsbit.us/careers",
-    },
+    canonical: PAGE_URL,
   },
 
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/careers",
-    title: "Careers – Join the Couponsbit Team",
-    description:
-      "Join the Couponsbit team and help millions of shoppers save money. View open positions and grow with a fast-moving coupon platform.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [
-      {
-        url: "https://www.couponsbit.us/Career.webp",
-        width: 1200,
-        height: 630,
-        alt: "Careers – Join the Couponsbit Team",
-      },
-    ],
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: TITLE }],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Careers – Join the Couponsbit Team",
-    description:
-      "Join the Couponsbit team and help millions of shoppers save money. View open positions and grow with a fast-moving coupon platform.",
-    images: ["https://www.couponsbit.us/Career.webp"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  // Geo meta: Google ignore karta hai, harmless hai
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain
 const careersSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://www.couponsbit.us/careers#webpage",
-      url: "https://www.couponsbit.us/careers",
-      name: "Careers – Join the Couponsbit Team",
-      description:
-        "Join the Couponsbit team and help millions of shoppers save money. View open positions and grow with a fast-moving coupon platform.",
+      "@id": `${PAGE_URL}#webpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      breadcrumb: {
-        "@id": "https://www.couponsbit.us/careers#breadcrumb",
-      },
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-        areaServed: "US",
-      },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/careers#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.couponsbit.us",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Careers",
-          item: "https://www.couponsbit.us/careers",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
+        { "@type": "ListItem", position: 2, name: "Careers", item: PAGE_URL },
       ],
     },
   ],
@@ -124,7 +75,7 @@ export default function CareersPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(careersSchema),
+          __html: JSON.stringify(careersSchema).replace(/</g, "\\u003c"),
         }}
       />
       <CareersContent />

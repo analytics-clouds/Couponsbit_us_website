@@ -1,7 +1,6 @@
-import { Suspense } from "react";
+﻿import { Suspense } from "react";
 import type { Metadata } from "next";
 import SaksFifthAvenueCouponsContent from "./_components/StoreCouponsContent";
-import { SAKS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -77,54 +76,6 @@ const saksFifthAvenueSchema = {
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/saks-fifth-avenue-discount-code#breadcrumb" },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/saks-fifth-avenue-discount-code#offerlist",
-      name: "Saks Fifth Avenue Discount Codes & Promo Codes",
-      description: "Latest Saks Fifth Avenue discount codes and luxury fashion offers.",
-      url: "https://www.couponsbit.us/stores/saks-fifth-avenue-discount-code",
-      numberOfItems: SAKS_COUPONS.length,
-      itemListElement: SAKS_COUPONS.map((o, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: o.title,
-          description: o.description,
-          url: "https://www.couponsbit.us/stores/saks-fifth-avenue-discount-code#" + o.id,
-          priceCurrency: "USD",
-          availability: "https://schema.org/InStock",
-          seller: { "@type": "Organization", name: "Saks Fifth Avenue", url: "https://www.saksfifthavenue.com" },
-        },
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.saksfifthavenue.com/#brand",
-      name: "Saks Fifth Avenue",
-      url: "https://www.saksfifthavenue.com",
     },
 
     {

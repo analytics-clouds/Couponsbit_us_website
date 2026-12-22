@@ -1,7 +1,6 @@
-import { Suspense } from "react";
+﻿import { Suspense } from "react";
 import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
-import { KINGUIN_COUPONS } from "./_components/offers";
 
 const TITLE = "Kinguin Discount Code: Get up to 97% Off | Dec 2026";
 const DESCRIPTION = "Save up to 97% with the latest Kinguin discount code. Shop verified deals on PC games, gift cards, software, and digital keys with instant delivery this Dec 2026.";
@@ -65,33 +64,10 @@ export const metadata: Metadata = {
 };
 
 export default function KinguinPage() {
-  const storeOffers = KINGUIN_COUPONS.map((coupon, idx) => ({
-    "@type": "Offer",
-    "@id": `https://www.couponsbit.us/stores/kinguin-discount-code#offer-${coupon.id || idx + 1}`,
-    name: coupon.title,
-    description: coupon.description,
-    priceCurrency: "USD",
-    seller: {
-      "@type": "Organization",
-      name: "Kinguin",
-      url: "https://www.kinguin.net",
-    },
-    url: coupon.affiliateUrl || "https://kinguin.sjv.io/c/4303217/3827272/50048?subId1=1015",
-    validThrough: "2026-12-31",
-    availability: "https://schema.org/InStock",
-    category: "Gaming & Software",
-  }));
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://www.couponsbit.us/stores/kinguin-discount-code#brand",
-        name: "Kinguin",
-        url: "https://www.kinguin.net",
-        logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494079/kinguin-coupon-code_ugjj9s.jpg",
-      },
       {
         "@type": "WebPage",
         "@id": "https://www.couponsbit.us/stores/kinguin-discount-code#webpage",
@@ -128,18 +104,6 @@ export default function KinguinPage() {
               item: "https://www.couponsbit.us/stores/kinguin-discount-code",
             },
           ],
-        },
-        mainEntity: {
-          "@type": "ItemList",
-          "@id": "https://www.couponsbit.us/stores/kinguin-discount-code#itemlist",
-          name: "Kinguin Coupon Codes & Deals",
-          description: "All verified Kinguin promo codes, game key discounts, and digital deals for December 2026.",
-          numberOfItems: KINGUIN_COUPONS.length,
-          itemListElement: storeOffers.map((offer, index) => ({
-            "@type": "ListItem",
-            position: index + 1,
-            item: offer,
-          })),
         },
       },
       {

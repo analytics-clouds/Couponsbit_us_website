@@ -69,7 +69,6 @@ const lycaSchema = {
         "Get the latest Lyca Mobile Discount Code and Lyca Mobile Promo Code for December 2026. Save 50% OFF mobile plans plus an extra 10% OFF with code LYCA10.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-12-02",
       dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

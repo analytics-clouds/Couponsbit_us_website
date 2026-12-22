@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import AporroCouponsContent from "./_components/StoreCouponsContent";
-import { APORRO_COUPONS } from "./_components/offers";
 
 const TITLE = "Aporro Promo Code: 45% Off + $50 off on welcome order | Dec 2026";
 const DESCRIPTION = "Use the latest Aporro promo code and discount code to get $50 off your first order plus 45% off select jewellery. Verified offers for Dec 2026.";
@@ -75,56 +74,9 @@ const aporroSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/aporro-discount-code#breadcrumb" },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/aporro-discount-code#offerlist",
-      name: "Aporro Discount Codes & Coupon Codes",
-      description: "Latest Aporro discount codes and offers for chains, pendants, earrings, bracelets and rings.",
-      url: "https://www.couponsbit.us/stores/aporro-discount-code",
-      numberOfItems: APORRO_COUPONS.length,
-      itemListElement: APORRO_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: "https://www.couponsbit.us/stores/aporro-discount-code",
-          seller: { "@type": "Organization", name: "Aporro", url: "https://www.aporro.com" },
-        },
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/aporro-discount-code#brand",
-      name: "Aporro",
-      url: "https://www.aporro.com",
     },
 
     {

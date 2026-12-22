@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import MacysCouponsContent from "./_components/StoreCouponsContent";
-import { MACYS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -75,51 +74,14 @@ const macysSchema = {
         "Save with a Macy’s Promo Code or Macy’s Discount Code to get up to 60% off the Big Home Event and 75% off Diamond Sale jewelry. Verified Dec 2026. ",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/macys-promo-code#breadcrumb" },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/macys-promo-code#offerlist",
-      name: "Macy's Promo Codes & Coupon Codes",
-      description: "Latest Macy's promo codes and offers across apparel, beauty, home and accessories.",
-      url: "https://www.couponsbit.us/stores/macys-promo-code",
-      numberOfItems: MACYS_COUPONS.length,
-      itemListElement: MACYS_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: { "@type": "Offer", name: c.title, description: c.description, url: "https://www.couponsbit.us/stores/macys-promo-code", seller: { "@type": "Organization", name: "Macy's", url: "https://www.macys.com" } },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/macys-promo-code#brand",
-      name: "Macy's",
-      url: "https://www.macys.com",
-    },
 
     {
       "@type": "BreadcrumbList",

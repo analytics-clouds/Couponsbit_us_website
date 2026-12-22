@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import SamsungCouponsContent from "./_components/StoreCouponsContent";
-import { SAMSUNG_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -59,15 +58,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const storeOffers = SAMSUNG_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Samsung ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/samsung-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Samsung", url: "https://www.samsung.com" },
-}));
 
 const samsungSchema = {
   "@context": "https://schema.org",
@@ -84,47 +74,6 @@ const samsungSchema = {
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/samsung-promo-code#breadcrumb" },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/samsung-promo-code#offerlist",
-      name: "Samsung Promo Codes & Coupon Codes",
-      description: "Latest Samsung promo codes and offers on Galaxy phones, TVs and appliances.",
-      url: "https://www.couponsbit.us/stores/samsung-promo-code",
-      numberOfItems: SAMSUNG_COUPONS.length,
-      itemListElement: storeOffers.map((offer, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/samsung-promo-code#brand",
-      name: "Samsung",
-      url: "https://www.samsung.com",
-      sameAs: ["https://en.wikipedia.org/wiki/Samsung_Electronics"],
     },
 
     {

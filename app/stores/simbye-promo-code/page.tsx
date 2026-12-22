@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import SimbyeCouponsContent from "./_components/StoreCouponsContent";
-import { SIMBYE_COUPONS } from "./_components/offers";
 
 const TITLE = "Simbye Promo Code: Up to 35% Off eSIM Plans | Dec 2026";
 const DESCRIPTION =
@@ -57,20 +56,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const simbyeOffers = SIMBYE_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Simbye ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/simbye-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "Simbye",
-    url: "https://simbye.com",
-  },
-}));
-
 const simbyeSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -88,59 +73,6 @@ const simbyeSchema = {
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/simbye-promo-code#breadcrumb",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/simbye-promo-code#brand",
-      name: "Simbye",
-      url: "https://simbye.com",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/simbye-promo-code#offerlist",
-      name: "Simbye Promo Codes & Discount Codes",
-      description:
-        "Latest verified Simbye promo codes, discount codes and deals on travel eSIM plans for 190+ countries.",
-      url: "https://www.couponsbit.us/stores/simbye-promo-code",
-      numberOfItems: SIMBYE_COUPONS.length,
-      itemListElement: simbyeOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

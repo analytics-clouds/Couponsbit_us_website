@@ -1,6 +1,5 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import dynamic from "next/dynamic";
-import { CHRISTMAS_OFFERS } from "./_components/offers";
 
 const ChristmasOffersContent = dynamic(
   () => import("./_components/ChristmasOffersContent")
@@ -60,19 +59,6 @@ export const metadata: Metadata = {
   },
 };
 
-const christmasOffersSchema = CHRISTMAS_OFFERS.map((offer) => ({
-  "@type": "Offer",
-  name: offer.title,
-  description: offer.description,
-  url: `https://www.couponsbit.us/christmas-offers#${offer.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: offer.storeName,
-  },
-}));
-
 const pageSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -94,19 +80,6 @@ const pageSchema = {
       breadcrumb: {
         "@id": "https://www.couponsbit.us/christmas-offers#breadcrumb",
       },
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/christmas-offers#offerlist",
-      name: "Top Christmas Offers & Holiday Deals 2026",
-      description: DESCRIPTION,
-      url: "https://www.couponsbit.us/christmas-offers",
-      numberOfItems: CHRISTMAS_OFFERS.length,
-      itemListElement: christmasOffersSchema.map((item, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item,
-      })),
     },
     {
       "@type": "BreadcrumbList",

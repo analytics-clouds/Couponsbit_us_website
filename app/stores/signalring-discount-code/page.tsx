@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import SignalRingCouponsContent from "./_components/StoreCouponsContent";
 
@@ -74,7 +74,6 @@ const signalRingSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-11-01",
       dateModified: "2026-12-21",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/signalring-discount-code#breadcrumb" },

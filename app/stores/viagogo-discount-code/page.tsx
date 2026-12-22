@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import ViaggogoCouponsContent from "./_components/StoreCouponsContent";
 
@@ -68,7 +68,6 @@ const viagogoSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-11-01",
       dateModified: "2026-11-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

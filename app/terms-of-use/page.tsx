@@ -1,123 +1,67 @@
 import type { Metadata } from "next";
 import TermsOfUseContent from "./_components/TermsOfUseContent";
 
+const PAGE_URL = "https://www.couponsbit.us/terms-of-use";
+const TITLE = "Terms of Use | Couponsbit";
+const DESCRIPTION =
+  "Read the Couponsbit Terms of Use before using our coupon and deals website, including how our promo codes, discount codes and affiliate links work.";
+const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
+
 export const metadata: Metadata = {
-  title: "Couponsbit Terms & Conditions | Best Coupon Site Online",
-  description:
-    "Read Couponsbit Terms and Conditions before using our platform. As the best coupon site online, we provide verified deals, promo codes, and user guidelines.",
+  title: TITLE,
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/terms-of-use",
-    languages: {
-      "en-US": "https://www.couponsbit.us/terms-of-use",
-      "x-default": "https://www.couponsbit.us/terms-of-use",
-    },
+    canonical: PAGE_URL,
   },
 
-  // ✅ Open Graph
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/terms-of-use",
-    title: "Couponsbit Terms & Conditions | Best Coupon Site Online",
-    description:
-      "Read Couponsbit Terms and Conditions before using our platform. As the best coupon site online, we provide verified deals, promo codes, and user guidelines.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [
-      {
-        url: "https://www.couponsbit.us/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Couponsbit Terms & Conditions – Best Coupon Site Online",
-      },
-    ],
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Couponsbit Terms of Use" }],
   },
 
-  // ✅ Twitter Card
   twitter: {
     card: "summary_large_image",
-    title: "Couponsbit Terms & Conditions | Best Coupon Site Online",
-    description:
-      "Read Couponsbit Terms and Conditions before using our platform. As the best coupon site online, we provide verified deals, promo codes, and user guidelines.",
-    images: ["https://www.couponsbit.us/og-image.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
-  // ✅ Robots
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  // Geo meta: Google ignore karta hai, harmless hai
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-// ✅ JSON-LD Schema
+// WebSite aur Organization layout.tsx me hain
 const termsOfUseSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://www.couponsbit.us/terms-of-use#webpage",
-      url: "https://www.couponsbit.us/terms-of-use",
-      name: "Couponsbit Terms & Conditions | Best Coupon Site Online",
-      description:
-        "Read Couponsbit Terms and Conditions before using our platform. As the best coupon site online, we provide verified deals, promo codes, and user guidelines.",
+      "@id": `${PAGE_URL}#webpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      breadcrumb: {
-        "@id": "https://www.couponsbit.us/terms-of-use#breadcrumb",
-      },
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is the best coupon site online offering verified promo codes and deals for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/terms-of-use#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.couponsbit.us",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Terms of Use",
-          item: "https://www.couponsbit.us/terms-of-use",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
+        { "@type": "ListItem", position: 2, name: "Terms of Use", item: PAGE_URL },
       ],
     },
   ],
@@ -129,7 +73,7 @@ export default function TermsOfUsePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(termsOfUseSchema),
+          __html: JSON.stringify(termsOfUseSchema).replace(/</g, "\\u003c"),
         }}
       />
       <TermsOfUseContent />

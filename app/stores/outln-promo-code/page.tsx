@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import OutlnCouponsContent from "./_components/StoreCouponsContent";
-import { OUTLN_COUPONS } from "./_components/offers";
 
 const TITLE = "OutIn Promo Code: 29% Off Christmas Gift Sets | Dec 2026";
 const DESCRIPTION =
@@ -61,16 +60,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const outlnOffers = OUTLN_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Outln ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/outln-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Outln", url: "https://www.outln.com/" },
-}));
-
 const outlnSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -88,59 +77,6 @@ const outlnSchema = {
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/outln-promo-code#breadcrumb",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/outln-promo-code#brand",
-      name: "Outln",
-      url: "https://www.outln.com/",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/outln-promo-code#offerlist",
-      name: "Outln Promo Codes & Discount Offers",
-      description:
-        "Use verified Outln deals to save up to 30% off sitewide, get free shipping on selected orders, and explore seasonal fashion discounts. Updated December 2026.",
-      url: "https://www.couponsbit.us/stores/outln-promo-code",
-      numberOfItems: OUTLN_COUPONS.length,
-      itemListElement: outlnOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

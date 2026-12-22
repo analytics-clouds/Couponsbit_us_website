@@ -2,147 +2,92 @@ import type { Metadata } from "next";
 import StoresPageContent from "./_components/StoresPageContent";
 import { allStores } from "@/lib/stores-data";
 
+const URL = "https://www.couponsbit.us/stores";
+// Primary: promo code | Secondary: discount code
+const TITLE = "Promo Codes & Discount Codes for All Stores | Couponsbit";
+const DESCRIPTION = `Browse promo codes and discount codes for ${allStores.length} online stores. Find deals across fashion, travel, electronics, software and more.`;
+const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
+
+// TODO: ek store ka id print kar ke check kar ki slug poora hai ya nahi
+// (sitemap me URL aise hain: /stores/helium10-discount-code)
+const storeUrl = (id: string) => `https://www.couponsbit.us/stores/${id}`;
+
 export const metadata: Metadata = {
-  title: {
-    absolute: "Coupon Codes for All Stores – Verified Promo Codes 2026",
-  },
-  description:
-    "Browse verified coupon codes & promo codes for 200+ top online stores. Find the best deals and discounts across fashion, travel, electronics, beauty & more.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/stores",
-    languages: {
-      "en-US": "https://www.couponsbit.us/stores",
-      "x-default": "https://www.couponsbit.us/stores",
-    },
+    canonical: URL,
   },
 
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/stores",
-    title: "Coupon Codes for All Stores – Verified Promo Codes 2026",
-    description:
-      "Browse verified coupon codes & promo codes for 200+ top online stores. Find the best deals and discounts across fashion, travel, electronics, beauty & more.",
+    url: URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
       {
-        url: "https://www.couponsbit.us/og-image.png",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Coupon Codes for All Stores – Couponsbit",
+        alt: "Promo codes and discount codes for all stores – Couponsbit",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Coupon Codes for All Stores – Verified Promo Codes 2026",
-    description:
-      "Browse verified coupon codes & promo codes for 200+ top online stores. Find the best deals and discounts across fashion, travel, electronics, beauty & more.",
-    images: ["https://www.couponsbit.us/og-image.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  // Geo meta: Google ignore karta hai, harmless hai
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain (areaServed: United States bhi wahin hai)
 const storesPageSchema = {
   "@context": "https://schema.org",
   "@graph": [
-    // ✅ CollectionPage — correct type for a listing/directory page
     {
       "@type": "CollectionPage",
-      "@id": "https://www.couponsbit.us/stores#webpage",
-      url: "https://www.couponsbit.us/stores",
-      name: "Coupon Codes for All Stores – Verified Promo Codes 2026",
-      description:
-        "Browse verified coupon codes & promo codes for 200+ top online stores. Find the best deals and discounts across fashion, travel, electronics, beauty & more.",
+      "@id": `${URL}#webpage`,
+      url: URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      breadcrumb: {
-        "@id": "https://www.couponsbit.us/stores#breadcrumb",
-      },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
+      breadcrumb: { "@id": `${URL}#breadcrumb` },
+      mainEntity: { "@id": `${URL}#storelist` },
     },
-
-    // ✅ ItemList — tells Google this page contains a directory of stores
     {
       "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores#storelist",
-      name: "All Stores – Coupon Codes & Promo Codes",
-      description:
-        "A complete directory of 200+ top online stores with verified coupon codes, promo codes and deals.",
-      url: "https://www.couponsbit.us/stores",
+      "@id": `${URL}#storelist`,
+      name: "All Stores – Promo Codes & Discount Codes",
       numberOfItems: allStores.length,
       itemListOrder: "https://schema.org/ItemListUnordered",
       itemListElement: allStores.map((store, i) => ({
         "@type": "ListItem",
         position: i + 1,
-        item: {
-          "@type": "WebPage",
-          name: `${store.name} Discount Codes`,
-          url: `https://www.couponsbit.us/stores/${store.id}`,
-        },
+        name: `${store.name} Promo Codes`,
+        url: storeUrl(store.id),
       })),
     },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
-
-    // ✅ 2-level BreadcrumbList — Home → Stores (no 3rd level, this IS the listing)
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/stores#breadcrumb",
+      "@id": `${URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.couponsbit.us",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "All Stores",
-          item: "https://www.couponsbit.us/stores",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
+        { "@type": "ListItem", position: 2, name: "All Stores", item: URL },
       ],
     },
   ],
@@ -154,7 +99,7 @@ export default function StoresPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(storesPageSchema),
+          __html: JSON.stringify(storesPageSchema).replace(/</g, "\\u003c"),
         }}
       />
       <StoresPageContent />

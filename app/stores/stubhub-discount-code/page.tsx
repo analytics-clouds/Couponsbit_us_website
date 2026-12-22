@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import StubHubCouponsContent from "./_components/StoreCouponsContent";
 
@@ -67,7 +67,6 @@ const stubHubSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-12-02",
       dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

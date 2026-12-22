@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import TplinkCouponsContent from "./_components/StoreCouponsContent";
-import { TPLINK_COUPONS } from "./_components/offers";
 
 const TITLE = "TP-Link Promo Code: Up to 50% OFF Smart Devices | Dec 2026";
 const DESCRIPTION =
@@ -65,22 +64,6 @@ export const metadata: Metadata = {
   },
 };
 
-const storeOffers = TPLINK_COUPONS.map((coupon, index) => ({
-  "@type": "ListItem",
-  position: index + 1,
-  item: {
-    "@type": "Offer",
-    name: coupon.title,
-    description: coupon.description,
-    url: CANONICAL,
-    seller: {
-      "@id": `${CANONICAL}#brand`,
-    },
-    priceCurrency: "USD",
-    price: "0",
-    ...(coupon.validTill && { validThrough: coupon.validTill }),
-  },
-}));
 
 const tplinkSchema = {
   "@context": "https://schema.org",
@@ -96,42 +79,6 @@ const tplinkSchema = {
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": `${CANONICAL}#brand`,
-      name: "TP-Link",
-      url: "https://www.tp-link.com/us",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": `${CANONICAL}#offerlist`,
-      name: "TP-Link Promo Codes & Coupon Codes",
-      description: "Latest TP-Link promo codes and offers for routers, mesh WiFi and smart home devices.",
-      url: CANONICAL,
-      numberOfItems: TPLINK_COUPONS.length,
-      itemListElement: storeOffers,
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
     },
 
     {

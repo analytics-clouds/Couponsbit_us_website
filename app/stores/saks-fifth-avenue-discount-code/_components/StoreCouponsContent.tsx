@@ -117,9 +117,7 @@ export default function SaksFifthAvenueCouponsContent() {
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
                   <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
-                    <div className="w-full h-full bg-gradient-to-br from-[#1a1a1a] via-[#2a2a2a] to-[#111111] flex items-center justify-center">
-                      <Image src="https://res.cloudinary.com/couponsbit/image/upload/v1793688836/saks-fifth-avenue_senmoo.webp" alt="Saks Fifth Avenue Discount Code" width={280} height={120} className="max-h-32 w-auto object-contain filter brightness-0 invert" fetchPriority="high" />
-                    </div>
+                    <Image src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797917524/saksfifthavenne-promo-code.webp" alt="Saks Fifth Avenue Discount Code" fill className="object-cover" fetchPriority="high" />
                   </a>
                 </div>
               </div>

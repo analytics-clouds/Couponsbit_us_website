@@ -1,8 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Home, Search, Tag, ArrowRight } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
+
+export const metadata: Metadata = {
+  title: "Page Not Found",
+  robots: { index: false, follow: true },
+};
 
 export default function NotFound() {
   return (
@@ -19,11 +25,11 @@ export default function NotFound() {
             <h1 className="text-white font-black text-7xl md:text-9xl mb-4 leading-none">404</h1>
 
             <h2 className="text-white font-extrabold text-2xl md:text-4xl mb-4">
-              Oops! This Deal Has Expired
+              Page Not Found
             </h2>
 
             <p className="text-white/80 text-base md:text-lg max-w-xl mx-auto mb-12 leading-relaxed">
-              The page you are looking for does not exist or may have been moved. Do not worry, there are plenty of verified coupons and deals waiting for you on the homepage.
+              The page you are looking for does not exist or may have been moved. Try the homepage or browse our stores and deals below.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -59,10 +65,11 @@ export default function NotFound() {
               <p className="text-gray-500">Here are some helpful links to get you back on track</p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-6">
               {[
                 { href: "/", label: "Homepage", icon: Home },
                 { href: "/stores", label: "All Stores", icon: Search },
+                { href: "/categories", label: "Categories", icon: Tag },
                 { href: "/deals", label: "Today's Deals", icon: Tag },
                 { href: "/contact", label: "Contact Us", icon: ArrowRight },
               ].map((item) => (

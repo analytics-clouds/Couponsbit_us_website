@@ -1,6 +1,5 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import dynamic from "next/dynamic";
-import { MOTHERSDAY_OFFERS } from "./_components/offers";
 
 const MothersDayOffersContent = dynamic(
   () => import("./_components/MothersDayOffersContent")
@@ -60,19 +59,6 @@ export const metadata: Metadata = {
   },
 };
 
-const mothersDayOffersSchema = MOTHERSDAY_OFFERS.map((offer) => ({
-  "@type": "Offer",
-  name: offer.title,
-  description: offer.description,
-  url: `https://www.couponsbit.us/mothersday-offers#${offer.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: offer.storeName,
-  },
-}));
-
 const pageSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -94,19 +80,6 @@ const pageSchema = {
       breadcrumb: {
         "@id": "https://www.couponsbit.us/mothersday-offers#breadcrumb",
       },
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/mothersday-offers#offerlist",
-      name: "Top Mother's Day Offers & Gift Deals 2027",
-      description: DESCRIPTION,
-      url: "https://www.couponsbit.us/mothersday-offers",
-      numberOfItems: MOTHERSDAY_OFFERS.length,
-      itemListElement: mothersDayOffersSchema.map((item, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item,
-      })),
     },
     {
       "@type": "BreadcrumbList",

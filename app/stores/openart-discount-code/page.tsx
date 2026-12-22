@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import OpenartCouponsContent from "./_components/StoreCouponsContent";
-import { OPENART_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -60,20 +59,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const openartOffers = OPENART_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `OpenArt ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/openart-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "OpenArt",
-    url: "https://openartai.pxf.io/c/4303217/3106413/38572?subId1=1015",
-  },
-}));
-
 const openartSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -87,66 +72,11 @@ const openartSchema = {
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       dateModified: "2026-12-02",
-      speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/openart-discount-code#breadcrumb",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/openart-discount-code#brand",
-      name: "OpenArt",
-      url: "https://openart.ai",
-      sameAs: ["https://www.facebook.com/openartai", "https://twitter.com/openartai"],
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/openart-discount-code#offerlist",
-      name: "Openart.AI Coupon Codes & Promo Codes",
-      description:
-        "Get the latest OpenArt Discount Code and OpenArt Promo Code for December 2026. Save up to 27% OFF annual plans or subscribe from just $14/month with verified offers.",
-      url: "https://www.couponsbit.us/stores/openart-discount-code",
-      numberOfItems: OPENART_COUPONS.length,
-      itemListElement: openartOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import PhilipsCouponsContent from "./_components/StoreCouponsContent";
-import { PHILIPS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -81,70 +80,9 @@ const philipsSchema = {
       },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/philips-discount-code#offerlist",
-      name: "Philips Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Philips coupon codes, promo codes and discount codes.",
-      url: "https://www.couponsbit.us/stores/philips-discount-code",
-      numberOfItems: PHILIPS_COUPONS.length,
-      itemListElement: PHILIPS_COUPONS.map((o, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: o.title,
-          description: o.description,
-          url: "https://www.couponsbit.us/stores/philips-discount-code",
-          priceCurrency: "USD",
-          availability: "https://schema.org/InStock",
-          seller: {
-            "@type": "Organization",
-            name: "Philips",
-            url: "https://www.usa.philips.com",
-          },
-        },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/philips-discount-code#brand",
-      name: "Philips",
-      url: "https://www.usa.philips.com",
-    },
 
     {
       "@type": "BreadcrumbList",

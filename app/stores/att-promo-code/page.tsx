@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import ATTCouponsContent from "./_components/StoreCouponsContent";
-import { ATT_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -56,15 +55,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const storeOffers = ATT_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `AT&T ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/att-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "AT&T", url: "https://www.att.com" },
-}));
 
 const attSchema = {
   "@context": "https://schema.org",
@@ -78,51 +68,9 @@ const attSchema = {
         "Save with AT&T Promo Code offers featuring $1,900 off Galaxy Z Fold8 Ultra and $1,200 off iPhone 18 Pro Max. Get a verified AT&T Discount Code Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-06-15",
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/att-promo-code#breadcrumb" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/att-promo-code#brand",
-      name: "AT&T",
-      url: "https://www.att.com",
-      sameAs: ["https://www.facebook.com/ATT", "https://twitter.com/ATT"],
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/att-promo-code#offerlist",
-      name: "AT&T Promo Codes & Coupon Codes",
-      description: "Latest AT&T promo codes and offers on wireless plans and devices.",
-      url: "https://www.couponsbit.us/stores/att-promo-code",
-      numberOfItems: ATT_COUPONS.length,
-      itemListElement: storeOffers.map((offer, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
     },
 
     {

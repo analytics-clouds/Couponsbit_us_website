@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import OmanAirCouponsContent from "./_components/StoreCouponsContent";
-import { OMAN_AIR_COUPONS } from "./_components/offers";
 
 const TITLE = "Oman Air Promo Code: 50% Off Oman Air Pass | Dec 2026";
 const DESCRIPTION =
@@ -65,23 +64,6 @@ export const metadata: Metadata = {
   },
 };
 
-const storeOffers = OMAN_AIR_COUPONS.map((coupon, index) => ({
-  "@type": "ListItem",
-  position: index + 1,
-  item: {
-    "@type": "Offer",
-    name: coupon.title,
-    description: coupon.description,
-    url: "https://www.couponsbit.us/stores/oman-air-discount-code",
-    priceCurrency: "USD",
-    availability: "https://schema.org/InStock",
-    seller: {
-      "@type": "Organization",
-      name: "Oman Air",
-      url: "https://www.omanair.com",
-    },
-  },
-}));
 
 const omanAirSchema = {
   "@context": "https://schema.org",
@@ -103,57 +85,9 @@ const omanAirSchema = {
       },
     },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/oman-air-discount-code#brand",
-      name: "Oman Air",
-      url: "https://www.omanair.com",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1784699425/oman-air-logo_ozwu2c.webp",
-      },
-    },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/oman-air-discount-code#offerlist",
-      name: "Oman Air Coupon Codes & Promo Codes",
-      description: "Latest verified Oman Air coupon codes, promo codes and discount codes.",
-      url: "https://www.couponsbit.us/stores/oman-air-discount-code",
-      numberOfItems: OMAN_AIR_COUPONS.length,
-      itemListElement: storeOffers,
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
     {
       "@type": "BreadcrumbList",

@@ -20,6 +20,11 @@ import {
   Mail,
   ShieldCheck,
   Calendar,
+
+
+
+
+  
   AlertTriangle,
   BadgeCheck,
   Tag,
@@ -161,26 +166,6 @@ export default function StoresPageContent() {
                 )}
               </div>
 
-              {/* Stat Badges */}
-              <div className="flex flex-wrap gap-2.5 mt-8">
-                {[
-                  { label: "2,000+ Stores", icon: Store, bg: "bg-teal-50 text-[#0344b0]" },
-                  { label: "15,000+ Coupons & Deals", icon: Ticket, bg: "bg-blue-50 text-blue-700" },
-                  { label: "500K+ Happy Shoppers", icon: Users, bg: "bg-purple-50 text-purple-700" },
-                  { label: "100% Verified Stores", icon: CheckCircle, bg: "bg-emerald-50 text-emerald-700" }
-                ].map((stat, idx) => (
-                  <div 
-                    key={idx} 
-                    className={cn(
-                      "flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-black tracking-wide shadow-sm font-sans uppercase border border-transparent hover:border-gray-200 transition-colors",
-                      stat.bg
-                    )}
-                  >
-                    <stat.icon className="w-3.5 h-3.5" />
-                    <span>{stat.label}</span>
-                  </div>
-                ))}
-              </div>
             </div>
 
             {/* Right side — Decorative Illustration */}

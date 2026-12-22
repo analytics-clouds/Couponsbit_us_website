@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import CarilohaCouponsContent from "./_components/StoreCouponsContent";
-import { CARILOHA_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -56,19 +55,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const carilohaOffers = CARILOHA_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Cariloha ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/cariloha-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "Cariloha",
-    url: "https://cariloha.pxf.io/c/6434050/1117073/14163?subId1=1015",
-  },
-}));
 
 const carilohaSchema = {
   "@context": "https://schema.org",
@@ -92,59 +78,9 @@ const carilohaSchema = {
       },
     },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/cariloha-discount-code#brand",
-      name: "Cariloha",
-      url: "https://www.cariloha.com",
-      sameAs: ["https://www.facebook.com/cariloha", "https://www.instagram.com/cariloha"],
-    },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/cariloha-discount-code#offerlist",
-      name: "Cariloha Coupon Codes & Promo Codes",
-      description:
-        "Get the latest Cariloha Discount Code and Cariloha Promo Code for December 2026. Save up to 50% OFF, enjoy free shipping over $100, and shop premium bamboo bedding.",
-      url: "https://www.couponsbit.us/stores/cariloha-discount-code",
-      numberOfItems: CARILOHA_COUPONS.length,
-      itemListElement: carilohaOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
     {
       "@type": "BreadcrumbList",

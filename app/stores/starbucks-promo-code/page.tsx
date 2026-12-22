@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import StarbucksCouponsContent from "./_components/StoreCouponsContent";
-import { STARBUCKS_COUPONS } from "./_components/offers";
 
 const TITLE = "Starbucks Promo Code: Up to 50% Off Selected Items | Dec 2026";
 const DESCRIPTION =
@@ -57,20 +56,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const starbucksOffers = STARBUCKS_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Starbucks ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/starbucks-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "Starbucks",
-    url: "https://www.starbucks.com",
-  },
-}));
-
 const starbucksSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -88,59 +73,6 @@ const starbucksSchema = {
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/starbucks-promo-code#breadcrumb",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/starbucks-promo-code#brand",
-      name: "Starbucks",
-      url: "https://www.starbucks.com",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/starbucks-promo-code#offerlist",
-      name: "Starbucks Promo Codes & Discount Codes",
-      description:
-        "Latest verified Starbucks promo codes, discount codes and Rewards deals on drinks, food, and gift cards.",
-      url: "https://www.couponsbit.us/stores/starbucks-promo-code",
-      numberOfItems: STARBUCKS_COUPONS.length,
-      itemListElement: starbucksOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

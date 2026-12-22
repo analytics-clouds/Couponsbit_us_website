@@ -1,6 +1,5 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import dynamic from "next/dynamic";
-import { VALENTINESDAY_OFFERS } from "./_components/offers";
 
 const ValentinesDayOffersContent = dynamic(
   () => import("./_components/ValentinesDayOffersContent")
@@ -60,19 +59,6 @@ export const metadata: Metadata = {
   },
 };
 
-const valentinesDayOffersSchema = VALENTINESDAY_OFFERS.map((offer) => ({
-  "@type": "Offer",
-  name: offer.title,
-  description: offer.description,
-  url: `https://www.couponsbit.us/valentinesday-offers#${offer.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: offer.storeName,
-  },
-}));
-
 const pageSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -94,19 +80,6 @@ const pageSchema = {
       breadcrumb: {
         "@id": "https://www.couponsbit.us/valentinesday-offers#breadcrumb",
       },
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/valentinesday-offers#offerlist",
-      name: "Top Valentine's Day Offers & Romantic Deals 2027",
-      description: DESCRIPTION,
-      url: "https://www.couponsbit.us/valentinesday-offers",
-      numberOfItems: VALENTINESDAY_OFFERS.length,
-      itemListElement: valentinesDayOffersSchema.map((item, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item,
-      })),
     },
     {
       "@type": "BreadcrumbList",

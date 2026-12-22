@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import TrainPalCouponsContent from "./_components/StoreCouponsContent";
-import { TRAINPAL_COUPONS } from "./_components/offers";
 
 const TITLE = "TrainPal Discount Code: Get 50% OFF + 1/3 OFF | Dec 2026";
 const DESCRIPTION =
@@ -61,16 +60,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const trainpalOffers = TRAINPAL_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `TrainPal ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/trainpal-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "TrainPal", url: "https://www.mytrainpal.com/" },
-}));
-
 const trainpalSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -88,58 +77,6 @@ const trainpalSchema = {
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/trainpal-discount-code#breadcrumb",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/trainpal-discount-code#brand",
-      name: "TrainPal",
-      url: "https://www.mytrainpal.com/",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/trainpal-discount-code#offerlist",
-      name: "TrainPal Coupon Codes & Promo Codes",
-      description: DESCRIPTION,
-      url: "https://www.couponsbit.us/stores/trainpal-discount-code",
-      numberOfItems: TRAINPAL_COUPONS.length,
-      itemListElement: trainpalOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

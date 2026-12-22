@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import TheAyurvedaExperienceCouponsContent from "./_components/StoreCouponsContent";
-import { AYURVEDA_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -75,54 +74,6 @@ const theAyurvedaExperienceSchema = {
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code#breadcrumb" },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code#offerlist",
-      name: "The Ayurveda Experience Discount Codes & Coupon Codes",
-      description: "Latest The Ayurveda Experience discount codes and offers for Ayurvedic hair, skin and wellness products.",
-      url: "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code",
-      numberOfItems: AYURVEDA_COUPONS.length,
-      itemListElement: AYURVEDA_COUPONS.map((o, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: o.title,
-          description: o.description,
-          url: "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code",
-          priceCurrency: "USD",
-          availability: "https://schema.org/InStock",
-          seller: { "@type": "Organization", name: "The Ayurveda Experience", url: "https://theayurvedaexperience.com" },
-        },
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code#brand",
-      name: "The Ayurveda Experience",
-      url: "https://theayurvedaexperience.com",
     },
 
     {

@@ -1,6 +1,5 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
-import { PUMA_COUPONS } from "./_components/offers";
 import PumaCouponsContent from "./_components/StoreCouponsContent";
 
 const TITLE = "Puma Promo Code: 55% Off Sneakers + Extra 10% Off | Dec 2026";
@@ -49,52 +48,9 @@ const pumaSchema = {
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       dateModified: "2026-12-16",
-      datePublished: "2026-12-16",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/puma-promo-code#breadcrumb" },
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/puma-promo-code#offerlist",
-      name: "Puma Discount Codes & Promo Codes",
-      description: "Latest verified Puma promo codes, discount codes, and coupon codes.",
-      url: "https://www.couponsbit.us/stores/puma-promo-code",
-      numberOfItems: PUMA_COUPONS.length,
-      itemListElement: PUMA_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: "https://www.couponsbit.us/stores/puma-promo-code",
-          seller: { "@type": "Organization", name: "Puma", url: "https://www.puma.com" },
-        },
-      })),
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/puma-promo-code#brand",
-      name: "Puma",
-      url: "https://www.puma.com",
     },
     {
       "@type": "BreadcrumbList",

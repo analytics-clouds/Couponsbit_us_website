@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import HarborFreightCouponsContent from "./_components/StoreCouponsContent";
-import { HARBOR_FREIGHT_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -58,15 +57,6 @@ export const metadata: Metadata = {
   },
 };
 
-const storeOffers = HARBOR_FREIGHT_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Harbor Freight ${coupon.topLabel} ${coupon.mainValue}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/harbor-freight-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Harbor Freight", url: "https://www.harborfreight.com/" },
-}));
 
 const harborFreightSchema = {
   "@context": "https://schema.org",
@@ -84,39 +74,6 @@ const harborFreightSchema = {
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/harbor-freight-discount-code#breadcrumb" },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/harbor-freight-discount-code#offerlist",
-      name: "Harbor Freight Discount Codes & Coupon Codes",
-      description: "Latest Harbor Freight discount codes and offers for tools, automotive and equipment.",
-      url: "https://www.couponsbit.us/stores/harbor-freight-discount-code",
-      numberOfItems: HARBOR_FREIGHT_COUPONS.length,
-      itemListElement: storeOffers.map((offer, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
     },
 
     {

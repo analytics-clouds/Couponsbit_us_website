@@ -1,17 +1,7 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import SubwayCouponsContent from "./_components/StoreCouponsContent";
-import { SUBWAY_COUPONS } from "./_components/offers";
 
-const storeOffers = SUBWAY_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: coupon.title,
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/subway-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Subway", url: "https://subway.in/" },
-}));
 
 export const metadata: Metadata = {
   title: {
@@ -84,39 +74,6 @@ const subwaySchema = {
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/subway-discount-code#breadcrumb" },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/subway-discount-code#offerlist",
-      name: "Subway Discount Codes & Coupon Codes",
-      description: "Latest Subway discount codes and offers for sandwiches, wraps, salads and combos.",
-      url: "https://www.couponsbit.us/stores/subway-discount-code",
-      numberOfItems: SUBWAY_COUPONS.length,
-      itemListElement: storeOffers.map((offer, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
     },
 
     {

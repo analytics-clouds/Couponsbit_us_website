@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import ValvolineCouponsContent from "./_components/StoreCouponsContent";
-import { VALVOLINE_COUPONS } from "./_components/offers";
 
 const TITLE = "Valvoline Promo Code: Get 50% Off + $15 Off | Dec 2026";
 const DESCRIPTION = "Use a Valvoline Promo Code and Valvoline Discount Code to get up to 50% off services plus $15 off an oil change. Verified Dec 2026. Save now.";
@@ -75,57 +74,14 @@ const valvolineSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/valvoline-discount-code#breadcrumb" },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/valvoline-discount-code#offerlist",
-      name: "Valvoline Discount Codes & Coupon Codes",
-      description: "Latest Valvoline discount codes and offers for oil changes, motor oil and fluid services.",
-      url: "https://www.couponsbit.us/stores/valvoline-discount-code",
-      numberOfItems: VALVOLINE_COUPONS.length,
-      itemListElement: VALVOLINE_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: "https://www.couponsbit.us/stores/valvoline-discount-code",
-          seller: { "@type": "Organization", name: "Valvoline", url: "https://www.valvoline.com" },
-        },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/valvoline-discount-code#brand",
-      name: "Valvoline",
-      url: "https://www.valvoline.com",
-    },
 
     {
       "@type": "BreadcrumbList",

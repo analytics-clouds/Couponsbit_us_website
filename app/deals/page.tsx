@@ -1,134 +1,75 @@
 import type { Metadata } from "next";
 import DealsPageContent from "./_components/DealsPageContent";
 
+const PAGE_URL = "https://www.couponsbit.us/deals";
+// Primary: promo code | Secondary: discount code
+const TITLE = "Online Deals, Promo Codes & Discount Codes | Couponsbit";
+const DESCRIPTION =
+  "Browse online deals, promo codes and discount codes from popular US stores. Find offers on fashion, electronics, travel, software and more.";
+const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
+
 export const metadata: Metadata = {
-  title: "Couponsbit Deals | Online Deals & Shopping Deals USA Today",
-  description:
-    "Browse 15,000+ verified online deals and shopping deals USA shoppers love. Find the best coupon websites discounts, flash sales, and exclusive offers daily.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/deals",
-    languages: {
-      "en-US": "https://www.couponsbit.us/deals",
-      "x-default": "https://www.couponsbit.us/deals",
-    },
+    canonical: PAGE_URL,
   },
 
-  // ✅ Open Graph
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/deals",
-    title: "Couponsbit Deals | Online Deals & Shopping Deals USA Today",
-    description:
-      "Browse 15,000+ verified online deals and shopping deals USA shoppers love. Find the best coupon websites discounts, flash sales, and exclusive offers daily.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
       {
-        url: "https://www.couponsbit.us/og-image.png",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Couponsbit – Online Deals & Shopping Deals USA",
+        alt: "Couponsbit online deals, promo codes and discount codes",
       },
     ],
   },
 
-  // ✅ Twitter Card
   twitter: {
     card: "summary_large_image",
-    title: "Couponsbit Deals | Online Deals & Shopping Deals USA Today",
-    description:
-      "Browse 15,000+ verified online deals and shopping deals USA shoppers love. Find the best coupon websites discounts, flash sales, and exclusive offers daily.",
-    images: ["https://www.couponsbit.us/og-image.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
-  // ✅ Robots
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  // Geo meta: Google ignore karta hai, harmless hai
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-// ✅ JSON-LD Schema
+// WebSite aur Organization layout.tsx me hain
 const dealsSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      // ✅ CollectionPage — correct type for a listing page of deals
       "@type": "CollectionPage",
-      "@id": "https://www.couponsbit.us/deals#collectionpage",
-      url: "https://www.couponsbit.us/deals",
-      name: "Couponsbit Deals | Online Deals & Shopping Deals USA Today",
-      description:
-        "Browse 15,000+ verified online deals and shopping deals USA shoppers love. Find the best coupon websites discounts, flash sales, and exclusive offers daily.",
+      "@id": `${PAGE_URL}#collectionpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      breadcrumb: {
-        "@id": "https://www.couponsbit.us/deals#breadcrumb",
-      },
-      // ✅ ItemList signals to Google this page contains a list of offers
-      mainEntity: {
-        "@type": "ItemList",
-        name: "Online Deals & Shopping Deals USA",
-        description:
-          "A curated list of verified online deals, shopping deals, and promo codes from the best coupon websites updated daily.",
-        url: "https://www.couponsbit.us/deals",
-        numberOfItems: 15000,
-      },
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified online deals, shopping deals USA shoppers trust, and promo codes updated daily.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-        areaServed: "US",
-      },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/deals#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.couponsbit.us",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Deals",
-          item: "https://www.couponsbit.us/deals",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
+        { "@type": "ListItem", position: 2, name: "Deals", item: PAGE_URL },
       ],
     },
   ],
@@ -140,7 +81,7 @@ export default function DealsPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(dealsSchema),
+          __html: JSON.stringify(dealsSchema).replace(/</g, "\\u003c"),
         }}
       />
       <DealsPageContent />

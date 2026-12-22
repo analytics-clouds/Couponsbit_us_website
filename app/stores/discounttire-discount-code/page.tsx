@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import DiscountTireCouponsContent from "./_components/StoreCouponsContent";
-import { COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -71,79 +70,12 @@ const discountTireSchema = {
         "Use a Discount Tire Promo Code and Discount Tire Discount Code to save up to $130 or get $80 off a set of 4 tires. Verified Dec 2026. ",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/discounttire-discount-code#breadcrumb",
-      },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/discounttire-discount-code#offerlist",
-      name: "Discount Tire Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Discount Tire coupon codes, promo codes and discount codes.",
-      url: "https://www.couponsbit.us/stores/discounttire-discount-code",
-      numberOfItems: COUPONS.length,
-      itemListElement: COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: "https://www.couponsbit.us/stores/discounttire-discount-code",
-          priceCurrency: "USD",
-          availability: "https://schema.org/InStock",
-          seller: {
-            "@type": "Organization",
-            name: "Discount Tire",
-            url: "https://www.discounttire.com",
-          },
-        },
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/discounttire-discount-code#brand",
-      name: "Discount Tire",
-      url: "https://www.discounttire.com",
-      sameAs: ["https://en.wikipedia.org/wiki/Discount_Tire"],
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

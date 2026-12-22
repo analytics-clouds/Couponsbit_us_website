@@ -70,7 +70,6 @@ const bluehostSchema = {
         "Get the latest Bluehost Discount Code and Bluehost Promo Code for December 2026. Save 69% OFF hosting plans or get WordPress Hosting from $1.99/month.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-12-02",
       dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

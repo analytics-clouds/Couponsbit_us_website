@@ -1,136 +1,75 @@
 import type { Metadata } from "next";
 import DealsOfTheDayContent from "./_components/DealsOfTheDayContent";
 
+const PAGE_URL = "https://www.couponsbit.us/deals-of-the-day";
+// Primary: promo code | Secondary: discount code
+const TITLE = "Deals of the Day – Promo Codes & Discount Codes | Couponsbit";
+const DESCRIPTION =
+  "Browse today's featured online deals, promo codes and discount codes from popular US stores on Couponsbit.";
+const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
+
 export const metadata: Metadata = {
-  title: "Couponsbit Deals of the Day | Today Discount Codes Online",
-  description:
-    "Shop today's best online deals and today discount codes on Couponsbit. Fresh deals of the day handpicked from 2000+ stores and updated daily at midnight.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/deals-of-the-day",
-    languages: {
-      "en-US": "https://www.couponsbit.us/deals-of-the-day",
-      "x-default": "https://www.couponsbit.us/deals-of-the-day",
-    },
+    canonical: PAGE_URL,
   },
 
-  // ✅ Open Graph
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/deals-of-the-day",
-    title: "Couponsbit Deals of the Day | Today Discount Codes Online",
-    description:
-      "Shop today's best online deals and today discount codes on Couponsbit. Fresh deals of the day handpicked from 2000+ stores and updated daily at midnight.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
       {
-        url: "https://www.couponsbit.us/og-image.png",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Couponsbit – Deals of the Day & Today Discount Codes",
+        alt: "Couponsbit deals of the day – promo codes and discount codes",
       },
     ],
   },
 
-  // ✅ Twitter Card
   twitter: {
     card: "summary_large_image",
-    title: "Couponsbit Deals of the Day | Today Discount Codes Online",
-    description:
-      "Shop today's best online deals and today discount codes on Couponsbit. Fresh deals of the day handpicked from 2000+ stores and updated daily at midnight.",
-    images: ["https://www.couponsbit.us/og-image.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
-  // ✅ Robots
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  // Geo meta: Google ignore karta hai, harmless hai
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-// ✅ JSON-LD Schema
+// WebSite aur Organization layout.tsx me hain
 const dealsOfTheDaySchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      // ✅ CollectionPage — correct for a daily deals listing page
       "@type": "CollectionPage",
-      "@id": "https://www.couponsbit.us/deals-of-the-day#collectionpage",
-      url: "https://www.couponsbit.us/deals-of-the-day",
-      name: "Couponsbit Deals of the Day | Today Discount Codes Online",
-      description:
-        "Shop today's best online deals and today discount codes on Couponsbit. Fresh deals of the day handpicked from 2000+ stores and updated daily at midnight.",
+      "@id": `${PAGE_URL}#collectionpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      breadcrumb: {
-        "@id": "https://www.couponsbit.us/deals-of-the-day#breadcrumb",
-      },
-      speakable: {
-        "@type": "SpeakableSpecification",
-        cssSelector: ["h1", "h2"],
-      },
-      mainEntity: {
-        "@type": "ItemList",
-        name: "Deals of the Day & Today Discount Codes",
-        description:
-          "Today's handpicked online deals, discount codes, and verified promo codes from 2000+ stores on Couponsbit. Updated daily at midnight.",
-        url: "https://www.couponsbit.us/deals-of-the-day",
-      },
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit offers verified deals of the day, today discount codes, and online deals from 2000+ stores updated daily.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-        areaServed: "US",
-      },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/deals-of-the-day#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.couponsbit.us",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Deals of the Day",
-          item: "https://www.couponsbit.us/deals-of-the-day",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
+        { "@type": "ListItem", position: 2, name: "Deals of the Day", item: PAGE_URL },
       ],
     },
   ],
@@ -142,7 +81,7 @@ export default function DealsOfTheDayPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(dealsOfTheDaySchema),
+          __html: JSON.stringify(dealsOfTheDaySchema).replace(/</g, "\\u003c"),
         }}
       />
       <DealsOfTheDayContent />

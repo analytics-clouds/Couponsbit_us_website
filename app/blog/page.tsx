@@ -1,245 +1,116 @@
 ﻿import type { Metadata } from "next";
 import BlogContent from "./_components/BlogContent";
 
+const PAGE_URL = "https://www.couponsbit.us/blog";
+const BASE = "https://www.couponsbit.us/blog";
+const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
+
+// Primary: promo code | Secondary: discount code
+const TITLE = "Couponsbit Blog – Promo Code Guides & Online Shopping Tips";
+const DESCRIPTION =
+  "Read promo code guides, discount code tips, and practical ways to save money shopping online in the US.";
+
+// TODO: ise shared file me move kar (BlogContent aur sitemap bhi yahi use kare)
+const POSTS = [
+  { slug: "reasons-to-shop-black-friday-sale", headline: "Top 5 Reasons to Shop During the Black Friday Sale", date: "2026-11-17" },
+  { slug: "reasons-to-use-promo-code-before-buying", headline: "Top 5 Reasons to Use a Promo Code Before Buying Anything", date: "2026-11-13" },
+  { slug: "veterans-day-2026-ways-to-honour-veterans", headline: "Veterans Day 2026: Ways to Honour Our Heroes", date: "2026-11-05" },
+  { slug: "amazon-shopping-tips-find-better-deals", headline: "Shopping on Amazon? Find Better Deals and Save More", date: "2026-11-04" },
+  { slug: "halloween-fun-ideas-costumes-parties", headline: "Halloween Is Almost Here: Fun Ideas for Everyone", date: "2026-10-30" },
+  { slug: "iphone-duo-apple-commitment-consumer-reactions", headline: "iPhone Duo: Apple's Commitment and What Consumers Really Think", date: "2026-10-23" },
+  { slug: "spirit-halloween-vs-amazon-vs-wish-budget-halloween-costumes", headline: "Spirit Halloween vs Amazon vs Wish: Halloween Deals 2026", date: "2026-10-23" },
+  { slug: "best-web-hosting-coupons-2026", headline: "Best Web Hosting Coupons 2026: Bluehost vs Hostinger vs Scala — Who Wins?", date: "2026-10-16" },
+  { slug: "vivid-seats-discount-code-best-ticket-deals-2026", headline: "Vivid Seats Discount Code: Best Deals on Concerts & Sports Tickets 2026", date: "2026-10-13" },
+  { slug: "halloween-shopping-guide-2026", headline: "Halloween Shopping Guide 2026 | Best Halloween Coupon Codes & Deals", date: "2026-10-09" },
+  { slug: "why-shop-through-coupon-and-cashback-websites", headline: "Why You Should Shop Through Coupon & Cashback Websites | Save More with CouponsBit", date: "2026-09-15" },
+  { slug: "how-to-use-gamsgo-discount-code", headline: "GamsGo Discount Code: Save More on Digital Subscriptions", date: "2026-09-14" },
+  { slug: "holiday-shopping-calendar-2026", headline: "Holiday Shopping Calendar 2026: The Best Times to Shop & Save Money in the USA", date: "2026-07-09" },
+  { slug: "how-to-save-money-shopping-online", headline: "How to Save Money While Shopping Online in 2026", date: "2026-07-03" },
+  { slug: "upcoming-sales-2026", headline: "The Biggest U.S. Sales Coming Up in 2026", date: "2026-06-23" },
+
+  // TODO: US ke hisaab se rewrite karke wapas daal:
+  // { slug: "couponsbit-shopping-savings-guide", headline: "10 Smart Ways to Save Money on Amazon India in 2026", date: "2026-05-12" },
+  // TODO: "bank offers" India concept hai, check kar post live hai ya nahi:
+  // { slug: "stack-coupons-bank-offers", headline: "How to Stack Coupons and Bank Offers for Maximum Savings", date: "2026-05-10" },
+
+  // TODO: ye 4 posts sitemap me hain, inki real headline + date daal ke add kar:
+  // amd-vs-nvidia-ai-chip-war
+  // stubhub-vs-viagogo-vs-ticketmaster-best-deal-2026
+  // black-friday-2026-us-shopping-trends
+  // christmas-gift-ideas-2026
+];
+
+const sortedPosts = [...POSTS].sort((a, b) => b.date.localeCompare(a.date));
+
 export const metadata: Metadata = {
-  title: "Couponsbit Blog – How to Save Money Online Shopping Tips",
-  description:
-    "Discover how to save money online shopping with Couponsbit. Explore tips, coupon guides, and hacks from the best coupon websites USA. Updated weekly.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/blog",
-    languages: {
-      "en-US": "https://www.couponsbit.us/blog",
-      "x-default": "https://www.couponsbit.us/blog",
-    },
+    canonical: PAGE_URL,
   },
 
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/blog",
-    title: "Couponsbit Blog – How to Save Money Online Shopping Tips",
-    description:
-      "Discover how to save money online shopping with Couponsbit. Explore tips, coupon guides, and hacks from the best coupon websites USA. Updated weekly.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
       {
-        url: "https://www.couponsbit.us/og-image.png",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Couponsbit Blog – Save Money Online Shopping Tips",
+        alt: "Couponsbit Blog – promo code guides and online shopping tips",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Couponsbit Blog – How to Save Money Online Shopping Tips",
-    description:
-      "Discover how to save money online shopping with Couponsbit. Explore tips, coupon guides, and hacks from the best coupon websites USA. Updated weekly.",
-    images: ["https://www.couponsbit.us/og-image.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  // Geo meta: Google ignore karta hai, harmless hai
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain
 const blogSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Blog",
-      "@id": "https://www.couponsbit.us/blog#blog",
-      url: "https://www.couponsbit.us/blog",
-      name: "Couponsbit Blog – How to Save Money Online Shopping Tips",
-      description:
-        "Discover how to save money online shopping with Couponsbit. Explore tips, coupon guides, and hacks from the best coupon websites USA. Updated weekly.",
+      "@id": `${PAGE_URL}#blog`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-      blogPost: [
-        {
-          "@type": "BlogPosting",
-          headline: "Top 5 Reasons to Shop During the Black Friday Sale",
-          url: "https://www.couponsbit.us/blog/reasons-to-shop-black-friday-sale",
-          datePublished: "2026-11-17",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "Top 5 Reasons to Use a Promo Code Before Buying Anything",
-          url: "https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying",
-          datePublished: "2026-11-13",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "Veterans Day 2026: Ways to Honour Our Heroes",
-          url: "https://www.couponsbit.us/blog/veterans-day-2026-ways-to-honour-veterans",
-          datePublished: "2026-11-05",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "Shopping on Amazon? Find Better Deals and Save More",
-          url: "https://www.couponsbit.us/blog/amazon-shopping-tips-find-better-deals",
-          datePublished: "2026-11-04",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "Halloween Is Almost Here: Fun Ideas for Everyone",
-          url: "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties",
-          datePublished: "2026-10-30",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "iPhone Duo: Apple's Commitment and What Consumers Really Think",
-          url: "https://www.couponsbit.us/blog/iphone-duo-apple-commitment-consumer-reactions",
-          datePublished: "2026-10-23",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "Spirit Halloween vs Amazon vs Wish: Halloween Deals 2026",
-          url: "https://www.couponsbit.us/blog/spirit-halloween-vs-amazon-vs-wish-budget-halloween-costumes",
-          datePublished: "2026-10-23",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "Best Web Hosting Coupons 2026: Bluehost vs Hostinger vs Scala — Who Wins?",
-          url: "https://www.couponsbit.us/blog/best-web-hosting-coupons-2026",
-          datePublished: "2026-10-16",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "Vivid Seats Discount Code: Best Deals on Concerts & Sports Tickets 2026",
-          url: "https://www.couponsbit.us/blog/vivid-seats-discount-code-best-ticket-deals-2026",
-          datePublished: "2026-10-13",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "Halloween Shopping Guide 2026 | Best Halloween Coupon Codes & Deals",
-          url: "https://www.couponsbit.us/blog/halloween-shopping-guide-2026",
-          datePublished: "2026-10-09",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "Why You Should Shop Through Coupon & Cashback Websites | Save More with CouponsBit",
-          url: "https://www.couponsbit.us/blog/why-shop-through-coupon-and-cashback-websites",
-          datePublished: "2026-09-15",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "GamsGo Discount Code: Save More on Digital Subscriptions",
-          url: "https://www.couponsbit.us/blog/how-to-use-gamsgo-discount-code",
-          datePublished: "2026-09-14",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "Holiday Shopping Calendar 2026: The Best Times to Shop & Save Money in the USA",
-          url: "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026",
-          datePublished: "2026-07-09",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "The Biggest U.S. Sales Coming Up in 2026",
-          url: "https://www.couponsbit.us/blog/upcoming-sales-2026",
-          datePublished: "2026-06-23",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "How to Save Money While Shopping Online in 2026",
-          url: "https://www.couponsbit.us/blog/how-to-save-money-shopping-online",
-          datePublished: "2026-07-03",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "10 Smart Ways to Save Money on Amazon India in 2026",
-          url: "https://www.couponsbit.us/blog/couponsbit-shopping-savings-guide",
-          datePublished: "2026-05-12",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-        {
-          "@type": "BlogPosting",
-          headline: "How to Stack Coupons and Bank Offers for Maximum Savings",
-          url: "https://www.couponsbit.us/blog/stack-coupons-bank-offers",
-          datePublished: "2026-05-10",
-          inLanguage: "en-US",
-          author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-        },
-      ],
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites USA offering verified promo codes and online shopping tips to help you save money.",
-      inLanguage: "en-US",
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
+      blogPost: sortedPosts.map((post) => ({
+        "@type": "BlogPosting",
+        "@id": `${BASE}/${post.slug}#article`,
+        headline: post.headline,
+        url: `${BASE}/${post.slug}`,
+        datePublished: post.date,
+      })),
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/blog#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
-        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.couponsbit.us/blog" },
+        { "@type": "ListItem", position: 2, name: "Blog", item: PAGE_URL },
       ],
     },
   ],
@@ -250,7 +121,9 @@ export default function BlogPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(blogSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <BlogContent />
     </>

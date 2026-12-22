@@ -1,7 +1,6 @@
-import { Suspense } from "react";
+﻿import { Suspense } from "react";
 import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
-import { EXPEDIA_COUPONS } from "./_components/offers";
 
 const TITLE = "Expedia USA Discount Code: 40% Off + $464 Off | Dec 2026";
 const DESCRIPTION = "Save up to 40% with the latest Expedia USA discount code. Get up to $464 off hotels, plus verified deals on flights, car rentals, and vacation packages this Dec 2026.";
@@ -75,33 +74,10 @@ export const metadata: Metadata = {
 };
 
 export default function ExpediaPage() {
-  const storeOffers = EXPEDIA_COUPONS.map((coupon, idx) => ({
-    "@type": "Offer",
-    "@id": `https://www.couponsbit.us/stores/expedia-discount-code#offer-${coupon.id || idx + 1}`,
-    name: coupon.title,
-    description: coupon.description,
-    priceCurrency: "USD",
-    seller: {
-      "@type": "Organization",
-      name: "Expedia",
-      url: "https://www.expedia.com",
-    },
-    url: coupon.affiliateUrl || "https://www.dpbolvw.net/click-100938140-13852770?sid=1015",
-    validThrough: "2026-12-31",
-    availability: "https://schema.org/InStock",
-    category: "Travel & Hotels",
-  }));
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://www.couponsbit.us/stores/expedia-discount-code#brand",
-        name: "Expedia",
-        url: "https://www.expedia.com",
-        logo: "https://res.cloudinary.com/couponsbit/image/upload/v1783502778/Expedia-coupon-code_k8dosy.jpg",
-      },
       {
         "@type": "WebPage",
         "@id": "https://www.couponsbit.us/stores/expedia-discount-code#webpage",
@@ -138,18 +114,6 @@ export default function ExpediaPage() {
               item: "https://www.couponsbit.us/stores/expedia-discount-code",
             },
           ],
-        },
-        mainEntity: {
-          "@type": "ItemList",
-          "@id": "https://www.couponsbit.us/stores/expedia-discount-code#itemlist",
-          name: "Expedia Coupon Codes & Deals",
-          description: "All verified Expedia promo codes, hotel discounts, and travel deals for December 2026.",
-          numberOfItems: EXPEDIA_COUPONS.length,
-          itemListElement: storeOffers.map((offer, index) => ({
-            "@type": "ListItem",
-            position: index + 1,
-            item: offer,
-          })),
         },
       },
       {

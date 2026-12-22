@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import SephoraCouponsContent from "./_components/StoreCouponsContent";
-import { SEPHORA_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -56,15 +55,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const sephoraOffers = SEPHORA_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Sephora ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/sephora-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Sephora", url: "https://www.sephora.com" },
-}));
 
 const sephoraSchema = {
   "@context": "https://schema.org",
@@ -81,47 +71,6 @@ const sephoraSchema = {
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/sephora-promo-code#breadcrumb" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/sephora-promo-code#brand",
-      name: "Sephora",
-      url: "https://www.sephora.com",
-      sameAs: ["https://www.facebook.com/Sephora", "https://twitter.com/Sephora"],
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/sephora-promo-code#offerlist",
-      name: "Sephora Promo Codes & Coupon Codes",
-      description: "Latest Sephora promo codes and offers on makeup and skincare.",
-      url: "https://www.couponsbit.us/stores/sephora-promo-code",
-      numberOfItems: SEPHORA_COUPONS.length,
-      itemListElement: sephoraOffers.map((offer, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
     },
 
     {

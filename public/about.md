@@ -1,22 +1,24 @@
 # About Couponsbit
 
+Last updated: December 2026
+
 ## Overview
 
-Couponsbit (CouponsBit) is a US-based online coupon and deals platform that helps shoppers discover verified savings from popular brands across multiple shopping categories. The platform provides regularly updated coupon codes, promotional offers, promo codes, and exclusive discounts covering travel, electronics, software, entertainment, mobile services, fashion, fitness, home, beauty, and more.
+Couponsbit (CouponsBit) is a US-focused online coupon and deals website. It helps shoppers find promo codes, discount codes and online deals from popular brands across categories such as travel, electronics, software, entertainment, mobile services, fashion, health, home and more.
 
-Couponsbit serves as a trusted destination for online shoppers looking to reduce their spending before checkout. Every offer on the platform is reviewed and updated frequently to ensure accuracy and relevance. The platform covers thousands of stores and tens of thousands of active coupons for US consumers.
+Offers can change or expire without notice, so a code may not work at checkout. Always confirm the final price on the store's own website.
 
 ---
 
 ## Mission
 
-Couponsbit's mission is to make online shopping more affordable and rewarding for everyone. By aggregating verified promo codes, seasonal deals, and brand-specific discounts in one place, Couponsbit helps consumers save money on everyday purchases and big-ticket items alike.
+Couponsbit aims to make it easier for online shoppers in the United States to find savings before they check out, by collecting promo codes, discount codes, seasonal deals and brand offers in one place.
 
 ---
 
 ## Website
 
-- **Primary URL:** https://www.coupons  bit.us
+- **Primary URL:** https://www.couponsbit.us
 - **Stores Directory:** https://www.couponsbit.us/stores
 - **Deals:** https://www.couponsbit.us/deals
 - **Deals of the Day:** https://www.couponsbit.us/deals-of-the-day
@@ -37,9 +39,7 @@ Couponsbit's mission is to make online shopping more affordable and rewarding fo
 |-------|--------|
 | **Business Name** | Couponsbit |
 | **Support Email** | support.couponsbit@gmail.com |
-| **Phone Number** | +91 83682 16673 |
-| **Support Hours** | Monday to Saturday, 9 AM – 6 PM IST |
-| **Business Address** | 3507 Palmilla Dr, San Jose, CA 95134, United States |
+| **Contact Page** | https://www.couponsbit.us/contact |
 | **Country** | United States |
 | **Language** | English (US) |
 
@@ -54,52 +54,44 @@ Couponsbit's mission is to make online shopping more affordable and rewarding fo
 | **Twitter / X** | https://x.com/Couponsbit26 |
 | **YouTube** | https://www.youtube.com/channel/UCr9e22fOvzGJQ4HG7lsKYyg |
 | **LinkedIn** | https://www.linkedin.com/company/couponsbit/ |
-| **Pinterest** | https://in.pinterest.com/supportcouponsbit/ |
-
----
-
-## Platform Statistics
-
-- **2000+** partner stores
-- **15,000+** active coupons
-- **500,000+** shoppers served
-- **100%** verified deals
-- **24/7** deal monitoring and support
+| **Pinterest** | https://www.pinterest.com/supportcouponsbit/ |
 
 ---
 
 ## Shopping Categories
 
-Couponsbit covers the following major shopping categories:
+Couponsbit has category pages for:
 
-- **Electronics** – Smartphones, laptops, tablets, headphones, smart home devices
-- **Travel** – Hotels, flights, car rentals, holiday packages, eSIMs
-- **Entertainment** – Streaming services, gaming, event tickets, digital media
-- **Software & Digital** – SaaS tools, VPNs, antivirus, cloud storage, productivity apps
-- **Mobile & Telecom** – SIM cards, mobile plans, roaming, international calling
-- **Fashion** – Clothing, footwear, accessories, sportswear, activewear
-- **Health & Wellness** – Fitness equipment, supplements, gym gear, wellness products
-- **Home & Kitchen** – Furniture, appliances, decor, storage, bedding
-- **Beauty & Personal Care** – Skincare, makeup, fragrances, grooming essentials
-- **Hotels & Accommodation** – Hotel bookings, vacation rentals, resort deals
-- **Eyewear** – Prescription glasses, sunglasses, contact lenses
-- **Baby & Kids** – Toys, clothing, educational products, nursery essentials
-- **Automotive** – Car accessories, parts, services, insurance
-- **Food & Dining** – Meal kits, restaurant vouchers, grocery delivery
-- **Gift Cards** – Digital and physical gift cards from popular brands
+- **Electronics** – https://www.couponsbit.us/categories/electronics
+- **Travel** – https://www.couponsbit.us/categories/travel
+- **Hotels** – https://www.couponsbit.us/categories/hotels
+- **Software** – https://www.couponsbit.us/categories/software
+- **Mobile** – https://www.couponsbit.us/categories/mobile
+- **Entertainment** – https://www.couponsbit.us/categories/entertainment
+- **Gaming** – https://www.couponsbit.us/categories/gaming
+- **Fashion** – https://www.couponsbit.us/categories/fashion
+- **Food & Dining** – https://www.couponsbit.us/categories/food
+- **Health** – https://www.couponsbit.us/categories/health
+- **Home** – https://www.couponsbit.us/categories/home
+- **Baby** – https://www.couponsbit.us/categories/baby
+- **Automotive** – https://www.couponsbit.us/categories/automotive
+- **Eyewear** – https://www.couponsbit.us/categories/eyewear
+- **Gifts** – https://www.couponsbit.us/categories/gift
 
 ---
 
-## Featured Store Categories
+## Featured Stores
 
-### Travel
-- Booking.com, Agoda, Airpaz, Airalo, TrainPal, LATAM Airlines, Pelago, Klook
+Browse all stores at https://www.couponsbit.us/stores.
+
+### Travel & Hotels
+- Booking.com, Agoda, Airpaz, Airalo, TrainPal, LATAM Airlines, Pelago, Klook, H10 Hotels
 
 ### Electronics & Tech
 - Apple, Samsung, Reolink, HP, Lenovo
 
 ### Fashion & Lifestyle
-- Nike, Adidas, Zara, Abercrombie, H10 Hotels
+- Nike, Adidas, Zara, Abercrombie
 
 ### Software & Subscriptions
 - Bluehost, GamsGo, Sintra, Driffle
@@ -109,26 +101,26 @@ Couponsbit covers the following major shopping categories:
 
 ---
 
-## Festive & Seasonal Offers
+## Seasonal Offers
 
-Couponsbit publishes dedicated seasonal deals pages for major shopping events:
+Couponsbit publishes seasonal deals pages for major shopping events:
 
-- **Christmas Offers 2026** – https://www.couponsbit.us/christmas-offers
-- **New Year Offers 2027** – https://www.couponsbit.us/newyear-offers
+- **Christmas Offers** – https://www.couponsbit.us/christmas-offers
+- **New Year Offers** – https://www.couponsbit.us/newyear-offers
+- **Super Bowl Offers** – https://www.couponsbit.us/superbowl-offers
 
 ---
 
-## Blog & Editorial Content
+## Blog
 
-Couponsbit publishes shopping guides, deal comparisons, and savings strategy articles at https://www.couponsbit.us/blog
+Couponsbit publishes shopping guides and deal comparisons at https://www.couponsbit.us/blog
 
 Recent articles include:
-- Black Friday 2026: US Shopping Trends and Insights
-- StubHub vs Viagogo vs Ticketmaster: Best Deal in 2026?
-- AMD vs NVIDIA: Is the AI Chip War Changing?
-- 5 Reasons to Shop During the Black Friday Sale
-- Top 5 Reasons to Use a Promo Code Before Buying Anything
-- Holiday Shopping Calendar 2026
+- Black Friday 2026: US Shopping Trends
+- StubHub vs Viagogo vs Ticketmaster: Best Deal in 2026
+- AMD vs NVIDIA: The AI Chip War
+- Christmas Gift Ideas 2026
+- Amazon Shopping Tips: Find Better Deals
 
 ---
 
@@ -136,14 +128,14 @@ Recent articles include:
 
 - **Privacy Policy:** https://www.couponsbit.us/privacy-policy
 - **Terms of Use:** https://www.couponsbit.us/terms-of-use
-- **Affiliate Disclosure:** Couponsbit may earn a commission if purchases are made through links on the platform. This does not affect the price paid by the consumer.
+- **Affiliate Disclosure:** Couponsbit may earn a commission if you make a purchase through links on the site. This does not change the price you pay.
 
 ---
 
 ## Technical Information
 
-- **Platform:** Next.js (React) — Static and server-side rendered
-- **Target Market:** United States (US)
+- **Platform:** Next.js (React)
+- **Target Market:** United States
 - **Primary Language:** English (en-US)
 - **Canonical Domain:** https://www.couponsbit.us
 - **Sitemap (XML):** https://www.couponsbit.us/sitemap.xml
@@ -152,4 +144,4 @@ Recent articles include:
 
 ---
 
-*Couponsbit — Striving to make the world a better place to shop with great savings.*
+*Couponsbit — promo codes, discount codes and deals for US online shoppers.*

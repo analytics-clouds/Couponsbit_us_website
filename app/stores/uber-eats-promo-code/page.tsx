@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import UberEatsCouponsContent from "./_components/StoreCouponsContent";
-import { UBER_EATS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -71,51 +70,14 @@ const uberEatsSchema = {
         "Use an Uber Eats Promo Code to get up to 60% off orders over $15 and $10 off your first order. Verified Uber Eats Discount Code deals for Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/uber-eats-promo-code#breadcrumb" },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/uber-eats-promo-code#offerlist",
-      name: "Uber Eats Promo Codes & Coupon Codes",
-      description: "Latest Uber Eats promo codes and offers for restaurant delivery, grocery delivery and pickup orders.",
-      url: "https://www.couponsbit.us/stores/uber-eats-promo-code",
-      numberOfItems: UBER_EATS_COUPONS.length,
-      itemListElement: UBER_EATS_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: { "@type": "Offer", name: c.title, description: c.description, url: "https://www.couponsbit.us/stores/uber-eats-promo-code", seller: { "@type": "Organization", name: "Uber Eats", url: "https://www.ubereats.com" } },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/uber-eats-promo-code#brand",
-      name: "Uber Eats",
-      url: "https://www.ubereats.com",
-    },
 
     {
       "@type": "BreadcrumbList",

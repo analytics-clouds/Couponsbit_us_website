@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import IsinwheelCouponsContent from "./_components/StoreCouponsContent";
-import { ISINWHEEL_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -72,51 +71,14 @@ const isinwheelSchema = {
         "Save with an iSinwheel Promo Code to get up to 50% off Autumn Ride Sale plus 20% storewide. Use an iSinwheel Discount Code on e-bikes & scooters in Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/isinwheel-discount-code#breadcrumb" },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/isinwheel-discount-code#offerlist",
-      name: "iSinwheel Discount Codes & Coupon Codes",
-      description: "Latest iSinwheel discount codes and offers on electric scooters.",
-      url: "https://www.couponsbit.us/stores/isinwheel-discount-code",
-      numberOfItems: ISINWHEEL_COUPONS.length,
-      itemListElement: ISINWHEEL_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: { "@type": "Offer", name: c.title, description: c.description, url: "https://www.couponsbit.us/stores/isinwheel-discount-code", seller: { "@type": "Organization", name: "iSinwheel", url: "https://www.isinwheel.com" } },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/isinwheel-discount-code#brand",
-      name: "iSinwheel",
-      url: "https://www.isinwheel.com",
-    },
 
     {
       "@type": "BreadcrumbList",

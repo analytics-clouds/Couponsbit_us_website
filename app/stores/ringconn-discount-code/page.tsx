@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import RingconnCouponsContent from "./_components/StoreCouponsContent";
-import { RINGCONN_COUPONS } from "./_components/offers";
 
 const TITLE = "RingConn Promo Code: 20% Off + Gen 2 Air from $199 | Dec 2026";
 const DESCRIPTION =
@@ -62,21 +61,6 @@ export const metadata: Metadata = {
   },
 };
 
-const storeOffers = RINGCONN_COUPONS.map((coupon, index) => ({
-  "@type": "ListItem",
-  position: index + 1,
-  item: {
-    "@type": "Offer",
-    name: coupon.title,
-    description: coupon.description,
-    url: "https://www.couponsbit.us/stores/ringconn-discount-code",
-    seller: {
-      "@type": "Organization",
-      name: "RingConn",
-      url: "https://ringconn.com",
-    },
-  },
-}));
 
 const ringconnSchema = {
   "@context": "https://schema.org",
@@ -98,58 +82,9 @@ const ringconnSchema = {
       },
     },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/ringconn-discount-code#brand",
-      name: "RingConn",
-      url: "https://ringconn.com",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1784618847/ringconn-logo_y95vtu.webp",
-      },
-    },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/ringconn-discount-code#offerlist",
-      name: "RingConn Coupon Codes & Promo Codes",
-      description:
-        "Latest verified RingConn coupon codes, promo codes and discount codes for smart rings and accessories.",
-      url: "https://www.couponsbit.us/stores/ringconn-discount-code",
-      numberOfItems: RINGCONN_COUPONS.length,
-      itemListElement: storeOffers,
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
     {
       "@type": "BreadcrumbList",

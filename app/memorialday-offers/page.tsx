@@ -1,6 +1,5 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import dynamic from "next/dynamic";
-import { MEMORIALDAY_OFFERS } from "./_components/offers";
 
 const MemorialDayOffersContent = dynamic(
   () => import("./_components/MemorialDayOffersContent")
@@ -60,19 +59,6 @@ export const metadata: Metadata = {
   },
 };
 
-const memorialDayOffersSchema = MEMORIALDAY_OFFERS.map((offer) => ({
-  "@type": "Offer",
-  name: offer.title,
-  description: offer.description,
-  url: `https://www.couponsbit.us/memorialday-offers#${offer.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: offer.storeName,
-  },
-}));
-
 const pageSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -94,19 +80,6 @@ const pageSchema = {
       breadcrumb: {
         "@id": "https://www.couponsbit.us/memorialday-offers#breadcrumb",
       },
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/memorialday-offers#offerlist",
-      name: "Top Memorial Day Offers & Weekend Deals 2027",
-      description: DESCRIPTION,
-      url: "https://www.couponsbit.us/memorialday-offers",
-      numberOfItems: MEMORIALDAY_OFFERS.length,
-      itemListElement: memorialDayOffersSchema.map((item, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item,
-      })),
     },
     {
       "@type": "BreadcrumbList",

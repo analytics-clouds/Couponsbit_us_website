@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import PickYourTrailContent from "./_components/StoreCouponsContent";
-import { PICK_YOUR_TRAIL_COUPONS } from "./_components/offers";
 
 const TITLE = "Pickyourtrail Promo Code: 16% Off Bali Escape | Dec 2026";
 const DESCRIPTION =
@@ -57,20 +56,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const pickYourTrailOffers = PICK_YOUR_TRAIL_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Pick Your Trail ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/pick-your-trail-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "Pick Your Trail",
-    url: "https://www.pickyourtrail.com",
-  },
-}));
-
 const pickYourTrailSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -85,55 +70,6 @@ const pickYourTrailSchema = {
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/pick-your-trail-promo-code#breadcrumb" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/pick-your-trail-promo-code#brand",
-      name: "Pick Your Trail",
-      url: "https://www.pickyourtrail.com",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/pick-your-trail-promo-code#offerlist",
-      name: "Pick Your Trail Promo Codes & Discount Codes",
-      description: "Latest verified Pick Your Trail promo codes, discount codes and deals on customised holiday packages and international tours.",
-      url: "https://www.couponsbit.us/stores/pick-your-trail-promo-code",
-      numberOfItems: PICK_YOUR_TRAIL_COUPONS.length,
-      itemListElement: pickYourTrailOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
     },
 
     {

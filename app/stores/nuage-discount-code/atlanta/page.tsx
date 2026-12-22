@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import NuagewearAtlantaCouponsContent from "./_components/StoreCouponsContent";
-import { NUAGE_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -86,67 +85,6 @@ const nuagewearAtlantaSchema = {
           name: "Georgia",
         },
       },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/nuage-discount-code/atlanta#offerlist",
-      name: "Nuagewear Coupon Codes for Atlanta",
-      description:
-        "Latest verified Nuagewear coupon codes and promo codes, with delivery details for Atlanta shoppers.",
-      url: "https://www.couponsbit.us/stores/nuage-discount-code/atlanta",
-      numberOfItems: NUAGE_COUPONS.length,
-      itemListElement: NUAGE_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: "https://www.couponsbit.us/stores/nuage-discount-code/atlanta",
-          priceCurrency: "USD",
-          availability: "https://schema.org/InStock",
-          seller: { "@type": "Organization", name: "NuageWears", url: "https://www.nuagewear.com" },
-        },
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/nuage-discount-code/atlanta#brand",
-      name: "NuageWears",
-      url: "https://www.nuagewear.com",
     },
 
     {

@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import One8CouponsContent from "./_components/StoreCouponsContent";
-import { ONE8_COUPONS } from "./_components/offers";
 
 const TITLE = "One8 Promo Code: Up to 45% Off + Extra 5% Prepaid | Dec 2026";
 const DESCRIPTION =
@@ -57,20 +56,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const one8Offers = ONE8_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `One8 ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/one8-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "One8",
-    url: "https://www.one8.com",
-  },
-}));
-
 const one8Schema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -88,59 +73,6 @@ const one8Schema = {
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/one8-promo-code#breadcrumb",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/one8-promo-code#brand",
-      name: "One8",
-      url: "https://www.one8.com",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/one8-promo-code#offerlist",
-      name: "One8 Promo Codes & Discount Codes",
-      description:
-        "Latest verified One8 promo codes, discount codes and deals on One8 Select clothing, sportswear, and lifestyle products.",
-      url: "https://www.couponsbit.us/stores/one8-promo-code",
-      numberOfItems: ONE8_COUPONS.length,
-      itemListElement: one8Offers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

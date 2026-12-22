@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import XteinkCouponsContent from "./_components/StoreCouponsContent";
-import { XTEINK_COUPONS } from "./_components/offers";
 
 const TITLE = "Xteink Promo Code: 25% Off X4 Classic eReader | Dec 2026";
 const DESCRIPTION =
@@ -57,19 +56,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const xteinkOffers = XTEINK_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Xteink ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/xteink-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "Xteink",
-    url: "https://www.xteink.com",
-  },
-}));
 
 const xteinkSchema = {
   "@context": "https://schema.org",
@@ -88,59 +74,6 @@ const xteinkSchema = {
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/xteink-promo-code#breadcrumb",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/xteink-promo-code#brand",
-      name: "Xteink",
-      url: "https://www.xteink.com",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/xteink-promo-code#offerlist",
-      name: "Xteink Promo Codes & Discount Codes",
-      description:
-        "Latest verified Xteink promo codes, discount codes and deals on custom apparel and DTG printing.",
-      url: "https://www.couponsbit.us/stores/xteink-promo-code",
-      numberOfItems: XTEINK_COUPONS.length,
-      itemListElement: xteinkOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

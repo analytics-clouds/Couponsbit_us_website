@@ -1,123 +1,67 @@
 import type { Metadata } from "next";
 import PrivacyPolicyContent from "./_components/PrivacyPolicyContent";
 
+const PAGE_URL = "https://www.couponsbit.us/privacy-policy";
+const TITLE = "Privacy Policy | Couponsbit";
+const DESCRIPTION =
+  "Read the Couponsbit Privacy Policy to learn how we collect, use and protect your information when you use our coupon and deals website.";
+const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
+
 export const metadata: Metadata = {
-  title: "Couponsbit Privacy Policy | Best Coupon Website You Trust",
-  description:
-    "Read the Couponsbit Privacy Policy for details on data collection, usage, and protection. One of the best coupon websites for trusted deals.",
-  
+  title: TITLE,
+  description: DESCRIPTION,
+
   alternates: {
-    canonical: "https://www.couponsbit.us/privacy-policy",
-    languages: {
-      "en-US": "https://www.couponsbit.us/privacy-policy",
-      "x-default": "https://www.couponsbit.us/privacy-policy",
-    },
+    canonical: PAGE_URL,
   },
 
-  // ✅ Open Graph
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/privacy-policy",
-    title: "Couponsbit Privacy Policy | Best Coupon Website You Trust",
-    description:
-      "Read the Couponsbit Privacy Policy for details on data collection, usage, and protection. One of the best coupon websites for trusted deals.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [
-      {
-        url: "https://www.couponsbit.us/og-image.png", // ✅ Replace with your actual OG image
-        width: 1200,
-        height: 630,
-        alt: "Couponsbit Privacy Policy – Best Coupon Website",
-      },
-    ],
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Couponsbit Privacy Policy" }],
   },
 
-  // ✅ Twitter Card
   twitter: {
     card: "summary_large_image",
-    title: "Couponsbit Privacy Policy | Best Coupon Website You Trust",
-    description:
-      "Read the Couponsbit Privacy Policy for details on data collection, usage, and protection. One of the best coupon websites for trusted deals.",
-    images: ["https://www.couponsbit.us/og-image.png"], // ✅ Same OG image works here
-    site: "@couponsbit", // ✅ Replace with your actual Twitter handle if you have one
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
+    site: "@couponsbit",
   },
 
-  // ✅ Robots
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  // Geo meta: Google ignore karta hai, harmless hai
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-// ✅ JSON-LD Schema
+// WebSite aur Organization layout.tsx me hain
 const privacyPolicySchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://www.couponsbit.us/privacy-policy#webpage",
-      url: "https://www.couponsbit.us/privacy-policy",
-      name: "Couponsbit Privacy Policy | Best Coupon Website You Trust",
-      description:
-        "Read the Couponsbit Privacy Policy for details on data collection, usage, and protection. One of the best coupon websites for trusted deals.",
+      "@id": `${PAGE_URL}#webpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      breadcrumb: {
-        "@id": "https://www.couponsbit.us/privacy-policy#breadcrumb",
-      }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png", // ✅ Replace with actual logo path
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/privacy-policy#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.couponsbit.us",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Privacy Policy",
-          item: "https://www.couponsbit.us/privacy-policy",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
+        { "@type": "ListItem", position: 2, name: "Privacy Policy", item: PAGE_URL },
       ],
     },
   ],
@@ -129,7 +73,7 @@ export default function PrivacyPolicyPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(privacyPolicySchema),
+          __html: JSON.stringify(privacyPolicySchema).replace(/</g, "\\u003c"),
         }}
       />
       <PrivacyPolicyContent />

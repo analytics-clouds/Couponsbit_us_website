@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import SafeliteCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
@@ -69,42 +69,6 @@ const safeliteSchema = {
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/safelite-promo-code#breadcrumb" },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/safelite-promo-code#offerlist",
-      name: "Safelite Promo Codes & Coupon Codes",
-      description: "Latest Safelite promo codes and offers.",
-      url: "https://www.couponsbit.us/stores/safelite-promo-code",
-      numberOfItems: 6,
-      itemListElement: [
-        { "@type": "ListItem", position: 1, item: { "@type": "Offer", name: "Safelite – New Customer Offer", description: "New customers can save on their first Safelite order.", url: "https://www.couponsbit.us/stores/safelite-promo-code", seller: { "@type": "Organization", name: "Safelite", url: "https://www.safelite.com" } } },
-        { "@type": "ListItem", position: 2, item: { "@type": "Offer", name: "Safelite – Windshield Replacement Discount", description: "Save on eligible windshield replacement service.", url: "https://www.couponsbit.us/stores/safelite-promo-code", seller: { "@type": "Organization", name: "Safelite", url: "https://www.safelite.com" } } },
-        { "@type": "ListItem", position: 3, item: { "@type": "Offer", name: "Safelite – Windshield Repair Offer", description: "Save on eligible windshield chip and crack repair.", url: "https://www.couponsbit.us/stores/safelite-promo-code", seller: { "@type": "Organization", name: "Safelite", url: "https://www.safelite.com" } } },
-        { "@type": "ListItem", position: 4, item: { "@type": "Offer", name: "Safelite – Mobile Service Deal", description: "Save on eligible mobile auto glass service.", url: "https://www.couponsbit.us/stores/safelite-promo-code", seller: { "@type": "Organization", name: "Safelite", url: "https://www.safelite.com" } } },
-        { "@type": "ListItem", position: 5, item: { "@type": "Offer", name: "Safelite – Wiper Blade Bundle", description: "Save on select wiper blades with a service.", url: "https://www.couponsbit.us/stores/safelite-promo-code", seller: { "@type": "Organization", name: "Safelite", url: "https://www.safelite.com" } } },
-        { "@type": "ListItem", position: 6, item: { "@type": "Offer", name: "Safelite – Seasonal Service Sale", description: "Save on select services during seasonal promotions.", url: "https://www.couponsbit.us/stores/safelite-promo-code", seller: { "@type": "Organization", name: "Safelite", url: "https://www.safelite.com" } } },
-      ],
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
     },
 
     {

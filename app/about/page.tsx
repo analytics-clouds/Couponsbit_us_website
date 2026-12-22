@@ -1,140 +1,77 @@
 import type { Metadata } from "next";
 import AboutUsContent from "./_components/AboutUsContent";
 
+const PAGE_URL = "https://www.couponsbit.us/about";
+// Primary: promo code | Secondary: discount code
+const TITLE = "About Couponsbit | Promo Codes & Discount Codes for US Shoppers";
+const DESCRIPTION =
+  "Couponsbit is a coupon and deals website for US shoppers. Learn how we list promo codes and discount codes, and how we earn commissions.";
+const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
+
 export const metadata: Metadata = {
-  title: "About Couponsbit | Trusted Coupon Website USA & Best Deals",
-  description:
-    "Learn about Couponsbit, a trusted coupon website USA shoppers rely on. We are the best coupon site online with verified deals from 2000+ stores worldwide.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/about",
-    languages: {
-      "en-US": "https://www.couponsbit.us/about",
-      "x-default": "https://www.couponsbit.us/about",
-    },
+    canonical: PAGE_URL,
   },
 
-  // ✅ Open Graph
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/about",
-    title: "About Couponsbit | Trusted Coupon Website USA & Best Deals",
-    description:
-      "Learn about Couponsbit, a trusted coupon website USA shoppers rely on. We are the best coupon site online with verified deals from 2000+ stores worldwide.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
       {
-        url: "https://www.couponsbit.us/og-image.png",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "About Couponsbit – Trusted Coupon Website USA",
+        alt: "About Couponsbit – promo codes and discount codes for US shoppers",
       },
     ],
   },
 
-  // ✅ Twitter Card
   twitter: {
     card: "summary_large_image",
-    title: "About Couponsbit | Trusted Coupon Website USA & Best Deals",
-    description:
-      "Learn about Couponsbit, a trusted coupon website USA shoppers rely on. We are the best coupon site online with verified deals from 2000+ stores worldwide.",
-    images: ["https://www.couponsbit.us/og-image.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
-  // ✅ Robots
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  // Geo meta: Google ignore karta hai, harmless hai
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-// ✅ JSON-LD Schema
+// WebSite aur Organization (areaServed: United States, sameAs) layout.tsx me hain
 const aboutSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "AboutPage",
-      "@id": "https://www.couponsbit.us/about#aboutpage",
-      url: "https://www.couponsbit.us/about",
-      name: "About Couponsbit | Trusted Coupon Website USA & Best Deals",
-      description:
-        "Learn about Couponsbit, a trusted coupon website USA shoppers rely on. We are the best coupon site online with verified deals from 2000+ stores worldwide.",
+      "@id": `${PAGE_URL}#aboutpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      breadcrumb: {
-        "@id": "https://www.couponsbit.us/about#breadcrumb",
-      },
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is a trusted coupon website USA shoppers rely on for verified promo codes and the best coupon deals online from 2000+ stores.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-    {
-      // ✅ About page gets the richest Organization block across all pages
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      description:
-        "Couponsbit is a trusted coupon website USA shoppers rely on for verified promo codes, discount codes, and the best coupon deals from 2000+ international stores.",
-      foundingDate: "2024",
-      numberOfEmployees: {
-        "@type": "QuantitativeValue",
-        minValue: 1,
-        maxValue: 50,
-      },
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      sameAs: [
-        // ✅ Add your actual social profile URLs here
-        "https://twitter.com/couponsbit",
-        "https://www.facebook.com/couponsbit",
-        "https://www.instagram.com/couponsbit",
-        "https://www.linkedin.com/company/couponsbit",
-      ],
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-        areaServed: "US",
-      },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
+      about: { "@id": "https://www.couponsbit.us/#organization" },
+      mainEntity: { "@id": "https://www.couponsbit.us/#organization" },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/about#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.couponsbit.us",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "About Us",
-          item: "https://www.couponsbit.us/about",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
+        { "@type": "ListItem", position: 2, name: "About Us", item: PAGE_URL },
       ],
     },
   ],
@@ -146,7 +83,7 @@ export default function AboutPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(aboutSchema),
+          __html: JSON.stringify(aboutSchema).replace(/</g, "\\u003c"),
         }}
       />
       <AboutUsContent />

@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import WalmartCouponsContent from "./_components/StoreCouponsContent";
-import { WALMART_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -75,51 +74,14 @@ const walmartSchema = {
         "Use a Walmart Promo Code to get up to 65% off Electronics and the Acer Nitro 27' Curved Gaming Monitor for $119. Verified Walmart Discount Code deals for Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/walmart-promo-code#breadcrumb" },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/walmart-promo-code#offerlist",
-      name: "Walmart Promo Codes & Coupon Codes",
-      description: "Latest Walmart promo codes and offers across grocery, electronics, home and apparel.",
-      url: "https://www.couponsbit.us/stores/walmart-promo-code",
-      numberOfItems: WALMART_COUPONS.length,
-      itemListElement: WALMART_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: { "@type": "Offer", name: c.title, description: c.description, url: "https://www.couponsbit.us/stores/walmart-promo-code", seller: { "@type": "Organization", name: "Walmart", url: "https://www.walmart.com" } },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/walmart-promo-code#brand",
-      name: "Walmart",
-      url: "https://www.walmart.com",
-    },
 
     {
       "@type": "BreadcrumbList",

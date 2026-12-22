@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import PeacockCouponsContent from "./_components/StoreCouponsContent";
-import { PEACOCK_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -68,52 +67,14 @@ const peacockSchema = {
         "Save with a Peacock Promo Code offering up to 65% off and Premium Plus from $13.99/month. Verified Peacock Discount Code deals for Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/peacock-promo-code#breadcrumb" },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/peacock-promo-code#offerlist",
-      name: "Peacock Promo Codes & Coupon Codes",
-      description: "Latest Peacock promo codes and offers.",
-      url: "https://www.couponsbit.us/stores/peacock-promo-code",
-      numberOfItems: PEACOCK_COUPONS.length,
-      itemListElement: PEACOCK_COUPONS.map((o, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: { "@type": "Offer", name: o.title, description: o.description || o.desc, url: "https://www.couponsbit.us/stores/peacock-promo-code", seller: { "@type": "Organization", name: "Peacock", url: "https://www.peacocktv.com" } },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/peacock-promo-code#brand",
-      name: "Peacock",
-      url: "https://www.peacocktv.com",
-      sameAs: ["https://en.wikipedia.org/wiki/Peacock_(streaming_service)"],
-    },
 
     {
       "@type": "BreadcrumbList",

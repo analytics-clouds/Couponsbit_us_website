@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import Helium10CouponsContent from "./_components/StoreCouponsContent";
-import { HELIUM10_COUPONS } from "./_components/offers";
 
 const TITLE = "Helium 10 Discount Code: Get 20% OFF + Extra 20% OFF | Dec 2026";
 const DESCRIPTION =
@@ -62,15 +61,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const helium10Offers = HELIUM10_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Helium 10 ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/helium10-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Helium 10", url: "https://www.helium10.com" },
-}));
 
 const helium10Schema = {
   "@context": "https://schema.org",
@@ -86,46 +76,6 @@ const helium10Schema = {
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/helium10-discount-code#breadcrumb" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/helium10-discount-code#brand",
-      name: "Helium 10",
-      url: "https://www.helium10.com",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/helium10-discount-code#offerlist",
-      name: "Helium 10 Discount Codes & Coupon Codes",
-      description: "Latest Helium 10 discount codes and offers on Amazon seller software.",
-      url: "https://www.couponsbit.us/stores/helium10-discount-code",
-      numberOfItems: HELIUM10_COUPONS.length,
-      itemListElement: helium10Offers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
     },
 
     {

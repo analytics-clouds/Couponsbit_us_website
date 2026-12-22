@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import EmergentCouponsContent from "./_components/StoreCouponsContent";
-import { EMERGENT_PLANS } from "./_components/offers";
 
 const TITLE = "Emergent Promo Code: 85% Off Standard Pass | Dec 2026";
 const DESCRIPTION =
@@ -60,16 +59,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const emergentOffers = EMERGENT_PLANS.map((plan) => ({
-  "@type": "Offer",
-  name: plan.title,
-  description: plan.description,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  url: `https://www.couponsbit.us/stores/emergent-discount-code#${plan.id}`,
-  seller: { "@type": "Organization", name: "Emergent", url: "https://app.emergent.sh/" },
-}));
-
 const emergentSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -87,58 +76,6 @@ const emergentSchema = {
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/emergent-discount-code#breadcrumb",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://app.emergent.sh/#brand",
-      name: "Emergent",
-      url: "https://app.emergent.sh/",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/emergent-discount-code#offerlist",
-      name: "Emergent Coupon Codes & Promo Codes",
-      description: DESCRIPTION,
-      url: "https://www.couponsbit.us/stores/emergent-discount-code",
-      numberOfItems: EMERGENT_PLANS.length,
-      itemListElement: emergentOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

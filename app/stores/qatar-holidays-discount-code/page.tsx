@@ -1,7 +1,6 @@
-import { Suspense } from "react";
+﻿import { Suspense } from "react";
 import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
-import { QATAR_HOLIDAYS_COUPONS } from "./_components/offers";
 
 const TITLE = "Qatar Holidays Discount Code: 40% Off + Doha from $76 | Dec 2026";
 const DESCRIPTION = "Save up to 40% with the latest Qatar Holidays discount code. Book Doha stopover packages from just $76 and enjoy verified holiday deals this Dec 2026.";
@@ -76,33 +75,10 @@ export const metadata: Metadata = {
 };
 
 export default function QatarHolidaysPage() {
-  const storeOffers = QATAR_HOLIDAYS_COUPONS.map((coupon, idx) => ({
-    "@type": "Offer",
-    "@id": `https://www.couponsbit.us/stores/qatar-holidays-discount-code#offer-${coupon.id || idx + 1}`,
-    name: coupon.title,
-    description: coupon.description,
-    priceCurrency: "USD",
-    seller: {
-      "@type": "Organization",
-      name: "Qatar Holidays",
-      url: "https://www.qatarholidays.com",
-    },
-    url: coupon.affiliateUrl || "https://www.tkqlhce.com/click-100938140-15736270?sid=1015",
-    validThrough: "2026-12-31",
-    availability: "https://schema.org/InStock",
-    category: "Travel & Vacation Packages",
-  }));
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://www.couponsbit.us/stores/qatar-holidays-discount-code#brand",
-        name: "Qatar Holidays",
-        url: "https://www.qatarholidays.com",
-        logo: "https://res.cloudinary.com/couponsbit/image/upload/v1783502778/qatar-coupon-code_maxmdi.jpg",
-      },
       {
         "@type": "WebPage",
         "@id": "https://www.couponsbit.us/stores/qatar-holidays-discount-code#webpage",
@@ -139,18 +115,6 @@ export default function QatarHolidaysPage() {
               item: "https://www.couponsbit.us/stores/qatar-holidays-discount-code",
             },
           ],
-        },
-        mainEntity: {
-          "@type": "ItemList",
-          "@id": "https://www.couponsbit.us/stores/qatar-holidays-discount-code#itemlist",
-          name: "Qatar Holidays Coupon Codes & Deals",
-          description: "All verified Qatar Holidays promo codes, vacation package discounts, and travel deals for December 2026.",
-          numberOfItems: QATAR_HOLIDAYS_COUPONS.length,
-          itemListElement: storeOffers.map((offer, index) => ({
-            "@type": "ListItem",
-            position: index + 1,
-            item: offer,
-          })),
         },
       },
       {

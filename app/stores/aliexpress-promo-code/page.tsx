@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import AliexpressCouponsContent from "./_components/StoreCouponsContent";
-import { ALIEXPRESS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -59,15 +58,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const storeOffers = ALIEXPRESS_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `AliExpress ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/aliexpress-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "AliExpress", url: "https://www.aliexpress.com" },
-}));
 
 const aliexpressSchema = {
   "@context": "https://schema.org",
@@ -84,47 +74,6 @@ const aliexpressSchema = {
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/aliexpress-promo-code#breadcrumb" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/aliexpress-promo-code#brand",
-      name: "AliExpress",
-      url: "https://www.aliexpress.com",
-      sameAs: ["https://www.facebook.com/aliexpress", "https://twitter.com/aliexpress"],
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/aliexpress-promo-code#offerlist",
-      name: "AliExpress Promo Codes & Coupon Codes",
-      description: "Latest AliExpress promo codes and offers across electronics, fashion and home goods.",
-      url: "https://www.couponsbit.us/stores/aliexpress-promo-code",
-      numberOfItems: ALIEXPRESS_COUPONS.length,
-      itemListElement: storeOffers.map((offer, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
     },
 
     {

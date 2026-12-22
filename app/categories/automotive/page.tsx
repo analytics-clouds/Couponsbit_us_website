@@ -1,139 +1,77 @@
 import type { Metadata } from "next";
 import AutomotiveCouponsContent from "./_components/AutomotiveCouponsContent";
 
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/categories/automotive`;
+// Primary: promo code | Secondary: discount code
+const TITLE = "Automotive Promo Codes & Discount Codes | Couponsbit";
+const DESCRIPTION =
+  "Browse automotive promo codes and discount codes from popular stores, including car parts, accessories, car rentals and tires.";
+const OG_IMAGE = `${SITE_URL}/og-image.png`;
+
 export const metadata: Metadata = {
-  title: "Automotive Discount Codes & Promo Codes – Verified Deals | Sep 2026",
-  description:
-    "Find verified automotive discount codes and promo codes for Sep 2026. Save on car parts, accessories, car rentals, tires, and more with the latest automotive deals and discounts at Couponsbit.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/categories/automotive",
-    languages: {
-      "en-US": "https://www.couponsbit.us/categories/automotive",
-      "x-default": "https://www.couponsbit.us/categories/automotive",
-    },
+    canonical: PAGE_URL,
   },
 
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/categories/automotive",
-    title: "Automotive Discount Codes & Promo Codes – Verified Deals | Sep 2026",
-    description:
-      "Find verified automotive discount codes and promo codes for Sep 2026. Save on car parts, accessories, car rentals, tires, and more with the latest automotive deals and discounts at Couponsbit.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
       {
-        url: "https://www.couponsbit.us/og-image.png",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Automotive Discount Codes & Promo Codes – Couponsbit",
+        alt: "Automotive promo codes and discount codes – Couponsbit",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Automotive Discount Codes & Promo Codes – Verified Deals | Sep 2026",
-    description:
-      "Find verified automotive discount codes and promo codes for Sep 2026. Save on car parts, accessories, car rentals, tires, and more with the latest automotive deals and discounts at Couponsbit.",
-    images: ["https://www.couponsbit.us/og-image.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  // Geo meta: Google ignore karta hai, harmless hai
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain
 const automotiveSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "CollectionPage",
-      "@id": "https://www.couponsbit.us/categories/automotive#webpage",
-      url: "https://www.couponsbit.us/categories/automotive",
-      name: "Automotive Discount Codes & Promo Codes – Verified Deals | Sep 2026",
-      description:
-        "Find verified automotive discount codes and promo codes for Sep 2026. Save on car parts, accessories, car rentals, tires, and more with the latest automotive deals and discounts at Couponsbit.",
+      "@id": `${PAGE_URL}#webpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      breadcrumb: {
-        "@id": "https://www.couponsbit.us/categories/automotive#breadcrumb",
-      },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
     },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/categories/automotive#storelist",
-      name: "Automotive Stores – Coupon Codes & Promo Codes",
-      description: "Verified coupon codes and promo codes for top automotive stores.",
-      url: "https://www.couponsbit.us/categories/automotive",
-      numberOfItems: 0,
-      itemListOrder: "https://schema.org/ItemListUnordered",
-      itemListElement: [],
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
-
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/categories/automotive#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.couponsbit.us",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Categories",
-          item: "https://www.couponsbit.us/categories",
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Automotive",
-          item: "https://www.couponsbit.us/categories/automotive",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Categories", item: `${SITE_URL}/categories` },
+        { "@type": "ListItem", position: 3, name: "Automotive", item: PAGE_URL },
       ],
     },
   ],
@@ -145,7 +83,7 @@ export default function AutomotiveCategoryPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(automotiveSchema),
+          __html: JSON.stringify(automotiveSchema).replace(/</g, "\\u003c"),
         }}
       />
       <AutomotiveCouponsContent />

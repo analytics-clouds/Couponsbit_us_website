@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import FeelGoodContactsCouponsContent from "./_components/StoreCouponsContent";
-import { FEELGOOD_COUPONS } from "./_components/offers";
 
 const TITLE = "Feel Good Contacts Discount Code: 70% OFF Glasses | Dec 2026";
 const DESCRIPTION =
@@ -71,41 +70,10 @@ export const metadata: Metadata = {
   other: { "geo.region": "UK", "geo.country": "UK", language: "en-UK" },
 };
 
-const feelgoodOffers = FEELGOOD_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Feel Good Contacts ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/feelgoodcontacts-discount-code#${coupon.id}`,
-  priceCurrency: "GBP",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Feel Good Contacts", url: "https://www.feelgoodcontacts.com" },
-}));
 
 const feelgoodSchema = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Find verified coupon codes and discount deals for top brands worldwide.",
-      potentialAction: {
-        "@type": "SearchAction",
-        target: "https://www.couponsbit.us/search?q={search_term_string}",
-        "query-input": "required name=search_term_string",
-      },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-      },
-    },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code#webpage",
@@ -114,7 +82,6 @@ const feelgoodSchema = {
       description: DESCRIPTION,
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       about: { "@type": "Brand", name: "Feel Good Contacts" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       inLanguage: "en-GB",
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code#breadcrumb" },
@@ -127,14 +94,6 @@ const feelgoodSchema = {
         { "@type": "ListItem", position: 2, name: "Stores", item: "https://www.couponsbit.us/stores" },
         { "@type": "ListItem", position: 3, name: "Feel Good Contacts Discount Code", item: "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code" },
       ],
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code#itemlist",
-      name: "Feel Good Contacts Discount Codes & Offers",
-      description: "Latest verified Feel Good Contacts coupon codes and promo deals for December 2026.",
-      numberOfItems: FEELGOOD_COUPONS.length,
-      itemListElement: feelgoodOffers,
     },
     {
   "@type": "FAQPage",

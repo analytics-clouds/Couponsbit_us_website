@@ -1,138 +1,77 @@
 import type { Metadata } from "next";
 import ContactPageContent from "./_components/ContactPageContent";
 
+const PAGE_URL = "https://www.couponsbit.us/contact";
+// Primary: promo code | Secondary: discount code
+const TITLE = "Contact Couponsbit | Promo Code & Discount Code Support";
+// TODO: "within 24 hours" tabhi rakh jab sach me reply karta ho
+const DESCRIPTION =
+  "Need help with a promo code or discount code? Contact the Couponsbit support team by email and we will get back to you within 24 hours on business days.";
+const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
+
 export const metadata: Metadata = {
-  title: "Contact Couponsbit | Coupon Support & Coupon Help Center",
-  description:
-    "Need coupon support or coupon help? Contact Couponsbit, your trusted coupon website. Our support team responds within 24 hours to all coupon-related queries.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/contact",
-    languages: {
-      "en-US": "https://www.couponsbit.us/contact",
-      "x-default": "https://www.couponsbit.us/contact",
-    },
+    canonical: PAGE_URL,
   },
 
-  // ✅ Open Graph
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/contact",
-    title: "Contact Couponsbit | Coupon Support & Coupon Help Center",
-    description:
-      "Need coupon support or coupon help? Contact Couponsbit, your trusted coupon website. Our support team responds within 24 hours to all coupon-related queries.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
       {
-        url: "https://www.couponsbit.us/og-image.png",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Contact Couponsbit – Coupon Support & Help Center",
+        alt: "Contact Couponsbit – promo code and discount code support",
       },
     ],
   },
 
-  // ✅ Twitter Card
   twitter: {
     card: "summary_large_image",
-    title: "Contact Couponsbit | Coupon Support & Coupon Help Center",
-    description:
-      "Need coupon support or coupon help? Contact Couponsbit, your trusted coupon website. Our support team responds within 24 hours to all coupon-related queries.",
-    images: ["https://www.couponsbit.us/og-image.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
-  // ✅ Robots
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  // Geo meta: Google ignore karta hai, harmless hai
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-// ✅ JSON-LD Schema
+// WebSite aur Organization (email contactPoint ke saath) layout.tsx me hain
 const contactSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "ContactPage",
-      "@id": "https://www.couponsbit.us/contact#contactpage",
-      url: "https://www.couponsbit.us/contact",
-      name: "Contact Couponsbit | Coupon Support & Coupon Help Center",
-      description:
-        "Need coupon support or coupon help? Contact Couponsbit, your trusted coupon website. Our support team responds within 24 hours to all coupon-related queries.",
+      "@id": `${PAGE_URL}#contactpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      breadcrumb: {
-        "@id": "https://www.couponsbit.us/contact#breadcrumb",
-      },
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is a trusted coupon website offering verified promo codes, coupon help, and coupon support for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      // ✅ ContactPage gets a richer contactPoint — response time added
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-        contactOption: "TollFree",
-        areaServed: "US",
-        hoursAvailable: {
-          "@type": "OpeningHoursSpecification",
-          dayOfWeek: [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-          ],
-          opens: "09:00",
-          closes: "18:00",
-        },
-      },
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
+      about: { "@id": "https://www.couponsbit.us/#organization" },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/contact#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.couponsbit.us",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Contact",
-          item: "https://www.couponsbit.us/contact",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
+        { "@type": "ListItem", position: 2, name: "Contact", item: PAGE_URL },
       ],
     },
   ],
@@ -144,7 +83,7 @@ export default function ContactPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(contactSchema),
+          __html: JSON.stringify(contactSchema).replace(/</g, "\\u003c"),
         }}
       />
       <ContactPageContent />

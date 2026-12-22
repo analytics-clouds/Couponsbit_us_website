@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import ObsbotCouponsContent from "./_components/StoreCouponsContent";
-import { OBSBOT_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -58,19 +57,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const obsbotOffers = OBSBOT_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `OBSBOT ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/obsbot-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "OBSBOT",
-    url: "https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015",
-  },
-}));
 
 const obsbotSchema = {
   "@context": "https://schema.org",
@@ -94,59 +80,9 @@ const obsbotSchema = {
       },
     },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/obsbot-discount-code#brand",
-      name: "OBSBOT",
-      url: "https://www.obsbot.com",
-      sameAs: ["https://www.facebook.com/obsbot", "https://twitter.com/obsbot"],
-    },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/obsbot-discount-code#offerlist",
-      name: "Obsbot Coupon Codes & Promo Codes",
-      description:
-        "OBSBOT Promo Code and OBSBOT Discount Code feature Tiny 2 Lite from $129 plus Tail Air 4K from $499. Get verified Dec 2026 deals now.",
-      url: "https://www.couponsbit.us/stores/obsbot-discount-code",
-      numberOfItems: OBSBOT_COUPONS.length,
-      itemListElement: obsbotOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
     {
       "@type": "BreadcrumbList",

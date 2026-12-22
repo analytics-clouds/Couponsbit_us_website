@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import KohlsCouponsContent from "./_components/StoreCouponsContent";
-import { KOHLS_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -56,15 +55,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const kohlsOffers = KOHLS_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Kohl's ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/kohls-coupon-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Kohl's", url: "https://www.kohls.com" },
-}));
 
 const kohlsSchema = {
   "@context": "https://schema.org",
@@ -78,51 +68,9 @@ const kohlsSchema = {
         "Save with a Kohl’s Promo Code and Kohl’s Discount Code. Get up to 70% off clearance items and 50% off kitchen appliances with verified Dec 2026 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/kohls-coupon-code#breadcrumb" },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/kohls-coupon-code#offerlist",
-      name: "Kohl's Promo codes & Promo codes",
-      description: "Latest Kohl's coupon codes and offers.",
-      url: "https://www.couponsbit.us/stores/kohls-coupon-code",
-      numberOfItems: KOHLS_COUPONS.length,
-      itemListElement: kohlsOffers.map((offer, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/kohls-coupon-code#brand",
-      name: "Kohl's",
-      url: "https://www.kohls.com",
-      sameAs: ["https://en.wikipedia.org/wiki/Kohl%27s"],
     },
 
     {

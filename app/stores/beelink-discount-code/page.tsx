@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import BeelinkCouponsContent from "./_components/StoreCouponsContent";
-import { BEELINK_COUPONS } from "./_components/offers";
 
 const TITLE = "Beelink Discount Code: $450 Off + 35% Off PCs | Dec 2026";
 const DESCRIPTION =
@@ -65,19 +64,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const storeOffers = BEELINK_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Beelink ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/beelink-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "Beelink",
-    url: "https://www.bee-link.com",
-  },
-}));
 
 const beelinkSchema = {
   "@context": "https://schema.org",
@@ -100,58 +86,9 @@ const beelinkSchema = {
       },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/beelink-discount-code#offerlist",
-      name: "Beelink Coupon Codes & Promo Codes",
-      description:
-        "Find the latest Beelink discount codes and deals for Dec 2026. Save $450 on GTR9 Pro AI Mini PC, get up to 35% off ME Mini NAS PC, 30% off SSD upgrades, and more AI Mini PC offers.",
-      url: "https://www.couponsbit.us/stores/beelink-discount-code",
-      numberOfItems: BEELINK_COUPONS.length,
-      itemListElement: storeOffers.map((offer, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: offer,
-      })),
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/beelink-discount-code#brand",
-      name: "Beelink",
-      url: "https://www.bee-link.com",
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
     {
       "@type": "BreadcrumbList",

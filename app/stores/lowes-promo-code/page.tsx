@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import LowesCouponsContent from "./_components/StoreCouponsContent";
-import { LOWES_COUPONS } from "./_components/offers";
 
 const TITLE = "Lowe’s Promo Code: Save 50% on Holland Pavers | Dec 2026 ✅";
 const DESCRIPTION =
@@ -79,45 +78,6 @@ const lowesSchema = {
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": `${CANONICAL}#offerlist`,
-      name: "Lowe's Promo Codes & Coupon Codes",
-      description: "Latest Lowe's promo codes and offers on appliances, tools and home essentials.",
-      url: CANONICAL,
-      numberOfItems: LOWES_COUPONS.length,
-      itemListElement: LOWES_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: CANONICAL,
-          seller: { "@type": "Organization", name: "Lowe's", url: "https://www.lowes.com/#brand" },
-        },
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
     },
 
     {

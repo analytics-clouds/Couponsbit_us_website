@@ -117,9 +117,7 @@ export default function NespressoCouponsContent() {
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
                   <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
-                    <div className="w-full h-full bg-gradient-to-br from-[#c8102e] via-[#a00d24] to-[#6b0617] flex items-center justify-center">
-                      <Image src="https://res.cloudinary.com/couponsbit/image/upload/v1793688836/nespresso-logo_evanwx.webp" alt="Nespresso Promo Code" width={280} height={120} className="max-h-32 w-auto object-contain filter brightness-0 invert" fetchPriority="high" />
-                    </div>
+                    <Image src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797917773/nespresso-promo-code.webp" alt="Nespresso Promo Code" fill className="object-cover" fetchPriority="high" />
                   </a>
                 </div>
               </div>

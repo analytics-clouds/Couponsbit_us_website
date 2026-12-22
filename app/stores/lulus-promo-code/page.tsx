@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import LulusCouponsContent from "./_components/StoreCouponsContent";
-import { LULUS_COUPONS } from "./_components/offers";
 
 const TITLE = "Lulus Promo Code: 80% Off Flirt Bustier Top | Dec 2026";
 const DESCRIPTION = "Save with a Lulus Promo Code or Lulus Discount Code to get 80% off the Flirt Bustier Top and the Purple Sequin Mini Dress for $35. Verified Dec 2026.";
@@ -69,57 +68,14 @@ const lulusSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/lulus-promo-code#breadcrumb" },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/lulus-promo-code#offerlist",
-      name: "Lulus Promo Codes & Coupon Codes",
-      description: "Latest Lulus promo codes and offers.",
-      url: "https://www.couponsbit.us/stores/lulus-promo-code",
-      numberOfItems: LULUS_COUPONS.length,
-      itemListElement: LULUS_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: "https://www.couponsbit.us/stores/lulus-promo-code",
-          seller: { "@type": "Organization", name: "Lulus", url: "https://www.lulus.com" },
-        },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/lulus-promo-code#brand",
-      name: "Lulus",
-      url: "https://www.lulus.com",
-    },
 
     {
       "@type": "BreadcrumbList",

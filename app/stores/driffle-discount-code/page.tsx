@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import DriffleCouponsContent from "./_components/StoreCouponsContent";
 
@@ -71,7 +71,6 @@ const driffleSchema = {
         "Get the latest Driffle Discount Code and Driffle Promo Code for December 2026. Save up to 95% OFF on XCOM 2 and up to 81% OFF EA SPORTS FC 26.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-12-02",
       dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

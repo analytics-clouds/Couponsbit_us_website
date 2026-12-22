@@ -1,6 +1,5 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
-import { MIXTILES_COUPONS } from "./_components/offers";
 import MixtilesCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
@@ -58,15 +57,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const mixtilesOffers = MIXTILES_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Mixtiles ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/mixtiles-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Mixtiles", url: "https://www.mixtiles.com" },
-}));
 
 const mixtilesSchema = {
   "@context": "https://schema.org",
@@ -83,52 +73,6 @@ const mixtilesSchema = {
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/mixtiles-promo-code#breadcrumb" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/mixtiles-promo-code#brand",
-      name: "Mixtiles",
-      url: "https://www.mixtiles.com",
-      sameAs: ["https://www.facebook.com/Mixtiles", "https://twitter.com/Mixtiles"],
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/mixtiles-promo-code#offerlist",
-      name: "Mixtiles Promo Codes & Discount Codes",
-      description: "Latest Mixtiles promo codes, discount codes, and photo tile deals.",
-      url: "https://www.couponsbit.us/stores/mixtiles-promo-code",
-      numberOfItems: MIXTILES_COUPONS.length,
-      itemListElement: mixtilesOffers.map((offer, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
     },
 
     {

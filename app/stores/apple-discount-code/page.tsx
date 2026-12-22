@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import AppleCouponsContent from "./_components/StoreCouponsContent";
-import { OFFERS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -71,60 +70,14 @@ const appleSchema = {
         "Use an Apple Promo Code and Apple Discount Code with code MSM for 25% off eligible purchases and get up to $150 gift card on qualifying Mac and iPad deals. Verified Dec 2026 offers.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/apple-discount-code#breadcrumb" },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/apple-discount-code#offerlist",
-      name: "Apple Discount Codes & Promo Codes",
-      description: "Latest Apple discount codes and offers for iPhone, Mac, iPad and accessories.",
-      url: "https://www.couponsbit.us/stores/apple-discount-code",
-      numberOfItems: OFFERS.length,
-      itemListElement: OFFERS.map((o, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: o.title,
-          description: o.description,
-          url: "https://www.couponsbit.us/stores/apple-discount-code",
-          priceCurrency: "USD",
-          availability: "https://schema.org/InStock",
-          seller: { "@type": "Organization", name: "Apple", url: "https://www.apple.com" },
-        },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/apple-discount-code#brand",
-      name: "Apple",
-      url: "https://www.apple.com",
-      sameAs: ["https://en.wikipedia.org/wiki/Apple_Inc."],
-    },
 
     {
       "@type": "BreadcrumbList",

@@ -1,6 +1,5 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
-import { WISH_COUPONS } from "./_components/offers";
 import WishCouponsContent from "./_components/StoreCouponsContent";
 
 const TITLE = "Wish Promo Code: Save Up to 67% on Trending Products | Dec 2026";
@@ -76,7 +75,6 @@ const wishSchema = {
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       dateModified: "2026-12-02",
-      datePublished: "2026-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },
@@ -85,68 +83,9 @@ const wishSchema = {
       },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/wish-discount-code#offerlist",
-      name: "Wish.com Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Wish.com coupon codes, promo codes and discount codes.",
-      url: "https://www.couponsbit.us/stores/wish-discount-code",
-      numberOfItems: WISH_COUPONS.length,
-      itemListElement: WISH_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: "https://www.couponsbit.us/stores/wish-discount-code",
-          seller: {
-            "@type": "Organization",
-            name: "Wish.com",
-            url: "https://www.wish.com",
-          },
-        },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/wish-discount-code#brand",
-      name: "Wish.com",
-      url: "https://www.wish.com",
-    },
 
     {
       "@type": "BreadcrumbList",

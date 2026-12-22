@@ -1,145 +1,91 @@
 import type { Metadata } from "next";
 import PartnerPageContent from "./_components/PartnerPageContent";
 
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/partner`;
+const TITLE = "Partner With Couponsbit | Advertise Your Brand & Promo Codes";
+const DESCRIPTION =
+  "Partner with Couponsbit to list your brand, promo codes and discount codes in front of US online shoppers. Get in touch to start a partnership.";
+const OG_IMAGE = `${SITE_URL}/og-image.png`;
+
 export const metadata: Metadata = {
-  title: "Partner With Couponsbit | Coupon Website Partnership USA",
-  description:
-    "Advertise on Couponsbit and list your brand on our coupon site. Reach 500K+ monthly deal hunters through a trusted coupon website partnership USA brands love.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/partner",
-    languages: {
-      "en-US": "https://www.couponsbit.us/partner",
-      "x-default": "https://www.couponsbit.us/partner",
-    },
+    canonical: PAGE_URL,
   },
 
-  // ✅ Open Graph
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/partner",
-    title: "Partner With Couponsbit | Coupon Website Partnership USA",
-    description:
-      "Advertise on Couponsbit and list your brand on our coupon site. Reach 500K+ monthly deal hunters through a trusted coupon website partnership USA brands love.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
       {
-        url: "https://www.couponsbit.us/og-image.png",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Partner With Couponsbit – Coupon Website Partnership USA",
+        alt: "Partner with Couponsbit – advertise your brand and promo codes",
       },
     ],
   },
 
-  // ✅ Twitter Card
   twitter: {
     card: "summary_large_image",
-    title: "Partner With Couponsbit | Coupon Website Partnership USA",
-    description:
-      "Advertise on Couponsbit and list your brand on our coupon site. Reach 500K+ monthly deal hunters through a trusted coupon website partnership USA brands love.",
-    images: ["https://www.couponsbit.us/og-image.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
-  // ✅ Robots
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  // Geo meta: Google ignore karta hai, harmless hai
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-// ✅ JSON-LD Schema
+// WebSite aur Organization layout.tsx me hain
 const partnerSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://www.couponsbit.us/partner#webpage",
-      url: "https://www.couponsbit.us/partner",
-      name: "Partner With Couponsbit | Coupon Website Partnership USA",
-      description:
-        "Advertise on Couponsbit and list your brand on our coupon site. Reach 500K+ monthly deal hunters through a trusted coupon website partnership USA brands love.",
+      "@id": `${PAGE_URL}#webpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      breadcrumb: {
-        "@id": "https://www.couponsbit.us/partner#breadcrumb",
-      },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
+      about: { "@id": `${PAGE_URL}#service` },
     },
     {
-      // ✅ Service schema — signals to Google this is a B2B offering page
       "@type": "Service",
-      "@id": "https://www.couponsbit.us/partner#service",
+      "@id": `${PAGE_URL}#service`,
       name: "Brand Partnership & Advertising on Couponsbit",
       description:
-        "List your brand on Couponsbit to advertise on our coupon website and reach 500K+ monthly deal hunters across the USA and internationally.",
-      url: "https://www.couponsbit.us/partner",
-      provider: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
+        "List your brand, promo codes and discount codes on Couponsbit to reach US online shoppers.",
+      url: PAGE_URL,
+      provider: { "@id": `${SITE_URL}/#organization` },
       serviceType: "Coupon Website Partnership",
-      areaServed: {
-        "@type": "Country",
-        name: "United States",
-      },
+      areaServed: { "@type": "Country", name: "United States" },
       audience: {
         "@type": "Audience",
         audienceType: "Brands, Retailers, E-commerce Businesses",
       },
     },
     {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is a trusted coupon website offering verified promo codes and coupon website partnership opportunities for USA brands.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Sales",
-        availableLanguage: "English",
-        areaServed: "US",
-      },
-    },
-    {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/partner#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.couponsbit.us",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Partner With Us",
-          item: "https://www.couponsbit.us/partner",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Partner With Us", item: PAGE_URL },
       ],
     },
   ],
@@ -151,7 +97,7 @@ export default function PartnerPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(partnerSchema),
+          __html: JSON.stringify(partnerSchema).replace(/</g, "\\u003c"),
         }}
       />
       <PartnerPageContent />

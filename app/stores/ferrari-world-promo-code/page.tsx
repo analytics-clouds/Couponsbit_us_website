@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import FerrariWorldCouponsContent from "./_components/StoreCouponsContent";
-import { FERRARI_WORLD_COUPONS } from "./_components/offers";
 
 const TITLE = "Ferrari World Promo Code: Up to 25% Off Dining & More | Dec 2026";
 const DESCRIPTION =
@@ -57,19 +56,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const ferrariWorldOffers = FERRARI_WORLD_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Ferrari World ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/ferrari-world-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "Ferrari World Abu Dhabi",
-    url: "https://www.ferrariworldabudhabi.com",
-  },
-}));
 
 const ferrariWorldSchema = {
   "@context": "https://schema.org",
@@ -85,51 +71,6 @@ const ferrariWorldSchema = {
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/ferrari-world-promo-code#breadcrumb" },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/ferrari-world-promo-code#brand",
-      name: "Ferrari World Abu Dhabi",
-      url: "https://www.ferrariworldabudhabi.com",
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/ferrari-world-promo-code#offerlist",
-      name: "Ferrari World Promo Codes & Discount Codes",
-      description: "Latest verified Ferrari World Abu Dhabi promo codes, discount codes and ticket deals.",
-      url: "https://www.couponsbit.us/stores/ferrari-world-promo-code",
-      numberOfItems: FERRARI_WORLD_COUPONS.length,
-      itemListElement: ferrariWorldOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
     },
     {
       "@type": "BreadcrumbList",

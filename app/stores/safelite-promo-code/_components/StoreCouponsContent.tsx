@@ -145,11 +145,9 @@ export default function SafeliteCouponsContent() {
 
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg group">
-                  <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: 1 }}>
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
-                      <img src="https://res.cloudinary.com/couponsbit/image/upload/v1789994531/safelite-logo_szoht4.webp" alt="Safelite Promo Code" width={800} height={350} className="w-full h-full object-contain bg-[#f8f8f8]" fetchPriority="high" />
-                    </a>
-                  </div>
+                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <Image src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797917773/safelite-promo-code.webp" alt="Safelite Promo Code" fill className="object-cover" fetchPriority="high" />
+                  </a>
                 </div>
               </div>
             </div>

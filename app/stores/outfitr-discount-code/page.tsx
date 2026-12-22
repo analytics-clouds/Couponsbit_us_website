@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import OutfitrCouponsContent from "./_components/StoreCouponsContent";
-import { OUTFITR_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -56,19 +55,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const outfitrOffers = OUTFITR_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Outfitr ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/outfitr-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "Outfitr",
-    url: "https://forcomeecommerceinc.sjv.io/c/6434050/2843329/32890?subId=1015",
-  },
-}));
 
 const outfitrSchema = {
   "@context": "https://schema.org",
@@ -92,59 +78,9 @@ const outfitrSchema = {
       },
     },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/outfitr-discount-code#brand",
-      name: "Outfitr",
-      url: "https://forcomeecommerceinc.sjv.io/c/6434050/2843329/32890?subId=1015",
-      sameAs: ["https://www.facebook.com/outfitr", "https://www.instagram.com/outfitr"],
-    },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/outfitr-discount-code#offerlist",
-      name: "Outfitr Coupon Codes & Promo Codes",
-      description:
-        "Get the latest Outfitr Discount Code and Outfitr Promo Code for December 2026. Save up to 62% OFF bike racks or $189.99 OFF select e-bike racks.",
-      url: "https://www.couponsbit.us/stores/outfitr-discount-code",
-      numberOfItems: OUTFITR_COUPONS.length,
-      itemListElement: outfitrOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
     {
       "@type": "BreadcrumbList",

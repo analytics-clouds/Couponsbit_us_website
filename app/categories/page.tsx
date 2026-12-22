@@ -1,172 +1,108 @@
 import type { Metadata } from "next";
 import CategoriesPageContent from "./_components/CategoriesPageContent";
 
+const PAGE_URL = "https://www.couponsbit.us/categories";
+// Primary: promo code | Secondary: discount code
+const TITLE = "Promo Codes & Discount Codes by Category | Couponsbit";
+const DESCRIPTION =
+  "Browse promo codes and discount codes by category, including fashion, electronics, travel, software, gaming and more.";
+const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
+
+// Slugs tere sitemap ke hisaab se hain.
+// TODO: live category pages se confirm kar, aur ho sake to ise shared data file se import kar
+const CATEGORIES = [
+  { slug: "fashion", name: "Fashion" },
+  { slug: "electronics", name: "Electronics" },
+  { slug: "travel", name: "Travel" },
+  { slug: "hotels", name: "Hotels" },
+  { slug: "software", name: "Software" },
+  { slug: "mobile", name: "Mobile" },
+  { slug: "entertainment", name: "Entertainment" },
+  { slug: "gaming", name: "Gaming" },
+  { slug: "food", name: "Food & Dining" },
+  { slug: "health", name: "Health" },
+  { slug: "home", name: "Home" },
+  { slug: "baby", name: "Baby" },
+  { slug: "automotive", name: "Automotive" },
+  { slug: "eyewear", name: "Eyewear" },
+  { slug: "gift", name: "Gifts" },
+];
+
 export const metadata: Metadata = {
-  title: "Couponsbit Categories | Online Coupons by Category USA",
-  description:
-    "Browse online coupons by category on Couponsbit. Shop deals across Fashion, Electronics, Travel, Beauty, Health, Sports, Footwear, Home & Living and more.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/categories",
-    languages: {
-      "en-US": "https://www.couponsbit.us/categories",
-      "x-default": "https://www.couponsbit.us/categories",
-    },
+    canonical: PAGE_URL,
   },
 
-  // ✅ Open Graph
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/categories",
-    title: "Couponsbit Categories | Online Coupons by Category USA",
-    description:
-      "Browse online coupons by category on Couponsbit. Shop deals across Fashion, Electronics, Travel, Beauty, Health, Sports, Footwear, Home & Living and more.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
       {
-        url: "https://www.couponsbit.us/og-image.png",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Couponsbit – Browse Online Coupons by Category",
+        alt: "Couponsbit – promo codes and discount codes by category",
       },
     ],
   },
 
-  // ✅ Twitter Card
   twitter: {
     card: "summary_large_image",
-    title: "Couponsbit Categories | Online Coupons by Category USA",
-    description:
-      "Browse online coupons by category on Couponsbit. Shop deals across Fashion, Electronics, Travel, Beauty, Health, Sports, Footwear, Home & Living and more.",
-    images: ["https://www.couponsbit.us/og-image.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
-  // ✅ Robots
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  // Geo meta: Google ignore karta hai, harmless hai
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-// ✅ JSON-LD Schema
+// WebSite aur Organization layout.tsx me hain
 const categoriesSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "CollectionPage",
-      "@id": "https://www.couponsbit.us/categories#collectionpage",
-      url: "https://www.couponsbit.us/categories",
-      name: "Couponsbit Categories | Online Coupons by Category USA",
-      description:
-        "Browse online coupons by category on Couponsbit. Shop deals across Fashion, Electronics, Travel, Beauty, Health, Sports, Footwear, Home & Living and more.",
+      "@id": `${PAGE_URL}#collectionpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      breadcrumb: {
-        "@id": "https://www.couponsbit.us/categories#breadcrumb",
-      },
-      // ✅ Each category listed as a named section — helps Google understand page structure
-      hasPart: [
-        {
-          "@type": "WebPageElement",
-          name: "Fashion & Lifestyle Coupons",
-          url: "https://www.couponsbit.us/categories/fashion-lifestyle",
-        },
-        {
-          "@type": "WebPageElement",
-          name: "Electronics Coupons",
-          url: "https://www.couponsbit.us/categories/electronics",
-        },
-        {
-          "@type": "WebPageElement",
-          name: "Travel Coupons",
-          url: "https://www.couponsbit.us/categories/travel",
-        },
-        {
-          "@type": "WebPageElement",
-          name: "Beauty & Personal Care Coupons",
-          url: "https://www.couponsbit.us/categories/beauty-personal-care",
-        },
-        {
-          "@type": "WebPageElement",
-          name: "Health & Pharma Coupons",
-          url: "https://www.couponsbit.us/categories/health-pharma",
-        },
-        {
-          "@type": "WebPageElement",
-          name: "Sports & Fitness Coupons",
-          url: "https://www.couponsbit.us/categories/sports-fitness",
-        },
-        {
-          "@type": "WebPageElement",
-          name: "Footwear Coupons",
-          url: "https://www.couponsbit.us/categories/footwear",
-        },
-        {
-          "@type": "WebPageElement",
-          name: "Home & Living Coupons",
-          url: "https://www.couponsbit.us/categories/home-living",
-        },
-        {
-          "@type": "WebPageElement",
-          name: "Gift Coupons",
-          url: "https://www.couponsbit.us/categories/gift",
-        },
-      ],
+      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
+      mainEntity: { "@id": `${PAGE_URL}#categorylist` },
     },
     {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is a trusted coupon website USA shoppers use to find online coupons by category, verified promo codes, and the best deals online.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-        areaServed: "US",
-      },
+      "@type": "ItemList",
+      "@id": `${PAGE_URL}#categorylist`,
+      name: "Promo Code & Discount Code Categories",
+      numberOfItems: CATEGORIES.length,
+      itemListElement: CATEGORIES.map((cat, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: `${cat.name} Promo Codes`,
+        url: `${PAGE_URL}/${cat.slug}`,
+      })),
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/categories#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.couponsbit.us",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Categories",
-          item: "https://www.couponsbit.us/categories",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
+        { "@type": "ListItem", position: 2, name: "Categories", item: PAGE_URL },
       ],
     },
   ],
@@ -178,7 +114,7 @@ export default function CategoriesPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(categoriesSchema),
+          __html: JSON.stringify(categoriesSchema).replace(/</g, "\\u003c"),
         }}
       />
       <CategoriesPageContent />

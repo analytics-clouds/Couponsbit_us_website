@@ -9,6 +9,7 @@ export interface StoreEntry {
 }
 
 export const allStores: StoreEntry[] = [
+  { name: "Waterdrop Filter", id: "waterdropfilter-promo-code",       category: "More",        coupons: 10, logo: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797848089/waterdropfilter-logo.webp",             discount: "Up to 20% OFF",    popular: false },
   { name: "Stubhub",         id: "stubhub-discount-code",         category: "More",        coupons: 7,  logo: "https://res.cloudinary.com/couponsbit/image/upload/v1781775923/stubhub-coupon-code_fplhay.webp",        discount: "Flat 10% OFF",     popular: false },
   { name: "Viagogo",         id: "viagogo-discount-code",         category: "More",        coupons: 6,  logo: "https://res.cloudinary.com/couponsbit/image/upload/v1781775923/viagogo-coupon-code_t65aol.webp",         discount: "Starting at $332", popular: false },
   { name: "Latam Airlines",  id: "latam-airlines-discount-code",  category: "Travel",      coupons: 6,  logo: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/latam-airlines-coupon-code_pvcsml.webp",  discount: "Up to 40% OFF",    popular: false },

@@ -1,7 +1,6 @@
-import { Suspense } from "react";
+﻿import { Suspense } from "react";
 import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
-import { CHEAPFLIGHTS_COUPONS } from "./_components/offers";
 
 const TITLE = "CheapFlights Discount Code: Up to 60% Off Flights | Dec 2026";
 const DESCRIPTION = "Save up to 60% with the latest CheapFlights discount code. Get up to 45% off Business Class flights and verified travel deals on flights, hotels, and more this Dec 2026.";
@@ -65,33 +64,10 @@ export const metadata: Metadata = {
 };
 
 export default function CheapflightsPage() {
-  const storeOffers = CHEAPFLIGHTS_COUPONS.map((coupon, idx) => ({
-    "@type": "Offer",
-    "@id": `https://www.couponsbit.us/stores/cheapflights-discount-code#offer-${coupon.id || idx + 1}`,
-    name: coupon.title,
-    description: coupon.description,
-    priceCurrency: "USD",
-    seller: {
-      "@type": "Organization",
-      name: "Cheapflights",
-      url: "https://www.cheapflights.com",
-    },
-    url: coupon.affiliateUrl || "https://www.anrdoezrs.net/click-100938140-15524726?sid=1015",
-    validThrough: "2026-12-31",
-    availability: "https://schema.org/InStock",
-    category: "Travel & Flights",
-  }));
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://www.couponsbit.us/stores/cheapflights-discount-code#brand",
-        name: "Cheapflights",
-        url: "https://www.cheapflights.com",
-        logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494079/Cheepflights-coupon-code_cbqikz.jpg",
-      },
       {
         "@type": "WebPage",
         "@id": "https://www.couponsbit.us/stores/cheapflights-discount-code#webpage",
@@ -128,18 +104,6 @@ export default function CheapflightsPage() {
               item: "https://www.couponsbit.us/stores/cheapflights-discount-code",
             },
           ],
-        },
-        mainEntity: {
-          "@type": "ItemList",
-          "@id": "https://www.couponsbit.us/stores/cheapflights-discount-code#itemlist",
-          name: "Cheapflights Coupon Codes & Deals",
-          description: "All verified Cheapflights promo codes, flight discounts, and travel deals for December 2026.",
-          numberOfItems: CHEAPFLIGHTS_COUPONS.length,
-          itemListElement: storeOffers.map((offer, index) => ({
-            "@type": "ListItem",
-            position: index + 1,
-            item: offer,
-          })),
         },
       },
       {

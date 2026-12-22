@@ -1,30 +1,35 @@
 import type { Metadata } from "next";
 import TravelCouponsContent from "./_components/TravelCouponsContent";
 
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/categories/travel`;
+const TITLE = "Travel Promo Codes & Flight Coupon Codes – Hotel Deals 2026";
+const DESCRIPTION =
+  "Find verified travel promo codes & flight coupon codes for flights, hotels & vacation packages. Best hotel deals online on LATAM Airlines & more with Couponsbit.";
+const OG_IMAGE = `${SITE_URL}/og-image.png`;
+
 export const metadata: Metadata = {
-  title: "Travel Promo Codes & Flight Coupon Codes – Hotel Deals 2026",
-  description:
-    "Find verified travel promo codes & flight coupon codes for flights, hotels & vacation packages. Best hotel deals online on LATAM Airlines & more with Couponsbit.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/categories/travel",
+    canonical: PAGE_URL,
     languages: {
-      "en-US": "https://www.couponsbit.us/categories/travel",
-      "x-default": "https://www.couponsbit.us/categories/travel",
+      "en-US": PAGE_URL,
+      "x-default": PAGE_URL,
     },
   },
 
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/categories/travel",
-    title: "Travel Promo Codes & Flight Coupon Codes – Hotel Deals 2026",
-    description:
-      "Find verified travel promo codes & flight coupon codes for flights, hotels & vacation packages. Best hotel deals online on LATAM Airlines & more with Couponsbit.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
       {
-        url: "https://www.couponsbit.us/og-image.png",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
         alt: "Travel Promo Codes & Flight Coupon Codes – Couponsbit",
@@ -34,10 +39,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Travel Promo Codes & Flight Coupon Codes – Hotel Deals 2026",
-    description:
-      "Find verified travel promo codes & flight coupon codes for flights, hotels & vacation packages. Best hotel deals online on LATAM Airlines & more with Couponsbit.",
-    images: ["https://www.couponsbit.us/og-image.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
@@ -56,97 +60,21 @@ const travelSchema = {
   "@graph": [
     {
       "@type": "CollectionPage",
-      "@id": "https://www.couponsbit.us/categories/travel#webpage",
-      url: "https://www.couponsbit.us/categories/travel",
-      name: "Travel Promo Codes & Flight Coupon Codes – Hotel Deals 2026",
-      description:
-        "Find verified travel promo codes & flight coupon codes for flights, hotels & vacation packages. Best hotel deals online on LATAM Airlines & more with Couponsbit.",
+      "@id": `${PAGE_URL}#webpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      breadcrumb: {
-        "@id": "https://www.couponsbit.us/categories/travel#breadcrumb",
-      },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
     },
-
-    // ✅ ItemList — travel stores in this category
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/categories/travel#storelist",
-      name: "Travel Stores – Promo Codes & Flight Coupon Codes",
-      description:
-        "Verified travel promo codes, flight coupon codes and hotel deals online for top travel brands including LATAM Airlines.",
-      url: "https://www.couponsbit.us/categories/travel",
-      numberOfItems: 1,
-      itemListOrder: "https://schema.org/ItemListUnordered",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          item: {
-            "@type": "WebPage",
-            name: "LATAM Airlines Coupon Codes",
-            url: "https://www.couponsbit.us/stores/latam-airlines-discount-code",
-          },
-        },
-        // ← add more travel stores here as you onboard them
-      ],
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
-
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/categories/travel#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.couponsbit.us",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Categories",
-          item: "https://www.couponsbit.us/categories",
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Travel",
-          item: "https://www.couponsbit.us/categories/travel",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Categories", item: `${SITE_URL}/categories` },
+        { "@type": "ListItem", position: 3, name: "Travel", item: PAGE_URL },
       ],
     },
   ],
@@ -158,7 +86,7 @@ export default function TravelCategoryPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(travelSchema),
+          __html: JSON.stringify(travelSchema).replace(/</g, "\\u003c"),
         }}
       />
       <TravelCouponsContent />

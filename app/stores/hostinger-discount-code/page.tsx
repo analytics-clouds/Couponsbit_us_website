@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import HostingerCouponsContent from "./_components/StoreCouponsContent";
-import { HOSTINGER_COUPONS } from "./_components/offers";
 
 const TITLE = "Hostinger Discount Code: Get 80% OFF Hosting | Dec 2026";
 const DESCRIPTION =
@@ -61,15 +60,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const hostingerOffers = HOSTINGER_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Hostinger ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/hostinger-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Hostinger", url: "https://www.hostinger.com" },
-}));
 
 const hostingerSchema = {
   "@context": "https://schema.org",
@@ -83,7 +73,6 @@ const hostingerSchema = {
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       dateModified: "2026-12-02",
-      datePublished: "2026-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },
@@ -92,58 +81,9 @@ const hostingerSchema = {
       },
     },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/hostinger-discount-code#brand",
-      name: "Hostinger",
-      url: "https://www.hostinger.com",
-    },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/hostinger-discount-code#offerlist",
-      name: "Hostinger Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Hostinger coupon codes, promo codes and discount codes.",
-      url: "https://www.couponsbit.us/stores/hostinger-discount-code",
-      numberOfItems: HOSTINGER_COUPONS.length,
-      itemListElement: hostingerOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
     {
       "@type": "BreadcrumbList",

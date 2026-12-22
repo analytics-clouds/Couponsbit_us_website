@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import NewBalanceCouponsContent from "./_components/StoreCouponsContent";
-import { NEWBALANCE_COUPONS } from "./_components/offers";
 
 const TITLE = "New Balance Promo Code: Up to 70% Off Shoes | Dec 2026";
 const DESCRIPTION =
@@ -57,19 +56,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const newbalanceOffers = NEWBALANCE_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `New Balance ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/newbalance-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "New Balance",
-    url: "https://www.newbalance.com",
-  },
-}));
 
 const newBalanceSchema = {
   "@context": "https://schema.org",
@@ -88,59 +74,6 @@ const newBalanceSchema = {
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/newbalance-promo-code#breadcrumb",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/newbalance-promo-code#brand",
-      name: "New Balance",
-      url: "https://www.newbalance.com",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/newbalance-promo-code#offerlist",
-      name: "New Balance Promo Codes & Coupon Codes",
-      description:
-        "Latest verified New Balance promo codes, coupon codes and discount offers on shoes and apparel.",
-      url: "https://www.couponsbit.us/stores/newbalance-promo-code",
-      numberOfItems: NEWBALANCE_COUPONS.length,
-      itemListElement: newbalanceOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

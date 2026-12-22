@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import IberiaCouponsContent from "./_components/StoreCouponsContent";
-import { IBERIA_COUPONS } from "./_components/offers";
 
 const TITLE = "Iberia Promo Code: Get 30% Off + Flights From $258 | Dec 2026";
 const DESCRIPTION =
@@ -65,19 +64,6 @@ export const metadata: Metadata = {
   },
 };
 
-const storeOffers = IBERIA_COUPONS.map((coupon, index) => ({
-  "@type": "ListItem",
-  position: index + 1,
-  item: {
-    "@type": "Offer",
-    name: coupon.title,
-    description: coupon.description,
-    url: CANONICAL,
-    seller: {
-      "@id": "https://www.iberia.com/#brand",
-    },
-  },
-}));
 
 const iberiaSchema = {
   "@context": "https://schema.org",
@@ -93,43 +79,6 @@ const iberiaSchema = {
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": `${CANONICAL}#offerlist`,
-      name: "Iberia Discount Codes & Coupon Codes",
-      description: "Latest Iberia discount codes and offers for flights, business class and Avios rewards.",
-      url: CANONICAL,
-      numberOfItems: IBERIA_COUPONS.length,
-      itemListElement: storeOffers,
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.iberia.com/#brand",
-      name: "Iberia",
-      url: "https://www.iberia.com",
-      logo: "https://res.cloudinary.com/couponsbit/image/upload/v1788248209/iberia-logo_ssnbjg.webp",
     },
 
     {

@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import KlookCouponsContent from "./_components/StoreCouponsContent";
-import { KLOOK_COUPONS } from "./_components/offers";
 
 const TITLE = "Klook Promo Code: Up to 50% Off Klook Pass NYC | Dec 2026";
 const DESCRIPTION =
@@ -77,7 +76,6 @@ const klookSchema = {
         "Use a Klook Discount Code to save up to 50% OFF on NYC attractions, Book amazing Singapore staycations starting from just $130. Book Universal Studios Hollywood tickets from US$80.85 | Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
@@ -87,64 +85,9 @@ const klookSchema = {
       },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/klook-discount-code#offerlist",
-      name: "Klook Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Klook coupon codes, promo codes and discount codes.",
-      url: "https://www.couponsbit.us/stores/klook-discount-code",
-      numberOfItems: KLOOK_COUPONS.length,
-      itemListElement: KLOOK_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: "https://www.couponsbit.us/stores/klook-discount-code",
-          seller: { "@type": "Organization", name: "Klook", url: "https://www.klook.com" },
-        },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/klook-discount-code#brand",
-      name: "Klook",
-      url: "https://www.klook.com",
-    },
 
     {
       "@type": "BreadcrumbList",

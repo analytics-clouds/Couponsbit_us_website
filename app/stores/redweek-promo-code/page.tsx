@@ -1,6 +1,5 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
-import { REDWEEK_COUPONS } from "./_components/offers";
 import RedWeekCouponsContent from "./_components/StoreCouponsContent";
 
 const TITLE = "RedWeek Promo Code: Rentals From $1 & $50 Off | Dec 2026";
@@ -73,71 +72,9 @@ const redweekSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-15",
-      datePublished: "2026-12-15",
-      speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
+      dateModified: "2026-12-15",      speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/redweek-promo-code#breadcrumb" },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/redweek-promo-code#offerlist",
-      name: "RedWeek Discount Codes & Promo Codes",
-      description: "Latest verified RedWeek promo codes, discount codes, and coupon codes.",
-      url: "https://www.couponsbit.us/stores/redweek-promo-code",
-      numberOfItems: REDWEEK_COUPONS.length,
-      itemListElement: REDWEEK_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: "https://www.couponsbit.us/stores/redweek-promo-code",
-          seller: {
-            "@type": "Organization",
-            name: "RedWeek",
-            url: "https://www.redweek.com",
-          },
-        },
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/redweek-promo-code#brand",
-      name: "RedWeek",
-      url: "https://www.redweek.com",
     },
 
     {

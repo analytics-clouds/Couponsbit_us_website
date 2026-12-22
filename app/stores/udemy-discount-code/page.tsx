@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import UdemyCouponsContent from "./_components/StoreCouponsContent";
-import { UDEMY_COUPONS } from "./_components/offers";
 
 const TITLE = "Udemy Discount Code: Get Up to 85% OFF Courses | Dec 2026";
 const DESCRIPTION =
@@ -62,41 +61,10 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const udemyOffers = UDEMY_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Udemy ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/udemy-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Udemy", url: "https://www.udemy.com" },
-}));
 
 const udemySchema = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Find verified coupon codes and discount deals for top brands worldwide.",
-      potentialAction: {
-        "@type": "SearchAction",
-        target: "https://www.couponsbit.us/search?q={search_term_string}",
-        "query-input": "required name=search_term_string",
-      },
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-      },
-    },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/udemy-discount-code#webpage",
@@ -105,7 +73,6 @@ const udemySchema = {
       description: DESCRIPTION,
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       about: { "@type": "Brand", name: "Udemy" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       inLanguage: "en-US",
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/udemy-discount-code#breadcrumb" },
@@ -118,14 +85,6 @@ const udemySchema = {
         { "@type": "ListItem", position: 2, name: "Stores", item: "https://www.couponsbit.us/stores" },
         { "@type": "ListItem", position: 3, name: "Udemy Discount Code", item: "https://www.couponsbit.us/stores/udemy-discount-code" },
       ],
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/udemy-discount-code#itemlist",
-      name: "Udemy Discount Codes & Offers",
-      description: "Latest verified Udemy coupon codes and promo deals for December 2026.",
-      numberOfItems: UDEMY_COUPONS.length,
-      itemListElement: udemyOffers,
     },
     {
       "@type": "FAQPage",

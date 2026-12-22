@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import ZenHotelsCouponsContent from "./_components/StoreCouponsContent";
-import { ZEN_HOTELS_COUPONS } from "./_components/offers";
 
 const TITLE = "ZenHotels Discount Code: Get $35 OFF Hotels | Dec 2026";
 const DESCRIPTION =
@@ -59,16 +58,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const zenHotelsOffers = ZEN_HOTELS_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: coupon.title,
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/zen-hotels-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Zen Hotels", url: "https://www.zenhotels.com/" },
-}));
-
 const zenhotelsSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -86,58 +75,6 @@ const zenhotelsSchema = {
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/zen-hotels-discount-code#breadcrumb",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/zen-hotels-discount-code#brand",
-      name: "Zen Hotels",
-      url: "https://www.zenhotels.com/",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/zen-hotels-discount-code#offerlist",
-      name: "Zen Hotels Coupon Codes & Promo Codes",
-      description: DESCRIPTION,
-      url: "https://www.couponsbit.us/stores/zen-hotels-discount-code",
-      numberOfItems: ZEN_HOTELS_COUPONS.length,
-      itemListElement: zenHotelsOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

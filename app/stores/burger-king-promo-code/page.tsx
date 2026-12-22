@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import BurgerKingCouponsContent from "./_components/StoreCouponsContent";
-import { BURGER_KING_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -74,45 +73,6 @@ const burgerKingSchema = {
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/burger-king-promo-code#breadcrumb" },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/burger-king-promo-code#offerlist",
-      name: "Burger King Promo Codes & Coupon Codes",
-      description: "Latest Burger King promo codes and offers for combo meals, Whoppers and chicken picks.",
-      url: "https://www.couponsbit.us/stores/burger-king-promo-code",
-      numberOfItems: BURGER_KING_COUPONS.length,
-      itemListElement: BURGER_KING_COUPONS.map((coupon, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: coupon.title,
-          description: coupon.description,
-          url: `https://www.couponsbit.us/stores/burger-king-promo-code#${coupon.id}`,
-          seller: { "@type": "Organization", name: "Burger King", url: "https://www.bk.com" },
-        },
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
     },
 
     {

@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import HostingCouponsContent from "./_components/StoreCouponsContent";
-import { HOSTING_COUPONS } from "./_components/offers";
 
 const TITLE = "Hosting Promo Code: Save up to 75% on Web Hosting | Dec 2026";
 const DESCRIPTION =
@@ -77,7 +76,6 @@ const hostingSchema = {
         "Find the latest Hosting discount codes and web hosting deals for December 2026. Get up to 75% off Starter hosting at $2.99/month, 70% off Pro at $6.99/month, plus Node.js, WordPress, email and AI hosting deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
@@ -87,64 +85,9 @@ const hostingSchema = {
       },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/hosting-discount-code#offerlist",
-      name: "Hosting Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Hosting coupon codes, promo codes and discount codes.",
-      url: "https://www.couponsbit.us/stores/hosting-discount-code",
-      numberOfItems: HOSTING_COUPONS.length,
-      itemListElement: HOSTING_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: "https://www.couponsbit.us/stores/hosting-discount-code",
-          seller: { "@type": "Organization", name: "Hosting", url: "https://www.hosting.com" },
-        },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/hosting-discount-code#brand",
-      name: "Hosting",
-      url: "https://www.hosting.com",
-    },
 
     {
       "@type": "BreadcrumbList",

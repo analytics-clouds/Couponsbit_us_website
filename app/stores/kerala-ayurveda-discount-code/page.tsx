@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import KeralaAyurvedaCouponsContent from "./_components/StoreCouponsContent";
-import { KERALA_COUPONS } from "./_components/offers";
 
 const TITLE = "Kerala Ayurveda Discount Code: Up to 20% Off + Extra 10% Off | Dec 2026";
 const DESCRIPTION =
@@ -70,7 +69,6 @@ const keralaAyurvedaSchema = {
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       dateModified: "2026-12-02",
-      datePublished: "2026-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },
@@ -79,68 +77,9 @@ const keralaAyurvedaSchema = {
       },
     },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/kerala-ayurveda-discount-code#brand",
-      name: "Kerala Ayurveda",
-      url: "https://keralaayurveda.store/",
-    },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/kerala-ayurveda-discount-code#offerlist",
-      name: "Kerala Ayurveda Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Kerala Ayurveda coupon codes and promo codes for Ayurvedic oils, supplements, skincare and wellness essentials.",
-      url: "https://www.couponsbit.us/stores/kerala-ayurveda-discount-code",
-      numberOfItems: KERALA_COUPONS.length,
-      itemListElement: KERALA_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: "https://www.couponsbit.us/stores/kerala-ayurveda-discount-code",
-          seller: {
-            "@type": "Organization",
-            name: "Kerala Ayurveda",
-            url: "https://keralaayurveda.store/",
-          },
-        },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
     {
       "@type": "BreadcrumbList",

@@ -1,6 +1,5 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import SingaporeAirlinesCouponsContent from "./_components/StoreCouponsContent";
-import { SINGAPORE_AIRLINES_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -72,50 +71,6 @@ const singaporeAirlinesSchema = {
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/singapore-airlines-promo-code#breadcrumb" },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/singapore-airlines-promo-code#offerlist",
-      name: "Singapore Airlines Promo Codes & Discount Codes",
-      description: "Latest Singapore Airlines promo codes, discount codes, and flight deals.",
-      url: "https://www.couponsbit.us/stores/singapore-airlines-promo-code",
-      numberOfItems: SINGAPORE_AIRLINES_COUPONS.length,
-      itemListElement: SINGAPORE_AIRLINES_COUPONS.map((o, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: o.title,
-          description: o.description || o.desc,
-          url: "https://www.couponsbit.us/stores/singapore-airlines-promo-code",
-          seller: { "@type": "Organization", name: "Singapore Airlines", url: "https://www.singaporeair.com" },
-        },
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
     },
 
     {

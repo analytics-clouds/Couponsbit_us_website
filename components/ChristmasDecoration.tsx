@@ -186,7 +186,7 @@ export function ChristmasDecoration() {
         </>
       )}
 
-      {/* ── Centered Bouncing Popup (dismissible with X) ── */}
+      {/* ── Centered Bouncing Popup (dismissible with X) — temporarily hidden
       <AnimatePresence>
         {showSanta && (
           <motion.div
@@ -233,6 +233,7 @@ export function ChristmasDecoration() {
           </motion.div>
         )}
       </AnimatePresence>
+      ── */}
 
       {/* Santa popup — temporarily hidden
       <AnimatePresence>

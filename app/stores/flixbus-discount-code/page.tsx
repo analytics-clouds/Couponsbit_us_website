@@ -1,7 +1,6 @@
-import { Suspense } from "react";
+﻿import { Suspense } from "react";
 import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
-import { FLIXBUS_COUPONS } from "./_components/offers";
 
 const TITLE = "FlixBus Discount Code: 50% Off + 20% Off with code | Dec 2026";
 const DESCRIPTION = "Save up to 50% with the latest FlixBus discount code. Use code FLXAUGND for an extra 20% off app bookings and enjoy verified bus deals this Dec 2026.";
@@ -71,33 +70,10 @@ export const metadata: Metadata = {
 };
 
 export default function FlixBusPage() {
-  const storeOffers = FLIXBUS_COUPONS.map((coupon, idx) => ({
-    "@type": "Offer",
-    "@id": `https://www.couponsbit.us/stores/flixbus-discount-code#offer-${coupon.id || idx + 1}`,
-    name: coupon.title,
-    description: coupon.description,
-    priceCurrency: "USD",
-    seller: {
-      "@type": "Organization",
-      name: "FlixBus",
-      url: "https://www.flixbus.com.au/",
-    },
-    url: coupon.affiliateUrl || "https://www.flixbus.com.au/",
-    validThrough: "2026-12-31",
-    availability: "https://schema.org/InStock",
-    category: "Travel & Bus Tickets",
-  }));
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://www.couponsbit.us/stores/flixbus-discount-code#brand",
-        name: "FlixBus",
-        url: "https://www.flixbus.com.au/",
-        logo: "https://res.cloudinary.com/couponsbit/image/upload/v1784546572/flixbus-australia-coupon-code_nvew4i.webp",
-      },
       {
         "@type": "WebPage",
         "@id": "https://www.couponsbit.us/stores/flixbus-discount-code#webpage",
@@ -134,18 +110,6 @@ export default function FlixBusPage() {
               item: "https://www.couponsbit.us/stores/flixbus-discount-code",
             },
           ],
-        },
-        mainEntity: {
-          "@type": "ItemList",
-          "@id": "https://www.couponsbit.us/stores/flixbus-discount-code#itemlist",
-          name: "FlixBus Coupon Codes & Deals",
-          description: "All verified FlixBus promo codes, bus ticket discounts, and travel deals for December 2026.",
-          numberOfItems: FLIXBUS_COUPONS.length,
-          itemListElement: storeOffers.map((offer, index) => ({
-            "@type": "ListItem",
-            position: index + 1,
-            item: offer,
-          })),
         },
       },
       {

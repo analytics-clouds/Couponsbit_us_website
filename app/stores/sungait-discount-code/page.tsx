@@ -1,6 +1,5 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
-import { SUNGAIT_COUPONS } from "./_components/offers";
 import SungaitCouponsContent from "./_components/StoreCouponsContent";
 
 const TITLE = "SUNGAIT Promo Code | 50% OFF + Extra 15% Off with CLOUDS15 | Dec 2026";
@@ -76,7 +75,6 @@ const sungaitSchema = {
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
       dateModified: "2026-12-02",
-      datePublished: "2026-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },
@@ -85,65 +83,10 @@ const sungaitSchema = {
       },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/sungait-discount-code#offerlist",
-      name: "Sungait Coupon Codes & Promo Codes",
-      description:
-        "Latest verified Sungait coupon codes, promo codes and discount codes.",
-      url: "https://www.couponsbit.us/stores/sungait-discount-code",
-      numberOfItems: SUNGAIT_COUPONS.length,
-      itemListElement: SUNGAIT_COUPONS.map((c, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: {
-          "@type": "Offer",
-          name: c.title,
-          description: c.description,
-          url: "https://www.couponsbit.us/stores/sungait-discount-code",
-          seller: { "@type": "Organization", name: "Sungait", url: "https://www.sungait.com" },
-        },
-      })),
-    },
 
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/sungait-discount-code#brand",
-      name: "Sungait",
-      url: "https://www.sungait.com",
-    },
 
     {
       "@type": "BreadcrumbList",

@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import RemitlyCouponsContent from "./_components/StoreCouponsContent";
-import { REMITLY_COUPONS } from "./_components/offers";
 
 const TITLE = "Remitly Promo Code: $30 Off Transfers + Zero Fees | Dec 2026";
 const DESCRIPTION =
@@ -57,20 +56,6 @@ export const metadata: Metadata = {
   other: { 'geo.region': 'US', 'geo.country': 'US', language: 'en-US' },
 };
 
-const remitlyOffers = REMITLY_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Remitly ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/remitly-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "Remitly",
-    url: "https://www.remitly.com",
-  },
-}));
-
 const remitlySchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -88,59 +73,6 @@ const remitlySchema = {
       },
       breadcrumb: {
         "@id": "https://www.couponsbit.us/stores/remitly-promo-code#breadcrumb",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/remitly-promo-code#brand",
-      name: "Remitly",
-      url: "https://www.remitly.com",
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/remitly-promo-code#offerlist",
-      name: "Remitly Promo Codes & Discount Codes",
-      description:
-        "Latest verified Remitly promo codes, discount codes and deals on international money transfers.",
-      url: "https://www.couponsbit.us/stores/remitly-promo-code",
-      numberOfItems: REMITLY_COUPONS.length,
-      itemListElement: remitlyOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
       },
     },
 

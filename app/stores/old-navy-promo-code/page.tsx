@@ -1,17 +1,7 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import OldNavyCouponsContent from "./_components/StoreCouponsContent";
-import { OLD_NAVY_COUPONS } from "./_components/offers";
 
-const storeOffers = OLD_NAVY_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: coupon.title,
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/old-navy-promo-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: { "@type": "Organization", name: "Old Navy", url: "https://oldnavy.gap.com" },
-}));
 
 export const metadata: Metadata = {
   title: {
@@ -84,39 +74,6 @@ const oldNavySchema = {
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/old-navy-promo-code#breadcrumb" },
-    },
-
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/old-navy-promo-code#offerlist",
-      name: "Old Navy Promo Codes & Coupon Codes",
-      description: "Latest Old Navy promo codes and offers for men's, women's and kids' apparel.",
-      url: "https://www.couponsbit.us/stores/old-navy-promo-code",
-      numberOfItems: OLD_NAVY_COUPONS.length,
-      itemListElement: storeOffers.map((offer, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: offer,
-      })),
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
     },
 
     {

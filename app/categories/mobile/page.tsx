@@ -1,30 +1,35 @@
 import type { Metadata } from "next";
 import MobileCouponsContent from "./_components/MobileCouponsContent";
 
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/categories/mobile`;
+const TITLE = "Mobile Phone Promo Codes & Cell Phone Plan Coupon Codes 2026";
+const DESCRIPTION =
+  "Find verified mobile phone promo codes & cell phone plan coupon codes for SIM plans, prepaid phone deals & international calling. Save on Lyca Mobile & more with Couponsbit.";
+const OG_IMAGE = `${SITE_URL}/og-image.png`;
+
 export const metadata: Metadata = {
-  title: "Mobile Phone Promo Codes & Cell Phone Plan Coupon Codes 2026",
-  description:
-    "Find verified mobile phone promo codes & cell phone plan coupon codes for SIM plans, prepaid phone deals & international calling. Save on Lyca Mobile & more with Couponsbit.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/categories/mobile",
+    canonical: PAGE_URL,
     languages: {
-      "en-US": "https://www.couponsbit.us/categories/mobile",
-      "x-default": "https://www.couponsbit.us/categories/mobile",
+      "en-US": PAGE_URL,
+      "x-default": PAGE_URL,
     },
   },
 
   openGraph: {
     type: "website",
-    url: "https://www.couponsbit.us/categories/mobile",
-    title: "Mobile Phone Promo Codes & Cell Phone Plan Coupon Codes 2026",
-    description:
-      "Find verified mobile phone promo codes & cell phone plan coupon codes for SIM plans, prepaid phone deals & international calling. Save on Lyca Mobile & more with Couponsbit.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
       {
-        url: "https://www.couponsbit.us/og-image.png",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
         alt: "Mobile Phone Promo Codes & Cell Phone Plan Coupon Codes – Couponsbit",
@@ -34,10 +39,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Mobile Phone Promo Codes & Cell Phone Plan Coupon Codes 2026",
-    description:
-      "Find verified mobile phone promo codes & cell phone plan coupon codes for SIM plans, prepaid phone deals & international calling. Save on Lyca Mobile & more with Couponsbit.",
-    images: ["https://www.couponsbit.us/og-image.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
@@ -56,97 +60,21 @@ const mobileSchema = {
   "@graph": [
     {
       "@type": "CollectionPage",
-      "@id": "https://www.couponsbit.us/categories/mobile#webpage",
-      url: "https://www.couponsbit.us/categories/mobile",
-      name: "Mobile Phone Promo Codes & Cell Phone Plan Coupon Codes 2026",
-      description:
-        "Find verified mobile phone promo codes & cell phone plan coupon codes for SIM plans, prepaid phone deals & international calling. Save on Lyca Mobile & more with Couponsbit.",
+      "@id": `${PAGE_URL}#webpage`,
+      url: PAGE_URL,
+      name: TITLE,
+      description: DESCRIPTION,
       inLanguage: "en-US",
-      isPartOf: {
-        "@id": "https://www.couponsbit.us/#website",
-      },
-      breadcrumb: {
-        "@id": "https://www.couponsbit.us/categories/mobile#breadcrumb",
-      },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      breadcrumb: { "@id": `${PAGE_URL}#breadcrumb` },
     },
-
-    // ✅ ItemList — mobile stores in this category
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/categories/mobile#storelist",
-      name: "Mobile & Telecom Stores – Promo Codes & Cell Phone Plan Coupon Codes",
-      description:
-        "Verified mobile phone promo codes, cell phone plan coupon codes and prepaid phone deals for top telecom stores including Lyca Mobile.",
-      url: "https://www.couponsbit.us/categories/mobile",
-      numberOfItems: 1,
-      itemListOrder: "https://schema.org/ItemListUnordered",
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          item: {
-            "@type": "WebPage",
-            name: "Lyca Mobile Coupon Codes",
-            url: "https://www.couponsbit.us/stores/lyca-mobile-discount-code",
-          },
-        },
-        // ← add more mobile/telecom stores here as you onboard them
-      ],
-    },
-
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
-
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.couponsbit.us/logo.png",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
-
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/categories/mobile#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: "Home",
-          item: "https://www.couponsbit.us",
-        },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Categories",
-          item: "https://www.couponsbit.us/categories",
-        },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Mobile & Telecom",
-          item: "https://www.couponsbit.us/categories/mobile",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Categories", item: `${SITE_URL}/categories` },
+        { "@type": "ListItem", position: 3, name: "Mobile & Telecom", item: PAGE_URL },
       ],
     },
   ],
@@ -158,7 +86,7 @@ export default function MobileCategoryPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(mobileSchema),
+          __html: JSON.stringify(mobileSchema).replace(/</g, "\\u003c"),
         }}
       />
       <MobileCouponsContent />

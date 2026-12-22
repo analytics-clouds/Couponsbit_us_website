@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import HmCouponsContent from "./_components/StoreCouponsContent";
-import { OFFERS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -71,52 +70,14 @@ const hmSchema = {
         "Save up to 72% with an H&M Promo Code or use an H&M Discount Code for up to 70% off beauty products. Verified deals for Dec 2026.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      datePublished: "2026-01-01",
       dateModified: "2026-12-02",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/hm-promo-code#breadcrumb" },
     },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/hm-promo-code#offerlist",
-      name: "H&M Promo Codes & Coupon Codes",
-      description: "Latest H&M promo codes and offers for men's, women's and kids' apparel and H&M Home.",
-      url: "https://www.couponsbit.us/stores/hm-promo-code",
-      numberOfItems: OFFERS.length,
-      itemListElement: OFFERS.map((o, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        item: { "@type": "Offer", name: o.title, description: o.desc, url: "https://www.couponsbit.us/stores/hm-promo-code", seller: { "@type": "Organization", name: "H&M", url: "https://www2.hm.com" } },
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description: "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: { "@id": "https://www.couponsbit.us/#organization" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: { "@type": "ImageObject", url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp", width: 200, height: 60 },
-      contactPoint: { "@type": "ContactPoint", contactType: "Customer Support", availableLanguage: "English" },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/hm-promo-code#brand",
-      name: "H&M",
-      url: "https://www2.hm.com",
-      sameAs: ["https://en.wikipedia.org/wiki/H%26M"],
-    },
 
     {
       "@type": "BreadcrumbList",

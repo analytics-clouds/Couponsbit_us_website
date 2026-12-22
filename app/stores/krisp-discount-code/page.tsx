@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Suspense } from "react";
 import KrispCouponsContent from "./_components/StoreCouponsContent";
-import { KRISP_COUPONS } from "./_components/offers";
 
 export const metadata: Metadata = {
   title: {
@@ -57,19 +56,6 @@ export const metadata: Metadata = {
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-const krispOffers = KRISP_COUPONS.map((coupon) => ({
-  "@type": "Offer",
-  name: `Krisp ${coupon.topLabel} ${coupon.mainValue} ${coupon.offText}`.trim(),
-  description: coupon.description,
-  url: `https://www.couponsbit.us/stores/krisp-discount-code#${coupon.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: "Krisp",
-    url: "http://krisp.pxf.io/c/4303217/2859289/33230?subId1=13A2026",
-  },
-}));
 
 const krispSchema = {
   "@context": "https://schema.org",
@@ -93,59 +79,9 @@ const krispSchema = {
       },
     },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/stores/krisp-discount-code#brand",
-      name: "Krisp",
-      url: "https://krisp.ai",
-      sameAs: ["https://www.facebook.com/krispai", "https://twitter.com/krispai"],
-    },
 
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/stores/krisp-discount-code#offerlist",
-      name: "Krisp.AI Coupon Codes & Promo Codes",
-      description:
-        "Get the latest Krisp Discount Code and Krisp Promo Code for December 2026. Save up to 80% OFF AI meeting, noise cancellation, and business plans.",
-      url: "https://www.couponsbit.us/stores/krisp-discount-code",
-      numberOfItems: KRISP_COUPONS.length,
-      itemListElement: krispOffers.map((offer, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: offer,
-      })),
-    },
 
-    {
-      "@type": "WebSite",
-      "@id": "https://www.couponsbit.us/#website",
-      url: "https://www.couponsbit.us",
-      name: "Couponsbit",
-      description:
-        "Couponsbit is one of the best coupon websites offering verified coupons, deals, and coupon help for top brands worldwide.",
-      inLanguage: "en-US",
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
-    },
 
-    {
-      "@type": "Organization",
-      "@id": "https://www.couponsbit.us/#organization",
-      name: "Couponsbit",
-      url: "https://www.couponsbit.us",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
-        width: 200,
-        height: 60,
-      },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "Customer Support",
-        availableLanguage: "English",
-      },
-    },
 
     {
       "@type": "BreadcrumbList",

@@ -1,6 +1,5 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import dynamic from "next/dynamic";
-import { SUPERBOWL_OFFERS } from "./_components/offers";
 
 const SuperBowlOffersContent = dynamic(
   () => import("./_components/SuperBowlOffersContent")
@@ -60,19 +59,6 @@ export const metadata: Metadata = {
   },
 };
 
-const superbowlOffersSchema = SUPERBOWL_OFFERS.map((offer) => ({
-  "@type": "Offer",
-  name: offer.title,
-  description: offer.description,
-  url: `https://www.couponsbit.us/superbowl-offers#${offer.id}`,
-  priceCurrency: "USD",
-  availability: "https://schema.org/InStock",
-  seller: {
-    "@type": "Organization",
-    name: offer.storeName,
-  },
-}));
-
 const pageSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -94,19 +80,6 @@ const pageSchema = {
       breadcrumb: {
         "@id": "https://www.couponsbit.us/superbowl-offers#breadcrumb",
       },
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://www.couponsbit.us/superbowl-offers#offerlist",
-      name: "Top Super Bowl Offers & Game Day Deals 2027",
-      description: DESCRIPTION,
-      url: "https://www.couponsbit.us/superbowl-offers",
-      numberOfItems: SUPERBOWL_OFFERS.length,
-      itemListElement: superbowlOffersSchema.map((item, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item,
-      })),
     },
     {
       "@type": "BreadcrumbList",
