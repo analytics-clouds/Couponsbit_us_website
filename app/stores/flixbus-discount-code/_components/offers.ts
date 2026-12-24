@@ -55,13 +55,13 @@ export const FLIXBUS_COUPONS: Coupon[] = [
   {
     id: "c3",
     topLabel: "EXTRA",
-    mainValue: "INR 100",
+    mainValue: "$1",
     offText: "OFF",
-    title: "FlixBus Voucher Code – Extra INR 100 Off",
-    description: "Use coupon code FLXAUGND and get an extra INR 100 off your booking.",
+    title: "FlixBus Voucher Code – Extra $1 Off",
+    description: "Use coupon code FLXAUGND and get an extra $1 off your booking.",
     code: "FLXAUGND",
     points: [
-      "Enter coupon code FLXAUGND to receive an additional INR 100 discount.",
+      "Enter coupon code FLXAUGND to receive an additional $1 discount.",
       "Save more on select FlixBus routes.",
       "Book online for a quick and easy experience.",
       "Great for travelers who want to cut their travel costs.",

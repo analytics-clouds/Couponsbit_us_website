@@ -1,102 +1,86 @@
 import type { Metadata } from "next";
 import ArticleInteractive from "./_components/ArticleInteractive";
 
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/blog/holiday-shopping-calendar-2026`;
+const TITLE = "Holiday Shopping Calendar 2026 | Best USA Shopping Holidays & Sales";
+const HEADLINE =
+  "Holiday Shopping Calendar 2026: The Best Times to Shop & Save Money in the USA";
+const DESCRIPTION =
+  "Discover the complete Holiday Shopping Calendar 2026 for the USA. Learn the best time to buy electronics, fashion, furniture and more while saving with coupon codes and promo codes.";
+const IMAGE =
+  "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto,w_1000,c_limit/v1783578422/holiday-shopping-calendar-2026_ak4cju.webp";
+const PUBLISHED = "2026-07-09T00:00:00.000Z";
+const MODIFIED = "2026-07-09T00:00:00.000Z";
+
 export const metadata: Metadata = {
-  title: "Holiday Shopping Calendar 2026 | Best USA Shopping Holidays & Sales",
-  description:
-    "Discover the complete Holiday Shopping Calendar 2026 for the USA. Learn the best time to buy electronics, fashion, furniture and more while saving with coupon codes and promo codes.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026",
-    languages: {
-      "en-US": "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026",
-      "x-default": "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026",
-    },
+    canonical: PAGE_URL,
   },
-
-  keywords: ["holiday shopping calendar 2026", "USA shopping holidays", "Black Friday 2026", "Cyber Monday 2026", "best time to buy electronics", "seasonal sales calendar"],
 
   openGraph: {
     type: "article",
-    url: "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026",
-    title: "Holiday Shopping Calendar 2026 | Best USA Shopping Holidays & Sales",
-    description:
-      "Discover the complete Holiday Shopping Calendar 2026 for the USA. Learn the best time to buy electronics, fashion, furniture and more while saving with coupon codes and promo codes.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    publishedTime: "2026-07-09T00:00:00.000Z",
+    publishedTime: PUBLISHED,
+    modifiedTime: MODIFIED,
     authors: ["Couponsbit"],
-    images: [
-      {
-        url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto,w_1000,c_limit/v1783578422/holiday-shopping-calendar-2026_ak4cju.webp",
-        width: 1200,
-        height: 630,
-        alt: "Holiday Shopping Calendar 2026 | Best USA Shopping Holidays & Sales",
-      },
-    ],
+    images: [{ url: IMAGE, width: 1200, height: 630, alt: TITLE }],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Holiday Shopping Calendar 2026 | Best USA Shopping Holidays & Sales",
-    description:
-      "Discover the complete Holiday Shopping Calendar 2026 for the USA. Learn the best time to buy electronics, fashion, furniture and more while saving with coupon codes and promo codes.",
-    images: ["https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto,w_1000,c_limit/v1783578422/holiday-shopping-calendar-2026_ak4cju.webp"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [IMAGE],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain
 const articleSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "BlogPosting",
-      "@id": "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026#article",
-      headline: "Holiday Shopping Calendar 2026: The Best Times to Shop & Save Money in the USA",
-      description:
-        "Discover the complete Holiday Shopping Calendar 2026 for the USA. Learn the best time to buy electronics, fashion, furniture and more while saving with coupon codes and promo codes.",
-      url: "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026",
+      "@id": `${PAGE_URL}#article`,
+      headline: HEADLINE,
+      description: DESCRIPTION,
+      url: PAGE_URL,
       inLanguage: "en-US",
-      datePublished: "2026-07-09T00:00:00.000Z",
-      dateModified: "2026-07-09T00:00:00.000Z",
-      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
+      datePublished: PUBLISHED,
+      dateModified: MODIFIED,
+      author: { "@id": `${SITE_URL}/#organization` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
       image: {
         "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto,w_1000,c_limit/v1783578422/holiday-shopping-calendar-2026_ak4cju.webp",
+        url: IMAGE,
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026" },
-      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
-      citation: [
-        { "@type": "WebPage", name: "National Retail Federation — Holiday Spending", url: "https://nrf.com" },
-        { "@type": "WebPage", name: "Adobe Analytics Holiday Forecast", url: "https://business.adobe.com/resources/holiday-shopping.html" },
-      ],
+      mainEntityOfPage: { "@type": "WebPage", "@id": PAGE_URL },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
-        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.couponsbit.us/blog" },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Holiday Shopping Calendar 2026",
-          item: "https://www.couponsbit.us/blog/holiday-shopping-calendar-2026",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+        { "@type": "ListItem", position: 3, name: HEADLINE, item: PAGE_URL },
       ],
     },
   ],
@@ -107,7 +91,9 @@ export default function HolidayShoppingCalendar2026Page() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <ArticleInteractive />
     </>

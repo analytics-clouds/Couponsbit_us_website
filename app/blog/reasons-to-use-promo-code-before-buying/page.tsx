@@ -1,98 +1,84 @@
 import type { Metadata } from "next";
 import ArticleInteractive from "./_components/ArticleInteractive";
 
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/blog/reasons-to-use-promo-code-before-buying`;
+const TITLE = "Top 5 Reasons to Use a Promo Code Before Shopping | CouponsBit";
+const HEADLINE = "Top 5 Reasons to Use a Promo Code Before Buying Anything";
+const DESCRIPTION =
+  "Discover 5 reasons to use a promo code before buying anything. Learn how promo codes help you save money, shop smarter, and get better value.";
+const IMAGE = "https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying.webp";
+const PUBLISHED = "2026-11-13T00:00:00.000Z";
+const MODIFIED = "2026-11-13T00:00:00.000Z";
+
 export const metadata: Metadata = {
-  title: "Top 5 Reasons to Use a Promo Code Before Shopping | CouponsBit",
-  description:
-    "Discover 5 reasons to use a promo code before buying anything. Learn how promo codes help you save money, shop smarter, and get better value.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying",
-    languages: {
-      "en-US": "https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying",
-      "x-default": "https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying",
-    },
+    canonical: PAGE_URL,
   },
-
-  keywords: ["promo code", "reasons to use promo code", "discount code before buying", "coupon codes", "save money shopping", "how to use promo codes"],
 
   openGraph: {
     type: "article",
-    url: "https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying",
-    title: "Top 5 Reasons to Use a Promo Code Before Shopping | CouponsBit",
-    description:
-      "Discover 5 reasons to use a promo code before buying anything. Learn how promo codes help you save money, shop smarter, and get better value.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    publishedTime: "2026-11-13T00:00:00.000Z",
+    publishedTime: PUBLISHED,
+    modifiedTime: MODIFIED,
     authors: ["Couponsbit"],
-    images: [
-      {
-        url: "https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying.webp",
-        width: 1200,
-        height: 630,
-        alt: "Top 5 Reasons to Use a Promo Code Before Buying Anything | CouponsBit",
-      },
-    ],
+    images: [{ url: IMAGE, width: 1200, height: 630, alt: TITLE }],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Top 5 Reasons to Use a Promo Code Before Shopping | CouponsBit",
-    description:
-      "Discover 5 reasons to use a promo code before buying anything. Learn how promo codes help you save money, shop smarter, and get better value.",
-    images: ["https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying.webp"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [IMAGE],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain
 const articleSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "BlogPosting",
-      "@id": "https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying#article",
-      headline: "Top 5 Reasons to Use a Promo Code Before Buying Anything",
-      description:
-        "Discover 5 reasons to use a promo code before buying anything. Learn how promo codes help you save money, shop smarter, and get better value.",
-      url: "https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying",
+      "@id": `${PAGE_URL}#article`,
+      headline: HEADLINE,
+      description: DESCRIPTION,
+      url: PAGE_URL,
       inLanguage: "en-US",
-      datePublished: "2026-11-13T00:00:00.000Z",
-      dateModified: "2026-11-13T00:00:00.000Z",
-      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
+      datePublished: PUBLISHED,
+      dateModified: MODIFIED,
+      author: { "@id": `${SITE_URL}/#organization` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
       image: {
         "@type": "ImageObject",
-        url: "https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying.webp",
+        url: IMAGE,
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying" },
-      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
+      mainEntityOfPage: { "@type": "WebPage", "@id": PAGE_URL },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
-        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.couponsbit.us/blog" },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Top 5 Reasons to Use a Promo Code Before Buying Anything",
-          item: "https://www.couponsbit.us/blog/reasons-to-use-promo-code-before-buying",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+        { "@type": "ListItem", position: 3, name: HEADLINE, item: PAGE_URL },
       ],
     },
   ],
@@ -103,7 +89,9 @@ export default function ReasonsToUsePromoCodePage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <ArticleInteractive />
     </>

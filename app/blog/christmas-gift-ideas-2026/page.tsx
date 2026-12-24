@@ -1,109 +1,85 @@
 import type { Metadata } from "next";
 import ArticleInteractive from "./_components/ArticleInteractive";
 
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/blog/christmas-gift-ideas-2026`;
+const TITLE = "Christmas Gift Ideas 2026: Best Presents for Everyone";
+const HEADLINE = "Christmas 2026 Gift Ideas for Everyone on Your List";
+const DESCRIPTION =
+  "Looking for the perfect Christmas gift? Explore gift ideas for parents, partners, kids, friends, and coworkers with options for every budget.";
+const IMAGE =
+  "https://res.cloudinary.com/zzlsqavg/image/upload/v1796986478/Christmas_2026_Gift_Ideas_for_Everyone_on_Your_List.webp";
+const PUBLISHED = "2026-12-11T00:00:00.000Z";
+const MODIFIED = "2026-12-11T00:00:00.000Z";
+
 export const metadata: Metadata = {
-  title: "Christmas Gift Ideas 2026: Best Presents for Everyone",
-  description:
-    "Looking for the perfect Christmas gift? Explore gift ideas for parents, partners, kids, friends, and coworkers with options for every budget.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/blog/christmas-gift-ideas-2026",
-    languages: {
-      "en-US": "https://www.couponsbit.us/blog/christmas-gift-ideas-2026",
-      "x-default": "https://www.couponsbit.us/blog/christmas-gift-ideas-2026",
-    },
+    canonical: PAGE_URL,
   },
-
-  keywords: [
-    "Christmas gift ideas 2026",
-    "Christmas presents",
-    "holiday gifts",
-    "gifts for parents",
-    "gifts for kids",
-    "gifts for coworkers",
-    "Christmas shopping",
-    "holiday shopping deals",
-  ],
 
   openGraph: {
     type: "article",
-    url: "https://www.couponsbit.us/blog/christmas-gift-ideas-2026",
-    title: "Christmas Gift Ideas 2026: Best Presents for Everyone",
-    description:
-      "Looking for the perfect Christmas gift? Explore gift ideas for parents, partners, kids, friends, and coworkers with options for every budget.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    publishedTime: "2026-12-11T00:00:00.000Z",
+    publishedTime: PUBLISHED,
+    modifiedTime: MODIFIED,
     authors: ["Couponsbit"],
-    images: [
-      {
-        url: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796986478/Christmas_2026_Gift_Ideas_for_Everyone_on_Your_List.webp",
-        width: 1200,
-        height: 630,
-        alt: "Christmas Gift Ideas 2026: Best Presents for Everyone on Your List",
-      },
-    ],
+    images: [{ url: IMAGE, width: 1200, height: 630, alt: TITLE }],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Christmas Gift Ideas 2026: Best Presents for Everyone",
-    description:
-      "Looking for the perfect Christmas gift? Explore gift ideas for parents, partners, kids, friends, and coworkers with options for every budget.",
-    images: [
-      "https://res.cloudinary.com/zzlsqavg/image/upload/v1796986478/Christmas_2026_Gift_Ideas_for_Everyone_on_Your_List.webp",
-    ],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [IMAGE],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain
 const articleSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "BlogPosting",
-      "@id": "https://www.couponsbit.us/blog/christmas-gift-ideas-2026#article",
-      headline: "Christmas 2026 Gift Ideas for Everyone on Your List",
-      description:
-        "Looking for the perfect Christmas gift? Explore gift ideas for parents, partners, kids, friends, and coworkers with options for every budget.",
-      url: "https://www.couponsbit.us/blog/christmas-gift-ideas-2026",
+      "@id": `${PAGE_URL}#article`,
+      headline: HEADLINE,
+      description: DESCRIPTION,
+      url: PAGE_URL,
       inLanguage: "en-US",
-      datePublished: "2026-12-11T00:00:00.000Z",
-      dateModified: "2026-12-11T00:00:00.000Z",
-      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
+      datePublished: PUBLISHED,
+      dateModified: MODIFIED,
+      author: { "@id": `${SITE_URL}/#organization` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
       image: {
         "@type": "ImageObject",
-        url: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796986478/Christmas_2026_Gift_Ideas_for_Everyone_on_Your_List.webp",
+        url: IMAGE,
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/christmas-gift-ideas-2026" },
-      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
+      mainEntityOfPage: { "@type": "WebPage", "@id": PAGE_URL },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/blog/christmas-gift-ideas-2026#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
-        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.couponsbit.us/blog" },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Christmas Gift Ideas 2026",
-          item: "https://www.couponsbit.us/blog/christmas-gift-ideas-2026",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+        { "@type": "ListItem", position: 3, name: HEADLINE, item: PAGE_URL },
       ],
     },
   ],
@@ -114,7 +90,9 @@ export default function ChristmasGiftIdeas2026Page() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <ArticleInteractive />
     </>

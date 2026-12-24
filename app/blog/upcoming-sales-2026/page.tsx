@@ -1,102 +1,85 @@
 import type { Metadata } from "next";
 import ArticleInteractive from "./_components/ArticleInteractive";
 
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/blog/upcoming-sales-2026`;
+const TITLE = "Upcoming Sales in 2026 – Shopping Calendar & Best Deals";
+const HEADLINE = "The Biggest U.S. Sales Coming Up in 2026";
+const DESCRIPTION =
+  "Plan your shopping with our 2026 US sales calendar. Find upcoming Black Friday, Cyber Monday, holiday, and seasonal sales with the best promo codes.";
+const IMAGE =
+  "https://res.cloudinary.com/couponsbit/image/upload/v1791964800/upcoming-sales-2026.webp";
+const PUBLISHED = "2026-06-23T00:00:00.000Z";
+const MODIFIED = "2026-06-23T00:00:00.000Z";
+
 export const metadata: Metadata = {
-  title: "Upcoming Sales in 2026 – Shopping Calendar & Best Deals",
-  description:
-    "Discover upcoming 2026 sales, including Labor Day, Halloween, Black Friday, Cyber Monday, Christmas and year-end clearance deals.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/blog/upcoming-sales-2026",
-    languages: {
-      "en-US": "https://www.couponsbit.us/blog/upcoming-sales-2026",
-      "x-default": "https://www.couponsbit.us/blog/upcoming-sales-2026",
-    },
+    canonical: PAGE_URL,
   },
-
-  keywords: ["Upcoming Sales 2026", "CouponsBit", "shopping calendar 2026", "promo codes", "discount deals", "online sale events"],
 
   openGraph: {
     type: "article",
-    url: "https://www.couponsbit.us/blog/upcoming-sales-2026",
-    title: "Upcoming Sales in 2026 – Shopping Calendar & Best Deals",
-    description:
-      "Discover upcoming 2026 sales, including Labor Day, Halloween, Black Friday, Cyber Monday, Christmas and year-end clearance deals.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    publishedTime: "2026-06-23T00:00:00.000Z",
+    publishedTime: PUBLISHED,
+    modifiedTime: MODIFIED,
     authors: ["Couponsbit"],
-    images: [
-      {
-        url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto,w_1000,c_limit/v1782215435/upcoming-sales-2026.webp",
-        width: 1200,
-        height: 630,
-        alt: "Upcoming Sales in 2026 – Shopping Calendar & Best Deals",
-      },
-    ],
+    images: [{ url: IMAGE, width: 1200, height: 630, alt: TITLE }],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Upcoming Sales in 2026 – Shopping Calendar & Best Deals",
-    description:
-      "Discover upcoming 2026 sales, including Labor Day, Halloween, Black Friday, Cyber Monday, Christmas and year-end clearance deals.",
-    images: ["https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto,w_1000,c_limit/v1782215435/upcoming-sales-2026.webp"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [IMAGE],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain
 const articleSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "BlogPosting",
-      "@id": "https://www.couponsbit.us/blog/upcoming-sales-2026#article",
-      headline: "The Biggest U.S. Sales Coming Up in 2026",
-      description:
-        "Discover upcoming 2026 sales, including Labor Day, Halloween, Black Friday, Cyber Monday, Christmas and year-end clearance deals.",
-      url: "https://www.couponsbit.us/blog/upcoming-sales-2026",
+      "@id": `${PAGE_URL}#article`,
+      headline: HEADLINE,
+      description: DESCRIPTION,
+      url: PAGE_URL,
       inLanguage: "en-US",
-      datePublished: "2026-06-23T00:00:00.000Z",
-      dateModified: "2026-06-23T00:00:00.000Z",
-      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
+      datePublished: PUBLISHED,
+      dateModified: MODIFIED,
+      author: { "@id": `${SITE_URL}/#organization` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
       image: {
         "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto,w_1000,c_limit/v1782215435/upcoming-sales-2026.webp",
+        url: IMAGE,
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/upcoming-sales-2026" },
-      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
-      citation: [
-        { "@type": "WebPage", name: "National Retail Federation — Sales Events", url: "https://nrf.com" },
-        { "@type": "WebPage", name: "Adobe Analytics — Shopping Data", url: "https://business.adobe.com" },
-      ],
+      mainEntityOfPage: { "@type": "WebPage", "@id": PAGE_URL },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/blog/upcoming-sales-2026#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
-        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.couponsbit.us/blog" },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Upcoming Sales 2026",
-          item: "https://www.couponsbit.us/blog/upcoming-sales-2026",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+        { "@type": "ListItem", position: 3, name: HEADLINE, item: PAGE_URL },
       ],
     },
   ],
@@ -107,7 +90,9 @@ export default function UpcomingSales2026Page() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <ArticleInteractive />
     </>

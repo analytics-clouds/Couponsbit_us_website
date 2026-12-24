@@ -1,98 +1,85 @@
 import type { Metadata } from "next";
 import ArticleInteractive from "./_components/ArticleInteractive";
 
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/blog/halloween-fun-ideas-costumes-parties`;
+const TITLE = "Halloween Is Almost Here: Fun Ideas for Everyone | CouponsBit";
+const HEADLINE = "Halloween Is Here! Get Ready for a Spooktacular Time";
+const DESCRIPTION =
+  "Get ready for Halloween with fun costume ideas, trick-or-treating, spooky decorations, party games, and last-minute shopping tips from CouponsBit.";
+const IMAGE =
+  "https://res.cloudinary.com/couponsbit/image/upload/v1793359590/halloween-fun-ideas-costumes-parties_ywte6e.webp";
+const PUBLISHED = "2026-10-30T00:00:00.000Z";
+const MODIFIED = "2026-10-30T00:00:00.000Z";
+
 export const metadata: Metadata = {
-  title: "Halloween Is Almost Here: Fun Ideas for Everyone | CouponsBit",
-  description:
-    "Get ready for Halloween with fun costume ideas, trick-or-treating, spooky decorations, party games, and last-minute shopping tips from CouponsBit.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties",
-    languages: {
-      "en-US": "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties",
-      "x-default": "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties",
-    },
+    canonical: PAGE_URL,
   },
-
-  keywords: ["halloween fun ideas", "halloween costume ideas", "halloween party ideas", "halloween decorations", "trick or treating", "pumpkin carving", "halloween 2026"],
 
   openGraph: {
     type: "article",
-    url: "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties",
-    title: "Halloween Is Almost Here: Fun Ideas for Everyone | CouponsBit",
-    description:
-      "Get ready for Halloween with fun costume ideas, trick-or-treating, spooky decorations, party games, and last-minute shopping tips from CouponsBit.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    publishedTime: "2026-10-30T00:00:00.000Z",
+    publishedTime: PUBLISHED,
+    modifiedTime: MODIFIED,
     authors: ["Couponsbit"],
-    images: [
-      {
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1793359590/halloween-fun-ideas-costumes-parties_ywte6e.webp",
-        width: 1200,
-        height: 630,
-        alt: "Halloween Fun Ideas for Costumes, Parties and Trick-or-Treating",
-      },
-    ],
+    images: [{ url: IMAGE, width: 1200, height: 630, alt: TITLE }],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Halloween Is Almost Here: Fun Ideas for Everyone | CouponsBit",
-    description:
-      "Get ready for Halloween with fun costume ideas, trick-or-treating, spooky decorations, party games, and last-minute shopping tips from CouponsBit.",
-    images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793359590/halloween-fun-ideas-costumes-parties_ywte6e.webp"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [IMAGE],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain
 const articleSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "BlogPosting",
-      "@id": "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties#article",
-      headline: "Halloween Is Here! Get Ready for a Spooktacular Time",
-      description:
-        "Get ready for Halloween with fun costume ideas, trick-or-treating, spooky decorations, party games, and last-minute shopping tips from CouponsBit.",
-      url: "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties",
+      "@id": `${PAGE_URL}#article`,
+      headline: HEADLINE,
+      description: DESCRIPTION,
+      url: PAGE_URL,
       inLanguage: "en-US",
-      datePublished: "2026-10-30T00:00:00.000Z",
-      dateModified: "2026-10-30T00:00:00.000Z",
-      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
+      datePublished: PUBLISHED,
+      dateModified: MODIFIED,
+      author: { "@id": `${SITE_URL}/#organization` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
       image: {
         "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1793359590/halloween-fun-ideas-costumes-parties_ywte6e.webp",
+        url: IMAGE,
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties" },
-      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
+      mainEntityOfPage: { "@type": "WebPage", "@id": PAGE_URL },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
-        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.couponsbit.us/blog" },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Halloween Is Almost Here: Fun Ideas for Everyone",
-          item: "https://www.couponsbit.us/blog/halloween-fun-ideas-costumes-parties",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+        { "@type": "ListItem", position: 3, name: HEADLINE, item: PAGE_URL },
       ],
     },
   ],
@@ -103,7 +90,9 @@ export default function HalloweenFunIdeasPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <ArticleInteractive />
     </>

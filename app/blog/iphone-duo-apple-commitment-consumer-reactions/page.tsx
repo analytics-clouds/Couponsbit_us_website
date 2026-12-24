@@ -1,102 +1,85 @@
 import type { Metadata } from "next";
 import ArticleInteractive from "./_components/ArticleInteractive";
 
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/blog/iphone-duo-apple-commitment-consumer-reactions`;
+const TITLE = "iPhone Duo: Apple's Commitment and Consumer Reactions | CouponsBit";
+const HEADLINE = "iPhone Duo: Apple's Commitment and What Consumers Really Think";
+const DESCRIPTION =
+  "Explore Apple's iPhone Duo commitment, consumer reactions, foldable design, durability concerns, and whether its premium price delivers real value.";
+const IMAGE =
+  "https://res.cloudinary.com/couponsbit/image/upload/v1793012026/Apple_s_Foldable_iPhone_Duo_Revealed_ohjnmd.webp";
+const PUBLISHED = "2026-10-23T00:00:00.000Z";
+const MODIFIED = "2026-10-23T00:00:00.000Z";
+
 export const metadata: Metadata = {
-  title: "iPhone Duo: Apple's Commitment and Consumer Reactions | CouponsBit",
-  description:
-    "Explore Apple's iPhone Duo commitment, consumer reactions, foldable design, durability concerns, and whether its premium price delivers real value.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/blog/iphone-duo-apple-commitment-consumer-reactions",
-    languages: {
-      "en-US": "https://www.couponsbit.us/blog/iphone-duo-apple-commitment-consumer-reactions",
-      "x-default": "https://www.couponsbit.us/blog/iphone-duo-apple-commitment-consumer-reactions",
-    },
+    canonical: PAGE_URL,
   },
-
-  keywords: ["iPhone Duo", "Apple foldable iPhone", "iPhone Duo review", "Apple commitment", "foldable phone 2026", "iPhone Duo price", "consumer reactions iPhone"],
 
   openGraph: {
     type: "article",
-    url: "https://www.couponsbit.us/blog/iphone-duo-apple-commitment-consumer-reactions",
-    title: "iPhone Duo: Apple's Commitment and Consumer Reactions | CouponsBit",
-    description:
-      "Explore Apple's iPhone Duo commitment, consumer reactions, foldable design, durability concerns, and whether its premium price delivers real value.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    publishedTime: "2026-10-23T00:00:00.000Z",
+    publishedTime: PUBLISHED,
+    modifiedTime: MODIFIED,
     authors: ["Couponsbit"],
-    images: [
-      {
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1793012026/Apple_s_Foldable_iPhone_Duo_Revealed_ohjnmd.webp",
-        width: 1200,
-        height: 630,
-        alt: "iPhone Duo: Apple's Commitment and Consumer Reactions | CouponsBit",
-      },
-    ],
+    images: [{ url: IMAGE, width: 1200, height: 630, alt: TITLE }],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "iPhone Duo: Apple's Commitment and Consumer Reactions | CouponsBit",
-    description:
-      "Explore Apple's iPhone Duo commitment, consumer reactions, foldable design, durability concerns, and whether its premium price delivers real value.",
-    images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793012026/Apple_s_Foldable_iPhone_Duo_Revealed_ohjnmd.webp"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [IMAGE],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain
 const articleSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "BlogPosting",
-      "@id": "https://www.couponsbit.us/blog/iphone-duo-apple-commitment-consumer-reactions#article",
-      headline: "iPhone Duo: Apple's Commitment and What Consumers Really Think",
-      description:
-        "Explore Apple's iPhone Duo commitment, consumer reactions, foldable design, durability concerns, and whether its premium price delivers real value.",
-      url: "https://www.couponsbit.us/blog/iphone-duo-apple-commitment-consumer-reactions",
+      "@id": `${PAGE_URL}#article`,
+      headline: HEADLINE,
+      description: DESCRIPTION,
+      url: PAGE_URL,
       inLanguage: "en-US",
-      datePublished: "2026-10-23T00:00:00.000Z",
-      dateModified: "2026-10-23T00:00:00.000Z",
-      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
+      datePublished: PUBLISHED,
+      dateModified: MODIFIED,
+      author: { "@id": `${SITE_URL}/#organization` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
       image: {
         "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/v1793012026/Apple_s_Foldable_iPhone_Duo_Revealed_ohjnmd.webp",
+        url: IMAGE,
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/iphone-duo-apple-commitment-consumer-reactions" },
-      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
-      citation: [
-        { "@type": "WebPage", name: "Reuters — iPhone Duo Launch Coverage", url: "https://www.reuters.com" },
-        { "@type": "WebPage", name: "Pogo — September 2026 iPhone Buyer Survey", url: "https://www.pogo.com" },
-      ],
+      mainEntityOfPage: { "@type": "WebPage", "@id": PAGE_URL },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/blog/iphone-duo-apple-commitment-consumer-reactions#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
-        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.couponsbit.us/blog" },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "iPhone Duo: Apple's Commitment and What Consumers Really Think",
-          item: "https://www.couponsbit.us/blog/iphone-duo-apple-commitment-consumer-reactions",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+        { "@type": "ListItem", position: 3, name: HEADLINE, item: PAGE_URL },
       ],
     },
   ],
@@ -107,7 +90,9 @@ export default function IPhoneDuoAppleCommitmentConsumerReactionsPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <ArticleInteractive />
     </>

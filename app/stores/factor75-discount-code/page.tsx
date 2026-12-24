@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import Factor75CouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Factor Promo Code: 50% Off + Free Greens | Dec 2026";
+const TITLE = "Factor Coupon Code CB50FG: 50% Off First Box | Dec 2026";
 const DESCRIPTION =
-  "Use Factor Promo Code CB50FG for 50% off your first box plus a free 3-pack Daily Greens with subscription. Get verified Factor Discount Code savings in Dec 2026.";
+  "Use Factor coupon code CB50FG to get 50% off your first meal box plus free Daily Greens. Try CB50BFAST for 50% off and Free Breakfast for 1 Year. Verified promo codes, updated for Dec 2026.";
 
 export const metadata: Metadata = {
   title: {

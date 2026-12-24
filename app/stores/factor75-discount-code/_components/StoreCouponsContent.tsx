@@ -165,8 +165,18 @@ export default function Factor75CouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save on your first meal delivery with Factor Promo Code CB50FG and enjoy 50% off your first box plus a free 3-pack of Daily Greens with an active subscription. Factor provides chef-prepared meals delivered to your door, making healthy eating easier for busy schedules. This verified offer is available in Dec 2026, with free Greens included while supplies last until 03/31/2030. Searching for a Factor Discount Code? This hand-picked deal helps new subscribers try Factor meals at a lower cost.
-                    </p>
+  Save more on healthy meals this December 2026 with the latest Factor coupon code offers. Use{" "}
+  <strong className="font-bold text-[#056bfa]">CB50FG</strong> to get{" "}
+  <strong className="font-bold text-[#056bfa]">
+    50% off your first meal box plus a free 3-pack of Daily Greens
+  </strong>{" "}
+  on eligible subscriptions. You can also apply{" "}
+  <strong className="font-bold text-[#056bfa]">CB50BFAST</strong> to enjoy{" "}
+  <strong className="font-bold text-[#056bfa]">
+    50% off your first order and Free Breakfast for 1 Year
+  </strong>{" "}
+  on qualifying plans. Choose from High Protein, Keto, Calorie Smart, Vegan, and Chef&apos;s Choice meals. Our verified Factor promo code deals are regularly updated to help you save more.
+</p>
                     <a
                       href="https://factorus.sjv.io/c/4303217/3278845/41435?subId1=1016"
                       target="_blank"
@@ -591,7 +601,7 @@ export default function Factor75CouponsContent() {
     <tbody className="text-[14px] font-bold text-gray-600">
       <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
         <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Coupon Code – 50% Off First Box + Free Greens
+          Factor Coupon Code: 50% Off First Box + Free Daily Greens
         </td>
         <td className="p-5 align-middle font-black text-[#056BFA]">
           50% OFF + Free Daily Greens
@@ -602,33 +612,10 @@ export default function Factor75CouponsContent() {
           </span>
         </td>
         <td className="p-5 align-middle text-gray-500">
-          All Users
+          New Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Active subscription required; one free 3-pack of Daily Greens per box while supplies last; valid till 31 Dec 2026
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          First Factor box &amp; Daily Greens
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Discount Code – 50% Off Your First Box
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          50% OFF + Free Daily Greens
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          All Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Active subscription required; free 3-pack of Daily Greens while supplies last; valid till 31 Dec 2026
+          Pay 50% less on first box; free 3-pack of Daily Greens with each eligible box while supplies last
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
           First Factor meal box &amp; Daily Greens
@@ -637,300 +624,277 @@ export default function Factor75CouponsContent() {
 
       <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
         <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Promo Code – 50% Off + Free Daily Greens
+          Factor Promo Code: 50% Off First Box + Free Breakfast for 1 Year
         </td>
         <td className="p-5 align-middle font-black text-[#056BFA]">
-          50% OFF + Free Daily Greens
+          50% OFF + Free Breakfast
         </td>
         <td className="p-5 align-middle">
           <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
+            CB50BFAST
           </span>
         </td>
         <td className="p-5 align-middle text-gray-500">
           New Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Applies to first box for new subscribers; one free 3-pack of Daily Greens per box; valid till 31 Dec 2026
+          Limited-time deal; Free Breakfast for 1 Year with a qualifying subscription
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          First Factor box &amp; Daily Greens
+          First box &amp; eligible meal plans
         </td>
       </tr>
 
       <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
         <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Promo Code – Save 50% on First Box
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          50% OFF + Free Daily Greens
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          All Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Active subscription required; claim while Daily Greens availability lasts; valid till 31 Dec 2026
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          First Factor box &amp; Daily Greens
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Voucher Code – 50% Off First Meal Box
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          50% OFF + Free Daily Greens
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          New Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          One free 3-pack per box while supplies last; recurring delivery continues until skipped or canceled; valid till 31 Dec 2026
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          First Factor meal box order
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Voucher Code – 50% Off + Free Greens
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          50% OFF + Free Greens
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          All Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Active subscription required; 3-pack of Greens included with qualifying boxes; valid till 31 Dec 2026
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          First Factor order &amp; qualifying boxes
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Coupon Code – 50% Off First Box + Daily Greens
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          50% OFF + Free Greens Pack
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          All Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Limited offer; one free 3-pack of Daily Greens per box while supplies remain available; valid till 31 Dec 2026
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          First Factor box order
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Coupon Code – 50% Off + Free Greens Bonus
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          50% OFF + Free Greens Bonus
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          New Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Active subscription offer; weekly deliveries—check delivery schedule; valid till 31 Dec 2026
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          First Factor subscription box
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Referral Code – 50% Off First Box + Free Greens
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          50% OFF + Free Daily Greens
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          All Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          One free 3-pack of Daily Greens per box while free Greens inventory lasts; valid till 31 Dec 2026
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          First Factor box &amp; subscription meals
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Referral Code – 50% Off + Daily Greens Offer
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          50% OFF + Free Daily Greens
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          New Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Active subscription required; one free 3-pack of Daily Greens per box while supplies last; valid till 31 Dec 2026
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Initial Factor subscription box
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor75 Discount Code – Up to 65% Off
+          Factor Discount Code: Up to 65% Off Meal Plans
         </td>
         <td className="p-5 align-middle font-black text-[#056BFA]">
           Up to 65% OFF
         </td>
         <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
+          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
+            No Code Needed
           </span>
         </td>
         <td className="p-5 align-middle text-gray-500">
           All Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Qualifying Factor75 subscriptions; check terms for covered boxes; valid till 31 Dec 2026
+          Applies to selected subscription plans; promotional offer is limited in time
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Eligible Factor75 meal plans
+          Eligible Factor meal plans
         </td>
       </tr>
 
       <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
         <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor75 Discount Code – Up to 63% Off for Existing Customers
+          Factor Promo Code: Up to 63% Off for Existing Customers
         </td>
         <td className="p-5 align-middle font-black text-[#056BFA]">
           Up to 63% OFF
         </td>
         <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
+          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
+            No Code Needed
           </span>
         </td>
         <td className="p-5 align-middle text-gray-500">
           Existing Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Qualifying plans for existing customers; check terms for qualifying orders; valid till 31 Dec 2026
+          Valid on selected meal subscriptions; available for a limited time
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Eligible Factor75 subscriptions
+          Eligible Factor subscriptions
         </td>
       </tr>
 
       <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
         <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor75 Promo Code – Up to 63% Off for New Customers
+          Factor Discount Code: Up to 63% Off for New Customers
         </td>
         <td className="p-5 align-middle font-black text-[#056BFA]">
           Up to 63% OFF
         </td>
         <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
+          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
+            No Code Needed
           </span>
         </td>
         <td className="p-5 align-middle text-gray-500">
           New Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Intended for first-time Factor75 subscribers on eligible meal plans; valid till 31 Dec 2026
+          Introductory discount for first-time subscribers; offer lasts for a short time
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Eligible Factor75 meal plans
+          Eligible Factor subscriptions
         </td>
       </tr>
 
       <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
         <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor75 Promo Code – Up to 61% Off for Returning Customers
+          Factor Voucher Code: Up to 61% Off Returning Customer Plans
         </td>
         <td className="p-5 align-middle font-black text-[#056BFA]">
           Up to 61% OFF
         </td>
         <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
+          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
+            No Code Needed
           </span>
         </td>
         <td className="p-5 align-middle text-gray-500">
           Returning Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          For returning customers restarting a meal plan on eligible subscriptions; valid till 31 Dec 2026
+          Special savings on selected subscriptions; available for a limited period
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Eligible Factor75 subscriptions
+          Selected returning customer plans
         </td>
       </tr>
 
-      <tr className="transition-colors hover:bg-gray-50/50">
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
         <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor75 Voucher Code – Up to 60% Off
+          Factor Offers: Up to 60% Off Meal Subscriptions
         </td>
         <td className="p-5 align-middle font-black text-[#056BFA]">
           Up to 60% OFF
         </td>
         <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
+          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
+            No Code Needed
           </span>
         </td>
         <td className="p-5 align-middle text-gray-500">
           All Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Qualifying meal plans; rotating menu &amp; limited-time availability; valid till 31 Dec 2026
+          Save on selected chef-prepared meal subscriptions; valid for a limited time
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Qualifying Factor75 meal plans
+          Eligible meal subscriptions
+        </td>
+      </tr>
+
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Factor Deals: Free Daily Greens With Every Eligible Box
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          Free Daily Greens
+        </td>
+        <td className="p-5 align-middle">
+          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
+            No Code Needed
+          </span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          Existing Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Requires active Factor subscription; free 3-pack of Daily Greens while supplies last
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Every eligible meal box
+        </td>
+      </tr>
+
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Factor Offers: High Protein Meal Plans
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          Special Offer
+        </td>
+        <td className="p-5 align-middle">
+          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
+            No Code Needed
+          </span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Protein-rich prepared meals; menu options rotate regularly
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          High Protein meal plans
+        </td>
+      </tr>
+
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Factor Deals: Calorie Smart Meals
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          Special Offer
+        </td>
+        <td className="p-5 align-middle">
+          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
+            No Code Needed
+          </span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Balanced, chef-prepared lighter meals; new menu items added often
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Calorie Smart meal options
+        </td>
+      </tr>
+
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Factor Offers: Keto-Friendly Meal Selection
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          Special Offer
+        </td>
+        <td className="p-5 align-middle">
+          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
+            No Code Needed
+          </span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Made with low-carb ingredients; ready-to-eat; menu availability can vary
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Keto meal options
+        </td>
+      </tr>
+
+      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Factor Deals: Vegan &amp; Veggie Meals
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          Special Offer
+        </td>
+        <td className="p-5 align-middle">
+          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
+            No Code Needed
+          </span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Freshly prepared plant-based &amp; meat-free meals; new recipes arrive regularly
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Vegan &amp; Vegetarian meals
+        </td>
+      </tr>
+
+      <tr className="transition-colors hover:bg-gray-50/50">
+        <td className="max-w-[220px] p-5 align-middle font-black text-black">
+          Factor Offers: Chef's Choice Meals
+        </td>
+        <td className="p-5 align-middle font-black text-[#056BFA]">
+          Special Offer
+        </td>
+        <td className="p-5 align-middle">
+          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
+            No Code Needed
+          </span>
+        </td>
+        <td className="p-5 align-middle text-gray-500">
+          All Users
+        </td>
+        <td className="max-w-[240px] p-5 align-middle text-gray-500">
+          Rotating lineup picked by Factor chefs; selection changes regularly
+        </td>
+        <td className="max-w-[220px] p-5 align-middle text-gray-500">
+          Chef's Choice meal plans
         </td>
       </tr>
     </tbody>

@@ -1,52 +1,36 @@
 import type { Metadata } from "next";
 import ArticleInteractive from "./_components/ArticleInteractive";
 
-const SLUG = "black-friday-2026-us-shopping-trends";
-const BASE = "https://www.couponsbit.us";
-const CANONICAL = `${BASE}/blog/${SLUG}`;
-const IMAGE = "https://res.cloudinary.com/zzlsqavg/image/upload/v1796370602/black-friday-2026-us-shopping-trends.webp";
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/blog/black-friday-2026-us-shopping-trends`;
 const TITLE = "Black Friday 2026: US Shopping Trends and Insights";
-const DESCRIPTION = "Explore Black Friday 2026 US sales, popular shopping categories, AI-driven retail trends and changing consumer behaviour.";
+const HEADLINE = "Black Friday 2026: US Shopping Trends and Insights";
+const DESCRIPTION =
+  "Explore Black Friday 2026 US sales, popular shopping categories, AI-driven retail trends and changing consumer behaviour.";
+const IMAGE =
+  "https://res.cloudinary.com/zzlsqavg/image/upload/v1796370602/black-friday-2026-us-shopping-trends.webp";
+const PUBLISHED = "2026-12-04T00:00:00.000Z";
+const MODIFIED = "2026-12-04T00:00:00.000Z";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
 
   alternates: {
-    canonical: CANONICAL,
-    languages: {
-      "en-US": CANONICAL,
-      "x-default": CANONICAL,
-    },
+    canonical: PAGE_URL,
   },
-
-  keywords: [
-    "Black Friday 2026",
-    "US shopping trends 2026",
-    "Cyber Monday 2026",
-    "online sales Black Friday",
-    "AI shopping trends",
-    "holiday spending 2026",
-    "Cyber Week sales",
-  ],
 
   openGraph: {
     type: "article",
-    url: CANONICAL,
+    url: PAGE_URL,
     title: TITLE,
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    publishedTime: "2026-12-04T00:00:00.000Z",
+    publishedTime: PUBLISHED,
+    modifiedTime: MODIFIED,
     authors: ["Couponsbit"],
-    images: [
-      {
-        url: IMAGE,
-        width: 1200,
-        height: 630,
-        alt: "Black Friday 2026: US Shopping Trends and Insights",
-      },
-    ],
+    images: [{ url: IMAGE, width: 1200, height: 630, alt: TITLE }],
   },
 
   twitter: {
@@ -60,50 +44,42 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain
 const articleSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "BlogPosting",
-      "@id": `${CANONICAL}#article`,
-      headline: TITLE,
+      "@id": `${PAGE_URL}#article`,
+      headline: HEADLINE,
       description: DESCRIPTION,
-      url: CANONICAL,
+      url: PAGE_URL,
       inLanguage: "en-US",
-      datePublished: "2026-12-04T00:00:00.000Z",
-      dateModified: "2026-12-04T00:00:00.000Z",
-      author: { "@type": "Organization", "@id": `${BASE}/#organization` },
-      publisher: {
-        "@id": `${BASE}/#organization`,
-      },
+      datePublished: PUBLISHED,
+      dateModified: MODIFIED,
+      author: { "@id": `${SITE_URL}/#organization` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
       image: {
         "@type": "ImageObject",
         url: IMAGE,
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
-      isPartOf: { "@id": `${BASE}/#website` },
+      mainEntityOfPage: { "@type": "WebPage", "@id": PAGE_URL },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": `${CANONICAL}#breadcrumb`,
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: BASE },
-        { "@type": "ListItem", position: 2, name: "Blog", item: `${BASE}/blog` },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Black Friday 2026: US Shopping Trends",
-          item: CANONICAL,
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+        { "@type": "ListItem", position: 3, name: HEADLINE, item: PAGE_URL },
       ],
     },
   ],
@@ -114,7 +90,9 @@ export default function BlackFriday2026TrendsPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <ArticleInteractive />
     </>

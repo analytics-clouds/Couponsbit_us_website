@@ -26,7 +26,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     validTill: '30 Nov 2026',
     points: [
       'Offers up to 92% off selected Delhi to Moscow flights.',
-      'Fares start from ₹34,608 per passenger.',
+      'Fares start from $412 per passenger.',
       'The route includes one stop.',
       'Prices depend on availability and booking dates.',
     ],
@@ -44,7 +44,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     validTill: '30 Nov 2026',
     points: [
       'Offers up to 77% off selected Jaipur to Bangkok flights.',
-      'Fares start from ₹26,355 per passenger.',
+      'Fares start from $314 per passenger.',
       'Itineraries include one stop.',
       'Prices may change depending on availability.',
     ],
@@ -62,7 +62,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     validTill: '30 Nov 2026',
     points: [
       'Offers up to 72% off selected Kochi to Male flights.',
-      'Prices start from ₹11,157 per passenger.',
+      'Prices start from $133 per passenger.',
       'Direct flight options are available.',
       'The offer depends on your travel dates.',
     ],
@@ -80,7 +80,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     validTill: '30 Nov 2026',
     points: [
       'Offers up to 64% off selected Mumbai to Kathmandu flights.',
-      'Fares start from ₹9,927 per passenger.',
+      'Fares start from $118 per passenger.',
       'Available flights include one stop.',
       'Availability varies by date.',
     ],
@@ -88,16 +88,16 @@ export const AIRPAZ_COUPONS: Coupon[] = [
   {
     id: 'apz6',
     topLabel: 'FLAT',
-    mainValue: 'INR 3,000',
+    mainValue: '$36',
     offText: 'OFF',
-    title: 'Airpaz Promo Code – INR 3,000 Off Your First Booking',
-    description: 'Download the Airpaz app and register to get INR 3,000 off your first booking.',
+    title: 'Airpaz Promo Code – $36 Off Your First Booking',
+    description: 'Download the Airpaz app and register to get $36 off your first booking.',
     code: '',
     verified: 'Verified',
     userType: 'New Users',
     validTill: '30 Nov 2026',
     points: [
-      'Takes INR 3,000 off eligible bookings.',
+      'Takes $36 off eligible bookings.',
       'Available after you download the app and register.',
       'Applies to flight bookings during the promotion.',
       'Check the offer terms before you pay.',
@@ -170,7 +170,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     validTill: '30 Nov 2026',
     points: [
       'Takes 9% off eligible Bangalore flights.',
-      'Selected flights start from Rs 7,210.',
+      'Selected flights start from $86.',
       'Applies to qualifying routes.',
       'Prices depend on travel dates and availability.',
     ],

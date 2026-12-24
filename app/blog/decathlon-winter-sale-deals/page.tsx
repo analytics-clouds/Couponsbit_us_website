@@ -1,110 +1,85 @@
 import type { Metadata } from "next";
 import ArticleInteractive from "./_components/ArticleInteractive";
 
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/blog/decathlon-winter-sale-deals`;
+const TITLE = "Decathlon Winter Sale 2026: Up to 40% OFF on Gear";
+const HEADLINE = "Decathlon Winter Sale 2026: Up to 40% OFF on Outdoor Gear & More";
+const DESCRIPTION =
+  "Shop Decathlon Winter Sale deals and save up to 40% on selected outdoor gear, winter jackets, running shoes, cycling equipment and more. Find the latest Decathlon promo codes on CouponsBit.";
+const IMAGE =
+  "https://res.cloudinary.com/zzlsqavg/image/upload/v1797505607/decathlon-winter-sale-deals.webp";
+const PUBLISHED = "2026-12-17T00:00:00.000Z";
+const MODIFIED = "2026-12-17T00:00:00.000Z";
+
 export const metadata: Metadata = {
-  title: "Decathlon Winter Sale 2026: Up to 40% OFF on Gear",
-  description:
-    "Shop Decathlon Winter Sale deals and save up to 40% on selected outdoor gear, winter jackets, running shoes, cycling equipment and more. Find the latest Decathlon promo codes on CouponsBit.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/blog/decathlon-winter-sale-deals",
-    languages: {
-      "en-US": "https://www.couponsbit.us/blog/decathlon-winter-sale-deals",
-      "x-default": "https://www.couponsbit.us/blog/decathlon-winter-sale-deals",
-    },
+    canonical: PAGE_URL,
   },
-
-  keywords: [
-    "Decathlon Winter Sale",
-    "Decathlon promo code",
-    "Decathlon discount code",
-    "Decathlon Holiday Sale 2026",
-    "outdoor gear deals",
-    "winter jackets sale",
-    "running shoes discount",
-    "cycling equipment deals",
-    "Decathlon coupon codes",
-  ],
 
   openGraph: {
     type: "article",
-    url: "https://www.couponsbit.us/blog/decathlon-winter-sale-deals",
-    title: "Decathlon Winter Sale 2026: Up to 40% OFF on Outdoor Gear & More",
-    description:
-      "Shop Decathlon Winter Sale deals and save up to 40% on selected outdoor gear, winter jackets, running shoes, cycling equipment and more. Find the latest Decathlon promo codes on CouponsBit.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    publishedTime: "2026-12-17T00:00:00.000Z",
+    publishedTime: PUBLISHED,
+    modifiedTime: MODIFIED,
     authors: ["Couponsbit"],
-    images: [
-      {
-        url: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797505607/decathlon-winter-sale-deals.webp",
-        width: 1200,
-        height: 630,
-        alt: "Decathlon Winter Sale 2026: Up to 40% OFF on Outdoor Gear and More",
-      },
-    ],
+    images: [{ url: IMAGE, width: 1200, height: 630, alt: TITLE }],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Decathlon Winter Sale 2026: Up to 40% OFF on Gear",
-    description:
-      "Shop Decathlon Winter Sale deals and save up to 40% on selected outdoor gear, winter jackets, running shoes, cycling equipment and more.",
-    images: [
-      "https://res.cloudinary.com/zzlsqavg/image/upload/v1797505607/decathlon-winter-sale-deals.webp",
-    ],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [IMAGE],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain
 const articleSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "BlogPosting",
-      "@id": "https://www.couponsbit.us/blog/decathlon-winter-sale-deals#article",
-      headline: "Decathlon Winter Sale 2026: Up to 40% OFF on Outdoor Gear & More",
-      description:
-        "Shop Decathlon Winter Sale deals and save up to 40% on selected outdoor gear, winter jackets, running shoes, cycling equipment and more. Find the latest Decathlon promo codes on CouponsBit.",
-      url: "https://www.couponsbit.us/blog/decathlon-winter-sale-deals",
+      "@id": `${PAGE_URL}#article`,
+      headline: HEADLINE,
+      description: DESCRIPTION,
+      url: PAGE_URL,
       inLanguage: "en-US",
-      datePublished: "2026-12-17T00:00:00.000Z",
-      dateModified: "2026-12-17T00:00:00.000Z",
-      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
+      datePublished: PUBLISHED,
+      dateModified: MODIFIED,
+      author: { "@id": `${SITE_URL}/#organization` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
       image: {
         "@type": "ImageObject",
-        url: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797505607/decathlon-winter-sale-deals.webp",
+        url: IMAGE,
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/decathlon-winter-sale-deals" },
-      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
+      mainEntityOfPage: { "@type": "WebPage", "@id": PAGE_URL },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/blog/decathlon-winter-sale-deals#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
-        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.couponsbit.us/blog" },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "Decathlon Winter Sale 2026",
-          item: "https://www.couponsbit.us/blog/decathlon-winter-sale-deals",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+        { "@type": "ListItem", position: 3, name: HEADLINE, item: PAGE_URL },
       ],
     },
   ],
@@ -115,7 +90,9 @@ export default function DecathlonWinterSaleDealsPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <ArticleInteractive />
     </>

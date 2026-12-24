@@ -1,102 +1,85 @@
 import type { Metadata } from "next";
 import ArticleInteractive from "./_components/ArticleInteractive";
 
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/blog/how-to-save-money-shopping-online`;
+const TITLE = "How to Save Money While Shopping Online in 2026 | CouponsBit";
+const HEADLINE = "How to Save Money While Shopping Online in 2026";
+const DESCRIPTION =
+  "Learn how to save money online in 2026 with proven shopping tips, coupon strategies, cashback tricks, and exclusive deals from CouponsBit.";
+const IMAGE =
+  "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto,w_1000,c_limit/v1783077516/how-to-save-money-shopping-online_h5gv1z.webp";
+const PUBLISHED = "2026-07-03T00:00:00.000Z";
+const MODIFIED = "2026-07-03T00:00:00.000Z";
+
 export const metadata: Metadata = {
-  title: "How to Save Money While Shopping Online in 2026 | CouponsBit",
-  description:
-    "Learn how to save money online in 2026 with proven shopping tips, coupon strategies, cashback tricks, and exclusive deals from CouponsBit.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
 
   alternates: {
-    canonical: "https://www.couponsbit.us/blog/how-to-save-money-shopping-online",
-    languages: {
-      "en-US": "https://www.couponsbit.us/blog/how-to-save-money-shopping-online",
-      "x-default": "https://www.couponsbit.us/blog/how-to-save-money-shopping-online",
-    },
+    canonical: PAGE_URL,
   },
-
-  keywords: ["save money online", "how to get coupons for free", "how to get discounts online", "coupon codes", "cashback tips", "online shopping tips 2026"],
 
   openGraph: {
     type: "article",
-    url: "https://www.couponsbit.us/blog/how-to-save-money-shopping-online",
-    title: "How to Save Money While Shopping Online in 2026 | CouponsBit",
-    description:
-      "Learn how to save money online in 2026 with proven shopping tips, coupon strategies, cashback tricks, and exclusive deals from CouponsBit.",
+    url: PAGE_URL,
+    title: TITLE,
+    description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    publishedTime: "2026-07-03T00:00:00.000Z",
+    publishedTime: PUBLISHED,
+    modifiedTime: MODIFIED,
     authors: ["Couponsbit"],
-    images: [
-      {
-        url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto,w_1000,c_limit/v1783077516/how-to-save-money-shopping-online_h5gv1z.webp",
-        width: 1200,
-        height: 630,
-        alt: "How to Save Money While Shopping Online in 2026 | CouponsBit",
-      },
-    ],
+    images: [{ url: IMAGE, width: 1200, height: 630, alt: TITLE }],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "How to Save Money While Shopping Online in 2026 | CouponsBit",
-    description:
-      "Learn how to save money online in 2026 with proven shopping tips, coupon strategies, cashback tricks, and exclusive deals from CouponsBit.",
-    images: ["https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto,w_1000,c_limit/v1783077516/how-to-save-money-shopping-online_h5gv1z.webp"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [IMAGE],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain
 const articleSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "BlogPosting",
-      "@id": "https://www.couponsbit.us/blog/how-to-save-money-shopping-online#article",
-      headline: "How to Save Money While Shopping Online in 2026",
-      description:
-        "Learn how to save money online in 2026 with proven shopping tips, coupon strategies, cashback tricks, and exclusive deals from CouponsBit.",
-      url: "https://www.couponsbit.us/blog/how-to-save-money-shopping-online",
+      "@id": `${PAGE_URL}#article`,
+      headline: HEADLINE,
+      description: DESCRIPTION,
+      url: PAGE_URL,
       inLanguage: "en-US",
-      datePublished: "2026-07-03T00:00:00.000Z",
-      dateModified: "2026-07-03T00:00:00.000Z",
-      author: { "@type": "Organization", "@id": "https://www.couponsbit.us/#organization" },
-      publisher: {
-        "@id": "https://www.couponsbit.us/#organization",
-      },
+      datePublished: PUBLISHED,
+      dateModified: MODIFIED,
+      author: { "@id": `${SITE_URL}/#organization` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
       image: {
         "@type": "ImageObject",
-        url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto,w_1000,c_limit/v1783077516/how-to-save-money-shopping-online_h5gv1z.webp",
+        url: IMAGE,
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.couponsbit.us/blog/how-to-save-money-shopping-online" },
-      isPartOf: { "@id": "https://www.couponsbit.us/#website" },
-      citation: [
-        { "@type": "WebPage", name: "Consumer Financial Protection Bureau — Saving Money", url: "https://www.consumerfinance.gov" },
-        { "@type": "WebPage", name: "NerdWallet — Money Saving Tips", url: "https://www.nerdwallet.com" },
-      ],
+      mainEntityOfPage: { "@type": "WebPage", "@id": PAGE_URL },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.couponsbit.us/blog/how-to-save-money-shopping-online#breadcrumb",
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.couponsbit.us" },
-        { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.couponsbit.us/blog" },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "How to Save Money While Shopping Online in 2026",
-          item: "https://www.couponsbit.us/blog/how-to-save-money-shopping-online",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+        { "@type": "ListItem", position: 3, name: HEADLINE, item: PAGE_URL },
       ],
     },
   ],
@@ -107,7 +90,9 @@ export default function HowToSaveMoneyShoppingOnlinePage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <ArticleInteractive />
     </>

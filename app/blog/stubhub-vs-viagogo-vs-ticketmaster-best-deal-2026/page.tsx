@@ -1,52 +1,37 @@
 import type { Metadata } from "next";
 import ArticleInteractive from "./_components/ArticleInteractive";
 
-const SLUG = "stubhub-vs-viagogo-vs-ticketmaster-best-deal-2026";
-const BASE = "https://www.couponsbit.us";
-const CANONICAL = `${BASE}/blog/${SLUG}`;
-const IMAGE = "https://res.cloudinary.com/zzlsqavg/image/upload/v1796290800/StubHub_vs_Viagogo_vs_Ticketmaster_Deals.webp";
+const SITE_URL = "https://www.couponsbit.us";
+const PAGE_URL = `${SITE_URL}/blog/stubhub-vs-viagogo-vs-ticketmaster-best-deal-2026`;
 const TITLE = "StubHub vs Viagogo vs Ticketmaster: Best Deal in 2026?";
-const DESCRIPTION = "Buying tickets in 2026? We compare StubHub, Viagogo & Ticketmaster on fees, buyer protection & deals. Find out which site saves you the most money.";
+const HEADLINE =
+  "StubHub vs Viagogo vs Ticketmaster: Which Site Gives You the Best Deal in 2026?";
+const DESCRIPTION =
+  "Buying tickets in 2026? We compare StubHub, Viagogo & Ticketmaster on fees, buyer protection & deals. Find out which site saves you the most money.";
+const IMAGE =
+  "https://res.cloudinary.com/zzlsqavg/image/upload/v1796290800/StubHub_vs_Viagogo_vs_Ticketmaster_Deals.webp";
+const PUBLISHED = "2026-12-03T00:00:00.000Z";
+const MODIFIED = "2026-12-03T00:00:00.000Z";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
 
   alternates: {
-    canonical: CANONICAL,
-    languages: {
-      "en-US": CANONICAL,
-      "x-default": CANONICAL,
-    },
+    canonical: PAGE_URL,
   },
-
-  keywords: [
-    "StubHub discount code",
-    "Viagogo promo code",
-    "Ticketmaster fees",
-    "ticket resale comparison 2026",
-    "buy tickets online 2026",
-    "StubHub vs Viagogo",
-    "best ticket resale site",
-  ],
 
   openGraph: {
     type: "article",
-    url: CANONICAL,
+    url: PAGE_URL,
     title: TITLE,
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    publishedTime: "2026-12-03T00:00:00.000Z",
+    publishedTime: PUBLISHED,
+    modifiedTime: MODIFIED,
     authors: ["Couponsbit"],
-    images: [
-      {
-        url: IMAGE,
-        width: 1200,
-        height: 630,
-        alt: "StubHub vs Viagogo vs Ticketmaster: Best Deal in 2026?",
-      },
-    ],
+    images: [{ url: IMAGE, width: 1200, height: 630, alt: TITLE }],
   },
 
   twitter: {
@@ -60,50 +45,42 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
   },
+
+  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
+// WebSite aur Organization layout.tsx me hain
 const articleSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "BlogPosting",
-      "@id": `${CANONICAL}#article`,
-      headline: "StubHub vs Viagogo vs Ticketmaster: Which Site Gives You the Best Deal in 2026?",
+      "@id": `${PAGE_URL}#article`,
+      headline: HEADLINE,
       description: DESCRIPTION,
-      url: CANONICAL,
+      url: PAGE_URL,
       inLanguage: "en-US",
-      datePublished: "2026-12-03T00:00:00.000Z",
-      dateModified: "2026-12-03T00:00:00.000Z",
-      author: { "@type": "Organization", "@id": `${BASE}/#organization` },
-      publisher: {
-        "@id": `${BASE}/#organization`,
-      },
+      datePublished: PUBLISHED,
+      dateModified: MODIFIED,
+      author: { "@id": `${SITE_URL}/#organization` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
       image: {
         "@type": "ImageObject",
         url: IMAGE,
         width: 1200,
         height: 630,
       },
-      mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
-      isPartOf: { "@id": `${BASE}/#website` },
+      mainEntityOfPage: { "@type": "WebPage", "@id": PAGE_URL },
+      isPartOf: { "@id": `${SITE_URL}/#website` },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": `${CANONICAL}#breadcrumb`,
+      "@id": `${PAGE_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: BASE },
-        { "@type": "ListItem", position: 2, name: "Blog", item: `${BASE}/blog` },
-        {
-          "@type": "ListItem",
-          position: 3,
-          name: "StubHub vs Viagogo vs Ticketmaster",
-          item: CANONICAL,
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+        { "@type": "ListItem", position: 3, name: HEADLINE, item: PAGE_URL },
       ],
     },
   ],
@@ -114,7 +91,9 @@ export default function StubHubVsViagogoVsTicketmasterPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c"),
+        }}
       />
       <ArticleInteractive />
     </>
