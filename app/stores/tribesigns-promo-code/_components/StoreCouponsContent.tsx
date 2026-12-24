@@ -119,7 +119,7 @@ export default function TribesignsCouponsContent() {
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg bg-gradient-to-br from-[#056bfa] to-[#2d2d4e] flex items-center justify-center">
                   <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="flex flex-col items-center justify-center w-full h-full gap-4">
-                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797592140/triibesigns.webp" alt="Tribesigns Promo Code" width={180} height={90} className="object-contain max-h-[100px]" fetchPriority="high" />
+                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1798108673/tribesigmn-promo-code.webp" alt="Tribesigns Promo Code" width={180} height={90} className="object-contain max-h-[100px]" fetchPriority="high" />
                     <span className="text-white font-black text-lg tracking-widest uppercase">Shop Now</span>
                   </a>
                 </div>

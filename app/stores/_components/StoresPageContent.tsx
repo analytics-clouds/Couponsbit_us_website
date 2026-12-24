@@ -96,7 +96,7 @@ export default function StoresPageContent() {
     if (selectedCategory === "Sports") return store.category === "Sports";
     if (selectedCategory === "More ▾") return store.category === "More";
     return true;
-  });
+  }).sort((a, b) => a.name.localeCompare(b.name));
 
   const storesToDisplay = filteredStores.slice(0, showAllLimit);
 

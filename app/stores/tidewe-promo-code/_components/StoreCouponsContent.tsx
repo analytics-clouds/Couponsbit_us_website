@@ -118,7 +118,7 @@ export default function TideweCouponsContent() {
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
                   <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
-                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797580228/tidewe-promo-code.webp" alt="Tidewe Promo Code" className="w-full h-full object-cover" />
+                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1798108746/tidewe-discount-code.webp" alt="Tidewe Promo Code" className="w-full h-full object-cover" />
                   </a>
                 </div>
               </div>
