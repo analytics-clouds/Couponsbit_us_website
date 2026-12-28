@@ -71,6 +71,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/blog/best-christmas-offers-2026` },
     { url: `${BASE_URL}/blog/decathlon-winter-sale-deals` },
     { url: `${BASE_URL}/blog/christmas-gift-ideas-2026` },
+    { url: `${BASE_URL}/blog/americans-cutting-back-holiday-spending-2026` },
 
     // Categories
     { url: `${BASE_URL}/categories` },

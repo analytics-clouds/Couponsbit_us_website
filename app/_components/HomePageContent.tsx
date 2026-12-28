@@ -39,89 +39,40 @@ const Hero = () => {
   const slides = [  
     {
       id: 1,
-      image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797236545/2.webp",
+      image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1798455127/redweek.webp",
       alt: "OGL Moves Discount Code & Promo Deals",
-      href: "https://factorus.sjv.io/c/4303217/3278845/41435?subId1=1016"
+      href: "https://performance.gotrackier.com/click?campaign_id=5096&pub_id=835&force_transparent=true&url=https%3A%2F%2Fredweekcom.sjv.io%2Fc%2F4303217%2F3323608%2F43738%3FsubId1%3D%7Bclick_id%7D%26subId2%3D%7Bpublisher_id%7D%26force_deeplink%3D1%26u%3Dhttps%253A%252F%252Fwww.redweek.com%252F%253Fgclid%253D%257Bgclid%257D"
     },
     {
-      id: 2,
+      id: 3,
       image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797236545/3.webp",
       alt: "OGL Moves Discount Code & Promo Deals",
       href: "https://www.awin1.com/cread.php?awinmid=36144&awinaffid=3180917"
     },
     {
-      id: 3,
+      id: 4,
       image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797236545/4.webp",
       alt: "Helium 10 Discount Code & Promo Deals",
       href: "https://anta.com/"
     },
     {
-      id: 4,
+      id: 5,
       image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797236544/5.webp",
       alt: "Beelink Discount Code & Promo Deals",
       href: "https://ca.jackery.com/"
     },
     {
-      id: 5,
+      id: 6,
       image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797236544/1.webp",
       alt: "iSinwheel Discount Code & Promo Deals",
       href: "http://fytoo.sjv.io/c/4303217/1383992/16551?subid=1016b"
     },
     {
-      id: 6,
-      image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797502282/decathlon-banner.webp",
-      alt: "Epic Discount Code & Promo Deals",
-      href: "https://performance.gotrackier.com/click?campaign_id=4927&pub_id=1015"
-    },
-    {
       id: 7,
-      image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797834965/tribesign-discount-code.webp",
-      alt: "Epic Discount Code & Promo Deals",
-      href: "https://performance.gotrackier.com/click?campaign_id=5101&pub_id=1015"
-    },
-    {
-      id: 8,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144791/6_dh8e1i.webp",
-      alt: "Airalo Discount Code & Promo Deals",
-      href: "https://www.airalo.com/?code=AC10ALL"
-    },
-    
-    {
-      id: 9,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1791809730/5_ihwcho.webp",
-      alt: "Bluehost Discount Code & Promo Deals",
-      href: "https://bluehost.sjv.io/c/4303217/795082/11352?subId1=1015"
-    },
-    {
-      id: 10,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144791/9_qkjxk7.webp",
-      alt: "Bluetti Discount Code & Promo Deals",
-      href: "http://bluettius.sjv.io/c/6434050/1439830/17108?subId1=pubid&subId2=1015"
-    },
-    {
-      id: 11,
       image: "https://res.cloudinary.com/couponsbit/image/upload/v1790144792/11_uedwgr.webp",
       alt: "Sungait Discount Code & Promo Deals",
       href: "https://sungaitcn.pxf.io/c/6434050/3933369/54145?subId1=986"
     },
-    {
-      id: 12,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1791809731/7_ymlcxp.webp",
-      alt: "Major Fitness Discount Code & Promo Deals",
-      href: "https://majorfitness.sjv.io/c/4303217/1835793/21930?subId1=1015"
-    },
-    {
-      id: 13,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1791809731/8_dzfhxz.webp",
-      alt: "Fytoo Discount Code & Promo Deals",
-      href: "https://fytoo.sjv.io/c/4303217/1383992/16551?subId1=1015"
-    },
-    {
-      id: 14,
-      image: "https://res.cloudinary.com/couponsbit/image/upload/v1791809731/6_arunqx.webp",
-      alt: "Dreame Discount Code & Promo Deals",
-      href: "https://dreame.sjv.io/c/4303217/1700990/19782?subId1=1015"
-    }
   ];
 
   useEffect(() => {
@@ -895,13 +846,13 @@ export default function HomePageContent() {
               style={{ scrollbarWidth: "none", msOverflowStyle: "none" } as React.CSSProperties}
             >
               {[
-                { title: "Christmas Offers", badge: "🎄 Holiday Deals", href: "/christmas-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796382763/christmas-offers.webp", desc: "Shop more, save more this Christmas!" },
                 { title: "New Year Offers", badge: "🎆 New Year Deals", href: "/newyear-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796382764/newyear-offers.webp", desc: "Start the year with bigger savings!" },
-                { title: "Super Bowl Offers", badge: "🏈 Super Bowl Deals", href: "/superbowl-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796731190/5.webp", desc: "Score big deals on game day!" },
-                { title: "Valentine's Day Offers", badge: "💝 Valentine's Deals", href: "/valentinesday-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796731184/1.webp", desc: "Show love with amazing savings!" },
-                { title: "Easter Offers", badge: "🐣 Easter Deals", href: "/easter-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796731239/2.webp", desc: "Hunt for the best Easter deals!" },
-                { title: "Mother's Day Offers", badge: "💐 Mother's Day Deals", href: "/mothersday-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796731222/3.webp", desc: "Celebrate mom with special offers!" },
-                { title: "Memorial Day Offers", badge: "🇺🇸 Memorial Day Deals", href: "/memorialday-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796731205/4.webp", desc: "Honour the day with big savings!" },
+                { title: "Super Bowl Offers", badge: "🏈 Super Bowl Deals", href: "/superbowl-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1798436172/suoerbowl-offers.webp", desc: "Score big deals on game day!" },
+                { title: "Valentine's Day Offers", badge: "💝 Valentine's Deals", href: "/valentinesday-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1798436172/valentainesday-offers.webp", desc: "Show love with amazing savings!" },
+                { title: "Easter Offers", badge: "🐣 Easter Deals", href: "/easter-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1798436173/easterday-offers.webp", desc: "Hunt for the best Easter deals!" },
+                { title: "Mother's Day Offers", badge: "💐 Mother's Day Deals", href: "/mothersday-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1798436173/maothersday-offers.webp", desc: "Celebrate mom with special offers!" },
+                { title: "Memorial Day Offers", badge: "🇺🇸 Memorial Day Deals", href: "/memorialday-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1798436172/memorialday-offers.webp", desc: "Honour the day with big savings!" },
+                { title: "Christmas Offers", badge: "🎄 Holiday Deals", href: "/christmas-offers", img: "https://res.cloudinary.com/zzlsqavg/image/upload/v1796382763/christmas-offers.webp", desc: "Shop more, save more this Christmas!" },
               ].map((fest, i) => (
                 <Link
                   key={i}

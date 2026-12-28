@@ -8,6 +8,17 @@ import { Footer } from "@/components/Footer";
 
 const posts = [
   {
+    href: "/blog/americans-cutting-back-holiday-spending-2026",
+    image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1798461821/americans-cutting-back-holiday-spending-2026.webp",
+    alt: "Why Are Americans Cutting Back on Holiday Spending in 2026?",
+    category: "SHOPPING TIPS",
+    categoryBg: "bg-teal-500",
+    date: "December 28, 2026",
+    readTime: "6 MIN READ",
+    title: "Why Are Americans Cutting Back on Holiday Spending in 2026?",
+    desc: "Rising prices, expensive travel and higher everyday costs are making Americans rethink holiday spending. Explore why and how to save this season.",
+  },
+  {
     href: "/blog/decathlon-winter-sale-deals",
     image: "https://res.cloudinary.com/zzlsqavg/image/upload/v1797505607/decathlon-winter-sale-deals.webp",
     alt: "Decathlon Winter Sale 2026: Up to 40% OFF on Outdoor Gear and More",
@@ -252,9 +263,9 @@ const posts = [
 ];
 
 const categoryList = [
-  { name: "All Posts", count: 16 },
+  { name: "All Posts", count: 17 },
   { name: "Deal Alerts", count: 5 },
-  { name: "Shopping Tips", count: 4 },
+  { name: "Shopping Tips", count: 5 },
   { name: "Coupon Guides", count: 4 },
   { name: "Tips", count: 2 },
   { name: "Tech News", count: 1 },

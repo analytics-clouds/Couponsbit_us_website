@@ -12,6 +12,7 @@ const DESCRIPTION =
 
 // TODO: ise shared file me move kar (BlogContent aur sitemap bhi yahi use kare)
 const POSTS = [
+  { slug: "americans-cutting-back-holiday-spending-2026", headline: "Why Are Americans Cutting Back on Holiday Spending in 2026?", date: "2026-12-28" },
   { slug: "reasons-to-shop-black-friday-sale", headline: "Top 5 Reasons to Shop During the Black Friday Sale", date: "2026-11-17" },
   { slug: "reasons-to-use-promo-code-before-buying", headline: "Top 5 Reasons to Use a Promo Code Before Buying Anything", date: "2026-11-13" },
   { slug: "veterans-day-2026-ways-to-honour-veterans", headline: "Veterans Day 2026: Ways to Honour Our Heroes", date: "2026-11-05" },

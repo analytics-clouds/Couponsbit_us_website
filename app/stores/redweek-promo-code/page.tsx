@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import RedWeekCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "RedWeek Promo Code: Rentals From $1 & $50 Off | Dec 2026";
+const TITLE = "RedWeek Promo Code: Timeshare Rentals from $42/Night | Dec 2026";
 const DESCRIPTION =
-  "Find the latest RedWeek Promo Code and Discount Code with rentals from $1, $50 off eligible bookings, and timeshare resales from $1. Verified deals for Dec 2026.";
+  "Find the latest RedWeek promo code and RedWeek discount code with verified timeshare rentals from $42/night at top resorts in Hawaii, Aruba, Florida, and more. Dec 2026 deals.";
 
 export const metadata: Metadata = {
   title: {
@@ -88,75 +88,51 @@ const redweekSchema = {
     },
 
     {
-      "@type": "FAQPage",
-      "@id": "https://www.couponsbit.us/stores/redweek-promo-code#faq",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What is RedWeek?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "RedWeek is an online marketplace where timeshare and vacation club owners list resort stays they cannot use. Travellers can browse and book these accommodations, often at rates 30–60% below resort prices.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Is RedWeek a legitimate website for booking timeshare vacations?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "RedWeek operates as a marketplace connecting timeshare owners with travellers looking for resort accommodations. As with any third-party booking platform, review the listing details, owner information, payment terms, and reservation conditions before confirming a booking.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "How does RedWeek timeshare booking work?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "RedWeek allows vacation club owners to list their unused resort stays. Travellers can browse available listings, compare accommodation options, check travel dates, and book a suitable stay through the marketplace.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Can I find Marriott resorts on RedWeek?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes, travellers can search for Marriott-affiliated timeshare and resort listings on RedWeek. Searching for Marriott RedWeek or RedWeek Marriott can help you discover relevant accommodation options, depending on availability.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What is RedWeek Ko Olina?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "RedWeek Ko Olina refers to resort accommodation listings associated with the Ko Olina resort area in Oahu, Hawaii. Travellers can explore available timeshare stays in this destination through RedWeek.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Does RedWeek offer timeshare resales?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "RedWeek is known for its timeshare marketplace, which includes vacation rental and timeshare resale listings. Buyers interested in ownership opportunities can explore available RedWeek timeshare resales and review the associated listing details.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "How much can I save when booking through RedWeek?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Resort stays listed on RedWeek typically cost 30–60% less than resort prices. Actual savings depend on the property, destination, travel dates, availability, and booking terms.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "How can I find RedWeek promo codes and deals?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "You can visit CouponsBit to explore available RedWeek deals, promotional offers, and discounts. Check the applicable offer terms before booking to ensure you qualify for the promotion.",
-          },
-        },
-      ],
+  "@type": "FAQPage",
+  "@id": "https://www.couponsbit.us/stores/redweek-promo-code#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is there a RedWeek coupon code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CouponsBit doesn't currently list one. You can browse listings without a code."
+      }
     },
+    {
+      "@type": "Question",
+      "name": "Do renters need a paid membership?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not for a \"Verified & Protected\" rental. A free account is enough."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the 5% fee charged if my week stays empty?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It applies only when the week rents."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does \"Verified & Protected\" mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "RedWeek has verified key details of the offering and handles the booking through its own process. You should still read the terms."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I cancel a rental booking?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cancellation terms can vary, so read the conditions on your booking before paying."
+      }
+    }
+  ]
+},
   ],
 };
 

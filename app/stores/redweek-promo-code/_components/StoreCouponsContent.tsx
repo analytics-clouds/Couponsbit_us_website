@@ -44,7 +44,7 @@ const RELATED_STORES: StoreItem[] = [
   { name: "Booking",  logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787639269/booking-logo_dtnn30.webp",         dealText: "Up To 40% OFF", href: "/stores/booking-promo-code" },
 ];
 
-const STORE_URL = "https://redweekcom.sjv.io/c/4303217/3323608/43738?subId1=1015";
+const STORE_URL = "https://performance.gotrackier.com/click?campaign_id=5096&pub_id=835&force_transparent=true&url=https%3A%2F%2Fredweekcom.sjv.io%2Fc%2F4303217%2F3323608%2F43738%3FsubId1%3D%7Bclick_id%7D%26subId2%3D%7Bpublisher_id%7D%26force_deeplink%3D1%26u%3Dhttps%253A%252F%252Fwww.redweek.com%252F%253Fgclid%253D%257Bgclid%257D";
 const BRAND = "#056bfa";
 
 export default function RedWeekCouponsContent() {
@@ -120,7 +120,7 @@ export default function RedWeekCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(18.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Plan your next vacation for less with the latest RedWeek Promo Code, featuring timeshare rentals from $1, timeshare resales from $1, and $50 off eligible Armed Forces Vacation Club and KOALA bookings. You can also browse Marriott's Ocean Pointe resales from $7,500 and Wyndham Inn rentals from $56 per night. Looking for a RedWeek Discount Code? These verified offers are regularly updated for Dec 2026, helping travelers book quality stays while spending less.
+                      Plan your next getaway for less with the latest RedWeek promo code offers this Dec 2026. Browse verified timeshare rentals from just $42 per night, including stays at Club Wyndham Ocean Walk, Marriott's Aruba Surf Club, Marriott's Maui Ocean Club, and Marriott's Ko Olina Beach Club. Whether you're visiting Hawaii, Aruba, California, or Florida, you'll find thousands of owner-listed vacation rentals at competitive nightly rates. Looking for a RedWeek discount code? We regularly update the latest travel deals to help you save on resort stays and family vacations.
                     </p>
                     <a
                       href={STORE_URL}
@@ -268,94 +268,41 @@ export default function RedWeekCouponsContent() {
                 </div>
 
                 <div className="space-y-6">
-  {/* Card 1: What Is RedWeek? */}
-  <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
-    <h3 className="text-black font-black text-lg mb-6">What Is RedWeek?</h3>
-    <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
-      RedWeek is a by-owner marketplace specializing in timeshare vacation rentals and resort stays. It connects vacation club owners who have unused reservations with travellers looking for comfortable, resort-style accommodation.
-    </p>
-    <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
-      Unlike traditional hotel bookings, RedWeek gives travellers access to resort suites that often include separate bedrooms, kitchens, living spaces, and room for the entire family. Whether you're planning a family getaway, an extended vacation, or a relaxing resort stay, you can explore different destinations and accommodation options through its marketplace.
-    </p>
-    <a
-      href={STORE_URL}
-      target="_blank"
-      rel="nofollow noopener noreferrer"
-      className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2"
-    >
-      Visit Store <ExternalLink className="w-3.5 h-3.5" />
-    </a>
-  </div>
 
-  {/* Card 2: Explore RedWeek Timeshare Deals and Resales */}
-  <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
-    <h3 className="text-black font-black text-lg mb-6">
-      Explore RedWeek Timeshare Deals and Resales
-    </h3>
-    <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
-      Looking for RedWeek timeshare deals? The platform offers access to vacation opportunities listed by timeshare owners, allowing travellers to explore resort accommodations at competitive rates.
-    </p>
-    <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
-      You can browse different resort properties, compare available stays, and find options that suit your travel plans. Travellers interested in RedWeek timeshare resales can also explore the marketplace's timeshare-related listings to discover available ownership opportunities.
-    </p>
-    <p className="text-gray-500 font-bold text-sm leading-relaxed text-justify">
-      Popular searches include RedWeek Marriott and Marriott RedWeek listings, where travellers can explore Marriott-affiliated resort stays. Destinations such as RedWeek Ko Olina are also worth exploring if you're planning a vacation in Hawaii.
-    </p>
-  </div>
+                  <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
+  <h3 className="text-black font-black text-lg mb-6">What Is RedWeek?</h3>
+  <p className="text-gray-500 font-medium text-sm leading-relaxed">
+    RedWeek is an online marketplace for timeshare rentals and resales. Owners can offer weeks they won&apos;t use or list ownerships they want to sell. Travellers and buyers can search those listings by resort and destination.
+  </p>
 </div>
 
 <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
-  <h3 className="text-black font-black text-lg mb-2">
-    Why Book Your Next Vacation Through RedWeek?
-  </h3>
-  <p className="text-gray-500 font-medium text-xs mb-8">
-    Here are some reasons travellers consider RedWeek when planning their next resort vacation:
+  <h3 className="text-black font-black text-lg mb-6">If You&apos;re Renting a Stay</h3>
+  <p className="text-gray-500 font-medium text-sm leading-relaxed mb-4">
+    For a &ldquo;Verified &amp; Protected&rdquo; rental, you need only a free account. Before paying, add up:
   </p>
-  <div className="space-y-8">
-    {[
-      {
-        icon: Tag,
-        title: "Potential Savings",
-        sub: "Find resort stays typically priced 30–60% below resort prices.",
-      },
-      {
-        icon: Home,
-        title: "More Room to Relax",
-        sub: "Explore spacious suites with separate bedrooms and living areas.",
-      },
-      {
-        icon: Utensils,
-        title: "Kitchen Facilities",
-        sub: "Enjoy the convenience of preparing meals during your stay.",
-      },
-      {
-        icon: UserCheck,
-        title: "Owner-Listed Accommodations",
-        sub: "Discover vacation stays made available by timeshare and vacation club owners.",
-      },
-      {
-        icon: MapPin,
-        title: "Vacation Options",
-        sub: "Browse resort accommodations across different destinations to find a stay that matches your plans.",
-      },
-    ].map((item) => (
-      <div key={item.title} className="flex gap-4 items-start text-left">
-        <div className="w-10 h-10 shrink-0 bg-red-50 rounded-2xl flex items-center justify-center text-[#056bfa]">
-          <item.icon className="w-5 h-5" />
-        </div>
-        <div>
-          <p className="text-black font-black text-sm leading-tight mb-2">
-            {item.title}
-          </p>
-          <p className="text-gray-500 font-medium text-[11px] leading-relaxed">
-            {item.sub}
-          </p>
-        </div>
-      </div>
-    ))}
-  </div>
+  <ul className="list-disc pl-5 text-gray-500 font-medium text-sm leading-relaxed space-y-1.5 mb-4">
+    <li>The rental price</li>
+    <li>Any RedWeek service fee shown at checkout</li>
+    <li>Resort fees or security deposits</li>
+    <li>Travel costs for those exact dates</li>
+  </ul>
+  <p className="text-gray-500 font-medium text-sm leading-relaxed">
+    Then compare that total with a hotel or a direct resort booking. Work out the cost per night and per person too. A larger unit with a kitchen may suit a family, while a short city break may not need a full week.
+  </p>
 </div>
 
+<div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
+  <h3 className="text-black font-black text-lg mb-6">If You&apos;re Looking at a Resale</h3>
+  <p className="text-gray-500 font-medium text-sm leading-relaxed mb-4">
+    A low purchase price doesn&apos;t mean a low overall cost. Check the annual maintenance fee, any special charges, transfer costs and the resort&apos;s rules for new owners. Ask which benefits pass to you and which don&apos;t.
+  </p>
+  <p className="text-gray-500 font-medium text-sm leading-relaxed">
+    To contact an owner directly about a resale they manage, you need a paid membership. RedWeek says you can ask for a membership refund within 30 days if you&apos;re unable to complete the transaction.
+  </p>
+</div>
+
+                </div>
               </div>
             </div>
           </div>
@@ -391,17 +338,17 @@ export default function RedWeekCouponsContent() {
         </section>
 
         {/* SEO Text + FAQ */}
-        <section className="py-24 bg-[#f5f5f5]">
+          <section className="py-24 bg-[#f5f5f5]">
   <div className="container mx-auto px-4 max-w-7xl">
     <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
 
       {/* Left */}
-      <div className="prose max-w-none text-justify">
-        <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-          RedWeek Promo Code, Timeshare Deals & Resort Stay Discounts
+      <div className="prose max-w-none text-left">
+        <h2 className="text-3xl font-black text-black mb-6 leading-tight italic">
+          RedWeek Fees: What Will You Actually Pay or Keep?
         </h2>
 
-        <div className="my-12 overflow-x-auto rounded-[24px] border-2 border-gray-100 bg-white shadow-sm">
+        <section className="my-12 overflow-x-auto rounded-[24px] border-2 border-gray-100 bg-white shadow-sm">
   <table className="w-full text-left border-collapse min-w-[850px]">
     <thead>
       <tr className="bg-[#056bfa]">
@@ -414,19 +361,18 @@ export default function RedWeekCouponsContent() {
     </thead>
     <tbody className="text-gray-600 font-bold text-[14px]">
       {[
-        ["Timeshare Resales", "From $1 (50%-90% OFF)", "All users", "Compared to new developer cost", "U.S. Resort Resales"],
-        ["Marriott's Ocean Pointe Resales", "From $7,500", "All users", "Palm Beach Shores, FL location", "Timeshare Resales"],
-        ["Tanglwood Resort Resales", "From $1,800", "All users", "Limited inventory; Hawley, PA", "Verified Resales"],
-        ["Tanglwood Resort Rentals", "From $1", "All users", "Subject to availability; Hawley, PA", "Timeshare Rentals"],
-        ["Marriott's Ocean Pointe Rentals", "From $1", "All users", "Limited featured weeks; FL", "2026 Top Pick Rentals"],
-        ["Hyatt Beach House Resort", "From $1", "All users", "Limited stays; Key West, FL", "Beachfront Rentals"],
-        ["Wyndham Inn Rentals", "From $56 / Night", "All users", "Rates $56–$220/night; Newport, RI", "Club Wyndham Long Wharf"],
-        ["Aruba Travel Categories", "10% OFF", "All users", "Limited-time; qualifying bookings", "Selected Aruba Categories"],
-        ["Armed Forces Vacation Club", "$50 OFF", "Members only", "Military members; limited time", "Eligible Vacation Packages"],
-        ["KOALA Orders", "$50 OFF", "Members only", "Min. order $300+; limited time", "Qualifying KOALA Bookings"],
-        ["Great Wolf Lodge", "30% OFF", "All users", "Short period; qualifying stays", "Family Waterpark Bookings"],
-        ["Private Dining Experiences", "25% OFF", "All users", "Time-limited; Airbnb Experiences", "Private Dinners & Chef Events"],
-        ["Verified Timeshare Resales", "Save 50%-90%", "All users", "Compared to retail timeshare price", "All Resale & Rental Listings"],
+        ["Timeshare Rentals", "From $42 / Night", "All users", "Rates depend on resort & travel dates", "Beach, Resort & Family Destinations"],
+        ["Marriott's Ko Olina Beach Club", "From $199 / Night", "All users", "Hundreds of rentals; Kapolei, HI", "Family Vacations & Beach Escapes"],
+        ["Westin Kaanapali Villas", "From $275 / Night", "All users", "353 timeshare rentals; Lahaina, HI", "Relaxed Beachfront Trips"],
+        ["Marriott's Maui Ocean Club", "From $240 / Night", "All users", "393 vacation rentals; Lahaina, HI", "Beachfront Lodging (Couples & Families)"],
+        ["Divi Aruba Phoenix Resort", "From $225 / Night", "All users", "222 rentals; Palm Beach, Aruba", "Year-Round Tropical Getaways"],
+        ["Marriott's Aruba Surf Club", "From $200 / Night", "All users", "1,745 rentals; Palm Beach, Aruba", "Family & Group Trips"],
+        ["Club Wyndham Ocean Walk", "From $42 / Night", "All users", "963 rentals; Daytona Beach, FL", "Affordable Beachfront Stays"],
+        ["Club Wyndham SeaWatch Resort", "From $47 / Night", "All users", "468 rentals; Myrtle Beach, SC", "Family Beach Holidays"],
+        ["Club Wyndham Long Wharf", "From $55 / Night", "All users", "109 rentals; Newport, RI", "Coastal Getaways"],
+        ["Marriott's Newport Coast Villas", "From $175 / Night", "All users", "887 rentals; Newport Coast, CA", "Upscale Seaside Vacations"],
+        ["Verified Timeshare Rentals", "Flexible Rates", "All users", "Owner-listed; depends on availability", "HI, Aruba, FL, CA & More"],
+        ["Top Resort Destinations", "Compare Prices", "All users", "New availability appears regularly", "Couples, Families & Groups"],
       ].map(([offer, savings, elig, cond, on], i, arr) => (
         <tr
           key={i}
@@ -443,41 +389,87 @@ export default function RedWeekCouponsContent() {
       ))}
     </tbody>
   </table>
-</div>
+</section>
 
         <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
           <p>
-            Planning a resort vacation without paying full resort prices? RedWeek makes it easier to find spacious resort accommodations at more affordable rates. Through the RedWeek marketplace, vacation club owners list timeshare stays they can't use, giving travellers an opportunity to book resort suites with extra space, fully equipped kitchens, and convenient amenities. At CouponsBit, you can explore RedWeek deals and discover opportunities to save on your next vacation, with listed stays typically costing 30–60% less than resort prices.
+            A timeshare week can look like a bargain to a renter and an easy way to recover costs to an owner. The headline price is only part of the picture, though. Membership, posting charges, service fees and resort costs can all change what a week is really worth. Here&apos;s the CouponsBit breakdown to check before you commit.
           </p>
 
-          <div className="space-y-8 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-12">
-            <h3 className="text-xl font-black text-[#056bfa] mb-8">How to Save on RedWeek Bookings?</h3>
-            <p className="text-gray-700 font-bold">
-              Getting a better deal on your next vacation starts with comparing available listings. Here are a few ways to make the most of your RedWeek booking:
+          <p>
+            Check current listings on RedWeek
+          </p>
+
+          <div className="space-y-6 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-10">
+            <h3 className="text-xl font-black text-[#056bfa] mb-2">If You Own a Timeshare</h3>
+            <p className="text-gray-700 font-bold leading-relaxed">
+              Renting through the full-service option involves a $19.99 membership for 12 months, a $59.99 posting fee and a 5% fee if the week rents. RedWeek manages enquiries, holds the renter&apos;s payment and arranges your payout around the stay.
             </p>
-            <div className="space-y-6">
-              {[
-                "Browse available resort stays and compare prices before making a reservation.",
-                "Check the accommodation details, location, amenities, and travel dates carefully.",
-                "Explore available timeshare listings to find a stay that fits your group size and budget.",
-                "Look for applicable RedWeek deals and promotional offers before completing your booking.",
-                "Review the reservation terms and booking conditions before confirming your stay.",
-              ].map((step, i) => (
-                <div key={i} className="flex gap-6 items-start">
-                  <div className="w-10 h-10 shrink-0 text-white font-black rounded-2xl flex items-center justify-center shadow-lg italic" style={{ backgroundColor: BRAND }}>{i + 1}</div>
-                  <p className="text-gray-700 font-bold leading-relaxed mt-2">{step}</p>
-                </div>
-              ))}
+            <p className="text-gray-700 font-bold leading-relaxed">
+              The examples below assume one posting and one rental in the membership year.
+            </p>
+
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse">
+                <thead>
+                  <tr className="border-b border-[#f0f0f0] text-black font-black text-sm">
+                    <th className="py-3 pr-4">Rental price</th>
+                    <th className="py-3 px-4">Total RedWeek fees</th>
+                    <th className="py-3 pl-4">You keep</th>
+                  </tr>
+                </thead>
+                <tbody className="text-gray-700 font-bold text-sm divide-y divide-[#f0f0f0]">
+                  <tr>
+                    <td className="py-3 pr-4">$1,000</td>
+                    <td className="py-3 px-4">$129.98</td>
+                    <td className="py-3 pl-4">$870.02</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">$1,500</td>
+                    <td className="py-3 px-4">$154.98</td>
+                    <td className="py-3 pl-4">$1,345.02</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">$2,000</td>
+                    <td className="py-3 px-4">$179.98</td>
+                    <td className="py-3 pl-4">$1,820.02</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
-            <p className="text-gray-700 font-bold">
-              Visit CouponsBit to explore the latest RedWeek deals and make your next resort vacation more affordable.
+
+            <p className="text-gray-700 font-bold leading-relaxed">
+              These figures don&apos;t include your maintenance fees or taxes. Compare what you keep with what the week costs you to own. A rental that pays less than your maintenance fee may still recover part of the cost of an unused week.
+            </p>
+            <p className="text-gray-700 font-bold leading-relaxed">
+              If the week doesn&apos;t rent, there&apos;s no 5% fee, but plan on the membership and posting fees as money spent. A realistic asking price matters, so look at what similar weeks at your resort have rented for.
             </p>
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-xl font-black text-[#056bfa] mb-4">Plan Your Next Resort Getaway with RedWeek</h3>
+            <h3 className="text-xl font-black text-[#056bfa] mb-2">Before You List or Book</h3>
             <p>
-              A memorable vacation doesn't have to come with the full price tag of a traditional resort booking. With RedWeek, you can explore owner-listed timeshare stays, spacious resort suites, and accommodation options across popular holiday destinations. Whether you're planning a family vacation, searching for Marriott resort stays, or exploring timeshare opportunities, RedWeek offers another way to plan your getaway. Visit CouponsBit to discover the latest RedWeek deals and offers, compare available savings, and make your next vacation more rewarding.
+              Owners: Do you have a confirmed reservation? Do your resort&apos;s rules allow renting? Is your asking price reasonable for those dates?
+            </p>
+            <p>
+              Renters: Can everyone sleep comfortably? What happens if your plans change? Are the check-in day and the name on the booking clear?
+            </p>
+            <p>
+              Buyers: Can you afford the yearly fees even in a year when you don&apos;t travel?
+            </p>
+          </div>
+
+          <div className="space-y-4">
+            <h3 className="text-xl font-black text-[#056bfa] mb-2">Start Your RedWeek Booking Through CouponsBit</h3>
+            <p>
+              Put your expected payout or trip total next to the alternatives. If it still works for you, head to RedWeek through CouponsBit, choose your listing and check the current fees before you pay. Your booking, payment and any support are handled on RedWeek.
+            </p>
+            <p>
+              Start on RedWeek via CouponsBit
+            </p>
+            <h3 className="text-xl font-black text-[#056bfa] pt-2 mb-2">Run Your Numbers First</h3>
+            <p>
+              Put your expected payout or trip total next to the alternatives. If it still works for you, browse RedWeek and check the current fees before you pay.
             </p>
           </div>
 
@@ -496,16 +488,28 @@ export default function RedWeekCouponsContent() {
 
         {/* FAQ */}
         <div className="faq-section mt-20 space-y-4">
-          <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions About RedWeek</h3>
+          <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h3>
           {[
-            { q: "1. What is RedWeek?", a: "RedWeek is an online marketplace where timeshare and vacation club owners list resort stays they cannot use. Travellers can browse and book these accommodations, often at rates 30–60% below resort prices." },
-            { q: "2. Is RedWeek a legitimate website for booking timeshare vacations?", a: "RedWeek operates as a marketplace connecting timeshare owners with travellers looking for resort accommodations. As with any third-party booking platform, review the listing details, owner information, payment terms, and reservation conditions before confirming a booking." },
-            { q: "3. How does RedWeek timeshare booking work?", a: "RedWeek allows vacation club owners to list their unused resort stays. Travellers can browse available listings, compare accommodation options, check travel dates, and book a suitable stay through the marketplace." },
-            { q: "4. Can I find Marriott resorts on RedWeek?", a: "Yes, travellers can search for Marriott-affiliated timeshare and resort listings on RedWeek. Searching for Marriott RedWeek or RedWeek Marriott can help you discover relevant accommodation options, depending on availability." },
-            { q: "5. What is RedWeek Ko Olina?", a: "RedWeek Ko Olina refers to resort accommodation listings associated with the Ko Olina resort area in Oahu, Hawaii. Travellers can explore available timeshare stays in this destination through RedWeek." },
-            { q: "6. Does RedWeek offer timeshare resales?", a: "RedWeek is known for its timeshare marketplace, which includes vacation rental and timeshare resale listings. Buyers interested in ownership opportunities can explore available RedWeek timeshare resales and review the associated listing details." },
-            { q: "7. How much can I save when booking through RedWeek?", a: "Resort stays listed on RedWeek typically cost 30–60% less than resort prices. Actual savings depend on the property, destination, travel dates, availability, and booking terms." },
-            { q: "8. How can I find RedWeek promo codes and deals?", a: "You can visit CouponsBit to explore available RedWeek deals, promotional offers, and discounts. Check the applicable offer terms before booking to ensure you qualify for the promotion." },
+            {
+              q: "Is there a RedWeek coupon code?",
+              a: "CouponsBit doesn't currently list one. You can browse listings without a code.",
+            },
+            {
+              q: "Do renters need a paid membership?",
+              a: 'Not for a "Verified & Protected" rental. A free account is enough.',
+            },
+            {
+              q: "Is the 5% fee charged if my week stays empty?",
+              a: "No. It applies only when the week rents.",
+            },
+            {
+              q: 'What does "Verified & Protected" mean?',
+              a: 'RedWeek has verified key details of the offering and handles the booking through its own process. You should still read the terms.',
+            },
+            {
+              q: "Can I cancel a rental booking?",
+              a: "Cancellation terms can vary, so read the conditions on your booking before paying.",
+            },
           ].map((faq, i) => (
             <div key={i} className="bg-white rounded-[32px] overflow-hidden border border-[#f0f0f0] shadow-sm transition-all duration-300">
               <button
@@ -517,8 +521,10 @@ export default function RedWeekCouponsContent() {
                   <ChevronDown className={cn("w-4 h-4 text-gray-500", openFaq === i && "text-white")} />
                 </div>
               </button>
-              <div className={cn("overflow-hidden transition-all duration-300 px-8 bg-white", openFaq === i ? "max-h-60 pb-8 opacity-100" : "max-h-0 opacity-0 pb-0")}>
-                <p className="text-gray-500 font-bold text-sm leading-relaxed pt-2 border-t border-[#f0f0f0]">{faq.a}</p>
+              <div className={cn("grid transition-all duration-300 px-8 bg-white", openFaq === i ? "grid-rows-[1fr] pb-8 opacity-100" : "grid-rows-[0fr] opacity-0 pb-0")}>
+                <div className="overflow-hidden">
+                  <p className="text-gray-500 font-bold text-sm leading-relaxed pt-2 border-t border-[#f0f0f0]">{faq.a}</p>
+                </div>
               </div>
             </div>
           ))}
