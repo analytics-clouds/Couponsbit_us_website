@@ -3,7 +3,7 @@ import { Inter } from "next/font/google";
 import Script from "next/script";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { CookieConsent } from "@/components/CookieConsent";
-import { ChristmasDecoration } from "@/components/ChristmasDecoration";
+// import { ChristmasDecoration } from "@/components/ChristmasDecoration";
 // import { AmazonBlackFridayPopup } from "@/components/AmazonBlackFridayPopup";
 import "./globals.css";
 
@@ -128,7 +128,7 @@ export default function RootLayout({
             __html: JSON.stringify(siteSchema).replace(/</g, "\\u003c"),
           }}
         />
-        <ChristmasDecoration />
+        {/* <ChristmasDecoration /> */}
         {children}
         <Script
           id="gtm"
