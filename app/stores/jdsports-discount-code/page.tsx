@@ -4,10 +4,10 @@ import JDSportsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "JD Sports Promo Code: Up to 50% Off Sale | Dec 2026",
+    absolute: "JD Sports Promo Code: Up to 50% Off Sale | Jan 2027",
   },
   description:
-    "JD Sports Promo Code and JD Sports Discount Code offer up to 50% off accessories plus Nike Air Max 95 savings. Get verified Dec 2026 deals.",
+    "JD Sports Promo Code and JD Sports Discount Code offer up to 50% off accessories plus Nike Air Max 95 savings. Get verified Jan 2027 deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/jdsports-discount-code",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/jdsports-discount-code",
-    title: "JD Sports Promo Code: Up to 50% Off Sale | Dec 2026",
+    title: "JD Sports Promo Code: Up to 50% Off Sale | Jan 2027",
     description:
-      "JD Sports Promo Code and JD Sports Discount Code offer up to 50% off accessories plus Nike Air Max 95 savings. Get verified Dec 2026 deals.",
+      "JD Sports Promo Code and JD Sports Discount Code offer up to 50% off accessories plus Nike Air Max 95 savings. Get verified Jan 2027 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "JD Sports Promo Code: Up to 50% Off Sale | Dec 2026",
+    title: "JD Sports Promo Code: Up to 50% Off Sale | Jan 2027",
     description:
-      "JD Sports Promo Code and JD Sports Discount Code offer up to 50% off accessories plus Nike Air Max 95 savings. Get verified Dec 2026 deals.",
+      "JD Sports Promo Code and JD Sports Discount Code offer up to 50% off accessories plus Nike Air Max 95 savings. Get verified Jan 2027 deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1791446502/jD-logo_lfuzxu.webp"],
     site: "@couponsbit",
   },
@@ -62,12 +62,12 @@ const jdsportsSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/jdsports-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/jdsports-discount-code",
-      name: "JD Sports Promo Code: Up to 50% Off Sale | Dec 2026",
+      name: "JD Sports Promo Code: Up to 50% Off Sale | Jan 2027",
       description:
-        "JD Sports Promo Code and JD Sports Discount Code offer up to 50% off accessories plus Nike Air Max 95 savings. Get verified Dec 2026 deals.",
+        "JD Sports Promo Code and JD Sports Discount Code offer up to 50% off accessories plus Nike Air Max 95 savings. Get verified Jan 2027 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/jdsports-discount-code#breadcrumb" },

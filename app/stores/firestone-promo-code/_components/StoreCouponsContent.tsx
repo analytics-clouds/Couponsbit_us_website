@@ -119,7 +119,7 @@ export default function FirestoneCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(24.8k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Use the latest Firestone Tire Promo Code to enjoy up to 30% off eligible products and services, including 25% off select tires and up to $40 off qualifying auto services. You can also claim a free battery check and explore seasonal savings on tire installation, maintenance, and vehicle care. Our verified offers are regularly updated for Dec 2026, helping you find the best working Firestone Tire Discount Code deals before booking your next service.
+                      Use the latest Firestone Tire Promo Code to enjoy up to 30% off eligible products and services, including 25% off select tires and up to $40 off qualifying auto services. You can also claim a free battery check and explore seasonal savings on tire installation, maintenance, and vehicle care. Our verified offers are regularly updated for Jan 2027, helping you find the best working Firestone Tire Discount Code deals before booking your next service.
                     </p>
                     <a
                       href={STORE_URL}

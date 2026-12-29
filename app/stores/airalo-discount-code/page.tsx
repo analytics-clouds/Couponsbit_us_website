@@ -2,8 +2,8 @@
 import { Suspense } from "react";
 import AiraloCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Airalo Promo Code: Up to 20% Off + Extra 10% Off | Dec 2026";
-const DESCRIPTION = "Use the Airalo promo code AC10ALL for an extra 10% off, plus save up to 20% on select USA eSIM plans. Verified discount code for Dec 2026.";
+const TITLE = "Airalo Promo Code: Up to 20% Off + Extra 10% Off | Jan 2027";
+const DESCRIPTION = "Use the Airalo promo code AC10ALL for an extra 10% off, plus save up to 20% on select USA eSIM plans. Verified discount code for Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -74,7 +74,7 @@ const airaloSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

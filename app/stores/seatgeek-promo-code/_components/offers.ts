@@ -23,7 +23,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Sign up for SeatGeek emails to unlock the first-order discount.",
       "Save on eligible ticket purchases that meet the minimum.",
@@ -41,7 +41,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get ticket savings through this SeatGeek promotion.",
       "Browse events and apply qualifying discounts to your order.",
@@ -59,7 +59,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a discount when your first order meets the minimum.",
       "Save on eligible event tickets.",
@@ -77,7 +77,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get savings on qualifying concert ticket purchases.",
       "Find tickets for upcoming music events and performances.",
@@ -95,7 +95,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save when your qualifying ticket order reaches the minimum.",
       "Shop event tickets with added savings.",
@@ -113,7 +113,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Apply the discount to qualifying event ticket purchases.",
       "Find savings on sports, concerts, and entertainment tickets.",
@@ -131,7 +131,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find basketball tickets for upcoming NBA matchups.",
       "Compare seating options before you buy.",
@@ -149,7 +149,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse available tickets for upcoming Taylor Swift events.",
       "Compare prices and seating options across listings.",
@@ -167,7 +167,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on eligible tickets through available SeatGeek offers.",
       "Explore discounted options for different live events.",
@@ -185,7 +185,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Review different ticket options before you complete your purchase.",
       "Discover available seats at various price points.",
@@ -203,7 +203,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get notified when ticket prices change.",
       "Follow favorite events and watch available listings.",
@@ -221,7 +221,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find tickets for major sporting events and leagues.",
       "Compare listings for different games and seating options.",
@@ -239,7 +239,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Explore live music events available through SeatGeek.",
       "Compare ticket options before you buy.",
@@ -257,7 +257,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop tickets for sports, concerts, theater, and more.",
       "Review available listings before checkout.",
@@ -275,7 +275,7 @@ export const SEATGEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse multiple options to find competitive ticket prices.",
       "Choose seats based on your budget and preferences.",

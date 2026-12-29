@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import Helium10CouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Helium 10 Discount Code: Get 20% OFF + Extra 20% OFF | Dec 2026";
+const TITLE = "Helium 10 Discount Code: Get 20% OFF + Extra 20% OFF | Jan 2027";
 const DESCRIPTION =
-  "Use Helium 10 Promo Code ACLOUDS20 for 20% off your first 6 months or ACLOUDS10 for 10% off every month for life. Verified Helium 10 Discount Code deals in Dec 2026.";
+  "Use Helium 10 Promo Code ACLOUDS20 for 20% off your first 6 months or ACLOUDS10 for 10% off every month for life. Verified Helium 10 Discount Code deals in Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -73,7 +73,7 @@ const helium10Schema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/helium10-discount-code#breadcrumb" },
     },

@@ -23,7 +23,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the designer watch for $91 instead of the original $400.",
       "Enjoy big savings on this final-sale accessory.",
@@ -41,7 +41,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop seasonal fashion collections with discounts of up to 70%.",
       "Discover clothing, footwear, and accessories from designer brands.",
@@ -59,7 +59,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the sneakers for $195 with the sale discount applied.",
       "Save on a luxury footwear style from Philipp Plein.",
@@ -77,7 +77,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop discounted children’s clothing and accessories during the Members Sale.",
       "Find designer pieces for kids at lower prices.",
@@ -95,7 +95,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse fashionable women’s apparel at reduced prices.",
       "Discover designer outfits for different occasions.",
@@ -113,7 +113,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the jacket for $280 instead of $560.",
       "Add a designer outerwear piece to your wardrobe.",
@@ -131,7 +131,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get designer boots at the listed promotional price.",
       "Add a unique footwear style to your collection.",
@@ -149,7 +149,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on delivery when your order reaches the minimum.",
       "Shop designer fashion with no extra shipping charges.",
@@ -167,7 +167,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop authenticated pre-owned fashion at lower prices.",
       "Discover designer items with an added discount.",
@@ -185,7 +185,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Explore stylish bags, jewelry, and fashion accessories.",
       "Find luxury accessories at an accessible starting price.",
@@ -203,7 +203,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop premium accessories at the listed starting price.",
       "Explore different designer styles and fashion essentials.",
@@ -221,7 +221,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the sandals for $108 instead of $154.",
       "Enjoy savings on designer suede footwear.",
@@ -239,7 +239,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the designer top for $131 instead of $185.",
       "Enjoy a lower price on a luxury fashion piece.",
@@ -257,7 +257,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop statement clothing, footwear, and accessories from Off-White.",
       "Discover designer pieces from a popular luxury label.",
@@ -275,7 +275,7 @@ export const FARFETCH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Explore classic Fendi handbag designs on Farfetch.",
       "Shop premium accessories from the famous Baguette collection.",

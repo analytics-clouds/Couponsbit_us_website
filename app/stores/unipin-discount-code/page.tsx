@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import UnipinCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "UniPin Promo Code: 25% Extra Robux + Top-Ups | Dec 2026";
+const TITLE = "UniPin Promo Code: 25% Extra Robux + Top-Ups | Jan 2027";
 const DESCRIPTION =
-  "UniPin Promo Code and UniPin Discount Code offer 16% off mobile games plus 25% extra Robux. Get verified Dec 2026 gaming deals now.";
+  "UniPin Promo Code and UniPin Discount Code offer 16% off mobile games plus 25% extra Robux. Get verified Jan 2027 gaming deals now.";
 
 export const metadata: Metadata = {
   title: {
@@ -69,7 +69,7 @@ const unipinSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

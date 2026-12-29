@@ -24,7 +24,7 @@ export const UPWORK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off your first month of the Upwork Plus Membership.",
       "Upgrade to unlock premium tools and freelancer perks.",
@@ -42,7 +42,7 @@ export const UPWORK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 20% on qualifying purchases across Upwork.",
       "The offer applies to eligible products and subscriptions sitewide.",
@@ -60,7 +60,7 @@ export const UPWORK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $5 off select eligible items.",
       "The discount applies to qualifying purchases only.",
@@ -78,7 +78,7 @@ export const UPWORK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy 20% savings on eligible items.",
       "Browse qualifying products to get the advertised discount.",
@@ -96,7 +96,7 @@ export const UPWORK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Subscribe to Upwork Plus for only $19.99 a month.",
       "Get premium features made to help your freelance career grow.",
@@ -114,7 +114,7 @@ export const UPWORK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get started with the Upwork Starter Plan from $15.",
       "Made for freelancers who are new to the platform.",
@@ -132,7 +132,7 @@ export const UPWORK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Join Upwork with a free Basic Plan.",
       "Connect with clients from around the world.",
@@ -150,7 +150,7 @@ export const UPWORK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 100 Connects every month with Freelancer Plus.",
       "Apply to more projects without worrying about running out of Connects.",
@@ -168,7 +168,7 @@ export const UPWORK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get premium hiring features with Business Plus.",
       "Find and manage freelance talent more efficiently.",
@@ -186,7 +186,7 @@ export const UPWORK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Sign up for a free Basic membership.",
       "Hire skilled freelancers or offer your own services.",
@@ -204,7 +204,7 @@ export const UPWORK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse talented freelancers in a wide range of industries.",
       "Compare profiles, reviews, and experience before you hire.",

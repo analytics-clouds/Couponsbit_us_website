@@ -24,7 +24,7 @@ export const LOVEJURKY_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get free shipping on all orders above $66",
       "Add jerky, seasonings, and snacks together in a single order",
@@ -42,7 +42,7 @@ export const LOVEJURKY_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the 6-Flavour Sample Pack for just $50",
       "Try six different jerky flavours in one bundle",
@@ -60,7 +60,7 @@ export const LOVEJURKY_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy Redmond Real Salt 5 oz starting at $32",
       "Ideal for everyday cooking and meal preparation",
@@ -78,7 +78,7 @@ export const LOVEJURKY_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the 6-Flavour Sample Collection for $50",
       "Includes a variety of popular jerky flavours",
@@ -96,7 +96,7 @@ export const LOVEJURKY_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop Teriyaki Seasoning starting at just $24",
       "Works well with meats, vegetables, and marinades",
@@ -114,7 +114,7 @@ export const LOVEJURKY_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Lemon Pepper Seasoning for only $24",
       "Adds a bold citrus taste to meat, seafood, and vegetables",
@@ -132,7 +132,7 @@ export const LOVEJURKY_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Red Chili Powder starts from only $10",
       "Perfect for seasoning meats, soups, and sauces",
@@ -150,7 +150,7 @@ export const LOVEJURKY_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy 10% off on qualifying purchases across the site",
       "Apply the coupon code at checkout, if it is accepted",
@@ -168,7 +168,7 @@ export const LOVEJURKY_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 15% on eligible purchases across the site",
       "Apply the coupon code at checkout, if it is valid",

@@ -25,7 +25,7 @@ export const KRISP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 80% on select Krisp plans.",
       "Get AI-powered noise cancellation and voice enhancement.",
@@ -44,7 +44,7 @@ export const KRISP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 26% on eligible Krisp solutions.",
       "Make calls clearer during customer conversations.",
@@ -63,7 +63,7 @@ export const KRISP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 30% off eligible business plans.",
       "Spend less on hardware with AI-powered audio features.",
@@ -82,7 +82,7 @@ export const KRISP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 30% on eligible Krisp subscriptions.",
       "Get premium AI meeting and voice tools.",
@@ -101,7 +101,7 @@ export const KRISP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 40% on eligible Krisp products and plans.",
       "Unlock premium meeting and audio features.",
@@ -120,7 +120,7 @@ export const KRISP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off eligible Krisp subscriptions.",
       "Use advanced AI-powered communication tools.",
@@ -139,7 +139,7 @@ export const KRISP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 30% on eligible annual memberships.",
       "Unlock premium features all year long.",

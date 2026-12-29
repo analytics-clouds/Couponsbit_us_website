@@ -25,7 +25,7 @@ export const ENVATO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy unlimited downloads of templates, graphics, videos, fonts, music, and more.",
       "A commercial license is included for personal and client work.",
@@ -44,7 +44,7 @@ export const ENVATO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 50% when you subscribe to an annual Envato Elements plan.",
       "Get unlimited access to premium creative files all year long.",
@@ -63,7 +63,7 @@ export const ENVATO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students Only",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Students get 30% off on eligible Envato Elements plans.",
       "Get unlimited templates, graphics, videos, and more.",
@@ -82,7 +82,7 @@ export const ENVATO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Teams & Agencies",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 34% on Envato Elements Team plans.",
       "Share access with several team members.",
@@ -101,7 +101,7 @@ export const ENVATO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Individual plans start at just $16.50 per month.",
       "Enjoy unlimited downloads across millions of files.",
@@ -120,7 +120,7 @@ export const ENVATO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The individual membership starts at $16.50 per month.",
       "Use AI tools and a huge library of creative files.",
@@ -139,7 +139,7 @@ export const ENVATO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Subscribers",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Start with a free trial on eligible subscription plans.",
       "Look through premium creative files and AI-powered features.",
@@ -158,7 +158,7 @@ export const ENVATO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find discounts on Individual, Team, Student, and Annual plans.",
       "Get millions of high-quality creative resources.",
@@ -177,7 +177,7 @@ export const ENVATO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save with Annual, Student, and Team plan promotions.",
       "Get unlimited access to premium creative files.",

@@ -4,10 +4,10 @@ import KohlsCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Kohls Promo Code: Up to 70% Off Clearance Sale | Dec 2026",
+    absolute: "Kohls Promo Code: Up to 70% Off Clearance Sale | Jan 2027",
   },
   description:
-    "Save with a Kohl’s Promo Code and Kohl’s Discount Code. Get up to 70% off clearance items and 50% off kitchen appliances with verified Dec 2026 deals.",
+    "Save with a Kohl’s Promo Code and Kohl’s Discount Code. Get up to 70% off clearance items and 50% off kitchen appliances with verified Jan 2027 deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/kohls-coupon-code",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/kohls-coupon-code",
-    title: "Kohls Promo Code: Up to 70% Off Clearance Sale | Dec 2026",
+    title: "Kohls Promo Code: Up to 70% Off Clearance Sale | Jan 2027",
     description:
-      "Save with a Kohl’s Promo Code and Kohl’s Discount Code. Get up to 70% off clearance items and 50% off kitchen appliances with verified Dec 2026 deals.",
+      "Save with a Kohl’s Promo Code and Kohl’s Discount Code. Get up to 70% off clearance items and 50% off kitchen appliances with verified Jan 2027 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Kohls Promo Code: Up to 70% Off Clearance Sale | Dec 2026",
+    title: "Kohls Promo Code: Up to 70% Off Clearance Sale | Jan 2027",
     description:
-      "Save with a Kohl’s Promo Code and Kohl’s Discount Code. Get up to 70% off clearance items and 50% off kitchen appliances with verified Dec 2026 deals.",
+      "Save with a Kohl’s Promo Code and Kohl’s Discount Code. Get up to 70% off clearance items and 50% off kitchen appliances with verified Jan 2027 deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1789994531/kohls-logo_pijwvs.webp"],
     site: "@couponsbit",
   },
@@ -63,12 +63,12 @@ const kohlsSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/kohls-coupon-code#webpage",
       url: "https://www.couponsbit.us/stores/kohls-coupon-code",
-      name: "Kohls Promo Code: Up to 70% Off Clearance Sale | Dec 2026",
+      name: "Kohls Promo Code: Up to 70% Off Clearance Sale | Jan 2027",
       description:
-        "Save with a Kohl’s Promo Code and Kohl’s Discount Code. Get up to 70% off clearance items and 50% off kitchen appliances with verified Dec 2026 deals.",
+        "Save with a Kohl’s Promo Code and Kohl’s Discount Code. Get up to 70% off clearance items and 50% off kitchen appliances with verified Jan 2027 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/kohls-coupon-code#breadcrumb" },
     },

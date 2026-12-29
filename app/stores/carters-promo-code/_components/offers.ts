@@ -23,7 +23,7 @@ export const CARTERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to select clothing styles sold online.",
       "Check the offer page for any code requirements before you pay.",
@@ -41,7 +41,7 @@ export const CARTERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "Covers baby and kids' clothing collections.",
@@ -59,7 +59,7 @@ export const CARTERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying sitewide orders.",
       "Check how and when the cash back is issued.",
@@ -77,7 +77,7 @@ export const CARTERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Sign up for email updates to unlock the discount.",
       "Covers baby clothes, kids' outfits, and accessories that qualify.",
@@ -95,7 +95,7 @@ export const CARTERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying online items only.",
       "Covers clothing and accessories that are eligible.",
@@ -113,7 +113,7 @@ export const CARTERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible styles only.",
       "Check the offer details for any coupon requirements at checkout.",
@@ -131,7 +131,7 @@ export const CARTERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The largest discounts apply to select styles.",
       "Covers pajamas and bedtime basics for the family.",
@@ -149,7 +149,7 @@ export const CARTERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Your order must hit the $50 minimum.",
       "Applies to eligible online orders.",
@@ -167,7 +167,7 @@ export const CARTERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A three-piece layering outfit for babies.",
       "Savings of up to 75% apply, depending on the original price.",
@@ -185,7 +185,7 @@ export const CARTERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Add eligible items to your cart to see the discount.",
       "Check the cart page for any code requirements.",

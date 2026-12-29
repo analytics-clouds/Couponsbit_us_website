@@ -23,7 +23,7 @@ export const DRIFFLE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save up to 94% on Neverwinter Nights: Enhanced Edition.',
       'Get PC game keys at lower prices, delivered instantly.',
@@ -41,7 +41,7 @@ export const DRIFFLE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save up to 95% on XCOM 2.',
       'Get one of the biggest discounts on offer.',
@@ -59,7 +59,7 @@ export const DRIFFLE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save up to 81% on EA SPORTS FC 26.',
       'Get digital game keys at lower prices.',
@@ -77,7 +77,7 @@ export const DRIFFLE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save up to 57% on the 1000 Robux Gift Card.',
       'Use Robux for games and accessories.',
@@ -95,7 +95,7 @@ export const DRIFFLE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save up to 37% on Forza Horizon 6.',
       'Enjoy open-world racing fun.',
@@ -113,7 +113,7 @@ export const DRIFFLE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save up to 32% on Enshrouded.',
       'Enjoy action-filled survival gameplay.',
@@ -131,7 +131,7 @@ export const DRIFFLE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save up to 61% on Monster Hunter Wilds.',
       'Enjoy exciting co-op hunting adventures.',
@@ -149,7 +149,7 @@ export const DRIFFLE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save up to 55% on Ghost of Tsushima Director\'s Cut.',
       'Get the full adventure at a lower price.',
@@ -167,7 +167,7 @@ export const DRIFFLE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save up to 14% on PUBG Mobile UC Packs.',
       'Buy UC for special in-game items.',
@@ -185,7 +185,7 @@ export const DRIFFLE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Browse lower-priced PC games and digital gift cards.',
       'Get your key instantly on eligible purchases.',
@@ -203,7 +203,7 @@ export const DRIFFLE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Shop action, RPG, racing, sports, and strategy games.',
       'Save on digital game keys from top publishers.',
@@ -221,7 +221,7 @@ export const DRIFFLE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Browse deals on PC games, Robux, UC Packs, and more.',
       'Fair prices on digital game keys.',

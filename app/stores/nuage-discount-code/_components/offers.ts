@@ -25,7 +25,7 @@ export const NUAGE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shipping is free on eligible orders over $60.",
       "Ships to locations worldwide.",
@@ -45,7 +45,7 @@ export const NUAGE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The shorts are priced at $49.",
       "Part of the NuageWears shapewear range.",
@@ -65,7 +65,7 @@ export const NUAGE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 39% off the Wireless Soft Stay-Put Bra.",
       "A wireless bra made for everyday wear.",
@@ -85,7 +85,7 @@ export const NUAGE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 35% off the Daily Cover Comfort Guard Bra.",
       "Offers full coverage.",
@@ -105,7 +105,7 @@ export const NUAGE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 33% off the Perfect Coverage Push-Up Bra.",
       "A push-up style bra for everyday wear.",
@@ -125,7 +125,7 @@ export const NUAGE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 12% off the NuAir Mesh Pivot+ 5-Pack.",
       "Comes as a pack of five.",
@@ -145,7 +145,7 @@ export const NUAGE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 33% off the NuCloud Red Holiday Bra Set.",
       "A seasonal set in red.",
@@ -165,7 +165,7 @@ export const NUAGE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The NuAir Mesh Flex Brief starts at $16.",
       "Made with mesh fabric.",
@@ -185,7 +185,7 @@ export const NUAGE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 10% off the Flex Brief 5-Pack.",
       "Comes as a pack of five.",
@@ -205,7 +205,7 @@ export const NUAGE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The FlexShield Thong is priced at $18.",
       "Made with mesh fabric.",
@@ -225,7 +225,7 @@ export const NUAGE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The NuCloud Original Bikini starts at $14.",
       "Works for everyday wear and activities like yoga and pilates.",
@@ -245,7 +245,7 @@ export const NUAGE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 37% off the NuBloom Bra.",
       "Comes in several colors.",

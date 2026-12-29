@@ -23,7 +23,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest savings apply to select styles only.",
       "Browse brands such as Nike, adidas, and ASICS.",
@@ -41,7 +41,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest savings apply to select items only.",
       "Browse brands such as adidas, Balenciaga, and Sp5der.",
@@ -59,7 +59,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest savings apply to select items only.",
       "Browse bags and other fashion accessories.",
@@ -77,7 +77,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $56 on select styles and sizes.",
       "Includes options from popular sneaker brands.",
@@ -95,7 +95,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $5 on select items.",
       "Includes basic pieces for everyday wear.",
@@ -113,7 +113,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $28 on select items.",
       "Includes fashion add-ons and everyday essentials.",
@@ -131,7 +131,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $31 on select styles.",
       "Includes casual options from popular brands.",
@@ -149,7 +149,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $53 on select items.",
       "Includes bags from popular collections.",
@@ -167,7 +167,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $55 on select items.",
       "Check whether an item is new or refurbished, and what's included.",
@@ -185,7 +185,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest savings apply to select styles only.",
       "Browse styles from popular brands.",
@@ -203,7 +203,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest savings apply to select items only.",
       "Browse clothing from well-known brands.",
@@ -221,7 +221,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $72 on select styles.",
       "Includes comfortable styles from popular brands.",
@@ -239,7 +239,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $109 on select items.",
       "Includes accessories for everyday carry.",
@@ -257,7 +257,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $128 on select items.",
       "Includes home and personal care products.",
@@ -275,7 +275,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $140 on select items.",
       "Includes designs for travel and daily use.",
@@ -293,7 +293,7 @@ export const STOCKX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $299 on select items.",
       "These are refurbished, so check the condition grade and what's included.",

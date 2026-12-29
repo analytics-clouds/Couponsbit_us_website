@@ -24,7 +24,7 @@ export const APORRO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $50 as soon as you join the Aporro email list.",
       "This welcome offer is meant for new subscribers only.",
@@ -42,7 +42,7 @@ export const APORRO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Aporro 2-Chain Combo for only $99.",
       "Enjoy premium style at a special bundle price.",
@@ -60,7 +60,7 @@ export const APORRO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Design your own Micro Custom Round Photo Pendant from $89.",
       "Add your favourite photo for a truly unique accessory.",
@@ -78,7 +78,7 @@ export const APORRO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy 45% off on the S925 Baguette Mix Halo Stud Earring Set.",
       "Made with a modern baguette halo design.",
@@ -96,7 +96,7 @@ export const APORRO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the 8mm Trove Orbit Pearl Chain in Rose Gold for $70.",
       "Stylish pearl chain design that suits everyday wear.",
@@ -114,7 +114,7 @@ export const APORRO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 23% off on the Saint Mary Double Pendant & Chain Layer Set.",
       "Comes with a matching pendant and a layered chain design.",
@@ -132,7 +132,7 @@ export const APORRO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the 6mm Iced Clasp Rope Chain in Yellow Gold for $40.",
       "Comes with a secure iced clasp for a premium finish.",
@@ -150,7 +150,7 @@ export const APORRO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the 6mm Iced Clasp Rope Chain in Rose Gold for just $40.",
       "Designed with an eye-catching iced clasp.",
@@ -168,7 +168,7 @@ export const APORRO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy one pendant and two matching chains for just $149.",
       "Save more by choosing the bundle over individual pieces.",

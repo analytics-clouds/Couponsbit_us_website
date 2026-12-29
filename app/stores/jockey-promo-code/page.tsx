@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import JockeyCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Jockey Promo Code: Get 40% Off on Innerwear + Free Shipping | Dec 2026 ✅";
+const TITLE = "Jockey Promo Code: Get 40% Off on Innerwear + Free Shipping | Jan 2027 ✅";
 const DESCRIPTION =
-  "Save with the latest Jockey promo code and Jockey discount code to get 40% off plus free shipping on eligible orders. Verified deals, Dec 2026.";
+  "Save with the latest Jockey promo code and Jockey discount code to get 40% off plus free shipping on eligible orders. Verified deals, Jan 2027.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -47,7 +47,7 @@ const jockeySchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-17",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/jockey-promo-code#breadcrumb" },

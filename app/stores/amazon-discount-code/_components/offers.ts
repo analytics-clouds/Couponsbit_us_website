@@ -24,7 +24,7 @@ export const AMAZON_COUPONS: Coupon[] = [
     code: "T4AQ",
     verified: "Yes",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Enter promo code T4AQ to save up to 20%.",
       "Browse thousands of eligible products in many categories.",
@@ -42,7 +42,7 @@ export const AMAZON_COUPONS: Coupon[] = [
     code: "N4ME",
     verified: "Yes",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Use promo code N4ME for savings of up to 55%.",
       "The discount applies to eligible purchases.",
@@ -60,7 +60,7 @@ export const AMAZON_COUPONS: Coupon[] = [
     code: "ES20",
     verified: "Yes",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Enter promo code ES20 to get 20% off.",
       "Works on selected eligible products.",
@@ -78,7 +78,7 @@ export const AMAZON_COUPONS: Coupon[] = [
     code: "ENOW",
     verified: "Yes",
     userType: "Prime Members",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Use promo code ENOW to save $10.",
       "Eligible Prime orders also come with free shipping.",
@@ -96,7 +96,7 @@ export const AMAZON_COUPONS: Coupon[] = [
     code: "UX9P",
     verified: "Yes",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Apply promo code UX9P to get 50% off.",
       "The discount is valid on selected items.",
@@ -114,7 +114,7 @@ export const AMAZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take up to 20% off qualifying products.",
       "Savings apply to selected categories.",
@@ -132,7 +132,7 @@ export const AMAZON_COUPONS: Coupon[] = [
     code: "OOL",
     verified: "Yes",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Enter coupon code OOL to save up to 70%.",
       "Valid on eligible COOLNUT Power Bank models.",
@@ -150,7 +150,7 @@ export const AMAZON_COUPONS: Coupon[] = [
     code: "F3K",
     verified: "Yes",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Use coupon code F3K to take 30% off.",
       "Valid on the Lenovo Yoga 3 14-inch Core i7 laptop.",
@@ -168,7 +168,7 @@ export const AMAZON_COUPONS: Coupon[] = [
     code: "8L3",
     verified: "Yes",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Apply coupon code 8L3 to get $15 off.",
       "Valid on eligible Amazon orders.",
@@ -186,7 +186,7 @@ export const AMAZON_COUPONS: Coupon[] = [
     code: "P8B",
     verified: "Yes",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Use coupon code P8B for up to 50% off.",
       "Available on qualifying purchases.",
@@ -204,7 +204,7 @@ export const AMAZON_COUPONS: Coupon[] = [
     code: "30H",
     verified: "Yes",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Use coupon code 30H to save 30%.",
       "The discount covers selected handbags.",
@@ -222,7 +222,7 @@ export const AMAZON_COUPONS: Coupon[] = [
     code: "PCT",
     verified: "Yes",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Apply coupon code PCT to receive 30% off.",
       "Valid on selected Amazon purchases.",
@@ -240,7 +240,7 @@ export const AMAZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 50% off one eligible book when you buy two.",
       "The offer applies to participating titles.",

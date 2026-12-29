@@ -25,7 +25,7 @@ export const FEELGOOD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 60% on selected sunglasses.",
       "Pick from a wide range of popular styles.",
@@ -44,7 +44,7 @@ export const FEELGOOD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 70% on selected glasses.",
       "Check out the newest frame collections.",
@@ -63,7 +63,7 @@ export const FEELGOOD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get contact lenses for up to 50% less.",
       "Shop trusted brands at low prices.",
@@ -82,7 +82,7 @@ export const FEELGOOD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy one pair worth £35 or more and get another one free.",
       "Mix and match eligible frame styles.",
@@ -101,7 +101,7 @@ export const FEELGOOD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop glasses priced under £30.",
       "Pick from stylish, modern frames.",
@@ -120,7 +120,7 @@ export const FEELGOOD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy sunglasses from only £8.",
       "Look through a variety of frame styles.",
@@ -139,7 +139,7 @@ export const FEELGOOD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop contact lens cases from £0.85.",
       "Find cleaning solutions and eye care products.",
@@ -158,7 +158,7 @@ export const FEELGOOD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy eye care products from £4.70.",
       "Shop eye drops, eye masks, and cleaning sprays.",
@@ -177,7 +177,7 @@ export const FEELGOOD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop Ray-Ban, Oakley, Tommy Hilfiger, and more.",
       "Find designer prescription glasses at lower prices.",
@@ -196,7 +196,7 @@ export const FEELGOOD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop Feel Good Collection frames from £8.",
       "Browse modern styles for men and women.",
@@ -215,7 +215,7 @@ export const FEELGOOD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on multi-purpose and conditioning solutions.",
       "Shop trusted eye care brands.",
@@ -234,7 +234,7 @@ export const FEELGOOD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop eye masks, lens cases, and cleaning products.",
       "Enjoy everyday low prices on the basics.",

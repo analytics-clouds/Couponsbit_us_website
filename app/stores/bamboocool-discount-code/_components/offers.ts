@@ -25,7 +25,7 @@ export const BAMBOOCOOL_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 25% on selected summer innerwear and apparel.",
       "Shop light and breathable styles made for everyday comfort.",
@@ -44,7 +44,7 @@ export const BAMBOOCOOL_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the BambooCool Men’s Polo Shirt for only $27.29.",
       "Pay much less than the regular price of $45.99.",
@@ -63,7 +63,7 @@ export const BAMBOOCOOL_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the Women’s Mid-Waist Seamless Briefs 5-Pack for $36.99.",
       "Made for a smooth and comfortable fit.",
@@ -82,7 +82,7 @@ export const BAMBOOCOOL_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Days of the Week Men’s Boxer Briefs 7-Pack for $56.94.",
       "Comes with seven pairs, one for every day of the week.",
@@ -101,7 +101,7 @@ export const BAMBOOCOOL_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop the Men’s Bamboo Underwear 7-Pack for just $56.99.",
       "Soft bamboo fabric gives breathable comfort all day.",
@@ -120,7 +120,7 @@ export const BAMBOOCOOL_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Women’s Lace Hipster Bikini 6-Pack for $35.99.",
       "Comfortable lace detailing with reliable everyday support.",
@@ -139,7 +139,7 @@ export const BAMBOOCOOL_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the Seamless High-Waist Women’s Thongs 6-Pack for $36.74.",
       "Made for a smooth and comfortable fit under clothes.",
@@ -158,7 +158,7 @@ export const BAMBOOCOOL_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Lightweight Women’s Lace Trim Pajama Set for just $32.59.",
       "Soft fabric, perfect for lounging or a good night’s sleep.",
@@ -177,7 +177,7 @@ export const BAMBOOCOOL_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop the Women’s Short-Sleeve Pajama Set for $49.34.",
       "Made for comfortable everyday lounging and sleep.",
@@ -196,7 +196,7 @@ export const BAMBOOCOOL_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 20% off on your first BambooCool order.",
       "Sign up to unlock your welcome discount.",

@@ -23,7 +23,7 @@ export const BIRKENSTOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The sale price applies to the Taupe Suede Leather color.",
       "Suede is a natural material, so check the care notes on the product page.",
@@ -41,7 +41,7 @@ export const BIRKENSTOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A shiny finish on the classic Arizona sandal shape.",
       "Offered for a limited time.",
@@ -59,7 +59,7 @@ export const BIRKENSTOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The sale price applies to the Light Gray color.",
       "A sandal design for casual, everyday wear.",
@@ -77,7 +77,7 @@ export const BIRKENSTOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The sale price applies to the Light Gray color.",
       "One of Birkenstock's most recognizable clog styles.",
@@ -95,7 +95,7 @@ export const BIRKENSTOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A designer style created by Thibo Denis.",
       "Part of Birkenstock's 1774 designer collection.",
@@ -113,7 +113,7 @@ export const BIRKENSTOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The largest discounts apply to select styles only.",
       "Browse options in children's sizes.",
@@ -131,7 +131,7 @@ export const BIRKENSTOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $9.95 on select items.",
       "Browse everyday foot care essentials.",
@@ -149,7 +149,7 @@ export const BIRKENSTOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $29.95 on select items.",
       "Includes skin care products.",
@@ -167,7 +167,7 @@ export const BIRKENSTOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $59 on select models.",
       "Browse clog styles for everyday wear.",
@@ -185,7 +185,7 @@ export const BIRKENSTOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $82 on select styles.",
       "Browse styles made for professional settings.",
@@ -203,7 +203,7 @@ export const BIRKENSTOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Covers sandals, shoes, and clogs.",
       "Starting prices apply to select styles.",
@@ -221,7 +221,7 @@ export const BIRKENSTOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Covers sandals and shoes.",
       "Starting prices apply to select styles.",
@@ -239,7 +239,7 @@ export const BIRKENSTOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A bolder, thicker-soled take on the classic Arizona design.",
       "Check the product page for sizing and fit.",

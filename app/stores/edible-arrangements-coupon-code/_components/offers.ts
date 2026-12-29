@@ -23,7 +23,7 @@ export const EDIBLE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $15 and pay $29.99 for the Key Lime Cheesecake & Chocolate Dipped Fruit Box, down from $44.99.",
       "Eligible orders can arrive with 1-hour delivery.",
@@ -41,7 +41,7 @@ export const EDIBLE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $20 and pay $34.99 instead of the regular $54.99.",
       "1-hour delivery is offered at participating locations.",
@@ -59,7 +59,7 @@ export const EDIBLE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $25 and pay $49.99 instead of the regular $74.99.",
       "1-hour delivery makes gifting quick and easy.",
@@ -77,7 +77,7 @@ export const EDIBLE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Bundles start at just $31.98.",
       "Pick from six sizes to match any occasion.",
@@ -95,7 +95,7 @@ export const EDIBLE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Spend $50 more to unlock 15% off your eligible order.",
       "Stack the extra savings with select seasonal gift collections.",
@@ -113,7 +113,7 @@ export const EDIBLE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Select arrangements can be delivered within 1 hour.",
       "Ideal for last-minute birthdays, anniversaries, and celebrations.",
@@ -131,7 +131,7 @@ export const EDIBLE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop marked-down fruit boxes, platters, cheesecakes, and gift bundles.",
       "Enjoy high-quality fruit paired with delicious sweet treats.",
@@ -149,7 +149,7 @@ export const EDIBLE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse special savings on popular seasonal gift collections.",
       "Pick from fruit platters, chocolate-dipped treats, and bakery favorites.",
@@ -167,7 +167,7 @@ export const EDIBLE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save across fruit arrangements, desserts, and celebration gifts.",
       "Customize your order with balloons, sweets, and thoughtful add-ons.",
@@ -185,7 +185,7 @@ export const EDIBLE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Check out special offers on fresh fruit, chocolate treats, and desserts.",
       "Order online for fast delivery or easy store pickup.",

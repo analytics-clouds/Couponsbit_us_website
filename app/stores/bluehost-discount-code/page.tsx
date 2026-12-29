@@ -4,10 +4,10 @@ import BluehostCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Bluehost Discount Code: Get 69% OFF on Hosting | Dec 2026",
+    absolute: "Bluehost Discount Code: Get 69% OFF on Hosting | Jan 2027",
   },
   description:
-    "Get the latest Bluehost Discount Code and Bluehost Promo Code for December 2026. Save 69% OFF hosting plans or get WordPress Hosting from $1.99/month.",
+    "Get the latest Bluehost Discount Code and Bluehost Promo Code for January 2027. Save 69% OFF hosting plans or get WordPress Hosting from $1.99/month.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/bluehost-discount-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/bluehost-discount-code",
-    title: "Bluehost Discount Code: Get 69% OFF on Hosting | Dec 2026",
+    title: "Bluehost Discount Code: Get 69% OFF on Hosting | Jan 2027",
     description:
-      "Get the latest Bluehost Discount Code and Bluehost Promo Code for December 2026. Save 69% OFF hosting plans or get WordPress Hosting from $1.99/month.",
+      "Get the latest Bluehost Discount Code and Bluehost Promo Code for January 2027. Save 69% OFF hosting plans or get WordPress Hosting from $1.99/month.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Bluehost Discount Code: Get 69% OFF on Hosting | Dec 2026",
+    title: "Bluehost Discount Code: Get 69% OFF on Hosting | Jan 2027",
     description:
-      "Get the latest Bluehost Discount Code and Bluehost Promo Code for December 2026. Save 69% OFF hosting plans or get WordPress Hosting from $1.99/month.",
+      "Get the latest Bluehost Discount Code and Bluehost Promo Code for January 2027. Save 69% OFF hosting plans or get WordPress Hosting from $1.99/month.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1781775924/bluehost-coupon-code_j8pvdt.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const bluehostSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/bluehost-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/bluehost-discount-code",
-      name: "Bluehost Discount Code: Get 69% OFF on Hosting | Dec 2026",
+      name: "Bluehost Discount Code: Get 69% OFF on Hosting | Jan 2027",
       description:
-        "Get the latest Bluehost Discount Code and Bluehost Promo Code for December 2026. Save 69% OFF hosting plans or get WordPress Hosting from $1.99/month.",
+        "Get the latest Bluehost Discount Code and Bluehost Promo Code for January 2027. Save 69% OFF hosting plans or get WordPress Hosting from $1.99/month.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

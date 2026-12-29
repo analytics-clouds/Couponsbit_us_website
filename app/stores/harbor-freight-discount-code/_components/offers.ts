@@ -23,7 +23,7 @@ export const HARBOR_FREIGHT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 33% off qualifying Harbor Freight Tools purchases.",
       "The discount applies at checkout.",
@@ -41,7 +41,7 @@ export const HARBOR_FREIGHT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 28% off qualifying Harbor Freight purchases.",
       "The discount applies at checkout.",
@@ -59,7 +59,7 @@ export const HARBOR_FREIGHT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 25% off the Quinn Click Torque Wrench.",
       "The discount applies at checkout.",
@@ -77,7 +77,7 @@ export const HARBOR_FREIGHT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take $4.50 off eligible Scratch & Dent Sale items.",
       "Shop select ICON and U.S. GENERAL storage products.",
@@ -95,7 +95,7 @@ export const HARBOR_FREIGHT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the 12,000 lb. Winch with Steel Rope and Wireless Remote for $399.99.",
       "Exclusive pricing for Inside Track Club members.",
@@ -113,7 +113,7 @@ export const HARBOR_FREIGHT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the 3 Ton Long-Reach Low-Profile Professional Floor Jack for $159.99.",
       "Features a RAPID PUMP system for faster lifting.",
@@ -131,7 +131,7 @@ export const HARBOR_FREIGHT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the R134A A/C Manifold Gauge Set for $67.99.",
       "Works for servicing compatible automotive A/C systems.",
@@ -149,7 +149,7 @@ export const HARBOR_FREIGHT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the 1200 Watt Handheld Steam Cleaner for just $19.99.",
       "Available to Inside Track Club members.",
@@ -167,7 +167,7 @@ export const HARBOR_FREIGHT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the HAUL-MASTER 2,000 lb. Capacity Utility Trailer for $849.97.",
       "Features a 5 ft. x 10 ft. modular trailer design.",
@@ -185,7 +185,7 @@ export const HARBOR_FREIGHT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the BAUER 20V 2-1/2 in. Cordless Compact Band Saw for $89.99.",
       "Tool-only offer for users with compatible BAUER batteries.",
@@ -203,7 +203,7 @@ export const HARBOR_FREIGHT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the MIG 140 Professional Welder for $339.99.",
       "Runs on 120V input for convenient use.",

@@ -120,7 +120,7 @@ export default function VansCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.1k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Grab the latest Vans Promo Code to enjoy an extra 50% off eligible sale styles, including the Crosspath XC GORE-TEX Shoes and Queens High Pile Jacket. You can also save 40% on apparel, 40% on backpacks, and 30% on selected footwear and kids' styles. Our verified offers are regularly updated for Dec 2026, helping you find the best working Vans Discount Code deals on shoes, clothing, backpacks, and accessories.
+                      Grab the latest Vans Promo Code to enjoy an extra 50% off eligible sale styles, including the Crosspath XC GORE-TEX Shoes and Queens High Pile Jacket. You can also save 40% on apparel, 40% on backpacks, and 30% on selected footwear and kids' styles. Our verified offers are regularly updated for Jan 2027, helping you find the best working Vans Discount Code deals on shoes, clothing, backpacks, and accessories.
                     </p>
                     <a
                       href={STORE_URL}

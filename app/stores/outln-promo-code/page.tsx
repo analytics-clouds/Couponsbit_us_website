@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import OutlnCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "OutIn Promo Code: 29% Off Christmas Gift Sets | Dec 2026";
+const TITLE = "OutIn Promo Code: 29% Off Christmas Gift Sets | Jan 2027";
 const DESCRIPTION =
-  "Celebrate Christmas with OutIn Promo Code savings of 29% on gift sets and 20% on coffee machines. Grab verified OutIn Discount Code deals in Dec 2026.";
+  "Celebrate Christmas with OutIn Promo Code savings of 29% on gift sets and 20% on coffee machines. Grab verified OutIn Discount Code deals in Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -71,7 +71,7 @@ const outlnSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-10",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

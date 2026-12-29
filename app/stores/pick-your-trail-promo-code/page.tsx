@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import PickYourTrailContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Pickyourtrail Promo Code: 16% Off Bali Escape | Dec 2026";
+const TITLE = "Pickyourtrail Promo Code: 16% Off Bali Escape | Jan 2027";
 const DESCRIPTION =
-  "Pickyourtrail Promo Code unlocks ₹25,000 bank savings and 16% off Bali trips. Use Pickyourtrail Discount Code offers with verified Dec 2026 deals.";
+  "Pickyourtrail Promo Code unlocks ₹25,000 bank savings and 16% off Bali trips. Use Pickyourtrail Discount Code offers with verified Jan 2027 deals.";
 
 export const metadata: Metadata = {
   title: {
@@ -67,7 +67,7 @@ const pickYourTrailSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/pick-your-trail-promo-code#breadcrumb" },
     },

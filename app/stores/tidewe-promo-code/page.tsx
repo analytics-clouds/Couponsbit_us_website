@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import TideweCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Tidewe Promo Code: Get 62% Off Hunting Blinds | Dec 2026";
+const TITLE = "Tidewe Promo Code: Get 62% Off Hunting Blinds | Jan 2027";
 const DESCRIPTION =
-  "Save with the latest Tidewe promo code and Tidewe discount code to get up to 62% off hunting blinds and 20% off hunting gear. Verified deals for Dec 2026.";
+  "Save with the latest Tidewe promo code and Tidewe discount code to get up to 62% off hunting blinds and 20% off hunting gear. Verified deals for Jan 2027.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -47,7 +47,7 @@ const tideweSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-18",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/tidewe-promo-code#breadcrumb" },

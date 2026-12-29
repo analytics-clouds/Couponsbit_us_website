@@ -4,10 +4,10 @@ import SailyContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Saily Promo Code: Get up to 15% Off eSIM Plans | Dec 2026",
+    absolute: "Saily Promo Code: Get up to 15% Off eSIM Plans | Jan 2027",
   },
   description:
-    "Saily Promo Code and Saily Discount Code offer 15% off eSIM plans plus US numbers from $1.99. Get verified Dec 2026 travel savings now.",
+    "Saily Promo Code and Saily Discount Code offer 15% off eSIM plans plus US numbers from $1.99. Get verified Jan 2027 travel savings now.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/saily-discount-code",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/saily-discount-code",
-    title: "Saily Promo Code: Get up to 15% Off eSIM Plans | Dec 2026",
+    title: "Saily Promo Code: Get up to 15% Off eSIM Plans | Jan 2027",
     description:
-      "Saily Promo Code and Saily Discount Code offer 15% off eSIM plans plus US numbers from $1.99. Get verified Dec 2026 travel savings now.",
+      "Saily Promo Code and Saily Discount Code offer 15% off eSIM plans plus US numbers from $1.99. Get verified Jan 2027 travel savings now.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Saily Promo Code: Get up to 15% Off eSIM Plans | Dec 2026",
+    title: "Saily Promo Code: Get up to 15% Off eSIM Plans | Jan 2027",
     description:
-      "Saily Promo Code and Saily Discount Code offer 15% off eSIM plans plus US numbers from $1.99. Get verified Dec 2026 travel savings now.",
+      "Saily Promo Code and Saily Discount Code offer 15% off eSIM plans plus US numbers from $1.99. Get verified Jan 2027 travel savings now.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1790335107/saily-logo_s5w4hl.webp"],
     site: "@couponsbit",
   },
@@ -62,12 +62,12 @@ const sailySchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/saily-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/saily-discount-code",
-      name: "Saily Promo Code: Get up to 15% Off eSIM Plans | Dec 2026",
+      name: "Saily Promo Code: Get up to 15% Off eSIM Plans | Jan 2027",
       description:
-        "Saily Promo Code and Saily Discount Code offer 15% off eSIM plans plus US numbers from $1.99. Get verified Dec 2026 travel savings now.",
+        "Saily Promo Code and Saily Discount Code offer 15% off eSIM plans plus US numbers from $1.99. Get verified Jan 2027 travel savings now.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/saily-discount-code#breadcrumb" },

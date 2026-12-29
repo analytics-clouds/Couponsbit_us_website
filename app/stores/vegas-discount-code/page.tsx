@@ -2,8 +2,8 @@
 import { Suspense } from "react";
 import VegasCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Vegas.com Promo Code: Up to 35% Off | Dec 2026";
-const DESCRIPTION = "Save with the latest Vegas.com promo code and discount code. Get up to 35% off Flamingo Las Vegas and 30% off Cirque du Soleil tickets this Dec 2026.";
+const TITLE = "Vegas.com Promo Code: Up to 35% Off | Jan 2027";
+const DESCRIPTION = "Save with the latest Vegas.com promo code and discount code. Get up to 35% off Flamingo Las Vegas and 30% off Cirque du Soleil tickets this Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -74,7 +74,7 @@ const vegasSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import VansCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Vans Promo Code: Extra 50% Off Sale Styles | Dec 2026";
+const TITLE = "Vans Promo Code: Extra 50% Off Sale Styles | Jan 2027";
 const DESCRIPTION =
-  "Save with a Vans Promo Code and Vans Discount Code to get an extra 50% off sale styles and 40% off apparel. Verified deals for Dec 2026.";
+  "Save with a Vans Promo Code and Vans Discount Code to get an extra 50% off sale styles and 40% off apparel. Verified deals for Jan 2027.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -47,7 +47,7 @@ const vansSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-16",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/vans-promo-code#breadcrumb" },

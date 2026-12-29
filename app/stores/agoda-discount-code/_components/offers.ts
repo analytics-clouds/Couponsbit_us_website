@@ -23,7 +23,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 50% off the Go City New York Explorer Pass.",
       "Lets you visit several New York City attractions with one pass.",
@@ -41,7 +41,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Tours start from $140.",
       "Combines a boat cruise with a guided scooter tour.",
@@ -59,7 +59,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 16% off the Niagara Falls 2-Day Tour.",
       "Departs from New York City.",
@@ -77,7 +77,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 8% off Safari Park admission.",
       "Covers wildlife experiences and outdoor exhibits.",
@@ -95,7 +95,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 14% off the NYC Tall Ships Lunch Cruise.",
       "Sails past landmarks in New York Harbor.",
@@ -113,7 +113,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rates start from $5 per night.",
       "Lists more than 534,000 hotels and vacation rentals.",
@@ -131,7 +131,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 20% off selected attractions.",
       "Includes entertainment and family-friendly destinations.",
@@ -149,7 +149,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Admission starts from $28.",
       "Tells the history of the Coca-Cola brand.",
@@ -167,7 +167,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 10% off Denver CityPASS purchases.",
       "Covers multiple attractions with one pass.",
@@ -185,7 +185,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 16% off the NYC sightseeing combo.",
       "Includes the Empire State Building and the Statue of Liberty.",
@@ -203,7 +203,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 14% off the South Beach Scooter Tour.",
       "Rides through Miami neighborhoods with a guide.",
@@ -221,7 +221,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 2% off the Hawaii submarine experience.",
       "Lets you see underwater marine life from a submarine.",
@@ -239,7 +239,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 10% off New York CityPASS.",
       "Covers several well-known attractions with one pass.",
@@ -257,7 +257,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 3% off Disneyland California tickets.",
       "Covers rides, attractions, and entertainment.",
@@ -275,7 +275,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 10% off Chicago CityPASS.",
       "Covers multiple attractions with one pass.",
@@ -293,7 +293,7 @@ export const AGODA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 10% off Houston CityPASS.",
       "Covers popular museums and family-friendly attractions.",

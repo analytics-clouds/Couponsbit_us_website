@@ -91,7 +91,7 @@ export default function HollisterCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(28.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Refresh your wardrobe with the latest Hollister Promo Code offers, including up to 60% off clearance clothing and up to 10% savings through Loyalty Rewards. You can also shop clearance graphic tees from INR1,513.79, joggers from INR2,365.83, and layered shirts from INR2,555.17. Our verified offers are regularly updated for Dec 2026, helping you find the best working Hollister Discount Code deals on clothing, jackets, and everyday fashion essentials.
+                      Refresh your wardrobe with the latest Hollister Promo Code offers, including up to 60% off clearance clothing and up to 10% savings through Loyalty Rewards. You can also shop clearance graphic tees from INR1,513.79, joggers from INR2,365.83, and layered shirts from INR2,555.17. Our verified offers are regularly updated for Jan 2027, helping you find the best working Hollister Discount Code deals on clothing, jackets, and everyday fashion essentials.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: BRAND }}>
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />

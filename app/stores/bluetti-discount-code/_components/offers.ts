@@ -24,7 +24,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get $150 off the Elite 300 + Charger 2 bundle.",
       "Comes with the world's smallest 3kWh portable power station.",
@@ -42,7 +42,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "BLUETTI2",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save $200 on the Apex 300 + 2×B300K bundle.",
       "Enjoy up to 8,294.4Wh of expandable battery capacity.",
@@ -60,7 +60,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "BLUETTI3",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get a FREE trolley valued at $249 with select bundles.",
       "Pair your Apex 300 with an easy way to move it around.",
@@ -78,7 +78,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "BLUETTI4",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Prices start at $1,199.",
       "Features the world's smallest 3kWh portable power station.",
@@ -96,7 +96,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "BLUETTI5",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Prices begin at $1,699.",
       "Delivers 120V and 240V power at the same time.",
@@ -114,7 +114,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Prices start at $1,399.",
       "Offers up to 4kWh of battery capacity for dependable backup.",
@@ -132,7 +132,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save $200 on the complete solar generator package.",
       "Includes two 200W solar panels for renewable charging.",
@@ -150,7 +150,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save $200 on the Elite 200 V2 + Charger 2 bundle.",
       "Charge up to 13× faster than a standard car outlet.",
@@ -168,7 +168,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save $150 on the AC200L + Charger 2 bundle.",
       "Delivers 2,400W output with a 2,048Wh battery capacity.",
@@ -186,7 +186,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Home battery backup systems start at $1,699.",
       "One of BLUETTI's best-selling home energy solutions.",
@@ -204,7 +204,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 10% off qualifying storewide purchases.",
       "Shop portable power stations, solar generators, and accessories.",
@@ -222,7 +222,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "The discount applies to eligible storewide products.",
       "Save on home backup systems and portable power solutions.",
@@ -240,7 +240,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Eligible storewide products qualify for the discount.",
       "Browse power stations, batteries, and solar accessories.",
@@ -258,7 +258,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "The promotion applies to eligible storewide purchases.",
       "Save on reliable portable and home backup power products.",
@@ -276,7 +276,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save on qualifying storewide items.",
       "Choose from portable power stations, solar generators, and more.",
@@ -294,7 +294,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "The offer applies to select storewide products.",
       "Lower the cost of backup power and outdoor energy solutions.",
@@ -312,7 +312,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "The discount applies to qualifying storewide products.",
       "Save on portable power stations, batteries, and accessories.",
@@ -330,7 +330,7 @@ export const BLUETTI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Eligible storewide products qualify for the promotion.",
       "Save on premium home backup and outdoor power solutions.",

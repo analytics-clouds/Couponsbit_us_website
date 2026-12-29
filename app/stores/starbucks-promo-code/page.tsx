@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import StarbucksCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Starbucks Promo Code: Up to 50% Off Selected Items | Dec 2026";
+const TITLE = "Starbucks Promo Code: Up to 50% Off Selected Items | Jan 2027";
 const DESCRIPTION =
-  "Starbucks Promo Code saves up to 50% on selected items and 20% off holiday merchandise. Grab verified Starbucks Deals with Dec 2026 offers.";
+  "Starbucks Promo Code saves up to 50% on selected items and 20% off holiday merchandise. Grab verified Starbucks Deals with Jan 2027 offers.";
 
 export const metadata: Metadata = {
   title: {
@@ -67,7 +67,7 @@ const starbucksSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

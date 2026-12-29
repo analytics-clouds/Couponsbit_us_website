@@ -23,7 +23,7 @@ export const BLUEHOST_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'WordPress Hosting starts at just $1.99 per month.',
       'Comes with AI-powered tools to help you build your site.',
@@ -41,7 +41,7 @@ export const BLUEHOST_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save up to 50% on eligible hosting plans.',
       'Pick from shared, WordPress, and business hosting.',
@@ -59,7 +59,7 @@ export const BLUEHOST_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save 33% on VPS Hosting plans.',
       'Enjoy better website performance.',
@@ -77,7 +77,7 @@ export const BLUEHOST_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Hosting renewals start at $15.99 per month.',
       'Comes with top hosting features.',
@@ -95,7 +95,7 @@ export const BLUEHOST_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Cloud Hosting plans start at $75.',
       'Built for strong and steady performance.',
@@ -113,7 +113,7 @@ export const BLUEHOST_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save 50% on Business Essentials Hosting.',
       'Made for business websites and online stores.',
@@ -131,7 +131,7 @@ export const BLUEHOST_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Web Hosting starts at $1.99 per month.',
       'Good for personal and business websites.',
@@ -149,7 +149,7 @@ export const BLUEHOST_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save 69% on the One Site Hosting plan.',
       'Good for blogs and single websites.',
@@ -167,7 +167,7 @@ export const BLUEHOST_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save 58% on the Starter Hosting plan.',
       'Dependable hosting with top features.',
@@ -185,7 +185,7 @@ export const BLUEHOST_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Monthly One Site Hosting starts at $8.99 per month.',
       'Comes with the key website hosting features.',
@@ -203,7 +203,7 @@ export const BLUEHOST_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save on shared, VPS, cloud, and WordPress hosting.',
       'Low-cost plans for beginners and professionals.',
@@ -221,7 +221,7 @@ export const BLUEHOST_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New Customers',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Pick hosting plans starting at $1.99 per month.',
       'Save on business and WordPress hosting.',

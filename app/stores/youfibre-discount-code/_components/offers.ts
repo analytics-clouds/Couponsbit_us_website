@@ -23,7 +23,7 @@ export const YOUFIBRE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: £25 per month at a fixed monthly price.",
       "Speed: Up to 1000 Mbps, as listed for this plan.",
@@ -41,7 +41,7 @@ export const YOUFIBRE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: £50 per month.",
       "Speed: Up to 7000 Mbps.",
@@ -59,7 +59,7 @@ export const YOUFIBRE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: Starting from £30 per month.",
       "Speed: Up to 1800 Mbps.",
@@ -77,7 +77,7 @@ export const YOUFIBRE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: £25 per month.",
       "Speed: Up to 900 Mbps.",
@@ -95,7 +95,7 @@ export const YOUFIBRE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: £129.99 per month.",
       "Speed: Up to 7000 Mbps.",
@@ -113,7 +113,7 @@ export const YOUFIBRE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: £44.99 per month.",
       "Speed: Up to 1800 Mbps on full fiber.",
@@ -131,7 +131,7 @@ export const YOUFIBRE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: £39.99 per month.",
       "Speed: Up to 900 Mbps.",

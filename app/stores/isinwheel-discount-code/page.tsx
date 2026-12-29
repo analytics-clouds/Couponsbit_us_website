@@ -4,10 +4,10 @@ import IsinwheelCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "iSinwheel Promo Code: Up to 50% Off + 20% Storewide | Dec 2026",
+    absolute: "iSinwheel Promo Code: Up to 50% Off + 20% Storewide | Jan 2027",
   },
   description:
-    "Save with an iSinwheel Promo Code to get up to 50% off Autumn Ride Sale plus 20% storewide. Use an iSinwheel Discount Code on e-bikes & scooters in Dec 2026.",
+    "Save with an iSinwheel Promo Code to get up to 50% off Autumn Ride Sale plus 20% storewide. Use an iSinwheel Discount Code on e-bikes & scooters in Jan 2027.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/isinwheel-discount-code",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/isinwheel-discount-code",
-    title: "iSinwheel Promo Code: Up to 50% Off + 20% Storewide | Dec 2026",
+    title: "iSinwheel Promo Code: Up to 50% Off + 20% Storewide | Jan 2027",
     description:
-      "Save with an iSinwheel Promo Code to get up to 50% off Autumn Ride Sale plus 20% storewide. Use an iSinwheel Discount Code on e-bikes & scooters in Dec 2026.",
+      "Save with an iSinwheel Promo Code to get up to 50% off Autumn Ride Sale plus 20% storewide. Use an iSinwheel Discount Code on e-bikes & scooters in Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "iSinwheel Promo Code: Up to 50% Off + 20% Storewide | Dec 2026",
+    title: "iSinwheel Promo Code: Up to 50% Off + 20% Storewide | Jan 2027",
     description:
-      "Save with an iSinwheel Promo Code to get up to 50% off Autumn Ride Sale plus 20% storewide. Use an iSinwheel Discount Code on e-bikes & scooters in Dec 2026.",
+      "Save with an iSinwheel Promo Code to get up to 50% off Autumn Ride Sale plus 20% storewide. Use an iSinwheel Discount Code on e-bikes & scooters in Jan 2027.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1789640583/isinwheel_logo_wwsdeo.webp"],
     site: "@couponsbit",
   },
@@ -66,12 +66,12 @@ const isinwheelSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/isinwheel-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/isinwheel-discount-code",
-      name: "iSinwheel Promo Code: Up to 50% Off + 20% Storewide | Dec 2026",
+      name: "iSinwheel Promo Code: Up to 50% Off + 20% Storewide | Jan 2027",
       description:
-        "Save with an iSinwheel Promo Code to get up to 50% off Autumn Ride Sale plus 20% storewide. Use an iSinwheel Discount Code on e-bikes & scooters in Dec 2026.",
+        "Save with an iSinwheel Promo Code to get up to 50% off Autumn Ride Sale plus 20% storewide. Use an iSinwheel Discount Code on e-bikes & scooters in Jan 2027.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/isinwheel-discount-code#breadcrumb" },
     },

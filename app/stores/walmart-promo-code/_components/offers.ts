@@ -23,7 +23,7 @@ export const WALMART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The monitor is priced at $119.",
       "Has a 27-inch curved display.",
@@ -41,7 +41,7 @@ export const WALMART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A 30-day Walmart+ membership costs $1.",
       "Lets you try member benefits during the trial.",
@@ -59,7 +59,7 @@ export const WALMART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Ball Glass Mason Jars start at $14.47.",
       "Covers jars for storage and canning.",
@@ -77,7 +77,7 @@ export const WALMART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 35% off eligible phones and electronics.",
       "Applies to selected tech products.",
@@ -95,7 +95,7 @@ export const WALMART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes $25 off the Virtu Twin XL Comforter Set.",
       "Sized for a Twin XL bed.",
@@ -113,7 +113,7 @@ export const WALMART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 65% off the Boyoun Daj Pro headphones.",
       "Listed as noise canceling headphones.",
@@ -131,7 +131,7 @@ export const WALMART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 65% off eligible electronics.",
       "Covers selected tech categories.",
@@ -149,7 +149,7 @@ export const WALMART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 30% off selected products.",
       "Covers several product categories.",
@@ -167,7 +167,7 @@ export const WALMART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 10% off qualifying purchases.",
       "Applies across several Walmart categories.",
@@ -185,7 +185,7 @@ export const WALMART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 20% off eligible purchases.",
       "Covers everyday essentials, home goods, and more.",

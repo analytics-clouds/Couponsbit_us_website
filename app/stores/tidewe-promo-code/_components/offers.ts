@@ -27,7 +27,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 30% off selected hunting apparel and outdoor gear.",
       "Browse camo clothing, hunting boots, bibs, and jackets.",
@@ -45,7 +45,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take up to 20% off blinds, waders, boots, and other outdoor gear.",
       "Shop products made for hunting, fishing, and time outdoors.",
@@ -63,7 +63,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take up to 18% off eligible hunting and outdoor equipment.",
       "Save on hunting clothing, boots, backpacks, and accessories.",
@@ -81,7 +81,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Buy one qualifying item, then take 30% off the second.",
       "Handy for stocking up on hunting essentials.",
@@ -99,7 +99,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take up to 50% off the Vis360 See-Through Hunting Blind.",
       "Enjoy 360° visibility from inside the blind.",
@@ -117,7 +117,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save as much as 62% on the VisTrilogy 4-6 Person Hunting Blind.",
       "Roomy enough for bigger hunting parties.",
@@ -135,7 +135,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Buy DeepWade Breathable Front Zip Waders from $449.99.",
       "The waterproof build handles wet conditions.",
@@ -153,7 +153,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "QuestWade Elite Comfort Waders start at $359.99.",
       "A lightweight design supports mobility and comfort.",
@@ -171,7 +171,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "TIZIP® Duck Hunting Waders start at $459.99.",
       "Waterproof, breathable construction for lasting comfort.",
@@ -189,7 +189,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Shop the FowlStorm Elite Hunting Jacket from $99.99.",
       "Waterproof and windproof for harsh weather.",
@@ -207,7 +207,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get the ThermShift Women's Heated Vest from $89.99.",
       "That's a savings from the regular price of $128.99.",
@@ -225,7 +225,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Shop TorridSeeker Heated Waders from $149.99.",
       "Save up to 37% off the original price.",
@@ -243,7 +243,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Eligible members get reduced pricing on the Vis360 Hunting Blind.",
       "See-through panels offer maximum visibility.",
@@ -261,7 +261,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Choose from the DeepWade, QuestWade, and TIZIP® collections.",
       "Waterproof, breathable materials add comfort.",
@@ -279,7 +279,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Shop hunting jackets, heated apparel, and performance clothing.",
       "Designed for warmth and protection from the weather.",

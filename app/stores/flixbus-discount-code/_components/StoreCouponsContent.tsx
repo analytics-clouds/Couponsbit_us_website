@@ -169,7 +169,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                 </div>
 
                 <p className="text-gray-500 font-bold text-sm md:text-base max-w-3xl leading-relaxed mb-6">
-                  Looking for the latest FlixBus discount code? Save up to 50% on eligible bus tickets and use coupon code FLXAUGND to get an extra 20% off app bookings. Travel across Australia with affordable fares, including routes starting from $9.99, and enjoy comfortable coaches with modern amenities. Whether you're planning a weekend getaway, daily commute, or holiday trip, FlixBus offers verified discounts and budget-friendly travel options to help you save more throughout Dec 2026.
+                  Looking for the latest FlixBus discount code? Save up to 50% on eligible bus tickets and use coupon code FLXAUGND to get an extra 20% off app bookings. Travel across Australia with affordable fares, including routes starting from $9.99, and enjoy comfortable coaches with modern amenities. Whether you're planning a weekend getaway, daily commute, or holiday trip, FlixBus offers verified discounts and budget-friendly travel options to help you save more throughout Jan 2027.
                 </p>
 
                 <a href="https://www.flixbus.com.au/" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: "#056bfa" }}>

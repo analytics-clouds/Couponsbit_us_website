@@ -23,7 +23,7 @@ export const KROGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a flat $20 off your first eligible order.",
       "Open to first-time pickup and delivery customers.",
@@ -41,7 +41,7 @@ export const KROGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $30 off when you spend $75 or more.",
       "Valid on your first pickup or delivery order.",
@@ -59,7 +59,7 @@ export const KROGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a flat $10 off qualifying purchases.",
       "A minimum order of $75 is required.",
@@ -77,7 +77,7 @@ export const KROGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy up to 5% off select Easter candy.",
       "Shop participating candy brands and products.",
@@ -95,7 +95,7 @@ export const KROGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a flat $15 off when you spend over $75.",
       "Valid on eligible pickup or delivery orders.",
@@ -113,7 +113,7 @@ export const KROGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $15 when your first order totals at least $75.",
       "Open to new Kroger customers.",
@@ -131,7 +131,7 @@ export const KROGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Collect 2 Fuel Points for every $1 you spend.",
       "Valid on qualifying groceries and general merchandise.",
@@ -149,7 +149,7 @@ export const KROGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Red Baron Pizza starting at just $2.99.",
       "Available on select varieties.",
@@ -167,7 +167,7 @@ export const KROGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 10X Fuel Points on eligible Simple Truth products.",
       "Includes qualifying Simple Truth Organic items.",
@@ -185,7 +185,7 @@ export const KROGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $30 off eligible first orders.",
       "Enjoy free delivery on qualifying purchases.",
@@ -203,7 +203,7 @@ export const KROGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop Labor Day essentials for summer gatherings.",
       "Find deals on groceries and party favorites.",
@@ -221,7 +221,7 @@ export const KROGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Sweet Corn on the Cob for just $3.99.",
       "Great for grilling, salads, and family meals.",

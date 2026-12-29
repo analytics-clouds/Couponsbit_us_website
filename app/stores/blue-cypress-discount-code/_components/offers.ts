@@ -25,7 +25,7 @@ export const BLUE_CYPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop The Jackson Polo in White/Seafoam for $110.",
       "Made for everyday comfort, on the course and off it.",
@@ -44,7 +44,7 @@ export const BLUE_CYPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get The Stokes Polo for just $110.",
       "Part of the latest Summer 2026 Collection.",
@@ -63,7 +63,7 @@ export const BLUE_CYPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop Blue Cypress Women’s Essentials from $109.95.",
       "Browse stylish pieces made for everyday comfort.",
@@ -82,7 +82,7 @@ export const BLUE_CYPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy The Roberts Polo in Blue for just $110.",
       "Made for comfort and timeless everyday style.",
@@ -101,7 +101,7 @@ export const BLUE_CYPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Hutton Hoodie in Navy for $114.95.",
       "Designed for everyday comfort and easy layering.",
@@ -120,7 +120,7 @@ export const BLUE_CYPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop the Hutton Hoodie in Light Blue for $114.95.",
       "Soft fabric that stays comfortable for long.",
@@ -139,7 +139,7 @@ export const BLUE_CYPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the Isaac Quarter-Zip in Navy for $124.95.",
       "A comfortable layer for golf and daily wear.",
@@ -158,7 +158,7 @@ export const BLUE_CYPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Isaac Mélange Quarter-Zip in Navy for $124.95.",
       "Lightweight comfort for changing weather.",
@@ -177,7 +177,7 @@ export const BLUE_CYPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 20% off on your first Blue Cypress order.",
       "Sign up to unlock your welcome discount.",

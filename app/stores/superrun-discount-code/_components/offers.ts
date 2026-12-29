@@ -24,7 +24,7 @@ export const SUPERRUN_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $30 on the Superun RUN Pro Foldable Treadmill with Table Board",
       "Get it for just $264.99 for a limited period",
@@ -42,7 +42,7 @@ export const SUPERRUN_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $20 on the Superun Walk&Run 2-in-1 Foldable Treadmill",
       "Buy it for just $249.99",
@@ -60,7 +60,7 @@ export const SUPERRUN_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the Superun Treadmill Remote Control Replacement for $39.99",
       "Made for compatible Superun treadmills",
@@ -78,7 +78,7 @@ export const SUPERRUN_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $10 on the Superun WALK Urban Under Desk Treadmill",
       "Get yours for just $129.00",
@@ -96,7 +96,7 @@ export const SUPERRUN_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 35% on eligible Superun products",
       "Apply the coupon code at checkout",
@@ -114,7 +114,7 @@ export const SUPERRUN_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 65% off on eligible Superun products",
       "Enter the coupon code at checkout",
@@ -132,7 +132,7 @@ export const SUPERRUN_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 40% on qualifying purchases",
       "Use the coupon code at checkout",
@@ -150,7 +150,7 @@ export const SUPERRUN_COUPONS: Coupon[] = [
     code: "fempower100",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy free shipping on eligible storewide orders",
       "Apply code fempower100 at checkout if required",

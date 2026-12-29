@@ -91,7 +91,7 @@ export default function GlasseslitCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(12.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      A GlassesLit promo code helps you save up to 43% on selected spring hinge eyeglasses, with prices dropping from $29.95 to $17 on eligible styles. You can also buy one pair of frames with lenses and get the second pair at 50% off, while orders over $69 qualify for free shipping in the US and Canada. For the biggest savings in December 2026, combine frame discounts with the BOGO offer whenever eligible before completing your order.
+                      A GlassesLit promo code helps you save up to 43% on selected spring hinge eyeglasses, with prices dropping from $29.95 to $17 on eligible styles. You can also buy one pair of frames with lenses and get the second pair at 50% off, while orders over $69 qualify for free shipping in the US and Canada. For the biggest savings in January 2027, combine frame discounts with the BOGO offer whenever eligible before completing your order.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: BRAND }}>
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />

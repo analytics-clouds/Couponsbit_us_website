@@ -23,7 +23,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pay as little as $30 per line after AutoPay and switch discounts.",
       "Save more with the available $15/month switch discount.",
@@ -41,7 +41,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Fios 300 Mbps from $30/month with AutoPay benefits.",
       "Get 5G Home Internet from $35/month with an eligible Verizon mobile plan.",
@@ -59,7 +59,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get discounts on eligible mobile accessories and essentials.",
       "Upgrade your phone setup for less.",
@@ -77,7 +77,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pick any five qualifying accessories to get the discount.",
       "Lower the cost of accessories for your devices.",
@@ -95,7 +95,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get savings on an eligible Samsung Galaxy S25 Edge purchase at Verizon.",
       "Upgrade to a newer smartphone for less.",
@@ -113,7 +113,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy monthly savings with the eligible iPhone plan offer.",
       "Get Apple One benefits included with the plan.",
@@ -131,7 +131,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy five qualifying accessories to unlock the discount.",
       "Lower your total on mobile accessories.",
@@ -149,7 +149,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy discounted pricing on eligible entertainment subscriptions.",
       "Access popular streaming options with added savings.",
@@ -167,7 +167,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get monthly savings on qualifying student internet offers.",
       "Connect with Verizon Fios internet at a lower price.",
@@ -185,7 +185,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "First Responders",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get monthly savings on qualifying wireless lines.",
       "Discounts apply to eligible first responder accounts.",
@@ -203,7 +203,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get eligible savings when you choose Verizon home internet.",
       "Lower your internet costs with available offers.",
@@ -221,7 +221,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Combine eligible plans to fit your household’s needs.",
       "Choose from available Verizon unlimited service options.",
@@ -239,7 +239,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Add a new eligible line to get the phone offer.",
       "Upgrade your device with a qualifying Verizon service plan.",
@@ -257,7 +257,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Military",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get monthly savings on qualifying wireless plans.",
       "Enjoy Verizon benefits designed for eligible military members.",
@@ -275,7 +275,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Nurses",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get monthly discounts on qualifying personal Verizon accounts.",
       "Lower your wireless costs with the nurse discount.",
@@ -293,7 +293,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Access Verizon home internet at a lower starting price.",
       "Explore eligible internet options for your household.",
@@ -311,7 +311,7 @@ export const VERIZON_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Military",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get special pricing on qualifying Verizon military plans.",
       "Connect multiple lines at lower monthly costs.",

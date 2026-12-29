@@ -161,7 +161,7 @@ export default function StarbucksCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(12k+ Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
-                      Starbucks Promo Code shoppers can find fresh savings with up to 50% off selected items and 20% off holiday merchandise. Explore bestselling drinks from ₹325, coffee beverages from ₹194, and seasonal Starbucks products while enjoying verified deals in Dec 2026. I recommend checking these hand-picked offers before ordering to find the best value across drinks, food, and merchandise. Starbucks Deals also include Rewards benefits like bonus Stars and free birthday drinks, helping regular customers unlock more perks with every purchase.
+                      Starbucks Promo Code shoppers can find fresh savings with up to 50% off selected items and 20% off holiday merchandise. Explore bestselling drinks from ₹325, coffee beverages from ₹194, and seasonal Starbucks products while enjoying verified deals in Jan 2027. I recommend checking these hand-picked offers before ordering to find the best value across drinks, food, and merchandise. Starbucks Deals also include Rewards benefits like bonus Stars and free birthday drinks, helping regular customers unlock more perks with every purchase.
                     </p>
                     <a
                       href={STORE_URL}

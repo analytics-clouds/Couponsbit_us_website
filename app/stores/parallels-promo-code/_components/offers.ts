@@ -23,7 +23,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'That is 50% off the listed yearly price.',
       'Lets you run Windows apps, such as Visual Studio, AutoCAD, and SolidWorks, on a Mac.',
@@ -41,7 +41,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Check which products and plans are included.',
       'Review the offer details for any code requirements before you pay.',
@@ -59,7 +59,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible products in your cart.',
       'Check the offer page for any code requirements.',
@@ -77,7 +77,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible store-wide orders.',
       'Check whether it can be combined with other offers.',
@@ -95,7 +95,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible orders only.',
       'Review the terms to see which products qualify.',
@@ -113,7 +113,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Compare the editions to see which features you need.',
       'Check the system requirements for each edition.',
@@ -131,7 +131,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible purchases only.',
       'Check the offer details for any coupon requirements.',
@@ -149,7 +149,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Check which products are included.',
       'A discount this large may have limits, so read the terms.',
@@ -167,7 +167,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible products only.',
       'Check whether it\'s for new licenses only.',
@@ -185,7 +185,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible purchases.',
       'Check the terms to confirm it works with the product you want.',
@@ -203,7 +203,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The cashback rate depends on product eligibility.',
       'Some products may be excluded.',
@@ -221,7 +221,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '10 Dec 2026',
+    validTill: '10 Jan 2027',
     points: [
       'Applies to eligible upgrade purchases for existing users.',
       'Offer valid until December 10, 2026.',
@@ -239,7 +239,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Students',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes Parallels Toolbox, 4 vCPUs, and phone and email support.',
       'Student and educator validation is required.',
@@ -257,7 +257,7 @@ export const PARALLELS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes tools such as airplane mode, alarm, archive, and camera blocking.',
       'A 7-day free trial is available.',

@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import AntaCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "ANTA Promo Code: Up to 60% Off Holiday Sale | Dec 2026";
+const TITLE = "ANTA Promo Code: Up to 60% Off Holiday Sale | Jan 2027";
 const DESCRIPTION =
-  "Save with ANTA Promo Code and get up to 60% off shoes, apparel, and gifts plus 25% extra off $350+ orders. Verified ANTA Discount Code deals in Dec 2026.";
+  "Save with ANTA Promo Code and get up to 60% off shoes, apparel, and gifts plus 25% extra off $350+ orders. Verified ANTA Discount Code deals in Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -73,7 +73,7 @@ const antaSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-10",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

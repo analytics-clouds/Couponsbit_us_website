@@ -106,7 +106,7 @@ export default function JackeryCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(31.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Jackery Promo Code helps shoppers save big on reliable backup power with offers like 52% off Explorer 2000 v2 and $1,600 off HomePower 3000. Find portable power stations, solar generators, and home backup systems designed for emergencies, outdoor trips, and everyday energy needs. These verified Jackery deals are working in Dec 2026 and include models with powerful capacity and long battery life. Use a Jackery Discount Code to get tested savings on premium power solutions before the offers end.
+                      Jackery Promo Code helps shoppers save big on reliable backup power with offers like 52% off Explorer 2000 v2 and $1,600 off HomePower 3000. Find portable power stations, solar generators, and home backup systems designed for emergencies, outdoor trips, and everyday energy needs. These verified Jackery deals are working in Jan 2027 and include models with powerful capacity and long battery life. Use a Jackery Discount Code to get tested savings on premium power solutions before the offers end.
                     </p>
                     <a
                       href={AFFILIATE_URL}
@@ -390,7 +390,7 @@ export default function JackeryCouponsContent() {
             52% OFF
           </span>
         </td>
-        <td className="p-4 text-gray-500 whitespace-nowrap">31 Dec 2026</td>
+        <td className="p-4 text-gray-500 whitespace-nowrap">31 Jan 2027</td>
       </tr>
 
       <tr className="bg-gray-50/50">
@@ -405,7 +405,7 @@ export default function JackeryCouponsContent() {
             45% OFF
           </span>
         </td>
-        <td className="p-4 text-gray-500 whitespace-nowrap">31 Dec 2026</td>
+        <td className="p-4 text-gray-500 whitespace-nowrap">31 Jan 2027</td>
       </tr>
 
       <tr>
@@ -420,7 +420,7 @@ export default function JackeryCouponsContent() {
             36% OFF
           </span>
         </td>
-        <td className="p-4 text-gray-500 whitespace-nowrap">31 Dec 2026</td>
+        <td className="p-4 text-gray-500 whitespace-nowrap">31 Jan 2027</td>
       </tr>
 
       <tr className="bg-gray-50/50">
@@ -435,7 +435,7 @@ export default function JackeryCouponsContent() {
             22% OFF
           </span>
         </td>
-        <td className="p-4 text-gray-500 whitespace-nowrap">31 Dec 2026</td>
+        <td className="p-4 text-gray-500 whitespace-nowrap">31 Jan 2027</td>
       </tr>
 
       <tr>
@@ -450,7 +450,7 @@ export default function JackeryCouponsContent() {
             $1,710 OFF
           </span>
         </td>
-        <td className="p-4 text-gray-500 whitespace-nowrap">31 Dec 2026</td>
+        <td className="p-4 text-gray-500 whitespace-nowrap">31 Jan 2027</td>
       </tr>
 
       <tr className="bg-gray-50/50">
@@ -465,7 +465,7 @@ export default function JackeryCouponsContent() {
             $230 OFF
           </span>
         </td>
-        <td className="p-4 text-gray-500 whitespace-nowrap">31 Dec 2026</td>
+        <td className="p-4 text-gray-500 whitespace-nowrap">31 Jan 2027</td>
       </tr>
 
       <tr>
@@ -480,7 +480,7 @@ export default function JackeryCouponsContent() {
             $1,300 OFF
           </span>
         </td>
-        <td className="p-4 text-gray-500 whitespace-nowrap">31 Dec 2026</td>
+        <td className="p-4 text-gray-500 whitespace-nowrap">31 Jan 2027</td>
       </tr>
 
       <tr className="bg-gray-50/50">
@@ -495,7 +495,7 @@ export default function JackeryCouponsContent() {
             $1,600 OFF
           </span>
         </td>
-        <td className="p-4 text-gray-500 whitespace-nowrap">31 Dec 2026</td>
+        <td className="p-4 text-gray-500 whitespace-nowrap">31 Jan 2027</td>
       </tr>
 
       <tr>
@@ -510,7 +510,7 @@ export default function JackeryCouponsContent() {
             $1,100 OFF
           </span>
         </td>
-        <td className="p-4 text-gray-500 whitespace-nowrap">31 Dec 2026</td>
+        <td className="p-4 text-gray-500 whitespace-nowrap">31 Jan 2027</td>
       </tr>
 
       <tr className="bg-gray-50/50">
@@ -525,7 +525,7 @@ export default function JackeryCouponsContent() {
             $2,030 OFF
           </span>
         </td>
-        <td className="p-4 text-gray-500 whitespace-nowrap">31 Dec 2026</td>
+        <td className="p-4 text-gray-500 whitespace-nowrap">31 Jan 2027</td>
       </tr>
 
       <tr>
@@ -540,7 +540,7 @@ export default function JackeryCouponsContent() {
             $2,030 OFF
           </span>
         </td>
-        <td className="p-4 text-gray-500 whitespace-nowrap">31 Dec 2026</td>
+        <td className="p-4 text-gray-500 whitespace-nowrap">31 Jan 2027</td>
       </tr>
 
       <tr className="bg-gray-50/50">
@@ -555,7 +555,7 @@ export default function JackeryCouponsContent() {
             $1,440 OFF
           </span>
         </td>
-        <td className="p-4 text-gray-500 whitespace-nowrap">31 Dec 2026</td>
+        <td className="p-4 text-gray-500 whitespace-nowrap">31 Jan 2027</td>
       </tr>
 
       <tr>
@@ -570,7 +570,7 @@ export default function JackeryCouponsContent() {
             $1,710 OFF
           </span>
         </td>
-        <td className="p-4 text-gray-500 whitespace-nowrap">31 Dec 2026</td>
+        <td className="p-4 text-gray-500 whitespace-nowrap">31 Jan 2027</td>
       </tr>
     </tbody>
   </table>

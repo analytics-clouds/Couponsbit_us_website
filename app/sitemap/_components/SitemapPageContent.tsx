@@ -54,6 +54,17 @@ const BLOG_POSTS = [
   { name: "Holiday Shopping Calendar 2026", href: "/blog/holiday-shopping-calendar-2026" },
   { name: "The Biggest U.S. Sales Coming Up in 2026", href: "/blog/upcoming-sales-2026" },
   { name: "GamsGo Discount Code: Save More on Digital Subscriptions", href: "/blog/how-to-use-gamsgo-discount-code" },
+  { name: "AMD vs NVIDIA: Is the AI Chip War Changing?", href: "/blog/amd-vs-nvidia-ai-chip-war" },
+  { name: "Christmas 2026 Deals: Best Holiday Offers & Promo Code", href: "/blog/best-christmas-offers-2026" },
+  { name: "Black Friday 2026: US Shopping Trends and Insights", href: "/blog/black-friday-2026-us-shopping-trends" },
+  { name: "Christmas Gift Ideas 2026: Best Presents for Everyone", href: "/blog/christmas-gift-ideas-2026" },
+  { name: "Decathlon Winter Sale 2026: Up to 40% OFF on Gear", href: "/blog/decathlon-winter-sale-deals" },
+  { name: "iPhone Duo: Apple's Commitment and Consumer Reactions", href: "/blog/iphone-duo-apple-commitment-consumer-reactions" },
+  { name: "5 Reasons to Shop During the Black Friday Sale", href: "/blog/reasons-to-shop-black-friday-sale" },
+  { name: "Top 5 Reasons to Use a Promo Code Before Shopping", href: "/blog/reasons-to-use-promo-code-before-buying" },
+  { name: "StubHub vs Viagogo vs Ticketmaster: Best Deal in 2026?", href: "/blog/stubhub-vs-viagogo-vs-ticketmaster-best-deal-2026" },
+  { name: "Why You Should Shop Through Coupon & Cashback Websites", href: "/blog/why-shop-through-coupon-and-cashback-websites" },
+  { name: "Why Are Americans Cutting Back on Holiday Spending in 2026?", href: "/blog/americans-cutting-back-holiday-spending-2026" },
 ];
 
 function LinkGrid({ items }: { items: { name: string; href: string }[] }) {
@@ -102,6 +113,19 @@ export default function SitemapPageContent() {
             <div>
               <h2 className="text-black font-black text-xl mb-6">All Stores ({sortedStores.length})</h2>
               <LinkGrid items={sortedStores.map((store) => ({ name: store.name, href: `/stores/${store.id}` }))} />
+            </div>
+
+            <div>
+              <h2 className="text-black font-black text-xl mb-6">Festive Offers</h2>
+              <LinkGrid items={[
+                { name: "Christmas Offers",       href: "/christmas-offers" },
+                { name: "New Year Offers",        href: "/newyear-offers" },
+                { name: "Super Bowl Offers",      href: "/superbowl-offers" },
+                { name: "Valentine's Day Offers", href: "/valentinesday-offers" },
+                { name: "Easter Offers",          href: "/easter-offers" },
+                { name: "Mother's Day Offers",    href: "/mothersday-offers" },
+                { name: "Memorial Day Offers",    href: "/memorialday-offers" },
+              ]} />
             </div>
 
             <div>

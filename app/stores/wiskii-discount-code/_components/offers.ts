@@ -23,7 +23,7 @@ export const WISKII_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 60% off a range of products.",
       "New deals are added through the Wiskii Daily Deals Hub.",
@@ -41,7 +41,7 @@ export const WISKII_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 67% off the regular price.",
       "Costs $0.79 instead of $2.40.",
@@ -59,7 +59,7 @@ export const WISKII_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 43% off the Self-Warming Pet Bed.",
       "Costs $7.29 instead of $12.03.",
@@ -77,7 +77,7 @@ export const WISKII_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 44% off the USB-C PD 60W cable.",
       "Costs $3.57 instead of $6.42.",
@@ -95,7 +95,7 @@ export const WISKII_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 44% off the Outdoor Cooling Raised Dog Bed.",
       "Costs $36.23 instead of $64.94.",
@@ -113,7 +113,7 @@ export const WISKII_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 40% off the Waterproof Scooter Handlebar Bag.",
       "Costs $12.75 instead of $21.31.",
@@ -131,7 +131,7 @@ export const WISKII_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $3.12.",
       "Adds sparkle and decorative details to nail designs.",
@@ -149,7 +149,7 @@ export const WISKII_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 22% off the Voice Activated Recorder.",
       "Costs $17.35 instead of $22.43.",
@@ -167,7 +167,7 @@ export const WISKII_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 21% off the Reinforced Cloth Headwear Storage Organizer.",
       "Costs $34.66 instead of $44.15.",
@@ -185,7 +185,7 @@ export const WISKII_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 29% off the Progressive Multifocal Reading Glasses.",
       "Costs $5.42 instead of $7.65.",

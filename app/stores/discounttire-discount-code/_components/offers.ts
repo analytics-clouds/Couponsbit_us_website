@@ -25,7 +25,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Stack instant savings of up to $130 on eligible tires.",
       "Applies to select participating brands.",
@@ -43,7 +43,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $80 off select sets of four tires.",
       "Applies to qualifying tire brands.",
@@ -61,7 +61,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take $50 off when your order reaches $599 or more.",
       "Discount applies automatically at checkout.",
@@ -79,7 +79,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $80 on select Mickey Thompson tires.",
       "Instant savings apply to eligible purchases.",
@@ -97,7 +97,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Yokohama YK-GTX tires start at $129.",
       "Built for steady performance all year long.",
@@ -115,7 +115,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Bridgestone Dueler LX tires begin at $197.",
       "A good match for smooth, comfortable daily driving.",
@@ -133,7 +133,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get special pricing on Continental CrossContact LX20 tires.",
       "Built for a smooth, dependable touring ride.",
@@ -151,7 +151,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Milestar Interceptor AS810 tires start at $95.",
       "Ideal for everyday driving.",
@@ -169,7 +169,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Peerless Tire Chains begin at $70.",
       "Helps boost traction in snow and ice.",
@@ -187,7 +187,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $50 in instant savings on qualifying purchases.",
       "Or choose promotional financing at checkout.",

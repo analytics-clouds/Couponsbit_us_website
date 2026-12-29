@@ -25,7 +25,7 @@ export const HP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 71% on select HP products.",
       "Shop laptops, desktops, printers, and accessories.",
@@ -44,7 +44,7 @@ export const HP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 60% on the HP OmniBook 3 Laptop.",
       "Prices start at $419.99.",
@@ -63,7 +63,7 @@ export const HP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 58% on the HP OmniBook 5 Flip.",
       "The starting price is just $499.99.",
@@ -82,7 +82,7 @@ export const HP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 50% on the HP OMEN 35L Gaming Desktop.",
       "Prices start at $1,189.99.",
@@ -101,7 +101,7 @@ export const HP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pay for eligible HP products over 24 months.",
       "Shop now and pay in easy installments.",
@@ -120,7 +120,7 @@ export const HP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Plans start at just $7.99 a month.",
       "Get an HP printer with ink delivery included.",
@@ -139,7 +139,7 @@ export const HP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 19% on the HP OmniBook X AI Laptop.",
       "Prices start at $1,699.99.",
@@ -158,7 +158,7 @@ export const HP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Adobe software bundles start at $129.99.",
       "Available with eligible HP PC purchases.",
@@ -177,7 +177,7 @@ export const HP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 35% on the HP OmniBook 7 Laptop.",
       "Enjoy savings of up to $560.",
@@ -196,7 +196,7 @@ export const HP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $30 off eligible HP LaserJet Pro printers.",
       "Count on dependable printing for home or office.",
@@ -215,7 +215,7 @@ export const HP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 36% on the HP OmniBook 7 AI Laptop.",
       "Prices start at $1,599.99.",
@@ -234,7 +234,7 @@ export const HP_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 25% on the HyperX Cloud Alpha Wireless Headset.",
       "The starting price is $149.99.",

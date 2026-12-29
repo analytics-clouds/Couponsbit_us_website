@@ -4,10 +4,10 @@ import ConverseCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Converse Promo Code: Save 50% on Leather Platforms | Dec 2026",
+    absolute: "Converse Promo Code: Save 50% on Leather Platforms | Jan 2027",
   },
   description:
-    "Save with a Converse Promo Code and Converse Discount Code. Get 50% off Chuck Taylor Leather Platform and 40% off Chuck Taylor Dainty Canvas. Verified Dec 2026.",
+    "Save with a Converse Promo Code and Converse Discount Code. Get 50% off Chuck Taylor Leather Platform and 40% off Chuck Taylor Dainty Canvas. Verified Jan 2027.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/converse-promo-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/converse-promo-code",
-    title: "Converse Promo Code: Save 50% on Leather Platforms | Dec 2026",
+    title: "Converse Promo Code: Save 50% on Leather Platforms | Jan 2027",
     description:
-      "Save with a Converse Promo Code and Converse Discount Code. Get 50% off Chuck Taylor Leather Platform and 40% off Chuck Taylor Dainty Canvas. Verified Dec 2026.",
+      "Save with a Converse Promo Code and Converse Discount Code. Get 50% off Chuck Taylor Leather Platform and 40% off Chuck Taylor Dainty Canvas. Verified Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -39,9 +39,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Converse Promo Code: Save 50% on Leather Platforms | Dec 2026",
+    title: "Converse Promo Code: Save 50% on Leather Platforms | Jan 2027",
     description:
-      "Save with a Converse Promo Code and Converse Discount Code. Get 50% off Chuck Taylor Leather Platform and 40% off Chuck Taylor Dainty Canvas. Verified Dec 2026.",
+      "Save with a Converse Promo Code and Converse Discount Code. Get 50% off Chuck Taylor Leather Platform and 40% off Chuck Taylor Dainty Canvas. Verified Jan 2027.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793338495/converse-logo_zpgzpr.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const converseSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/converse-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/converse-promo-code",
-      name: "Converse Promo Code: Save 50% on Leather Platforms | Dec 2026",
+      name: "Converse Promo Code: Save 50% on Leather Platforms | Jan 2027",
       description:
-        "Save with a Converse Promo Code and Converse Discount Code. Get 50% off Chuck Taylor Leather Platform and 40% off Chuck Taylor Dainty Canvas. Verified Dec 2026.",
+        "Save with a Converse Promo Code and Converse Discount Code. Get 50% off Chuck Taylor Leather Platform and 40% off Chuck Taylor Dainty Canvas. Verified Jan 2027.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/converse-promo-code#breadcrumb" },
     },

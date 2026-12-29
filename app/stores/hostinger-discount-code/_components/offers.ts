@@ -25,7 +25,7 @@ export const HOSTINGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Web hosting plans start at only $2.99 per month.",
       "Enjoy fast speeds with steady uptime.",
@@ -44,7 +44,7 @@ export const HOSTINGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 80% on selected hosting plans.",
       "Pick from a range of hosting options.",
@@ -63,7 +63,7 @@ export const HOSTINGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Premium hosting starts at $2.99 per month.",
       "Host sites that load fast.",
@@ -82,7 +82,7 @@ export const HOSTINGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Host unlimited websites on eligible plans.",
       "Enjoy steady speed and performance.",
@@ -101,7 +101,7 @@ export const HOSTINGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Cloud Startup plans start at $7.99 per month.",
       "Enjoy fast cloud performance.",
@@ -120,7 +120,7 @@ export const HOSTINGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a free domain with eligible hosting.",
       "Register your website name at no extra cost.",
@@ -139,7 +139,7 @@ export const HOSTINGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Build websites fast with help from AI.",
       "Create layouts and content automatically.",
@@ -158,7 +158,7 @@ export const HOSTINGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get hosting that is tuned for WordPress.",
       "Enjoy faster page loading.",
@@ -177,7 +177,7 @@ export const HOSTINGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Build an online store on strong hosting.",
       "Get features made for eCommerce websites.",
@@ -196,7 +196,7 @@ export const HOSTINGER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy a 30-day money-back guarantee.",
       "Test premium hosting with less risk.",

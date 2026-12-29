@@ -23,7 +23,7 @@ export const BIBA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The biggest discounts apply to select items only.',
       'Includes Anarkali suits, kurtas, and festive wear.',
@@ -41,7 +41,7 @@ export const BIBA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'That is 60% off the MRP.',
       'A floral print on cotton fabric.',
@@ -59,7 +59,7 @@ export const BIBA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'That is 50% off the MRP.',
       'A floral print made for special occasions.',
@@ -77,7 +77,7 @@ export const BIBA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'That is 60% off the MRP.',
       'A printed design in Shantoon fabric.',
@@ -95,7 +95,7 @@ export const BIBA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'That is 50% off the MRP.',
       'A floral design in a festive style.',
@@ -113,7 +113,7 @@ export const BIBA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'That is 50% off the MRP.',
       'Embroidery details on cotton fabric.',
@@ -131,7 +131,7 @@ export const BIBA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'That is 60% off the MRP.',
       'A modern take on an ethnic design.',
@@ -149,7 +149,7 @@ export const BIBA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'That is 60% off the MRP.',
       'A printed design with an Angrakha-style cut.',
@@ -167,7 +167,7 @@ export const BIBA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'That is about 57% off the MRP.',
       'Foil print detailing on cotton fabric.',
@@ -185,7 +185,7 @@ export const BIBA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'That is about 53% off the MRP.',
       'A printed design on soft cotton.',
@@ -203,7 +203,7 @@ export const BIBA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'That is 50% off the MRP.',
       'A flared cut with printed details.',
@@ -221,7 +221,7 @@ export const BIBA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'That is 40% off the MRP.',
       'A straight fit with printed details.',
@@ -239,7 +239,7 @@ export const BIBA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'That is 50% off the MRP.',
       'A printed design in a straight fit.',

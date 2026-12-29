@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import DecathlonCouponsContent from "./_components/StoreCouponsContent";
 import { DECATHLON_COUPONS } from "./_components/offers";
 
-const TITLE = "Decathlon Promo Code: Up to 75% Off + ₹3,000 Savings | Dec 2026";
+const TITLE = "Decathlon Promo Code: Up to 75% Off + ₹3,000 Savings | Jan 2027";
 const DESCRIPTION =
-  "Use a Decathlon Promo Code to save up to 75% on sports shoes, fitness gear, and outdoor essentials. Grab a verified Decathlon Discount Code in Dec 2026.";
+  "Use a Decathlon Promo Code to save up to 75% on sports shoes, fitness gear, and outdoor essentials. Grab a verified Decathlon Discount Code in Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -82,7 +82,7 @@ const decathlonSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/decathlon-promo-code#breadcrumb" },
     },

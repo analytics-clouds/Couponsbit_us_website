@@ -25,7 +25,7 @@ export const TRAINPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 1/3 on eligible UK train fares with a TrainPal Railcard.",
       "Get lower ticket prices on daily and long-distance trips.",
@@ -44,7 +44,7 @@ export const TRAINPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the 26-30 Railcard from £35 per year.",
       "Save 1/3 on eligible rail fares across the UK.",
@@ -63,7 +63,7 @@ export const TRAINPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 1/3 off eligible rail fares for two named travelers.",
       "Good for couples, friends, and family trips.",
@@ -82,7 +82,7 @@ export const TRAINPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Children get 60% off eligible fares.",
       "Adults save 1/3 on qualifying train tickets.",
@@ -101,7 +101,7 @@ export const TRAINPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 50% on eligible train tickets.",
       "Good for students, apprentices, and young commuters.",
@@ -120,7 +120,7 @@ export const TRAINPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a 3-Year Railcard for only £80.",
       "Enjoy steady savings on eligible rail fares.",
@@ -139,7 +139,7 @@ export const TRAINPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Fares start at £71.95.",
       "Save even more with an eligible TrainPal Railcard.",
@@ -158,7 +158,7 @@ export const TRAINPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Tickets start at £46.05.",
       "Save even more with a valid Railcard.",
@@ -177,7 +177,7 @@ export const TRAINPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Fares start at £35.25.",
       "Use a TrainPal Railcard to save even more.",

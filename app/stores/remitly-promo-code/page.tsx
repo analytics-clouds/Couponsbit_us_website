@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import RemitlyCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Remitly Promo Code: $30 Off Transfers + Zero Fees | Dec 2026";
+const TITLE = "Remitly Promo Code: $30 Off Transfers + Zero Fees | Jan 2027";
 const DESCRIPTION =
-  "Remitly Promo Code saves $30 on transfers and offers zero fees on first 5 transfers. Use verified Remitly Discount Code deals with Dec 2026 savings.";
+  "Remitly Promo Code saves $30 on transfers and offers zero fees on first 5 transfers. Use verified Remitly Discount Code deals with Jan 2027 savings.";
 
 export const metadata: Metadata = {
   title: {
@@ -67,7 +67,7 @@ const remitlySchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

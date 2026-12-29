@@ -25,7 +25,7 @@ export const VEGAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 35% on Flamingo Las Vegas hotel stays.",
       "Rates start at just $49 a night.",
@@ -44,7 +44,7 @@ export const VEGAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 30% on Cirque du Soleil tickets.",
       "Tickets start at just $162.",
@@ -63,7 +63,7 @@ export const VEGAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 9% on the West Rim & Hoover Dam Bus Tour.",
       "Tours start at just $146.",
@@ -82,7 +82,7 @@ export const VEGAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 19% on Michael Jackson ONE tickets.",
       "Tickets start at only $126.",
@@ -101,7 +101,7 @@ export const VEGAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 17% on Paris Las Vegas hotel stays.",
       "Rates start at just $40 a night.",
@@ -120,7 +120,7 @@ export const VEGAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 18% on Titanic exhibition tickets.",
       "Tickets start at just $36.",

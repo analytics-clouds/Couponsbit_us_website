@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import FytooCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Fytoo Promo Code: Get 50% Off + 15% Extra | Dec 2026";
+const TITLE = "Fytoo Promo Code: Get 50% Off + 15% Extra | Jan 2027";
 const DESCRIPTION =
-  "Use Fytoo Promo Code XMAS15 to get 15% off orders over $90, plus enjoy Buy 1 Frame, Get the 2nd 50% Off during the Christmas Sale. Verified Dec 2026.";
+  "Use Fytoo Promo Code XMAS15 to get 15% off orders over $90, plus enjoy Buy 1 Frame, Get the 2nd 50% Off during the Christmas Sale. Verified Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -71,7 +71,7 @@ const fytooSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

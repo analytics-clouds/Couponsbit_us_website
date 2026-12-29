@@ -4,10 +4,10 @@ import JcpenneyCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "JCPenney Promo Code: Up to 70% Off Jewelry | Dec 2026",
+    absolute: "JCPenney Promo Code: Up to 70% Off Jewelry | Jan 2027",
   },
   description:
-    "Use a JCPenney Promo Code to get up to 70% off fine jewelry and up to $500 off the Back-to-School Sale. Verified JCPenney Discount Code deals for Dec 2026.",
+    "Use a JCPenney Promo Code to get up to 70% off fine jewelry and up to $500 off the Back-to-School Sale. Verified JCPenney Discount Code deals for Jan 2027.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/jcpenney-discount-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/jcpenney-discount-code",
-    title: "JCPenney Promo Code: Up to 70% Off Jewelry | Dec 2026",
+    title: "JCPenney Promo Code: Up to 70% Off Jewelry | Jan 2027",
     description:
-      "Use a JCPenney Promo Code to get up to 70% off fine jewelry and up to $500 off the Back-to-School Sale. Verified JCPenney Discount Code deals for Dec 2026.",
+      "Use a JCPenney Promo Code to get up to 70% off fine jewelry and up to $500 off the Back-to-School Sale. Verified JCPenney Discount Code deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "JCPenney Promo Code: Up to 70% Off Jewelry | Dec 2026",
+    title: "JCPenney Promo Code: Up to 70% Off Jewelry | Jan 2027",
     description:
-      "Use a JCPenney Promo Code to get up to 70% off fine jewelry and up to $500 off the Back-to-School Sale. Verified JCPenney Discount Code deals for Dec 2026.",
+      "Use a JCPenney Promo Code to get up to 70% off fine jewelry and up to $500 off the Back-to-School Sale. Verified JCPenney Discount Code deals for Jan 2027.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787639269/jcpenny-logo_kra7ur.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const jcpenneySchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/jcpenney-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/jcpenney-discount-code",
-      name: "JCPenney Promo Code: Up to 70% Off Jewelry | Dec 2026",
+      name: "JCPenney Promo Code: Up to 70% Off Jewelry | Jan 2027",
       description:
-        "Use a JCPenney Promo Code to get up to 70% off fine jewelry and up to $500 off the Back-to-School Sale. Verified JCPenney Discount Code deals for Dec 2026.",
+        "Use a JCPenney Promo Code to get up to 70% off fine jewelry and up to $500 off the Back-to-School Sale. Verified JCPenney Discount Code deals for Jan 2027.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/jcpenney-discount-code#breadcrumb" },

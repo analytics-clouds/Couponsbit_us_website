@@ -31,7 +31,7 @@ export const KINGUIN_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.kinguin.net/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c2",
@@ -50,7 +50,7 @@ export const KINGUIN_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.kinguin.net/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c3",
@@ -69,7 +69,7 @@ export const KINGUIN_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.kinguin.net/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c4",
@@ -88,7 +88,7 @@ export const KINGUIN_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.kinguin.net/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c5",
@@ -107,7 +107,7 @@ export const KINGUIN_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.kinguin.net/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c6",
@@ -126,7 +126,7 @@ export const KINGUIN_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.kinguin.net/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c7",
@@ -145,7 +145,7 @@ export const KINGUIN_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.kinguin.net/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c8",
@@ -164,7 +164,7 @@ export const KINGUIN_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.kinguin.net/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c9",
@@ -183,7 +183,7 @@ export const KINGUIN_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.kinguin.net/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c10",
@@ -202,7 +202,7 @@ export const KINGUIN_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.kinguin.net/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c11",
@@ -221,7 +221,7 @@ export const KINGUIN_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.kinguin.net/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c12",
@@ -240,7 +240,7 @@ export const KINGUIN_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.kinguin.net/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c13",
@@ -259,7 +259,7 @@ export const KINGUIN_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.kinguin.net/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
 ];
 

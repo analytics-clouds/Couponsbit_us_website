@@ -24,7 +24,7 @@ export const OBSBOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The OBSBOT Tail Air 4K Camera starts at $499.",
       "Records and streams video in 4K.",
@@ -42,7 +42,7 @@ export const OBSBOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Insta360 Link 2 4K Webcam starts at $199.99.",
       "Works for streaming and video calls.",
@@ -60,7 +60,7 @@ export const OBSBOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Tiny 2 Lite 4K Webcam starts at $129.",
       "Records and streams in 4K.",
@@ -78,7 +78,7 @@ export const OBSBOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Tiny 2 4K AI Webcam starts at $299.",
       "Includes AI-based camera features.",
@@ -96,7 +96,7 @@ export const OBSBOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Tiny SE AI Webcam starts at $75.05.",
       "Includes AI webcam features at a lower price.",
@@ -114,7 +114,7 @@ export const OBSBOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The VOX SE Wireless Microphone starts at $59.",
       "Records audio without a cable.",
@@ -132,7 +132,7 @@ export const OBSBOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Tiny 2 Remote Control starts at $49.",
       "Lets you control camera functions from a distance.",
@@ -150,7 +150,7 @@ export const OBSBOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Free standard shipping applies to most eligible orders.",
       "The shipping discount is applied automatically at checkout.",

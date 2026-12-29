@@ -25,7 +25,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "First-Time Autoship",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off your first Autoship purchase on eligible flea and tick medications.",
       "Offer applies to qualifying prescription products.",
@@ -43,7 +43,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a free $15 eGift Card with eligible orders over $49.",
       "Offer applies to qualifying purchases only.",
@@ -61,7 +61,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy any three eligible pet toys and get the fourth free.",
       "Offer applies to selected top-rated toys.",
@@ -79,7 +79,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Customers",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off your first eligible order.",
       "Offer is available for new customers.",
@@ -97,7 +97,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the Nylabone Tough Chewer Dog Toy from $12.74.",
       "Designed for dogs that love aggressive chewing.",
@@ -115,7 +115,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Customers",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a free $15 eGift Card on purchases of $49 or more.",
       "Offer is available for eligible new customers.",
@@ -133,7 +133,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "First-Time Autoship",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off your first Autoship order on eligible flea and tick products.",
       "Offer applies to qualifying prescription medications.",
@@ -151,7 +151,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Frontline Plus for Small Dogs starts from $40.98.",
       "Helps protect against fleas and ticks.",
@@ -169,7 +169,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Customers",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get free 1–3 day delivery on first orders over $35.",
       "Offer is available for qualifying new customers.",

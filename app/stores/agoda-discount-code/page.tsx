@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import AgodaCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Agoda Promo Code: Up to 50% OFF Attractions | Dec 2026";
+const TITLE = "Agoda Promo Code: Up to 50% OFF Attractions | Jan 2027";
 const DESCRIPTION =
-  "Agoda Promo Code saves up to 50% on the Go City New York Explorer Pass and USA hotels from $5/night. Find Agoda Discount Code deals verified Dec 2026.";
+  "Agoda Promo Code saves up to 50% on the Go City New York Explorer Pass and USA hotels from $5/night. Find Agoda Discount Code deals verified Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -72,7 +72,7 @@ const agodaSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

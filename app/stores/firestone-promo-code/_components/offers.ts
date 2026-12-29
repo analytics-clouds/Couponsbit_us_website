@@ -27,7 +27,7 @@ export const FIRESTONE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 10% off qualifying purchases for a limited time.",
       "Shop tires, automotive products, and maintenance services.",
@@ -45,7 +45,7 @@ export const FIRESTONE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "New customers can get 10% off their first eligible order.",
       "Valid on qualifying Firestone purchases.",
@@ -63,7 +63,7 @@ export const FIRESTONE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Receive up to $40 off eligible auto services.",
       "Applies to qualifying maintenance and repair work.",
@@ -81,7 +81,7 @@ export const FIRESTONE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 25% off chosen Firestone tires.",
       "Pick from eligible tire models.",
@@ -99,7 +99,7 @@ export const FIRESTONE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save as much as 30% on eligible products and services.",
       "Look at selected tires and automotive essentials.",
@@ -117,7 +117,7 @@ export const FIRESTONE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Browse a broad selection of tires and car batteries.",
       "Select products built for dependable performance.",
@@ -135,7 +135,7 @@ export const FIRESTONE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Receive a complimentary battery health check.",
       "Available at participating Firestone service centers.",
@@ -153,7 +153,7 @@ export const FIRESTONE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Make an appointment at a nearby Firestone location.",
       "Choose from a range of maintenance services.",
@@ -171,7 +171,7 @@ export const FIRESTONE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Look at discounts on qualifying tire services.",
       "Save on installation and maintenance offers.",
@@ -189,7 +189,7 @@ export const FIRESTONE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save on selected Firestone services.",
       "Check seasonal offers on tires and vehicle care.",
@@ -207,7 +207,7 @@ export const FIRESTONE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Shop tires, batteries, and vehicle maintenance offers.",
       "Browse seasonal discounts on selected services.",

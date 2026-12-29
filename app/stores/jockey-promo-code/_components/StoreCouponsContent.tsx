@@ -91,7 +91,7 @@ export default function JockeyCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(38.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Refresh your wardrobe for less with the latest Jockey promo code, offering up to 40% off eligible innerwear, activewear, sleepwear, and apparel plus free shipping in Dec 2026. You can also enjoy an extra 15% off clearance styles, shop Marvel Collection T-shirts from ₹1,099, and pick up everyday essentials from ₹529. Looking for a Jockey discount code? We regularly verify working offers to help you save on comfortable clothing and daily essentials.
+                      Refresh your wardrobe for less with the latest Jockey promo code, offering up to 40% off eligible innerwear, activewear, sleepwear, and apparel plus free shipping in Jan 2027. You can also enjoy an extra 15% off clearance styles, shop Marvel Collection T-shirts from ₹1,099, and pick up everyday essentials from ₹529. Looking for a Jockey discount code? We regularly verify working offers to help you save on comfortable clothing and daily essentials.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: BRAND }}>
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -367,7 +367,7 @@ export default function JockeyCouponsContent() {
           savings: "UP TO 40% OFF",
           userType: "All Users",
           condition: "Take 40% off selected clothing and essentials.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "jockey2",
@@ -375,7 +375,7 @@ export default function JockeyCouponsContent() {
           savings: "40% OFF + FREE SHIP",
           userType: "All Users",
           condition: "Save 40% on eligible merchandise plus free standard shipping.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "jockey3",
@@ -383,7 +383,7 @@ export default function JockeyCouponsContent() {
           savings: "SAVE 25% OFF",
           userType: "All Users",
           condition: "Take 25% off eligible Jockey products.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "jockey4",
@@ -391,7 +391,7 @@ export default function JockeyCouponsContent() {
           savings: "SAVE 25% OFF",
           userType: "All Users",
           condition: "Get 25% off when your order reaches $100 or more.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "jockey5",
@@ -399,7 +399,7 @@ export default function JockeyCouponsContent() {
           savings: "SAVE 20% OFF",
           userType: "All Users",
           condition: "Receive 20% off qualifying purchases.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "jockey6",
@@ -407,7 +407,7 @@ export default function JockeyCouponsContent() {
           savings: "SAVE 15% OFF",
           userType: "All Users",
           condition: "Take 15% off eligible Jockey merchandise.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "jockey7",
@@ -415,7 +415,7 @@ export default function JockeyCouponsContent() {
           savings: "EXTRA 15% OFF",
           userType: "All Users",
           condition: "Get an extra 15% off clearance products; no minimum purchase.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "jockey8",
@@ -423,7 +423,7 @@ export default function JockeyCouponsContent() {
           savings: "FROM ₹1,099 DEAL",
           userType: "All Users",
           condition: "Buy Marvel Doctor Doom & Avengers graphic tees from ₹1,099.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "jockey9",
@@ -431,7 +431,7 @@ export default function JockeyCouponsContent() {
           savings: "KIDS COLLECTION DEAL",
           userType: "All Users",
           condition: "Boy's Super Combed Cotton Graphic Jacket starts at ₹1,399.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "jockey10",
@@ -439,7 +439,7 @@ export default function JockeyCouponsContent() {
           savings: "ESSENTIALS DEAL",
           userType: "All Users",
           condition: "Tactel Microfiber Period Panty from ₹599; 3-pack hipsters from ₹529.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "jockey11",
@@ -447,7 +447,7 @@ export default function JockeyCouponsContent() {
           savings: "COLLECTION SALE DEAL",
           userType: "All Users",
           condition: "Shop Marvel apparel, essentials, kidswear, and innerwear.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
       ].map((item, i, arr) => {
         const isLast = i === arr.length - 1;

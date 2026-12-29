@@ -4,10 +4,10 @@ import SheinCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "SHEIN Promo Code: Up to 90% Off Warehouse Sale | Dec 2026",
+    absolute: "SHEIN Promo Code: Up to 90% Off Warehouse Sale | Jan 2027",
   },
   description:
-    "Use a SHEIN Promo Code to get up to 90% off the Local Warehouse Sale and the SXY Plus Size 3-Piece Floral Swim Set for $20.99. Verified SHEIN Discount Code deals for Dec 2026.  ",
+    "Use a SHEIN Promo Code to get up to 90% off the Local Warehouse Sale and the SXY Plus Size 3-Piece Floral Swim Set for $20.99. Verified SHEIN Discount Code deals for Jan 2027.  ",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/shein-coupon-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/shein-coupon-code",
-    title: "SHEIN Promo Code: Up to 90% Off Warehouse Sale | Dec 2026",
+    title: "SHEIN Promo Code: Up to 90% Off Warehouse Sale | Jan 2027",
     description:
-      "Use a SHEIN Promo Code to get up to 90% off the Local Warehouse Sale and the SXY Plus Size 3-Piece Floral Swim Set for $20.99. Verified SHEIN Discount Code deals for Dec 2026.  ",
+      "Use a SHEIN Promo Code to get up to 90% off the Local Warehouse Sale and the SXY Plus Size 3-Piece Floral Swim Set for $20.99. Verified SHEIN Discount Code deals for Jan 2027.  ",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "SHEIN Promo Code: Up to 90% Off Warehouse Sale | Dec 2026",
+    title: "SHEIN Promo Code: Up to 90% Off Warehouse Sale | Jan 2027",
     description:
-      "Use a SHEIN Promo Code to get up to 90% off the Local Warehouse Sale and the SXY Plus Size 3-Piece Floral Swim Set for $20.99. Verified SHEIN Discount Code deals for Dec 2026.  ",
+      "Use a SHEIN Promo Code to get up to 90% off the Local Warehouse Sale and the SXY Plus Size 3-Piece Floral Swim Set for $20.99. Verified SHEIN Discount Code deals for Jan 2027.  ",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1786949026/shein-logo_nukqfb.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const sheinSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/shein-coupon-code#webpage",
       url: "https://www.couponsbit.us/stores/shein-coupon-code",
-      name: "SHEIN Promo Code: Up to 90% Off Warehouse Sale | Dec 2026",
+      name: "SHEIN Promo Code: Up to 90% Off Warehouse Sale | Jan 2027",
       description:
-        "Use a SHEIN Promo Code to get up to 90% off the Local Warehouse Sale and the SXY Plus Size 3-Piece Floral Swim Set for $20.99. Verified SHEIN Discount Code deals for Dec 2026.  ",
+        "Use a SHEIN Promo Code to get up to 90% off the Local Warehouse Sale and the SXY Plus Size 3-Piece Floral Swim Set for $20.99. Verified SHEIN Discount Code deals for Jan 2027.  ",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

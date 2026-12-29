@@ -25,7 +25,7 @@ export const SIGNALRING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Signal Ring for just $399",
       "Available in sizes 5 to 13 for a comfortable fit",
@@ -43,7 +43,7 @@ export const SIGNALRING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy up to 5 days of battery life on a single charge",
       "Built for reliable performance in daily use",
@@ -61,7 +61,7 @@ export const SIGNALRING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop the Bluetooth Signal Ring for just $399",
       "Comes with Bluetooth Low Energy connectivity",
@@ -79,7 +79,7 @@ export const SIGNALRING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Purchase the Signal Ring for $399",
       "Get a free sizing kit along with your order",
@@ -97,7 +97,7 @@ export const SIGNALRING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy 15% off on qualifying purchases across the store",
       "Apply the coupon code at checkout to claim your savings",
@@ -115,7 +115,7 @@ export const SIGNALRING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 15% off on eligible personalized gifts",
       "Enter the coupon code at checkout",
@@ -133,7 +133,7 @@ export const SIGNALRING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 10% off on eligible storewide purchases",
       "Apply the coupon code at checkout, if it is accepted",

@@ -27,7 +27,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code M at checkout to get 30% off eligible subscriptions.",
       "Lowers the cost of Gamma plans.",
@@ -45,7 +45,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code 8SJ to unlock savings on eligible products.",
       "Applies to selected items on Gamma.app.",
@@ -63,7 +63,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code E30 to get 30% off.",
       "Applies to eligible Gamma products.",
@@ -81,7 +81,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter the community code to get 30% off select items.",
       "Applies to qualifying Gamma products.",
@@ -99,7 +99,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The promotion applies to eligible Gamma App products.",
       "The bonus details depend on the current code.",
@@ -117,7 +117,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter the community code to get $20 off select items.",
       "Applies to eligible products.",
@@ -135,7 +135,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter the code to get 30% off the Gamma Pro plan.",
       "Applies to eligible Gamma Pro subscription plans.",
@@ -153,7 +153,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 26% off eligible subscription plans.",
       "Lets you choose the plan that fits your needs.",
@@ -171,7 +171,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 28% off selected annual plans.",
       "Lowers the price when you pay yearly.",
@@ -189,7 +189,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "New users get free templates after signing up.",
       "Gives you ready-made templates to start from.",
@@ -207,7 +207,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Pro Monthly Plan starts at $20.",
       "Billed monthly.",
@@ -225,7 +225,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Annual Plus Plan starts at $96.",
       "Billed yearly.",
@@ -243,7 +243,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Monthly Ultra Plan starts at $100.",
       "Billed monthly.",
@@ -261,7 +261,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Annual Pro Plan starts at $180.",
       "Billed yearly.",
@@ -279,7 +279,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Monthly Plus Plan starts at $10.",
       "Billed monthly.",
@@ -297,7 +297,7 @@ export const GAMMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Includes a free trial on eligible plans.",
       "Lets you explore features before you choose a paid plan.",

@@ -23,7 +23,7 @@ export const LATAM_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Earn 40,000 bonus miles',
       'Redeem miles for South America flights',
@@ -40,7 +40,7 @@ export const LATAM_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Departure: 08/10/26',
       'Fares starting at USD 308',
@@ -57,7 +57,7 @@ export const LATAM_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Up to 40% OFF sitewide bookings',
       'Applicable on orders above $40',
@@ -74,7 +74,7 @@ export const LATAM_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Departure: 08/21/26',
       'One-way economy booking',
@@ -91,7 +91,7 @@ export const LATAM_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Flights starting at $136',
       'Affordable vacation travel deal',
@@ -108,7 +108,7 @@ export const LATAM_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Flat 10% OFF on sitewide bookings',
       'Applicable on orders above $40',

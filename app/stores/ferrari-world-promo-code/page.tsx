@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import FerrariWorldCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Ferrari World Promo Code: Up to 25% Off Dining & More | Dec 2026";
+const TITLE = "Ferrari World Promo Code: Up to 25% Off Dining & More | Jan 2027";
 const DESCRIPTION =
-  "Use a Ferrari World promo code to save up to 25% on dining and shopping, plus enjoy the latest discount code deals with Yas Island benefits in Dec 2026.";
+  "Use a Ferrari World promo code to save up to 25% on dining and shopping, plus enjoy the latest discount code deals with Yas Island benefits in Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -68,7 +68,7 @@ const ferrariWorldSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/ferrari-world-promo-code#breadcrumb" },
     },

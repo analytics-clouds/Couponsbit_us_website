@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import UdemyCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Udemy Discount Code: Get Up to 85% OFF Courses | Dec 2026";
+const TITLE = "Udemy Discount Code: Get Up to 85% OFF Courses | Jan 2027";
 const DESCRIPTION =
-  "Get the latest Udemy Discount Code and Udemy Promo Code for December 2026. Save up to 85% OFF online courses or enjoy 100% FREE select courses.";
+  "Get the latest Udemy Discount Code and Udemy Promo Code for January 2027. Save up to 85% OFF online courses or enjoy 100% FREE select courses.";
 
 export const metadata: Metadata = {
   title: {
@@ -73,7 +73,7 @@ const udemySchema = {
       description: DESCRIPTION,
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       about: { "@type": "Brand", name: "Udemy" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       inLanguage: "en-US",
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/udemy-discount-code#breadcrumb" },
     },

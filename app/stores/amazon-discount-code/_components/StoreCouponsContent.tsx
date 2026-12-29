@@ -174,7 +174,7 @@ export default function AmazonCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Unlock bigger savings with an Amazon Promo Code featuring up to 70% off eligible COOLNUT Power Banks using code OOL and 50% off selected products with verified offers. You can also save 30% on the Lenovo Yoga laptop and $10 off eligible Prime orders. Our regularly updated deals for Dec 2026 include the latest working Amazon Discount Code offers, helping you save across electronics, books, fashion, and everyday essentials.
+                      Unlock bigger savings with an Amazon Promo Code featuring up to 70% off eligible COOLNUT Power Banks using code OOL and 50% off selected products with verified offers. You can also save 30% on the Lenovo Yoga laptop and $10 off eligible Prime orders. Our regularly updated deals for Jan 2027 include the latest working Amazon Discount Code offers, helping you save across electronics, books, fashion, and everyday essentials.
                     </p>
                     <a
                       href="https://www.amazon.com?&linkCode=ll2&tag=analytics0922-20&linkId=9a29e2639a93ee0a01cbc9eb8d14bdf1&language=en_US&ref_=as_li_ss_tl"

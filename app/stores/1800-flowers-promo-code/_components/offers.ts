@@ -23,7 +23,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible arrangements and gifts only.",
       "The featured items change each week.",
@@ -41,7 +41,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A seasonal bouquet with an approachable starting price.",
       "The starting price may apply to the base size, so check the options.",
@@ -59,7 +59,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A large indoor plant for a home or office.",
       "Offered for a limited time.",
@@ -77,7 +77,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible berry gift options.",
       "A sweet gift for birthdays, anniversaries, and other occasions.",
@@ -95,7 +95,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A colorful mix of roses.",
       "The lower price may apply to a specific size or option.",
@@ -113,7 +113,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to select flower purchases.",
       "Check the terms to see which bouquets qualify and whether a minimum applies.",
@@ -131,7 +131,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A bright, spring-themed arrangement.",
       "Offered as a featured bouquet, so availability may be limited.",
@@ -149,7 +149,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select baskets only.",
       "Browse eligible gift basket collections.",
@@ -167,7 +167,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A colorful mix of tulips.",
       "A fit for birthdays and other celebrations.",
@@ -185,7 +185,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Add your own photos to eligible products.",
       "The discount amount depends on the item.",
@@ -203,7 +203,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse select items at low starting prices.",
       "Find gifts for a range of celebrations.",
@@ -221,7 +221,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Select spa-themed gift baskets are available at the starting price.",
       "Contents vary by basket.",
@@ -239,7 +239,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse collections for a range of occasions.",
       "Find themed sets for birthdays, holidays, and more.",
@@ -257,7 +257,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Options for different ages.",
       "Choose from flowers, treats, and personalized items.",
@@ -275,7 +275,7 @@ export const FLOWERS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A floral arrangement meant to express condolences.",
       "Check size options, since the starting price may apply to the smallest one.",

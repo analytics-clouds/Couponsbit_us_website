@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import CarharttCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Carhartt Promo Code: Free Shipping + 15% Off on Workwear | Dec 2026";
+const TITLE = "Carhartt Promo Code: Free Shipping + 15% Off on Workwear | Jan 2027";
 const DESCRIPTION =
-  "Use the latest Carhartt promo code and Carhartt discount code to save up to 15% plus get free shipping on $125+ orders. Verified deals, Dec 2026.";
+  "Use the latest Carhartt promo code and Carhartt discount code to save up to 15% plus get free shipping on $125+ orders. Verified deals, Jan 2027.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -49,7 +49,7 @@ const carharttSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-16",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/carhartt-promo-code#breadcrumb" },

@@ -4,10 +4,10 @@ import NikeCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Nike Promo Code: Save 60% Off on Leggings | Dec 2026",
+    absolute: "Nike Promo Code: Save 60% Off on Leggings | Jan 2027",
   },
   description:
-    "Grab a Nike Promo Code with 60% off Nike One Women’s High-Rise Leggings and 29% off Sportswear Women’s Track Shorts. Verified deals for Dec 2026.",
+    "Grab a Nike Promo Code with 60% off Nike One Women’s High-Rise Leggings and 29% off Sportswear Women’s Track Shorts. Verified deals for Jan 2027.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/nike-discount-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/nike-discount-code",
-    title: "Nike Promo Code: Save 60% Off on Leggings | Dec 2026",
+    title: "Nike Promo Code: Save 60% Off on Leggings | Jan 2027",
     description:
-      "Grab a Nike Promo Code with 60% off Nike One Women’s High-Rise Leggings and 29% off Sportswear Women’s Track Shorts. Verified deals for Dec 2026.",
+      "Grab a Nike Promo Code with 60% off Nike One Women’s High-Rise Leggings and 29% off Sportswear Women’s Track Shorts. Verified deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Nike Promo Code: Save 60% Off on Leggings | Dec 2026",
+    title: "Nike Promo Code: Save 60% Off on Leggings | Jan 2027",
     description:
-      "Grab a Nike Promo Code with 60% off Nike One Women’s High-Rise Leggings and 29% off Sportswear Women’s Track Shorts. Verified deals for Dec 2026.",
+      "Grab a Nike Promo Code with 60% off Nike One Women’s High-Rise Leggings and 29% off Sportswear Women’s Track Shorts. Verified deals for Jan 2027.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787050069/nike-logo_loaadj.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const nikeSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/nike-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/nike-discount-code",
-      name: "Nike Promo Code: Save 60% Off on Leggings | Dec 2026",
+      name: "Nike Promo Code: Save 60% Off on Leggings | Jan 2027",
       description:
-        "Grab a Nike Promo Code with 60% off Nike One Women’s High-Rise Leggings and 29% off Sportswear Women’s Track Shorts. Verified deals for Dec 2026.",
+        "Grab a Nike Promo Code with 60% off Nike One Women’s High-Rise Leggings and 29% off Sportswear Women’s Track Shorts. Verified deals for Jan 2027.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/nike-discount-code#breadcrumb" },
     },

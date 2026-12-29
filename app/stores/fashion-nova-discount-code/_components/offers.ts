@@ -23,7 +23,7 @@ export const FASHION_NOVA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy one item and get a second one free on eligible jeans, dresses, jumpsuits, rompers, and matching sets.",
       "Mix and match across the styles included in the promotion.",
@@ -41,7 +41,7 @@ export const FASHION_NOVA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 80%, with the price dropping from $39.99 to $1.98.",
       "Includes the stylish two-piece beaded triangle bikini set.",
@@ -59,7 +59,7 @@ export const FASHION_NOVA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get this chemise for just $4.48 instead of $22.99.",
       "A huge markdown on select sleepwear.",
@@ -77,7 +77,7 @@ export const FASHION_NOVA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Indigo Luxe Hoop Earrings for just $2.98.",
       "The original price was $9.99.",
@@ -95,7 +95,7 @@ export const FASHION_NOVA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get this sweater dress for just $9.98 instead of $39.99.",
       "A great pick for casual and seasonal outfits.",
@@ -113,7 +113,7 @@ export const FASHION_NOVA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the set for just $5.98, down from $19.99.",
       "Made for comfortable everyday lounging.",
@@ -131,7 +131,7 @@ export const FASHION_NOVA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop marked-down fashion in multiple categories.",
       "Eligible products are available for a limited time.",
@@ -149,7 +149,7 @@ export const FASHION_NOVA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save between 60% and 80% on select clothing.",
       "Covers a wide range of women’s fashion.",
@@ -167,7 +167,7 @@ export const FASHION_NOVA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Track Star Sunglasses for just $2.98.",
       "The original price was $6.99.",
@@ -185,7 +185,7 @@ export const FASHION_NOVA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Vienna Denim Jorts for $20.99 instead of $29.99.",
       "A great match for casual summer outfits.",
@@ -203,7 +203,7 @@ export const FASHION_NOVA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get it for $48.99, down from $69.99.",
       "Features a stylish peplum denim design.",
@@ -221,7 +221,7 @@ export const FASHION_NOVA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Nikia Heeled Sandals for $30.99 instead of $44.99.",
       "Works for both casual and dressy outfits.",
@@ -239,7 +239,7 @@ export const FASHION_NOVA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the San Diego Sculpting Stretch Flare Jeans for just $18.00.",
       "The original price was $34.99.",

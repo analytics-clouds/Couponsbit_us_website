@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import PelagoCouponsContent from "./_components/StoreCouponsContent";
 import { PELAGO_COUPONS } from "./_components/offers";
 
-const TITLE = "Pelago Promo Code: Up to 52% Off Attraction Passes | Dec 2026";
+const TITLE = "Pelago Promo Code: Up to 52% Off Attraction Passes | Jan 2027";
 const DESCRIPTION =
-  "Use a Pelago promo code to save 10% in the app and enjoy the latest discount code deals, including up to 52% off the Singapore Attraction Pass in Dec 2026.";
+  "Use a Pelago promo code to save 10% in the app and enjoy the latest discount code deals, including up to 52% off the Singapore Attraction Pass in Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -82,7 +82,7 @@ const pelagoSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/pelago-promo-code#breadcrumb" },
     },

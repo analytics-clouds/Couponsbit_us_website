@@ -25,7 +25,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "OFF",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 45% and get the AirStyle Pro for just $219.99.",
       "Create smooth, full-bodied, professional-looking hairstyles at home.",
@@ -44,7 +44,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "SAVE",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 31% on the T3 Professional Grooming Trimmer.",
       "The precision T-Blade gives you clean fades and sharp lines.",
@@ -62,7 +62,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the R20 TangleX for just $159.99.",
       "Made to cut down on hair tangles while you clean.",
@@ -80,7 +80,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the complete 8-in-1 styling kit for $309.99.",
       "Create many different hairstyles with one versatile tool.",
@@ -99,7 +99,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 18% on the L60 Ultra PE Robot Vacuum.",
       "Powerful 30,000Pa suction helps pick up dirt and debris.",
@@ -118,7 +118,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 15% on the L60 Pro Ultra Robot Vacuum.",
       "Hot-water mopping helps tackle stubborn dirt and grease.",
@@ -136,7 +136,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $1,699.",
       "Has a premium 24-inch built-in stainless steel design.",
@@ -154,7 +154,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices begin at $1,699.99.",
       "Built for complete hands-free home cleaning.",
@@ -173,7 +173,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 17% and get the mask for $249.99.",
       "Enjoy professional LED skincare treatments at home.",
@@ -192,7 +192,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 10% off your first qualifying order.",
       "Sign up to unlock your welcome savings.",
@@ -211,7 +211,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 25% on eligible products.",
       "Shop qualifying robot vacuums, appliances, and personal care products.",
@@ -230,7 +230,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Eligible products qualify for extra savings.",
       "Save on popular home cleaning and lifestyle devices.",
@@ -249,7 +249,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The discount applies to qualifying purchases.",
       "Save on robot vacuums, hair tools, and more.",
@@ -268,7 +268,7 @@ export const DREAME_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Eligible orders qualify for instant savings.",
       "Shop the latest Dreametech products at a lower price.",

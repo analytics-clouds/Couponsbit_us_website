@@ -23,7 +23,7 @@ export const POSTMATES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying menu items only.",
       "The offer depends on the restaurant being available at your address.",
@@ -41,7 +41,7 @@ export const POSTMATES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying dessert orders.",
       "Browse the menu for sweet options.",
@@ -59,7 +59,7 @@ export const POSTMATES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A small discount on qualifying orders.",
       "Applies to select menu items.",
@@ -77,7 +77,7 @@ export const POSTMATES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to participating pizza restaurants.",
       "Check whether a minimum order amount is required.",
@@ -95,7 +95,7 @@ export const POSTMATES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying menu items.",
       "Check whether a minimum order amount is required.",
@@ -113,7 +113,7 @@ export const POSTMATES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A set price on one menu item.",
       "Check which restaurant offers it and whether it's available near you.",
@@ -131,7 +131,7 @@ export const POSTMATES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers vary by day and by restaurant.",
       "Explore options from participating restaurants.",
@@ -149,7 +149,7 @@ export const POSTMATES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible items from participating restaurants.",
       "Browse the available morning menus.",
@@ -167,7 +167,7 @@ export const POSTMATES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices apply to eligible items only.",
       "Look for everyday essentials at lower prices.",
@@ -185,7 +185,7 @@ export const POSTMATES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Your order must go over $30.",
       "Check which menu items qualify for the free item.",
@@ -203,7 +203,7 @@ export const POSTMATES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Unlimited Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Requires an active Unlimited membership.",
       "Orders may need to meet a minimum amount.",
@@ -221,7 +221,7 @@ export const POSTMATES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Your order must go over $15.",
       "Service fees and taxes may still apply.",

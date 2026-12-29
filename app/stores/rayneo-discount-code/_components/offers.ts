@@ -23,7 +23,7 @@ export const RAYNEO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Up to $70 off, depending on the product.",
       "Products: Eligible RayNeo Air Series devices.",
@@ -41,7 +41,7 @@ export const RAYNEO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: Starting from $299.",
       "Product: RayNeo Air 4 Pro AR glasses.",
@@ -59,7 +59,7 @@ export const RAYNEO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: $130 off.",
       "Product: RayNeo X3 Pro AI smart glasses.",
@@ -77,7 +77,7 @@ export const RAYNEO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: $70 off the bundle.",
       "What's included: RayNeo Air 3s glasses and an HDMI adapter.",
@@ -95,7 +95,7 @@ export const RAYNEO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: $70 off the bundle.",
       "What's included: RayNeo Air 3s glasses and the Pocket TV.",
@@ -113,7 +113,7 @@ export const RAYNEO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: Starting from $254.15.",
       "Product: RayNeo Air 4 Pro AR glasses.",
@@ -131,7 +131,7 @@ export const RAYNEO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $1,169.",
       "Product: RayNeo X3 Pro AI smart glasses.",
@@ -149,7 +149,7 @@ export const RAYNEO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $89.",
       "Product: RayNeo JoyDock, an accessory for gaming with compatible devices.",
@@ -167,7 +167,7 @@ export const RAYNEO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Up to 30% off eligible purchases.",
       "Products: Smart glasses and accessories.",
@@ -185,7 +185,7 @@ export const RAYNEO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Up to 20% off eligible storewide purchases.",
       "Products: Smart glasses, accessories, and entertainment devices.",
@@ -203,7 +203,7 @@ export const RAYNEO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Discounts on selected AR glasses and entertainment products.",
       "Products: Selected bundles and wearable devices.",
@@ -221,7 +221,7 @@ export const RAYNEO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Discounts on selected RayNeo wearable products.",
       "Products: Featured devices across the RayNeo range.",

@@ -120,7 +120,7 @@ export default function RedWeekCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(18.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Plan your next getaway for less with the latest RedWeek promo code offers this Dec 2026. Browse verified timeshare rentals from just $42 per night, including stays at Club Wyndham Ocean Walk, Marriott's Aruba Surf Club, Marriott's Maui Ocean Club, and Marriott's Ko Olina Beach Club. Whether you're visiting Hawaii, Aruba, California, or Florida, you'll find thousands of owner-listed vacation rentals at competitive nightly rates. Looking for a RedWeek discount code? We regularly update the latest travel deals to help you save on resort stays and family vacations.
+                      Plan your next getaway for less with the latest RedWeek promo code offers this Jan 2027. Browse verified timeshare rentals from just $42 per night, including stays at Club Wyndham Ocean Walk, Marriott's Aruba Surf Club, Marriott's Maui Ocean Club, and Marriott's Ko Olina Beach Club. Whether you're visiting Hawaii, Aruba, California, or Florida, you'll find thousands of owner-listed vacation rentals at competitive nightly rates. Looking for a RedWeek discount code? We regularly update the latest travel deals to help you save on resort stays and family vacations.
                     </p>
                     <a
                       href={STORE_URL}

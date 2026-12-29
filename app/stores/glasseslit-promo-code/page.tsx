@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import GlasseslitCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "GlassesLit Promo Code: Save 43% on Eyeglasses | Dec 2026";
+const TITLE = "GlassesLit Promo Code: Save 43% on Eyeglasses | Jan 2027";
 const DESCRIPTION =
-  "Use a GlassesLit promo code to save 43% on spring hinge eyeglasses or enjoy BOGO 50% off. Find the latest GlassesLit discount code deals in Dec 2026.";
+  "Use a GlassesLit promo code to save 43% on spring hinge eyeglasses or enjoy BOGO 50% off. Find the latest GlassesLit discount code deals in Jan 2027.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -47,7 +47,7 @@ const glasseslitSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-29",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/glasseslit-promo-code#breadcrumb" },

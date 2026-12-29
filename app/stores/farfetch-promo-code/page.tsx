@@ -4,10 +4,10 @@ import FarfetchCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Farfetch Promo Code: Up to 75% Off Luxury Styles | Dec 2026",
+    absolute: "Farfetch Promo Code: Up to 75% Off Luxury Styles | Jan 2027",
   },
   description:
-    "Save with Farfetch Promo Code: 75% off TechnoMarine watches and women’s accessories from $75. Get a verified Farfetch Discount Code Dec 2026.",
+    "Save with Farfetch Promo Code: 75% off TechnoMarine watches and women’s accessories from $75. Get a verified Farfetch Discount Code Jan 2027.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/farfetch-promo-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/farfetch-promo-code",
-    title: "Farfetch Promo Code: Up to 75% Off Luxury Styles | Dec 2026",
+    title: "Farfetch Promo Code: Up to 75% Off Luxury Styles | Jan 2027",
     description:
-      "Save with Farfetch Promo Code: 75% off TechnoMarine watches and women’s accessories from $75. Get a verified Farfetch Discount Code Dec 2026.",
+      "Save with Farfetch Promo Code: 75% off TechnoMarine watches and women’s accessories from $75. Get a verified Farfetch Discount Code Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Farfetch Promo Code: Up to 75% Off Luxury Styles | Dec 2026",
+    title: "Farfetch Promo Code: Up to 75% Off Luxury Styles | Jan 2027",
     description:
-      "Save with Farfetch Promo Code: 75% off TechnoMarine watches and women’s accessories from $75. Get a verified Farfetch Discount Code Dec 2026.",
+      "Save with Farfetch Promo Code: 75% off TechnoMarine watches and women’s accessories from $75. Get a verified Farfetch Discount Code Jan 2027.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1788951742/farfetch-logo_c4ik3i.webp"],
     site: "@couponsbit",
   },
@@ -66,12 +66,12 @@ const farfetchSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/farfetch-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/farfetch-promo-code",
-      name: "Farfetch Promo Code: Up to 75% Off Luxury Styles | Dec 2026",
+      name: "Farfetch Promo Code: Up to 75% Off Luxury Styles | Jan 2027",
       description:
-        "Save with Farfetch Promo Code: 75% off TechnoMarine watches and women’s accessories from $75. Get a verified Farfetch Discount Code Dec 2026.",
+        "Save with Farfetch Promo Code: 75% off TechnoMarine watches and women’s accessories from $75. Get a verified Farfetch Discount Code Jan 2027.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/farfetch-promo-code#breadcrumb" },
     },

@@ -23,7 +23,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 40% on qualifying Lumibricks products.",
       "Includes sets inspired by cities, vehicles, and architecture.",
@@ -41,7 +41,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 35% on eligible building set collections.",
       "Includes models made for display and play.",
@@ -59,7 +59,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 30% off selected building sets.",
       "Includes themed models with detailed designs and lighting.",
@@ -77,7 +77,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 15% on selected products across the store.",
       "Includes building kits for a range of skill levels.",
@@ -95,7 +95,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 12% on eligible building sets across the store.",
       "Includes detailed kits for collectors and hobbyists.",
@@ -113,7 +113,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 20% on eligible products.",
       "Includes sets inspired by cities, vehicles, and everyday life.",
@@ -131,7 +131,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The set starts at $169.99.",
       "Features USB-powered modular lighting.",
@@ -149,7 +149,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The set starts at $159.99.",
       "Includes detailed interiors with interactive mini scenes.",
@@ -167,7 +167,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The set starts at $109.99.",
       "Includes detailed interiors, vehicles, and futuristic designs.",
@@ -185,7 +185,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The set starts at $129.99.",
       "Includes lighting effects and street details.",
@@ -203,7 +203,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The set starts at $119.99.",
       "Belongs to the latest Lumibricks new arrivals collection.",
@@ -221,7 +221,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The set starts at $74.99.",
       "Draws on street basketball culture and urban design.",
@@ -239,7 +239,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The set starts at $89.99.",
       "Includes interiors with café-inspired décor.",
@@ -257,7 +257,7 @@ export const LUMIBRICK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The set starts at $56.99.",
       "Features touch-adjustable lighting.",

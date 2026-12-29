@@ -25,7 +25,7 @@ export const OUTLN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 20% off selected coffee machines as part of the Christmas promotion.",
       "Browse portable espresso makers built for easy coffee preparation.",
@@ -44,7 +44,7 @@ export const OUTLN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save up to 29% on selected OutIn gift sets.",
       "Pick up the Grind & Brew Gift Set for $297.49, a 26% savings.",
@@ -63,7 +63,7 @@ export const OUTLN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 15% off selected accessories during the holiday promotion.",
       "Order the OutIn Mino Basket Plus for $35.99 and save 20%.",
@@ -82,7 +82,7 @@ export const OUTLN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Buy the Nano 2 Festive Gift Set for $212.49.",
       "Keep 21% in your pocket compared with the regular price.",
@@ -101,7 +101,7 @@ export const OUTLN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Pay $224.99 for the Mino Traveler Gift Set.",
       "Get 29% off its regular price.",
@@ -120,7 +120,7 @@ export const OUTLN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Military",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Active-duty service members who qualify can save 20%.",
       "The program also covers veterans and reservists.",
@@ -139,7 +139,7 @@ export const OUTLN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Healthcare",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save 20% by using the medical discount program.",
       "The offer is intended for people in the medical community.",
@@ -158,7 +158,7 @@ export const OUTLN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Complete student verification to qualify for the 15% discount.",
       "Sign up with your student email address and country.",

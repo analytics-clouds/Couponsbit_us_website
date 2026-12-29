@@ -161,7 +161,7 @@ export default function RemitlyCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(5.1k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
-                      Remitly Promo Code users can reduce international transfer costs with offers like $30 off eligible transfers and zero fees on the first 5 transfers. Send money abroad while exploring savings codes such as $25 off first transfers and $20 discounts for qualifying customers. These verified deals are working in Dec 2026 and help users compare transfer promotions before sending payments. Remitly Discount Code options provide valuable savings for new customers, with clear terms on eligibility, fees, and exchange rates to review before completing each transaction.
+                      Remitly Promo Code users can reduce international transfer costs with offers like $30 off eligible transfers and zero fees on the first 5 transfers. Send money abroad while exploring savings codes such as $25 off first transfers and $20 discounts for qualifying customers. These verified deals are working in Jan 2027 and help users compare transfer promotions before sending payments. Remitly Discount Code options provide valuable savings for new customers, with clear terms on eligibility, fees, and exchange rates to review before completing each transaction.
                     </p>
                     <a
                       href={STORE_URL}

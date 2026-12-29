@@ -25,7 +25,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take up to 60% off selected ANTA items during the holiday event.",
       "Browse basketball, running, and lifestyle shoes, plus apparel.",
@@ -44,7 +44,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save as much as 50% on selected basketball styles.",
       "Check out signature collections in ANTA's basketball range.",
@@ -63,7 +63,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get up to half off selected lifestyle styles.",
       "Pick casual shoes made for all-day comfort.",
@@ -82,7 +82,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Keep up to 55% in your pocket on selected running shoes.",
       "Shop collections for both training and marathon running.",
@@ -101,7 +101,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save up to 60% on selected clothing.",
       "Shop T-shirts, hoodies, jackets, pants, and shorts.",
@@ -120,7 +120,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Spend $150 or more to receive an additional 15% off.",
       "Put shoes, clothing, and accessories in the same order.",
@@ -139,7 +139,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Receive another 20% off when you spend at least $250.",
       "Fill your cart from different ANTA collections.",
@@ -158,7 +158,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Spend $350 or more to save an additional 25%.",
       "Combine footwear, apparel, and accessories at checkout.",
@@ -177,7 +177,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Pay $108, down from $120.",
       "That's 10% off this training runner.",
@@ -196,7 +196,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get your pair for $108.",
       "Save 10% compared with the $120 regular price.",
@@ -215,7 +215,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       'Order the KAIBRID "Spades" for $150.',
       "Wear a signature model developed with Irving.",
@@ -234,7 +234,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Buy a pair for $120.",
       "Pick from two color options.",
@@ -253,7 +253,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get the KAI 2 Mules for $135.",
       "Choose between two stylish colors.",
@@ -272,7 +272,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 30% off the KAI 2 SPEED.",
       "Pay $77 instead of $110.",
@@ -291,7 +291,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save 40% on the KAI 2 TEAM.",
       "Get a pair for $60, reduced from $100.",
@@ -310,7 +310,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Receive 45% off the regular price.",
       "Pay $68.75 rather than $125.",
@@ -329,7 +329,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 20% off this model.",
       "Buy it for $108, regularly $135.",
@@ -348,7 +348,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Enjoy a 20% markdown.",
       "Pay $120 instead of the usual $150.",
@@ -367,7 +367,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       'Take 20% off the KAI 3 "432HZ."',
       "Order it for $108, down from $135.",
@@ -386,7 +386,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save 10% on this signature basketball shoe.",
       "Pay $121.50 instead of $135.",
@@ -405,7 +405,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get a pair for $98, marked down from $140.",
       "Shop Klay Thompson's signature shoe line for less.",
@@ -424,7 +424,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Buy the KAI Sweat Hoodie for $110.",
       "Pick one of two colors.",
@@ -443,7 +443,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Order the jacket for $300.",
       "Choose from three color options.",
@@ -462,7 +462,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Pick it up for $125.",
       "Select either of two colors.",
@@ -481,7 +481,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get a pair for $70.",
       "Choose from two colorways.",
@@ -500,7 +500,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 20% off the tee.",
       "Pay $60 instead of $75.",
@@ -519,7 +519,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Buy the tank for $50.",
       "Choose between two color options.",
@@ -538,7 +538,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save 40% on a pair.",
       "Pay $30, regularly $50.",
@@ -557,7 +557,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 40% off the track top.",
       "Buy it for $66 instead of $110.",
@@ -576,7 +576,7 @@ export const ANTA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 50% off the KAI Woven Jacket.",
       "Pay $35, down from $70.",

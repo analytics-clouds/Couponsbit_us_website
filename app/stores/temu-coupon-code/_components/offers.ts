@@ -23,7 +23,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get stylish casual footwear at a lower price with this limited-time deal.",
       "Pick from versatile shoe options made for daily wear.",
@@ -41,7 +41,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Upgrade your bedroom with a marked-down memory foam mattress.",
       "Enjoy comfort-focused features thanks to the gel foam construction.",
@@ -59,7 +59,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 68% on a powerful vacuum made for car cleaning.",
       "Strong 6000PA suction picks up dirt and debris.",
@@ -77,7 +77,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get discounts on eligible items across many product categories.",
       "Enjoy free shipping on select Temu deals.",
@@ -95,7 +95,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on Halloween decorations with this limited-time seasonal deal.",
       "Add spooky wall décor to your home.",
@@ -113,7 +113,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 57% on a portable projector with 1280×720 native resolution.",
       "Build a home entertainment setup with this compact device.",
@@ -131,7 +131,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get discounts on eligible beauty items across categories.",
       "Shop skincare, cosmetics, and personal care for less.",
@@ -149,7 +149,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 15% when your qualifying order reaches the minimum.",
       "Shop multiple products and lower your checkout total.",
@@ -167,7 +167,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find affordable toys and games for different age groups.",
       "Explore a large selection of fun products at low prices.",
@@ -185,7 +185,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 51% on this compact sewing machine deal.",
       "Comes with assorted colored thread rolls.",
@@ -203,7 +203,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 20% off a qualifying first order as a new customer.",
       "Shop a variety of products across Temu categories.",
@@ -221,7 +221,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save across select categories with current Temu promotions.",
       "Review qualifying items before you complete your purchase.",
@@ -239,7 +239,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find discounts across multiple shopping categories.",
       "Shop products at competitive promotional prices.",
@@ -257,7 +257,7 @@ export const TEMU_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse current deals across different product collections.",
       "Save on select items during limited-time campaigns.",

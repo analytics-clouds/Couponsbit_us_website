@@ -4,10 +4,10 @@ import ObsbotCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "OBSBOT Promo Code: Tiny 2 Lite From $129 | Dec 2026",
+    absolute: "OBSBOT Promo Code: Tiny 2 Lite From $129 | Jan 2027",
   },
   description:
-    "OBSBOT Promo Code and OBSBOT Discount Code feature Tiny 2 Lite from $129 plus Tail Air 4K from $499. Get verified Dec 2026 deals now.",
+    "OBSBOT Promo Code and OBSBOT Discount Code feature Tiny 2 Lite from $129 plus Tail Air 4K from $499. Get verified Jan 2027 deals now.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/obsbot-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/obsbot-discount-code",
-    title: "OBSBOT Promo Code: Tiny 2 Lite From $129 | Dec 2026",
+    title: "OBSBOT Promo Code: Tiny 2 Lite From $129 | Jan 2027",
     description:
-      "OBSBOT Promo Code and OBSBOT Discount Code feature Tiny 2 Lite from $129 plus Tail Air 4K from $499. Get verified Dec 2026 deals now.",
+      "OBSBOT Promo Code and OBSBOT Discount Code feature Tiny 2 Lite from $129 plus Tail Air 4K from $499. Get verified Jan 2027 deals now.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB"],
@@ -39,9 +39,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "OBSBOT Promo Code: Tiny 2 Lite From $129 | Dec 2026",
+    title: "OBSBOT Promo Code: Tiny 2 Lite From $129 | Jan 2027",
     description:
-      "OBSBOT Promo Code and OBSBOT Discount Code feature Tiny 2 Lite from $129 plus Tail Air 4K from $499. Get verified Dec 2026 deals now.",
+      "OBSBOT Promo Code and OBSBOT Discount Code feature Tiny 2 Lite from $129 plus Tail Air 4K from $499. Get verified Jan 2027 deals now.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1782373659/obsbot-coupon-code_rs8fff.jpg"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const obsbotSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/obsbot-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/obsbot-discount-code",
-      name: "OBSBOT Promo Code: Tiny 2 Lite From $129 | Dec 2026",
+      name: "OBSBOT Promo Code: Tiny 2 Lite From $129 | Jan 2027",
       description:
-        "OBSBOT Promo Code and OBSBOT Discount Code feature Tiny 2 Lite from $129 plus Tail Air 4K from $499. Get verified Dec 2026 deals now.",
+        "OBSBOT Promo Code and OBSBOT Discount Code feature Tiny 2 Lite from $129 plus Tail Air 4K from $499. Get verified Jan 2027 deals now.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

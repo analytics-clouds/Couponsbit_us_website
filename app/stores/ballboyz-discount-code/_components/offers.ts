@@ -25,7 +25,7 @@ export const BALLBOYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $60 on the Full Body Acne Gameplan.",
       "Comes with products for both face and body acne care.",
@@ -44,7 +44,7 @@ export const BALLBOYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 50% on the BOYZ Face Acne Gameplan.",
       "Comes with a full facial acne care routine.",
@@ -63,7 +63,7 @@ export const BALLBOYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 40% on select acne care products.",
       "Stock up on skincare basics for the summer.",
@@ -82,7 +82,7 @@ export const BALLBOYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $40 off the BallBoyz Pimple Pack.",
       "Packs several products into one skincare bundle.",
@@ -101,7 +101,7 @@ export const BALLBOYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the Face Acne Gameplan for just $69.99.",
       "Comes with products for a full facial skincare routine.",
@@ -120,7 +120,7 @@ export const BALLBOYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save an extra 20% when you build your own bundle.",
       "Mix and match your favorite BallBoyz products.",
@@ -139,7 +139,7 @@ export const BALLBOYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Deep cleans your skin with activated charcoal.",
       "Helps clear away dirt, oil, and everyday buildup.",
@@ -158,7 +158,7 @@ export const BALLBOYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Helps cleanse skin that is prone to body acne.",
       "Exfoliates and clears away buildup on your skin.",

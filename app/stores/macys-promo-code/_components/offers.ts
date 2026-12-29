@@ -23,7 +23,7 @@ export const MACYS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 15% to 60% off select home products.",
       "Shop furniture, décor, bedding, and more at lower prices.",
@@ -41,7 +41,7 @@ export const MACYS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 40% to 60% on participating products.",
       "Explore limited-time offers on popular brands.",
@@ -59,7 +59,7 @@ export const MACYS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 50% off eligible sale essentials.",
       "Pick up everyday favorites at lower prices.",
@@ -77,7 +77,7 @@ export const MACYS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take an extra 10% to 30% off select departments.",
       "Save more on qualifying purchases throughout the sale.",
@@ -95,7 +95,7 @@ export const MACYS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 75% on select jewelry during the Diamond Sale.",
       "Browse rings, necklaces, earrings, and more.",
@@ -113,7 +113,7 @@ export const MACYS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 40% on eligible shoe styles.",
       "Shop footwear for women, men, and kids.",
@@ -131,7 +131,7 @@ export const MACYS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 60% on select bedding products.",
       "Shop comforters, sheets, pillows, and more.",
@@ -149,7 +149,7 @@ export const MACYS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $20 off qualifying orders of $100 or more.",
       "Boost your savings on bigger purchases.",

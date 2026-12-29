@@ -23,7 +23,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 20% off on eligible Halara products across the store.",
       "Apply the promo code at checkout to claim your savings.",
@@ -41,7 +41,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a discount on eligible Halara styles.",
       "Apply the code at checkout to bring down your order total.",
@@ -59,7 +59,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on eligible storewide Halara purchases.",
       "Use the discount code before you complete your checkout.",
@@ -77,7 +77,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a coupon bundle when you shop through the Halara app.",
       "Enjoy free shipping with this new user offer.",
@@ -95,7 +95,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop fashion pieces with savings of up to 80%.",
       "Find deals across selected Halara clothing collections.",
@@ -113,7 +113,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on stylish skirt and skort designs.",
       "Shop comfortable pieces from the Halara collection.",
@@ -131,7 +131,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop plus-size tops at discounted prices.",
       "Find comfortable fashion options for less.",
@@ -149,7 +149,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on eligible Halara clothing collections.",
       "Get a free tote bag with the qualifying promotion.",
@@ -167,7 +167,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop cargo pants at reduced promotional prices.",
       "Explore comfortable styles made for everyday outfits.",
@@ -185,7 +185,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop fashionable dresses at discounted prices.",
       "Discover different styles for casual and active looks.",
@@ -203,7 +203,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop popular Halara products at reduced prices.",
       "Find customer-favourite styles across categories.",
@@ -221,7 +221,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Explore top-selling Halara products with big savings.",
       "Shop popular clothing styles at lower prices.",
@@ -239,7 +239,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop leggings, pants, and other bottoms at reduced prices.",
       "Discover comfortable options for daily wear.",
@@ -257,7 +257,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save when your purchase reaches the required order value.",
       "Valid on qualifying Halara items.",
@@ -275,7 +275,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a discount on qualifying higher-value orders.",
       "Shop multiple styles while saving on your total.",
@@ -293,7 +293,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Add three qualifying items and pay for only two.",
       "Shop selected styles with extra value.",
@@ -311,7 +311,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Choose from the eligible items in the promotion.",
       "Save compared to buying the pieces separately.",
@@ -329,7 +329,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pick from the qualifying styles in the offer.",
       "Enjoy a bundle price on two fashion pieces.",
@@ -347,7 +347,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get comfortable denim-style leggings at a special price.",
       "Enjoy a high-waisted design with crossover pocket details.",
@@ -365,7 +365,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy one qualifying product and get another at no extra cost.",
       "Shop selected styles with extra savings.",
@@ -383,7 +383,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse new dresses, leggings, tops, skirts, and joggers.",
       "Discover fresh activewear styles from the collection.",
@@ -401,7 +401,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save compared to the original price of $49.95.",
       "Shop leggings with a high-waisted crossover design.",
@@ -419,7 +419,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the leggings at a reduced promotional price.",
       "Enjoy a 2-in-1 design that combines leggings with skirt details.",
@@ -437,7 +437,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save compared to the original price of $39.95.",
       "Shop a stylish faux leather skirt design.",
@@ -455,7 +455,7 @@ export const HALARA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a stylish yoga top at a reduced price.",
       "Enjoy the double strap and twisted back design.",

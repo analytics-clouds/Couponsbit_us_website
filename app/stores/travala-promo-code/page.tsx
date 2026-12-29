@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import TravalaContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Travala Promo Code: Up to 65% Off on Flights | Dec 2026";
+const TITLE = "Travala Promo Code: Up to 65% Off on Flights | Jan 2027";
 const DESCRIPTION =
-  "Use a Travala promo code to save up to 65% on flights and explore the latest discount code deals, including hotels up to 55% off in Dec 2026.";
+  "Use a Travala promo code to save up to 65% on flights and explore the latest discount code deals, including hotels up to 55% off in Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -67,7 +67,7 @@ const travalaSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/travala-promo-code#breadcrumb" },
     },

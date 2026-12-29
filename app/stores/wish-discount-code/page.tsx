@@ -2,8 +2,8 @@
 import { Suspense } from "react";
 import WishCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Wish Promo Code: Save Up to 67% on Trending Products | Dec 2026";
-const DESCRIPTION = "Save with the latest Wish promo code and discount code. Get up to 67% off the Flower Bee Fidget Ring and 60% off Daily Deals this Dec 2026.";
+const TITLE = "Wish Promo Code: Save Up to 67% on Trending Products | Jan 2027";
+const DESCRIPTION = "Save with the latest Wish promo code and discount code. Get up to 67% off the Flower Bee Fidget Ring and 60% off Daily Deals this Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -74,7 +74,7 @@ const wishSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

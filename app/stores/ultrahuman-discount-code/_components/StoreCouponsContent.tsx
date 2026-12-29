@@ -194,7 +194,7 @@ export default function UltrahumanCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(8.1k Ratings)</span>
                     </div>
                     <p className="text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Ultrahuman Discount Code and Ultrahuman Promo Code for December 2026. Enjoy up to 40% OFF the Ultrahuman Ring AIR, 30% OFF selected products, and 20% OFF sitewide wellness deals. You can also get 3 free months of UltrahumanX with eligible purchases. Browse verified Ultrahuman offers to save on smart rings, sleep tracking, recovery monitoring, metabolism insights, and advanced wearable health technology designed to improve your overall wellness.
+                      Save more with the latest Ultrahuman Discount Code and Ultrahuman Promo Code for January 2027. Enjoy up to 40% OFF the Ultrahuman Ring AIR, 30% OFF selected products, and 20% OFF sitewide wellness deals. You can also get 3 free months of UltrahumanX with eligible purchases. Browse verified Ultrahuman offers to save on smart rings, sleep tracking, recovery monitoring, metabolism insights, and advanced wearable health technology designed to improve your overall wellness.
                     </p>
                     <a
                       href={STORE_URL}
@@ -737,7 +737,7 @@ export default function UltrahumanCouponsContent() {
             Ultrahuman's sales terms identify the regional entities responsible for servicing customers in India, the USA, UAE, and UK. Customers in countries not separately listed, including Canada, are generally serviced by its Indian entity under the published terms. However, actual shipping availability must be confirmed at checkout.
           </p>
           <p>
-            A note for US shoppers: Ultrahuman's September 2026 buying and availability FAQ stated that Ring AIR was not available for direct purchase in the US at the time of publication. Product availability can change, so confirm the current US catalogue before planning your purchase.
+            A note for US shoppers: Ultrahuman's January 2027 buying and availability FAQ stated that Ring AIR was not available for direct purchase in the US at the time of publication. Product availability can change, so confirm the current US catalogue before planning your purchase.
           </p>
 
           <h3 className="text-xl font-black text-black mt-8 mb-4">

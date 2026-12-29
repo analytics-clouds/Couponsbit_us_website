@@ -24,7 +24,7 @@ export const KERALA_COUPONS: Coupon[] = [
     code: "COUNTNEW10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code **COUNTNEW10** at checkout to get 10% off.",
       "Get Kalyanaka Ghee for just $28.95.",
@@ -42,7 +42,7 @@ export const KERALA_COUPONS: Coupon[] = [
     code: "COUNTNEW10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code **COUNTNEW10** to save 10% on eligible orders.",
       "Buy Rasnasapthakam Kwath (90 Tablets) for only $22.95.",
@@ -60,7 +60,7 @@ export const KERALA_COUPONS: Coupon[] = [
     code: "COUNTNEW10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code **COUNTNEW10** at checkout to get 10% off.",
       "Get Digi Eye Defense (60 Softgels) for $31.95.",
@@ -78,7 +78,7 @@ export const KERALA_COUPONS: Coupon[] = [
     code: "COUNTNEW10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code **COUNTNEW10** to get 10% off.",
       "Get Indukantham Kwath (90 Tablets) for only $25.95.",
@@ -96,7 +96,7 @@ export const KERALA_COUPONS: Coupon[] = [
     code: "COUNTNEW10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code **COUNTNEW10** to get 10% off eligible purchases.",
       "Prices start at just $27.",
@@ -114,7 +114,7 @@ export const KERALA_COUPONS: Coupon[] = [
     code: "COUNTNEW10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code **COUNTNEW10** at checkout to get 10% off.",
       "Get Shilajit Capsules (60 Veg Capsules) for $25.95.",
@@ -132,7 +132,7 @@ export const KERALA_COUPONS: Coupon[] = [
     code: "COUNTNEW10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code **COUNTNEW10** to save 10% on your order.",
       "Get Brilliant Mind (Brahmi Pearls) for $28.95.",
@@ -150,7 +150,7 @@ export const KERALA_COUPONS: Coupon[] = [
     code: "COUNTNEW10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code **COUNTNEW10** at checkout to get 10% off.",
       "Prices start at just $27.",
@@ -168,7 +168,7 @@ export const KERALA_COUPONS: Coupon[] = [
     code: "COUNTNEW10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code **COUNTNEW10** to get 10% off.",
       "Get Triphala Capsules (60 Veg Capsules) for $28.95.",
@@ -186,7 +186,7 @@ export const KERALA_COUPONS: Coupon[] = [
     code: "COUNTNEW10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code **COUNTNEW10** before you complete your purchase to save 10%.",
       "Get Dashamula Capsules (60 Veg Capsules) for only $28.95.",
@@ -205,7 +205,7 @@ export const KERALA_COUPONS: Coupon[] = [
     code: "COUNTNEW10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code **COUNTNEW10** at checkout to get 10% off.",
       "The offer is valid on eligible orders over Rs 500.",
@@ -224,7 +224,7 @@ export const KERALA_COUPONS: Coupon[] = [
     code: "COUNTNEW10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code **COUNTNEW10** at checkout to get eligible savings.",
       "Enjoy up to 20% off on qualifying sitewide purchases.",
@@ -243,7 +243,7 @@ export const KERALA_COUPONS: Coupon[] = [
     code: "COUNTNEW10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code **COUNTNEW10** during checkout to get eligible savings.",
       "Get up to 20% off on qualifying self-care bundles.",

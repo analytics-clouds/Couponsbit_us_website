@@ -23,7 +23,7 @@ export const EPIC_COUPONS: Coupon[] = [
     code: "D",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code D at checkout to get up to 20% off.",
       "Applies to selected products in the EpicTV Shop.",
@@ -41,7 +41,7 @@ export const EPIC_COUPONS: Coupon[] = [
     code: "B30",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code B30 to unlock up to 30% off.",
       "Applies to selected EpicTV Shop products.",
@@ -59,7 +59,7 @@ export const EPIC_COUPONS: Coupon[] = [
     code: "L10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code L10 to get 10% off Petzl and DMM products.",
       "Covers eligible climbing and outdoor equipment.",
@@ -77,7 +77,7 @@ export const EPIC_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter the community code to get 20% off select items.",
       "Applies to eligible Epic Pass products.",
@@ -95,7 +95,7 @@ export const EPIC_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Eligible members can get 20% off the Ranch Course.",
       "Requires the community code.",
@@ -113,7 +113,7 @@ export const EPIC_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes an extra 25% off the Epic Family annual plan.",
       "Gives access to Epic's digital library of books and videos for kids.",
@@ -131,7 +131,7 @@ export const EPIC_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Starts a 7-day free trial of the Epic Family plan.",
       "Gives access to digital books, videos, and learning materials for kids.",
@@ -149,7 +149,7 @@ export const EPIC_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The monthly plan costs $13.99.",
       "Gives access to Epic's digital library for children.",
@@ -167,7 +167,7 @@ export const EPIC_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The 12-month subscription costs $84.99.",
       "Gives children access to books, videos, and learning resources for a year.",
@@ -185,7 +185,7 @@ export const EPIC_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The 3-month subscription costs $39.99.",
       "Gives kids access to digital books and learning content during that time.",
@@ -203,7 +203,7 @@ export const EPIC_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The 12-month plan costs $84.99.",
       "Gives kids access to books and videos for the full year.",
@@ -221,7 +221,7 @@ export const EPIC_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Includes a 7-day free trial of the Epic Family plan.",
       "Gives kids access to the library during the trial.",

@@ -159,7 +159,7 @@ export default function TravalaContent() {
                       <span className="text-gray-600 font-bold text-sm">(2.9k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
-                      Book your next trip for less with a Travala promo code in Dec 2026. Verified offers include up to 65% off international flights, up to 55% off hotel bookings, and travel activities starting from just $3. Looking for a discount code? You can also find car rentals from $35, travel gift cards from $50, and savings on hotels, flights, tours, and experiences through regularly updated deals, helping you plan affordable trips worldwide.
+                      Book your next trip for less with a Travala promo code in Jan 2027. Verified offers include up to 65% off international flights, up to 55% off hotel bookings, and travel activities starting from just $3. Looking for a discount code? You can also find car rentals from $35, travel gift cards from $50, and savings on hotels, flights, tours, and experiences through regularly updated deals, helping you plan affordable trips worldwide.
                     </p>
                     <a
                       href={STORE_URL}

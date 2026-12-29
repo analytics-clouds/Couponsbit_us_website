@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import RayneoCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "RayNeo Promo Code: Up to 30% Off Sitewide | Dec 2026";
+const TITLE = "RayNeo Promo Code: Up to 30% Off Sitewide | Jan 2027";
 const DESCRIPTION =
-  "Use a RayNeo promo code and save up to 30% on smart glasses and accessories. Find the latest discount code offers with verified deals in Dec 2026.";
+  "Use a RayNeo promo code and save up to 30% on smart glasses and accessories. Find the latest discount code offers with verified deals in Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -70,7 +70,7 @@ const rayneoSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

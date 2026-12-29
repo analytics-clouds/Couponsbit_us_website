@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import LordhairCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Lordhair Promo Code: Get 35% Off Hair Systems + $100 Off | Dec 2026";
+const TITLE = "Lordhair Promo Code: Get 35% Off Hair Systems + $100 Off | Jan 2027";
 const DESCRIPTION =
-  "Use a Lordhair promo code and Lordhair coupon code to save 35% on hair systems plus get up to $100 off select styles. Verified Dec 2026. Shop today.";
+  "Use a Lordhair promo code and Lordhair coupon code to save 35% on hair systems plus get up to $100 off select styles. Verified Jan 2027. Shop today.";
 const CANONICAL = "https://www.couponsbit.us/stores/lordhair-promo-code";
 
 export const metadata: Metadata = {
@@ -76,7 +76,7 @@ const lordhairSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
     },

@@ -25,7 +25,7 @@ export const KIWI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get travel rewards worth up to $580 with a free membership.",
       "Unlock member-only flight fares and travel perks.",
@@ -44,7 +44,7 @@ export const KIWI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Fly from Chicago to Los Angeles from $320.",
       "Save on domestic flights for work or leisure.",
@@ -63,7 +63,7 @@ export const KIWI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Book flights from Vancouver to Los Angeles from $102.",
       "Enjoy low-cost travel between Canada and the US.",
@@ -82,7 +82,7 @@ export const KIWI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Fly from Portland to Los Angeles from only $64.",
       "Save on one of Kiwi.com's best-value domestic routes.",

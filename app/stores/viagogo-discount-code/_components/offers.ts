@@ -23,7 +23,7 @@ export const VIAGOGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Coachella festival tickets start at $603.',
       'See top artists and live shows you will not forget.',
@@ -41,7 +41,7 @@ export const VIAGOGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'World Cup tickets start at $120.',
       'Watch the United States vs Paraguay match live.',
@@ -59,7 +59,7 @@ export const VIAGOGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Katseye festival tickets start at $332.',
       'Enjoy shows by top global artists.',
@@ -77,7 +77,7 @@ export const VIAGOGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Tickets start at $109.',
       'Pick from the available seating options.',
@@ -95,7 +95,7 @@ export const VIAGOGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Concert tickets start at $49.',
       'Browse shows by popular artists.',
@@ -113,7 +113,7 @@ export const VIAGOGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Parking passes start at $65.',
       'Get parking close to the venue.',
@@ -131,7 +131,7 @@ export const VIAGOGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Shop tickets for concerts and music festivals.',
       'Compare prices across popular events.',
@@ -149,7 +149,7 @@ export const VIAGOGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Browse thousands of live events around the world.',
       'Find tickets for popular artists and festivals.',
@@ -167,7 +167,7 @@ export const VIAGOGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Find low-cost tickets for top music events.',
       'Browse concerts, festivals, and special shows.',
@@ -185,7 +185,7 @@ export const VIAGOGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Book tickets online in just a few clicks.',
       'Find concerts, sports, and festival events.',
@@ -203,7 +203,7 @@ export const VIAGOGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Shop concerts, festivals, sports, and theater.',
       'Compare ticket prices before you book.',
@@ -221,7 +221,7 @@ export const VIAGOGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Browse tickets for world-famous concerts and festivals.',
       'Enjoy fair prices on live events.',

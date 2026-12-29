@@ -23,7 +23,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse a mix of modern frames and everyday designs to find a pair that suits your personal style.",
       "Check for a Zenni optical promo code at checkout to make your eligible purchase even more rewarding.",
@@ -39,7 +39,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Choose from popular styles such as Black Bowline, Black Square, Mist/Blue Square and other eligible designs.",
       "Look for a Zenni optical coupon code and unlock the available promotion on qualifying lens selections.",
@@ -55,7 +55,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Its distinctive tortoiseshell appearance adds a stylish finish to your everyday eyewear collection.",
       "Use a Zenni glasses coupon or available Zenni discount promo code to explore extra savings on eligible purchases.",
@@ -71,7 +71,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "From prescription eyewear to fashionable frames, there are plenty of options to build a look that works for you.",
       "Search for a Zenni optical promotion code before checkout and take advantage of any additional eligible savings.",
@@ -87,7 +87,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "GET20",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Mix and match different glasses or frames to create versatile options for your everyday wardrobe.",
       "Enter GET20 during checkout to activate the Buy One, Get One 20% OFF promotion on eligible purchases.",
@@ -103,7 +103,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Available frame choices include Black/Violet Ion, Matte Black/Orange Ion, Matte Black/Silver and more.",
       "Browse Zenni prescription glasses and check for a Zenni coupon promo code before placing your eligible order.",
@@ -119,7 +119,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The jewel-inspired colour and geometric shape make these frames an eye-catching choice for everyday styling.",
       "Explore Zenni optical frames and check for available Zenni discount coupons when shopping for your next pair.",
@@ -135,7 +135,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Inspired by George and Claire Kittle, the range includes both sunglasses and everyday eyewear with customizable lens options.",
       "Explore Zenni optical prescription styles and look for a Zenni glasses discount code when eligible offers are available.",
@@ -151,7 +151,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop Zenni prescription eyeglasses and sunglasses with options created for comfortable everyday wear.",
       "Use a Zenni online coupon or Zenni optical online coupon code to look for additional savings on eligible purchases.",
@@ -167,7 +167,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Check for a Zenni optical prescription discount or Zenni glasses coupon code before completing your purchase.",
     ],
@@ -182,7 +182,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Single-vision lenses are included in the frame-and-lens combination price, while upgrades and coatings are priced separately.",
       "Look for discount coupons for Zenni Optical and enjoy extra savings on eligible complete eyewear purchases.",
@@ -198,7 +198,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse Zenni optical frames in different designs, colours and styles to find a pair that fits your look.",
       "Use a Zenni glasses coupon code or Zenni online coupon to make your purchase even more affordable.",
@@ -214,7 +214,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop Zenni optical prescription glasses, frames and other eyewear while enjoying convenient delivery savings.",
       "Look for a Zenni free shipping code or Zenni optical free shipping code to find additional shipping offers on eligible orders.",
@@ -230,7 +230,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Add this classic round design to your eyewear collection and explore more stylish Zenni glasses.",
       "Check for a Zenni glasses coupon or Zenni discount promo code to discover additional savings on eligible sunglasses.",
@@ -246,7 +246,7 @@ export const ZENNI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy early access to deals, new styles and special offers while shopping Zenni optical prescription collections.",
       "Take advantage of this first-order promotion and check for a Zenni optical coupon code for additional eligible savings.",

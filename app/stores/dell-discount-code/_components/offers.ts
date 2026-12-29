@@ -25,7 +25,7 @@ export const DELL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to $750 on eligible Dell products.",
       "Shop laptops, desktops, and accessories for school.",
@@ -44,7 +44,7 @@ export const DELL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Dell XPS 13 from $599.",
       "Available only to eligible students.",
@@ -63,7 +63,7 @@ export const DELL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students & Teachers",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 10% sitewide with the education discount.",
       "Available to eligible students and teachers.",
@@ -82,7 +82,7 @@ export const DELL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to $1,100 on the Dell XPS 16.",
       "Prices start at $2,799.99.",
@@ -101,7 +101,7 @@ export const DELL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to $581 on the Dell 14 Laptop.",
       "The starting price is $799.99.",
@@ -120,7 +120,7 @@ export const DELL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to $970 on the Alienware Area-51 Desktop.",
       "Built for high-performance gaming.",
@@ -139,7 +139,7 @@ export const DELL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to $150 on the Alienware 27\" QD-OLED Monitor.",
       "Enjoy vivid visuals and smooth gameplay.",
@@ -158,7 +158,7 @@ export const DELL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to $700 on select Dell Business PCs.",
       "Upgrade office systems with dependable performance.",
@@ -177,7 +177,7 @@ export const DELL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to $640 on the Dell 14 Plus Copilot+ PC.",
       "Enjoy built-in AI features for everyday productivity.",
@@ -196,7 +196,7 @@ export const DELL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to $30 off eligible productivity software.",
       "Get trusted software for work and school.",
@@ -215,7 +215,7 @@ export const DELL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to $1,700 on select Dell gaming products.",
       "Shop gaming laptops, desktops, and accessories.",
@@ -234,7 +234,7 @@ export const DELL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to $170 on the Dell 15 Laptop.",
       "Prices start at $629.99.",

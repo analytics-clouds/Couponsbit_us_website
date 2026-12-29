@@ -23,7 +23,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Joining Minor DISCOVERY makes you eligible for the giveaway.",
       "The giveaway includes a chance to win cash rewards and membership benefits.",
@@ -41,7 +41,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rates start at $563 per night.",
       "Covers stays at an island resort in the Maldives.",
@@ -59,7 +59,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 25% off qualifying hotel bookings.",
       "Savings apply to qualifying multi-night stays.",
@@ -77,7 +77,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rooms start from $367.",
       "Reduced rates apply to qualifying longer stays.",
@@ -95,7 +95,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The package starts at $1,342.",
       "Includes accommodations, dining, and daily experiences.",
@@ -113,7 +113,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rooms start from $311.",
       "Offers flexible booking options.",
@@ -131,7 +131,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Stays start from $4,801.",
       "Features private residences overlooking the Andaman Sea.",
@@ -149,7 +149,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rooms start from $377.",
       "Reduced pricing applies to qualifying longer stays.",
@@ -167,7 +167,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rooms start from $351.",
       "Lower rates apply to qualifying longer stays.",
@@ -185,7 +185,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Stays start from $834.",
       "Includes dining and resort services.",
@@ -203,7 +203,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 15% off when you book in advance.",
       "Includes complimentary breakfast for two.",
@@ -221,7 +221,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 35% off qualifying bookings.",
       "Booking extra nights increases your savings.",
@@ -239,7 +239,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 15% off Palazzo Naiadi stays.",
       "Includes complimentary breakfast when you book in advance.",
@@ -257,7 +257,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Lists savings across Anantara hotels and resorts.",
       "Includes destinations in the Maldives, Thailand, Oman, and Europe.",

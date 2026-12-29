@@ -23,7 +23,7 @@ export const SHUTTERFLY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Meet the minimum cart value requirement of $45 or more to qualify for the discount.",
       "Enjoy FREE shipping on eligible orders with this limited-time USA deal.",
@@ -39,7 +39,7 @@ export const SHUTTERFLY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy unlimited FREE extra pages to create a more memorable and personalized photo book.",
       "This offer is available to all eligible Shutterfly customers in the USA.",
@@ -55,7 +55,7 @@ export const SHUTTERFLY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the featured 11 oz photo mug for just $13.99, reduced from $19.99.",
       "Personalize your mug with memorable photos for a unique everyday gift or keepsake.",
@@ -72,7 +72,7 @@ export const SHUTTERFLY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Create a personalized mug featuring your favorite photos and memories.",
       "Make a thoughtful personalized gift for birthdays, holidays, family and special occasions.",
@@ -89,7 +89,7 @@ export const SHUTTERFLY_COUPONS: Coupon[] = [
     code: "MEMS",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Turn your favorite digital memories into physical prints to display or share.",
       "Choose from Shutterfly's personalized photo printing options for your favorite moments.",
@@ -106,7 +106,7 @@ export const SHUTTERFLY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Add your favorite photos and memories to create a customized calendar.",
       "Create a practical and personal addition to your home or office.",
@@ -123,7 +123,7 @@ export const SHUTTERFLY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the featured card design for $164.80 compared with the original $261.60 price.",
       "Save $96.80 on the selected holiday card design.",
@@ -140,7 +140,7 @@ export const SHUTTERFLY_COUPONS: Coupon[] = [
     code: "EXTRA20",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code EXTRA20 at checkout to claim the additional discount.",
       "Personalize your fleece blanket with favorite photos, memories or custom designs.",
@@ -157,7 +157,7 @@ export const SHUTTERFLY_COUPONS: Coupon[] = [
     code: "SHIP99",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code SHIP99 at checkout to claim the shipping offer.",
       "Save on delivery costs while ordering personalized photo books, gifts, prints and more.",

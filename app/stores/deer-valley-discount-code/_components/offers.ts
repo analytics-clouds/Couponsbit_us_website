@@ -25,7 +25,7 @@ export const DEER_VALLEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 60% during the DeerValley Anniversary Sale.",
       "Shop premium bathroom and kitchen essentials.",
@@ -44,7 +44,7 @@ export const DEER_VALLEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 48% on the DeerValley One-Piece Elongated Toilet.",
       "Comes with a water-saving dual-flush system.",
@@ -63,7 +63,7 @@ export const DEER_VALLEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 40% on the DeerValley Smart Kitchen Sink.",
       "Has smart controls and a 4-mode spray system.",
@@ -82,7 +82,7 @@ export const DEER_VALLEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 41% off the DeerValley LED Bathroom Vanity Mirror.",
       "Has front and back LED lighting.",
@@ -101,7 +101,7 @@ export const DEER_VALLEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 33% on the DeerValley Farmhouse Kitchen Sink.",
       "Has a deep, solid-cast bowl for extra convenience.",
@@ -120,7 +120,7 @@ export const DEER_VALLEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 48% on the DeerValley Smart Tankless Toilet.",
       "Comes with a heated seat and warm water cleaning.",
@@ -139,7 +139,7 @@ export const DEER_VALLEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 42% off the Dual LED Anti-Fog Vanity Mirror.",
       "Anti-fog technology keeps your reflection clear.",
@@ -158,7 +158,7 @@ export const DEER_VALLEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 24% on the Deep Dual Bowl Farmhouse Sink.",
       "Roomy dual bowls make multitasking easier.",
@@ -177,7 +177,7 @@ export const DEER_VALLEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 24% on the Three-Door Mirror Cabinet.",
       "Has a sleek black aluminum frame.",

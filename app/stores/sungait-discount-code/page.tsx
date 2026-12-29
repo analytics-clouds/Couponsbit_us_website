@@ -2,8 +2,8 @@
 import { Suspense } from "react";
 import SungaitCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "SUNGAIT Promo Code | 50% OFF + Extra 15% Off with CLOUDS15 | Dec 2026";
-const DESCRIPTION = "Use the latest SUNGAIT promo code and discount code and save up to 50% on Polygon Aviator Sunglasses. Use CLOUDS15 to get an extra 15% off. Verified for Dec 2026.";
+const TITLE = "SUNGAIT Promo Code | 50% OFF + Extra 15% Off with CLOUDS15 | Jan 2027";
+const DESCRIPTION = "Use the latest SUNGAIT promo code and discount code and save up to 50% on Polygon Aviator Sunglasses. Use CLOUDS15 to get an extra 15% off. Verified for Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -74,7 +74,7 @@ const sungaitSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

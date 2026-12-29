@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import TalkpalCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Talkpal Discount Code: Save Up to 75% + 14-Day Free Trial | Dec 2026";
+const TITLE = "Talkpal Discount Code: Save Up to 75% + 14-Day Free Trial | Jan 2027";
 const DESCRIPTION =
-  "Get the latest Talkpal discount code and save up to 75% on Premium plans. Enjoy verified promo codes, a 14-day free trial, and exclusive offers this Dec 2026.";
+  "Get the latest Talkpal discount code and save up to 75% on Premium plans. Enjoy verified promo codes, a 14-day free trial, and exclusive offers this Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -69,7 +69,7 @@ const talkpalSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

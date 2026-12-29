@@ -25,7 +25,7 @@ export const VALVOLINE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Nov 2026",
+    validTill: "Jan 2027",
     points: [
       "Get up to 50% off on qualifying maintenance services",
       "Save on selected services to keep your vehicle in good shape",
@@ -44,7 +44,7 @@ export const VALVOLINE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Nov 2026",
+    validTill: "Jan 2027",
     points: [
       "Get a flat 30% discount on qualifying services",
       "Valid on selected maintenance and vehicle care services",
@@ -63,7 +63,7 @@ export const VALVOLINE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Nov 2026",
+    validTill: "Jan 2027",
     points: [
       "Get $15 off on an eligible Synthetic Blend Oil Change",
       "Keep your engine healthy with regular oil service",
@@ -82,7 +82,7 @@ export const VALVOLINE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Nov 2026",
+    validTill: "Jan 2027",
     points: [
       "Save $10 on an eligible Full-Service Conventional Oil Change",
       "Get professional oil change service at a lower price",
@@ -101,7 +101,7 @@ export const VALVOLINE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Nov 2026",
+    validTill: "Jan 2027",
     points: [
       "Get up to 40% off on eligible radiator services",
       "Protect your cooling system with professional maintenance",
@@ -120,7 +120,7 @@ export const VALVOLINE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Nov 2026",
+    validTill: "Jan 2027",
     points: [
       "Save 20% on select qualifying items",
       "Apply the coupon code at checkout",

@@ -23,7 +23,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 20% on eligible Vuori clothing and activewear.",
       "Covers apparel made for workouts and everyday wear.",
@@ -41,7 +41,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies the discount to eligible Vuori products and styles.",
       "Covers apparel for fitness and daily activities.",
@@ -59,7 +59,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 20% off available Vuori products site-wide.",
       "Includes a wide range of activewear options.",
@@ -77,7 +77,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Gives an instant 15% discount on qualifying orders.",
       "Includes activewear styles for training and everyday use.",
@@ -95,7 +95,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 40% off qualifying products and collections.",
       "Covers apparel made for active lifestyles.",
@@ -113,7 +113,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 40% off for eligible program participants.",
       "Requires being accepted into the program.",
@@ -131,7 +131,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Gives 20% off when you take part in the referral offer.",
       "Lets you invite friends to try Vuori clothing.",
@@ -149,7 +149,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Standard shipping is free on qualifying orders of $75 or more.",
       "Cuts delivery costs on activewear orders.",
@@ -167,7 +167,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Lets customers outside the U.S. shop Vuori online.",
       "Shows prices in your local currency.",
@@ -185,7 +185,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Lets you order Vuori activewear from different countries.",
       "Includes international shopping features at checkout.",
@@ -203,7 +203,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 40% off eligible activewear and clothing.",
       "Includes pieces for workouts and daily wear.",
@@ -221,7 +221,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Lists deals on activewear made for everyday movement.",
       "Savings apply to selected products.",
@@ -239,7 +239,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers special pricing on selected clothing and activewear.",
       "Helps keep your order total lower.",
@@ -257,7 +257,7 @@ export const VUORI_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Lists current offers on selected clothing collections.",
       "Includes promotional savings for a limited time.",

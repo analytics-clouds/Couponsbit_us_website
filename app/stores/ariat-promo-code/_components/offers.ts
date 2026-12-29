@@ -23,7 +23,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to select footwear, apparel, and accessories.",
       "Check for exclusions before you add items to your cart.",
@@ -41,7 +41,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying products and orders only.",
       "Covers select boots, clothing, and accessories.",
@@ -59,7 +59,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible full-price merchandise only.",
       "Sale and clearance items are likely excluded, so check the terms.",
@@ -77,7 +77,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying orders and items only.",
       "Covers select boots, apparel, and accessories.",
@@ -95,7 +95,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Stacks on top of existing sale prices for eligible items.",
       "Browse the sale section for qualifying styles.",
@@ -113,7 +113,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying products only.",
       "Covers footwear, apparel, and accessories.",
@@ -131,7 +131,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible online orders.",
       "Your order must go over the $250 minimum.",
@@ -149,7 +149,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible first-time customers.",
       "Works on qualifying products.",
@@ -167,7 +167,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The discount applies to a single qualifying item.",
       "Covers select boots, apparel, and accessories.",
@@ -185,7 +185,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible sale products.",
       "Browse discounted styles across the store.",
@@ -203,7 +203,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying orders.",
       "Covers select western and outdoor apparel.",
@@ -221,7 +221,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying boots, apparel, and accessories.",
       "Only select merchandise is included.",
@@ -239,7 +239,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The savings grow as your qualifying spend increases.",
       "Applies to select purchases only.",
@@ -257,7 +257,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying purchases across the store.",
       "The discount is taken off at checkout.",
@@ -275,7 +275,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying items in your cart.",
       "Only select products are included.",
@@ -293,7 +293,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $9 on select items.",
       "Selection varies across collections.",
@@ -311,7 +311,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Free shipping applies to eligible purchases.",
       "Qualifying orders can be returned at no extra cost.",
@@ -329,7 +329,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible orders over £200.",
       "This threshold is listed in British pounds, so it may apply to UK orders.",
@@ -347,7 +347,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Military",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible military customers.",
       "You may need to verify your status.",
@@ -365,7 +365,7 @@ export const ARIAT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to new customers who sign up.",
       "Works on qualifying products.",

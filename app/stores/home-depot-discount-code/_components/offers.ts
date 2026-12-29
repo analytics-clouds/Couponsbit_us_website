@@ -23,7 +23,7 @@ export const HOME_DEPOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to $350 extra off select GE, GE Profile, Café, and Hotpoint appliances.",
       "Enjoy free delivery on eligible appliance purchases.",
@@ -41,7 +41,7 @@ export const HOME_DEPOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take up to $120 off qualifying tools.",
       "Shop a wide range of power and hand tools.",
@@ -59,7 +59,7 @@ export const HOME_DEPOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the 5 ft. Pre-Lit Jack and Zero Airblown Inflatable for $107.99.",
       "A fun way to decorate your home for the Halloween season.",
@@ -77,7 +77,7 @@ export const HOME_DEPOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the RYOBI ONE+ 18V Cordless Hybrid WHISPER SERIES Fan for $79.97.",
       "A handy pick for workshops, garages, and outdoor spaces.",
@@ -95,7 +95,7 @@ export const HOME_DEPOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop marked-down vanities, faucets, showers, and more.",
       "Applies to select online bath products.",
@@ -113,7 +113,7 @@ export const HOME_DEPOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Discover daily discounts across select categories.",
       "New offers arrive for a limited time.",
@@ -131,7 +131,7 @@ export const HOME_DEPOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Nest Outdoor Smart Security Camera 2-Pack for $249.99.",
       "Keep an eye on your property with smart outdoor security features.",
@@ -149,7 +149,7 @@ export const HOME_DEPOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rent a Home Depot truck from $29.",
       "A handy option for moving furniture, appliances, and building materials.",
@@ -167,7 +167,7 @@ export const HOME_DEPOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop marked-down indoor and outdoor furniture.",
       "Applies to select furniture collections.",
@@ -185,7 +185,7 @@ export const HOME_DEPOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 62% on the M12 12-Volt Lithium-Ion Cordless Crown Stapler Kit.",
       "Get it for just $129.",
@@ -203,7 +203,7 @@ export const HOME_DEPOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the eufy Video Doorbell 2K for $104.99.",
       "Save 42% on this smart wireless video doorbell.",
@@ -221,7 +221,7 @@ export const HOME_DEPOT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 20% on eligible wood and vinyl flooring.",
       "Pick from a variety of colors and styles.",

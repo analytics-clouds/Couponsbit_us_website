@@ -23,7 +23,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 85% on the 7-day Standard Pass plan.",
       "Gives you short-term access to Emergent at a lower price.",
@@ -41,7 +41,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 20% off the Emergent Pro Plan.",
       "Applies when you upgrade your Emergent subscription.",
@@ -59,7 +59,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "MARKETING20",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code MARKETING20 to take 20% off the Pro Monthly Plan.",
       "Lowers your subscription cost for Emergent's AI features.",
@@ -77,7 +77,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 17% off the yearly Emergent plan.",
       "Gives you a full year of access at a reduced price.",
@@ -95,7 +95,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Standard Plan is priced at Rs. 1,649 per month.",
       "Includes 150 bonus credits with this offer.",
@@ -113,7 +113,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The trial plan starts at Rs. 249.",
       "Lets you explore Emergent before choosing a larger plan.",
@@ -131,7 +131,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 20% off the Pro Plan with the code.",
       "Gives you Pro subscription features at a lower price.",
@@ -149,7 +149,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers a free monthly plan through a community code.",
       "Lets you try the subscription without an upfront payment.",
@@ -167,7 +167,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies the code to take 5% off qualifying purchases.",
       "Covers Emergent plans and other available services.",
@@ -185,7 +185,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes $10 off qualifying annual Standard and Pro subscriptions.",
       "Lowers the cost of a full year of access.",
@@ -203,7 +203,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 75% off available Emergent plans.",
       "Adds 5% more off when you use the offer code.",
@@ -221,7 +221,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 5% off the Standard plan.",
       "Lowers your subscription cost.",
@@ -239,7 +239,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies a 17% saving to the annual plan.",
       "Works with annual billing.",
@@ -257,7 +257,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers free access to Emergent through the current promotion.",
       "Lets you explore the platform without regular subscription costs.",
@@ -275,7 +275,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Gives an instant Rs. 1,000 discount on payments with qualifying credit cards.",
       "Lowers your subscription cost at checkout.",
@@ -293,7 +293,7 @@ export const EMERGENT_PLANS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Lists discounts on selected plans and subscriptions.",
       "Covers both monthly and annual plans.",

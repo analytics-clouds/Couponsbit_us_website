@@ -23,7 +23,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Zero transfer fee on your first money transfer with Remitly.',
       'Available to new Remitly customers only.',
@@ -41,7 +41,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: 'MGT',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Use code MGT at checkout.',
       'Check the minimum transfer amount and who can use the offer.',
@@ -59,7 +59,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: 'CGT',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Use code CGT at checkout.',
       'Check whether it\'s for new customers only.',
@@ -77,7 +77,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: 'AGT',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Use code AGT at checkout.',
       'The amount you save may depend on the transfer.',
@@ -95,7 +95,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: 'mef',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Use code mef at checkout.',
       'Your first transfer must be at least $100.',
@@ -113,7 +113,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible new customers.',
       'Zero fees means no transfer fee, but the exchange rate still affects what your recipient gets.',
@@ -131,7 +131,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: '9r8',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Use code 9r8 at checkout.',
       'Check the minimum transfer amount and eligibility.',
@@ -149,7 +149,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: 'A10',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Use code A10 at checkout.',
       'Applies to new customers only.',
@@ -167,7 +167,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: 'ANA',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Use code ANA at checkout.',
       'Applies to transfers sent from the USA or Canada.',
@@ -185,7 +185,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: 'S15',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Use code S15 at checkout.',
       'Your first transfer must be at least $100.',
@@ -203,7 +203,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: 'E10',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Use code E10 at checkout.',
       'Check the eligibility terms and any minimum amount.',
@@ -221,7 +221,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Discounts range from $10 to $30 on select offers.',
       'Check each offer\'s code and terms, since they differ.',
@@ -239,7 +239,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Eligibility varies by offer.',
       'Compare fee savings against the exchange rate you\'re given.',
@@ -257,7 +257,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Enter an eligible code at checkout if you have one.',
       'Check the requirements before you apply an offer.',
@@ -275,7 +275,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Enter an eligible code at checkout.',
       'Check whether you qualify before you apply it.',
@@ -293,7 +293,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Savings range from fixed-dollar discounts to fee offers.',
       'Review the available promotions before you send.',
@@ -311,7 +311,7 @@ export const REMITLY_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers vary by customer type and transfer.',
       'Check the offer details before you apply any promotion.',

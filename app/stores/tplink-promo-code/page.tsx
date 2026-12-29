@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import TplinkCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "TP-Link Promo Code: Up to 50% OFF Smart Devices | Dec 2026";
+const TITLE = "TP-Link Promo Code: Up to 50% OFF Smart Devices | Jan 2027";
 const DESCRIPTION =
-  "Use TP-Link Promo Code and TP-Link Discount Code to save 50% on Tapo products and 45% on Deco Wi-Fi systems. Verified Dec 2026 deals.";
+  "Use TP-Link Promo Code and TP-Link Discount Code to save 50% on Tapo products and 45% on Deco Wi-Fi systems. Verified Jan 2027 deals.";
 const CANONICAL = "https://www.couponsbit.us/stores/tplink-promo-code";
 
 export const metadata: Metadata = {
@@ -76,7 +76,7 @@ const tplinkSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
     },

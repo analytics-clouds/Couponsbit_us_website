@@ -27,7 +27,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy up to 35% off select Lordhair products and services.",
       "Shop men’s wigs, hairpieces, and custom hair systems at lower prices.",
@@ -45,7 +45,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 25% on eligible men’s human hair wigs.",
       "Browse natural-looking wigs made for hair replacement.",
@@ -63,7 +63,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on qualifying hairpiece purchases.",
       "Explore toupees and hair systems built for everyday wear.",
@@ -81,7 +81,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "2026",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code 2026 at checkout to get 10% off.",
       "Applies to eligible Lordhair products.",
@@ -99,7 +99,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $40 when you order one custom hair system.",
       "Choose a personalized hair replacement option.",
@@ -117,7 +117,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $45 when you buy any one hair system.",
       "Explore options designed for different hair replacement needs.",
@@ -135,7 +135,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to $100 off qualifying exclusive hair systems.",
       "Shop premium hair replacement products for less.",
@@ -153,7 +153,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Customers",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $20 on your first eligible hair system order.",
       "Start shopping Lordhair with an introductory discount.",
@@ -171,7 +171,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Customers",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take $30 off your first eligible Lordhair hair system.",
       "Explore hair replacement solutions at a lower price.",
@@ -189,7 +189,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 10% off the Ruby Hair Integration System for women.",
       "Features Remy human hair construction.",
@@ -207,7 +207,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pick up the SuperSkin-V Hair System at the promotional price of $249.",
       "Explore a featured hair replacement system.",
@@ -225,7 +225,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the UTS Hair System for $239 during the promotion.",
       "Choose a popular hair replacement option.",
@@ -243,7 +243,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the 3R Kit for the listed price of $79.90.",
       "A maintenance collection made for hair system care.",
@@ -261,7 +261,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Add the treatment to your cart at the promotional price.",
       "Use it as part of your hair care routine.",
@@ -279,7 +279,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pick up the French Lace Hair System at the listed promotional price.",
       "Explore a lace-based hair replacement solution.",
@@ -297,7 +297,7 @@ export const LORDHAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the starter pack for the promotional price of $279.",
       "Explore a complete package from the Lordhair collection.",

@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import FirestoneCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Firestone Tire Promo Code: Up to 30% Off | Dec 2026";
+const TITLE = "Firestone Tire Promo Code: Up to 30% Off | Jan 2027";
 const DESCRIPTION =
-  "Save with a Firestone Tire Promo Code and Firestone Tire Discount Code to get up to 30% off and 25% off select tires. Verified deals for Dec 2026.";
+  "Save with a Firestone Tire Promo Code and Firestone Tire Discount Code to get up to 30% off and 25% off select tires. Verified deals for Jan 2027.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -47,7 +47,7 @@ const firestoneSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-16",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/firestone-promo-code#breadcrumb" },

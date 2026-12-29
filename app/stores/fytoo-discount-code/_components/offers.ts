@@ -25,7 +25,7 @@ export const FYTOO_COUPONS: Coupon[] = [
     code: "XMAS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Dec 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 30% off selected High-Index Lenses.",
       "Available during the Christmas Sale.",
@@ -44,7 +44,7 @@ export const FYTOO_COUPONS: Coupon[] = [
     code: "XMAS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Dec 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 20% off selected Gilded Lenses.",
       "Available during the Christmas Sale.",
@@ -63,7 +63,7 @@ export const FYTOO_COUPONS: Coupon[] = [
     code: "XMAS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Dec 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code XMAS15 at checkout to get 15% off orders over $90.",
       "Valid during the Christmas sale period.",
@@ -82,7 +82,7 @@ export const FYTOO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy one frame and get the second pair at 50% off.",
       "Mix and match from eligible eyewear styles.",
@@ -101,7 +101,7 @@ export const FYTOO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Premium eyewear starts at $109.",
       "Look through top-quality materials and modern designs.",
@@ -120,7 +120,7 @@ export const FYTOO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find Fytoo's most popular frame designs.",
       "Shop trending styles for men and women.",
@@ -139,7 +139,7 @@ export const FYTOO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop Flash Sale frames from just $1.",
       "Get limited-time discounts on select styles.",
@@ -158,7 +158,7 @@ export const FYTOO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Clearance frames start at only $1.",
       "Find discounts on selected eyewear styles.",
@@ -177,7 +177,7 @@ export const FYTOO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save a flat 20% on prescription glasses.",
       "Pick from a wide range of frame styles.",
@@ -196,7 +196,7 @@ export const FYTOO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 40% during the weekly sale.",
       "Shop selected frames at lower prices.",
@@ -215,7 +215,7 @@ export const FYTOO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse the latest eyewear deals and offers.",
       "Shop new arrivals at lower prices.",
@@ -234,7 +234,7 @@ export const FYTOO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on selected eyewear collections.",
       "Shop trendy frames for everyday wear.",

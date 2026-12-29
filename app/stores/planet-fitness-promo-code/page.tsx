@@ -4,10 +4,10 @@ import PlanetFitnessCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Planet Fitness Promo Code: $1 Down + $10/Month | Dec 2026 ",
+    absolute: "Planet Fitness Promo Code: $1 Down + $10/Month | Jan 2027 ",
   },
   description:
-    "Save with Planet Fitness Promo Code offers featuring $1 down with plans from $10/month and the first month free. Get a verified Planet Fitness Discount Code Dec 2026. ",
+    "Save with Planet Fitness Promo Code offers featuring $1 down with plans from $10/month and the first month free. Get a verified Planet Fitness Discount Code Jan 2027. ",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/planet-fitness-promo-code",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/planet-fitness-promo-code",
-    title: "Planet Fitness Promo Code: $1 Down + $10/Month | Dec 2026 ",
+    title: "Planet Fitness Promo Code: $1 Down + $10/Month | Jan 2027 ",
     description:
-      "Save with Planet Fitness Promo Code offers featuring $1 down with plans from $10/month and the first month free. Get a verified Planet Fitness Discount Code Dec 2026. ",
+      "Save with Planet Fitness Promo Code offers featuring $1 down with plans from $10/month and the first month free. Get a verified Planet Fitness Discount Code Jan 2027. ",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Planet Fitness Promo Code: $1 Down + $10/Month | Dec 2026 ",
+    title: "Planet Fitness Promo Code: $1 Down + $10/Month | Jan 2027 ",
     description:
-      "Save with Planet Fitness Promo Code offers featuring $1 down with plans from $10/month and the first month free. Get a verified Planet Fitness Discount Code Dec 2026. ",
+      "Save with Planet Fitness Promo Code offers featuring $1 down with plans from $10/month and the first month free. Get a verified Planet Fitness Discount Code Jan 2027. ",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1789535819/planet_fitness_promo_code_yaozty.webp"],
     site: "@couponsbit",
   },
@@ -63,12 +63,12 @@ const planetFitnessSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/planet-fitness-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/planet-fitness-promo-code",
-      name: "Planet Fitness Promo Code: $1 Down + $10/Month | Dec 2026 ",
+      name: "Planet Fitness Promo Code: $1 Down + $10/Month | Jan 2027 ",
       description:
-        "Save with Planet Fitness Promo Code offers featuring $1 down with plans from $10/month and the first month free. Get a verified Planet Fitness Discount Code Dec 2026. ",
+        "Save with Planet Fitness Promo Code offers featuring $1 down with plans from $10/month and the first month free. Get a verified Planet Fitness Discount Code Jan 2027. ",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/planet-fitness-promo-code#breadcrumb" },
     },

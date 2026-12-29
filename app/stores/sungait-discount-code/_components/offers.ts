@@ -24,7 +24,7 @@ export const SUNGAIT_COUPONS: Coupon[] = [
     code: "CLOUDS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Shop SUNGAIT Vintage Round Sunglasses from $17.99",
       "Use code CLOUDS15 at checkout to get 15% off",
@@ -42,7 +42,7 @@ export const SUNGAIT_COUPONS: Coupon[] = [
     code: "CLOUDS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get Retro Wooden Sunglasses for just $37.99",
       "Use code CLOUDS15 at checkout to get 15% off",
@@ -60,7 +60,7 @@ export const SUNGAIT_COUPONS: Coupon[] = [
     code: "CLOUDS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Buy Night Driving Sunglasses for just $18.99",
       "Use code CLOUDS15 at checkout to get 15% off",
@@ -78,7 +78,7 @@ export const SUNGAIT_COUPONS: Coupon[] = [
     code: "CLOUDS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Shop Unisex Square Sunglasses from $17.99",
       "Use code CLOUDS15 at checkout to save 15%",
@@ -96,7 +96,7 @@ export const SUNGAIT_COUPONS: Coupon[] = [
     code: "CLOUDS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save 10% when your order goes above $35",
       "Use code CLOUDS15 at checkout",
@@ -114,7 +114,7 @@ export const SUNGAIT_COUPONS: Coupon[] = [
     code: "CLOUDS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Enjoy 15% off on orders above $55",
       "Use code CLOUDS15 at checkout",
@@ -132,7 +132,7 @@ export const SUNGAIT_COUPONS: Coupon[] = [
     code: "CLOUDS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get Real Glass Lens Sunglasses for $37.99",
       "Use code CLOUDS15 to get 15% off",
@@ -150,7 +150,7 @@ export const SUNGAIT_COUPONS: Coupon[] = [
     code: "CLOUDS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Buy Hollow Geometric Aviator Sunglasses for $19.99",
       "Use code CLOUDS15 at checkout to save 15%",
@@ -168,7 +168,7 @@ export const SUNGAIT_COUPONS: Coupon[] = [
     code: "CLOUDS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save 50% on Polygon Aviator Sunglasses",
       "Buy them for just $14.99",
@@ -186,7 +186,7 @@ export const SUNGAIT_COUPONS: Coupon[] = [
     code: "CLOUDS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 5% off on your first order after signing up",
       "Use code CLOUDS15 at checkout to get 15% off",
@@ -204,7 +204,7 @@ export const SUNGAIT_COUPONS: Coupon[] = [
     code: "CLOUDS15",
     verified: "Verified",
     userType: "All Users",
-    validTill: "Dec 31, 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 15% off on eligible sitewide purchases",
       "Use code CLOUDS15 at checkout",

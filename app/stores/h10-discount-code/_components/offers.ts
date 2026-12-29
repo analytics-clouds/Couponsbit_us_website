@@ -27,7 +27,7 @@ export const H10_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 35% off selected flight and hotel packages.",
       "Combines flights and accommodation in one booking.",
@@ -45,7 +45,7 @@ export const H10_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes up to 20% off eligible stays.",
       "Applies to selected autumn hotel bookings.",
@@ -63,7 +63,7 @@ export const H10_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Gives 25% off eligible H10 Hotels bookings.",
       "Applies to selected hotel services and stays.",
@@ -81,7 +81,7 @@ export const H10_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 25% off qualifying bookings.",
       "Applies to available hotel services.",
@@ -99,7 +99,7 @@ export const H10_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The package starts at $760.",
       "Includes both flights and accommodation.",
@@ -117,7 +117,7 @@ export const H10_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rooms start from €149 per night.",
       "The hotel is near the beach.",
@@ -135,7 +135,7 @@ export const H10_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rooms start from $250 per night.",
       "Includes an all-inclusive stay.",
@@ -153,7 +153,7 @@ export const H10_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rooms start from €140 per night.",
       "The hotel is adults-only.",
@@ -171,7 +171,7 @@ export const H10_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rooms start from €230 per night.",
       "Includes an all-inclusive stay.",
@@ -189,7 +189,7 @@ export const H10_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 25% off at checkout.",
       "Lowers your hotel booking cost.",
@@ -207,7 +207,7 @@ export const H10_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 25% off eligible bookings.",
       "Applies to selected hotel bookings.",
@@ -225,7 +225,7 @@ export const H10_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes up to 25% off eligible reservations.",
       "Applies to eligible reservations.",

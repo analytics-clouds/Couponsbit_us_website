@@ -25,7 +25,7 @@ export const ULTRAHUMAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 40% on the Ultrahuman Ring AIR.",
       "Get 2-hour delivery in select cities.",
@@ -44,7 +44,7 @@ export const ULTRAHUMAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 30% off eligible Ultrahuman products.",
       "Get three free months of UltrahumanX.",
@@ -63,7 +63,7 @@ export const ULTRAHUMAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 20% on qualifying orders.",
       "Shop wellness products across the site.",
@@ -82,7 +82,7 @@ export const ULTRAHUMAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 20% off the Ring AIR.",
       "Track sleep, movement, and recovery.",
@@ -101,7 +101,7 @@ export const ULTRAHUMAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy a flat 46% discount on eligible products.",
       "Shop select home essentials for less.",
@@ -120,7 +120,7 @@ export const ULTRAHUMAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 25% on qualifying purchases.",
       "Check out premium wellness technology.",
@@ -139,7 +139,7 @@ export const ULTRAHUMAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 30% on eligible Ring AIR purchases.",
       "Try lightweight, comfortable wearable technology.",
@@ -158,7 +158,7 @@ export const ULTRAHUMAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 10% on eligible orders.",
       "Shop health and wellness products.",

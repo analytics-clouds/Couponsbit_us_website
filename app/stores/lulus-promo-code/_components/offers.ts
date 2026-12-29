@@ -25,7 +25,7 @@ export const LULUS_COUPONS: Coupon[] = [
     code: "BUY2GET1",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy two eligible items and get a third one free.",
       "Mix and match across participating styles.",
@@ -44,7 +44,7 @@ export const LULUS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Trendsetting Flirt Bustier Top for just $5.",
       "Enjoy 80% off this stylish top.",
@@ -63,7 +63,7 @@ export const LULUS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 70% off and pick up the Mulvaney Micro Shorts for just $10.",
       "A great base for casual summer outfits.",
@@ -82,7 +82,7 @@ export const LULUS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Parker High-Waisted Bikini Bottoms for just $10.",
       "Enjoy stylish swimwear at a lower price.",
@@ -101,7 +101,7 @@ export const LULUS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pick up the Sakira Navy Bustier Mini Dress for just $35.",
       "Get a stylish look at a lower price.",
@@ -120,7 +120,7 @@ export const LULUS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Purple Sequin Mini Dress for just $35.",
       "Add standout style to your occasion wardrobe.",
@@ -139,7 +139,7 @@ export const LULUS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pick up the Sultry Intentions Mini Dress for just $47.20.",
       "Enjoy elegant style at a lower price.",
@@ -158,7 +158,7 @@ export const LULUS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 50% on the Alaia Satin Midi Dress.",
       "Upgrade your closet with a timeless satin design.",
@@ -177,7 +177,7 @@ export const LULUS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 20% off the Illustrious Glow Mini Dress.",
       "Add sparkle to your special occasion wardrobe.",
@@ -196,7 +196,7 @@ export const LULUS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Nasia Burgundy Crop Top for just $10.",
       "Enjoy an impressive 74% discount.",

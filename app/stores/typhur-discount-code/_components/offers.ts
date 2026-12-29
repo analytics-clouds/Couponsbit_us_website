@@ -23,7 +23,7 @@ export const TYPHUR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Up to 40% off, depending on the product.",
       "Products: Air fryers, ovens, ice makers, and other kitchen appliances.",
@@ -41,7 +41,7 @@ export const TYPHUR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $459.98, reduced from $599.98.",
       "Savings: $140 off the bundle price.",
@@ -59,7 +59,7 @@ export const TYPHUR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $199.99, reduced from $304.99.",
       "Savings: $105 off the bundle price.",
@@ -77,7 +77,7 @@ export const TYPHUR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $199, compared with the regular price of $279.",
       "Savings: $80 off.",
@@ -95,7 +95,7 @@ export const TYPHUR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $149.99, reduced from $219.99.",
       "Savings: $70 off.",
@@ -113,7 +113,7 @@ export const TYPHUR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $229.99, down from $299.99.",
       "Savings: $70 off.",
@@ -131,7 +131,7 @@ export const TYPHUR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $89.99, reduced from $99.99.",
       "Savings: $10 off.",
@@ -149,7 +149,7 @@ export const TYPHUR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $339.99, instead of $399.99.",
       "Savings: $60 off.",
@@ -167,7 +167,7 @@ export const TYPHUR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $159.99, reduced from $199.99.",
       "Savings: $40 off.",
@@ -185,7 +185,7 @@ export const TYPHUR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $22.99, compared with the original $39.99.",
       "Savings: $17 off.",
@@ -203,7 +203,7 @@ export const TYPHUR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Discounts on selected Typhur appliances and bundles.",
       "Products: Air fryers, ovens, ice makers, and more.",
@@ -221,7 +221,7 @@ export const TYPHUR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Reduced prices on Typhur cooking and cleaning appliances.",
       "Products: Appliances made for everyday meal preparation.",

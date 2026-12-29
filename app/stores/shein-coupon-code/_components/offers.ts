@@ -23,7 +23,7 @@ export const SHEIN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 50% on select new season styles.",
       "Shop the newest fashion trends at lower prices.",
@@ -41,7 +41,7 @@ export const SHEIN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 90% on eligible local warehouse items.",
       "Shop marked-down fashion with faster local shipping.",
@@ -59,7 +59,7 @@ export const SHEIN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 85% on select fashion and accessories.",
       "Shop trending styles at deeply reduced prices.",
@@ -77,7 +77,7 @@ export const SHEIN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take up to 90% off participating products.",
       "Find deals on clothing, accessories, and beauty items.",
@@ -95,7 +95,7 @@ export const SHEIN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 70% off qualifying summer styles.",
       "Shop clothing and beauty picks for the season.",
@@ -113,7 +113,7 @@ export const SHEIN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 70% on select back-to-school fashion.",
       "Shop trendy outfits and everyday basics.",
@@ -131,7 +131,7 @@ export const SHEIN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the INAWLY Women’s Crew Neck Long Sleeve Top for $11.49.",
       "An affordable everyday style.",
@@ -149,7 +149,7 @@ export const SHEIN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Tween Girls 2-Piece Striped Patchwork Set for $23.99.",
       "A fashionable choice for everyday wear.",
@@ -167,7 +167,7 @@ export const SHEIN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the BAE Women’s Plus Size Rose Floral Camisole Top for $10.99.",
       "Add a stylish floral piece to your collection.",
@@ -185,7 +185,7 @@ export const SHEIN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the SXY Plus Size 3-Piece Floral Swim Set for $20.99.",
       "Save on a coordinated swimwear outfit.",

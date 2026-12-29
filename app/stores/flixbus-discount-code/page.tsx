@@ -2,8 +2,8 @@
 import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "FlixBus Discount Code: 50% Off + 20% Off with code | Dec 2026";
-const DESCRIPTION = "Save up to 50% with the latest FlixBus discount code. Use code FLXAUGND for an extra 20% off app bookings and enjoy verified bus deals this Dec 2026.";
+const TITLE = "FlixBus Discount Code: 50% Off + 20% Off with code | Jan 2027";
+const DESCRIPTION = "Save up to 50% with the latest FlixBus discount code. Use code FLXAUGND for an extra 20% off app bookings and enjoy verified bus deals this Jan 2027.";
 
 export const metadata: Metadata = {
   title: {

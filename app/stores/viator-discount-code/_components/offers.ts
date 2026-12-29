@@ -23,7 +23,7 @@ export const VIATOR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 15% off this select Viator day tour.",
       "Visit the Valley of Fire and Seven Magic Mountains on the same trip.",
@@ -41,7 +41,7 @@ export const VIATOR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Book select Las Vegas experiences with prices starting at $39.",
       "Discover city attractions, activities, and guided tours through Viator.",
@@ -59,7 +59,7 @@ export const VIATOR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Explore Charleston attractions with affordable tour options.",
       "Book experiences that cover the city’s history and local highlights.",
@@ -77,7 +77,7 @@ export const VIATOR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Book select Key West activities from $79 per person.",
       "Explore tropical sights and attractions through Viator experiences.",
@@ -95,7 +95,7 @@ export const VIATOR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy aerial views of Las Vegas from a helicopter.",
       "Book this night flight at the starting price of $99.",
@@ -113,7 +113,7 @@ export const VIATOR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Discover popular London attractions through Viator tours.",
       "Book select experiences starting at the listed price.",
@@ -131,7 +131,7 @@ export const VIATOR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Book a skip-the-line guided tour of the iconic landmark.",
       "Explore Sagrada Familia with an organized sightseeing experience.",
@@ -149,7 +149,7 @@ export const VIATOR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Spend 7–8 hours on a Montserrat trip with local activities.",
       "Ride the cogwheel train and enjoy wine tasting.",
@@ -167,7 +167,7 @@ export const VIATOR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 10% off the select Flamenco performance.",
       "Experience traditional Spanish entertainment at Dalmases Palace.",
@@ -185,7 +185,7 @@ export const VIATOR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find sightseeing experiences across popular destinations.",
       "Book guided tours, attractions, and unique activities.",
@@ -203,7 +203,7 @@ export const VIATOR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Explore activities in cities and destinations worldwide.",
       "Find savings on select sightseeing experiences.",

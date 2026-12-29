@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import HPCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "HP Discount Code: 71% Off + $30 Off on Printers | Dec 2026";
+const TITLE = "HP Discount Code: 71% Off + $30 Off on Printers | Jan 2027";
 const DESCRIPTION =
-  "Save up to 71% with the latest HP discount code. Get $30 off select HP LaserJet printers, plus verified deals on laptops, desktops, and accessories this Dec 2026."
+  "Save up to 71% with the latest HP discount code. Get $30 off select HP LaserJet printers, plus verified deals on laptops, desktops, and accessories this Jan 2027."
 export const metadata: Metadata = {
   title: {
     absolute: TITLE,
@@ -67,7 +67,7 @@ const hpSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

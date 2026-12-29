@@ -27,7 +27,7 @@ export const HOLLISTER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Browse clearance apparel with discounts of up to 60%.",
       "Find deals on discontinued and seasonal styles.",
@@ -45,7 +45,7 @@ export const HOLLISTER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Pay INR2,365.83 for Relaxed Cooling Joggers, reduced from INR4,728.82.",
       "A clearance deal available only online.",
@@ -63,7 +63,7 @@ export const HOLLISTER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get the Boxy Layered 2-in-1 Shirt for INR2,555.17.",
       "The regular price is INR4,728.82.",
@@ -81,7 +81,7 @@ export const HOLLISTER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Buy the Boxy Doritos Graphic Tee for INR1,513.79.",
       "Regularly INR2,835.40.",
@@ -99,7 +99,7 @@ export const HOLLISTER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Pay INR7,572.74 for the Hooded Skater Jacket.",
       "The regular price is INR11,360.53.",
@@ -117,7 +117,7 @@ export const HOLLISTER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Earn reward points on eligible purchases.",
       "Save up to 10% through loyalty rewards.",
@@ -135,7 +135,7 @@ export const HOLLISTER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get free standard shipping on eligible purchases.",
       "The benefit is applied automatically at checkout.",
@@ -153,7 +153,7 @@ export const HOLLISTER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Receive offers and discounts sent by email only.",
       "Get early access to upcoming sales.",
@@ -171,7 +171,7 @@ export const HOLLISTER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save on shirts, joggers, jackets, and graphic tees.",
       "See new markdowns across the clearance section.",
@@ -189,7 +189,7 @@ export const HOLLISTER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Browse clearance items sold exclusively online.",
       "Save on selected apparel and accessories.",
@@ -207,7 +207,7 @@ export const HOLLISTER_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save on casual wear, outerwear, and everyday basics.",
       "Find discounts across many clothing categories.",

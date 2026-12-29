@@ -23,7 +23,7 @@ export const ONE8_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 30% off, plus an extra 5% off on prepaid orders.',
       'Covers sneakers, clothing, caps, and accessories.',
@@ -41,7 +41,7 @@ export const ONE8_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 32% off, plus an extra 5% off on prepaid orders.',
       'Covers sneakers, cricket shoes, jackets, T-shirts, shorts, and pants.',
@@ -59,12 +59,12 @@ export const ONE8_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '09 Dec 2026',
+    validTill: '09 Jan 2027',
     points: [
       'Takes a flat 5% off prepaid orders starting from ₹2,299.',
       'Covers polo T-shirts, sneakers, and other cricket gear.',
       'Applies to prepaid orders only.',
-      'Valid until 9 Dec 2026.',
+      'Valid until 9 Jan 2027.',
     ],
   },
   {
@@ -77,12 +77,12 @@ export const ONE8_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '06 Dec 2026',
+    validTill: '06 Jan 2027',
     points: [
       'Takes 5% off footwear, apparel, and accessories.',
       'Applies to prepaid orders only.',
       'Covers men\'s products across the site.',
-      'Valid until 6 Dec 2026.',
+      'Valid until 6 Jan 2027.',
     ],
   },
   {
@@ -95,12 +95,12 @@ export const ONE8_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '11 Dec 2026',
+    validTill: '11 Jan 2027',
     points: [
       'Takes a flat 5% off women\'s footwear, T-shirts, caps, and more.',
       'Applies to prepaid orders only.',
       'Covers women\'s products across the site.',
-      'Valid until 11 Dec 2026.',
+      'Valid until 11 Jan 2027.',
     ],
   },
   {
@@ -113,12 +113,12 @@ export const ONE8_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '05 Dec 2026',
+    validTill: '05 Jan 2027',
     points: [
       'Takes 5% off men\'s running, gym, sneaker, and cricket shoes.',
       'Applies to prepaid purchases only.',
       'Check the collection to see which styles qualify.',
-      'Valid until 5 Dec 2026.',
+      'Valid until 5 Jan 2027.',
     ],
   },
   {
@@ -131,7 +131,7 @@ export const ONE8_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 35% off, plus an extra 5% off on prepaid orders.',
       'Covers sneakers, jackets, caps, pants, and T-shirts.',
@@ -149,7 +149,7 @@ export const ONE8_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 25% off, plus an extra 5% off on prepaid orders.',
       'Covers running shoes, gym shoes, sneakers, and cricket footwear.',
@@ -167,7 +167,7 @@ export const ONE8_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The Women\'s Lifestyle Seam XVIII X starts at ₹6,999.',
       'The Seam Pavilion starts at ₹6,999.',
@@ -185,7 +185,7 @@ export const ONE8_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The Cricket Ribbed Collar Sweatshirt costs ₹4,499.',
       'The Seam XVIII OG starts at ₹6,999.',
@@ -203,7 +203,7 @@ export const ONE8_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The Kids Seam XVIII OG starts at ₹6,999.',
       'The Kids Seam XVIII Signature starts at ₹8,999.',
@@ -221,7 +221,7 @@ export const ONE8_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes a flat 5% off women\'s footwear.',
       'Covers sneakers and everyday styles.',

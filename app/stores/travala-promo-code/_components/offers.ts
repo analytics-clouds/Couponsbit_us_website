@@ -23,7 +23,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Book from over 2.2 million properties worldwide.',
       'Pay with 90+ cryptocurrencies including BTC, ETH, and AVA.',
@@ -41,7 +41,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible bookings only.',
       'The biggest savings apply to select options.',
@@ -59,7 +59,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to new qualifying bookings only.',
       'You need to complete the reservation to receive the reward.',
@@ -77,7 +77,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '06 Dec 2026',
+    validTill: '06 Jan 2027',
     points: [
       'The biggest savings apply to select routes and dates.',
       'Covers more than 600 destinations.',
@@ -95,7 +95,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '06 Dec 2026',
+    validTill: '06 Jan 2027',
     points: [
       'The biggest savings apply to select properties and dates.',
       'Browse stays in many destinations.',
@@ -113,7 +113,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '11 Dec 2026',
+    validTill: '11 Jan 2027',
     points: [
       'Prices start at $3 on select activities.',
       'Choose from more than 410,000 experiences worldwide.',
@@ -131,7 +131,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '07 Dec 2026',
+    validTill: '07 Jan 2027',
     points: [
       'Cards start at $50.',
       'Crypto payments may be accepted for eligible purchases.',
@@ -149,7 +149,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Prices start at $35 on select rentals.',
       'Free cancellation is listed up to 48 hours before pickup.',
@@ -167,7 +167,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to participating hotels.',
       'The biggest savings apply to select stays only.',
@@ -185,7 +185,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'This offer was shared by the Travala community.',
       'It depends on successful redemption.',
@@ -203,7 +203,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'This offer was shared by the Travala community.',
       'Applies to eligible stays.',
@@ -221,7 +221,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to qualifying bookings.',
       'Browse participating stays and experiences.',
@@ -239,7 +239,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'A minimum order value of $100 applies.',
       'Applies to qualifying reservations.',
@@ -257,7 +257,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies across participating categories.',
       'Available on qualifying reservations.',
@@ -275,7 +275,7 @@ export const TRAVALA_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Members',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Members-only offers may be available on eligible bookings.',
       'Applies to participating destinations.',

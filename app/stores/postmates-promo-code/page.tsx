@@ -4,10 +4,10 @@ import PostmatesContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Postmates Promo Code: Save $8 + Free Delivery | Dec 2026",
+    absolute: "Postmates Promo Code: Save $8 + Free Delivery | Jan 2027",
   },
   description:
-    "Postmates Promo Code saves $8 at Nourish Cafe Hyde and offers 20% off Surf Club Sushi Chestnut. Use Postmates Discount Code with verified Dec 2026 deals.",
+    "Postmates Promo Code saves $8 at Nourish Cafe Hyde and offers 20% off Surf Club Sushi Chestnut. Use Postmates Discount Code with verified Jan 2027 deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/postmates-promo-code",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/postmates-promo-code",
-    title: "Postmates Promo Code: Save $8 + Free Delivery | Dec 2026",
+    title: "Postmates Promo Code: Save $8 + Free Delivery | Jan 2027",
     description:
-      "Postmates Promo Code saves $8 at Nourish Cafe Hyde and offers 20% off Surf Club Sushi Chestnut. Use Postmates Discount Code with verified Dec 2026 deals.",
+      "Postmates Promo Code saves $8 at Nourish Cafe Hyde and offers 20% off Surf Club Sushi Chestnut. Use Postmates Discount Code with verified Jan 2027 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Postmates Promo Code: Save $8 + Free Delivery | Dec 2026",
+    title: "Postmates Promo Code: Save $8 + Free Delivery | Jan 2027",
     description:
-      "Postmates Promo Code saves $8 at Nourish Cafe Hyde and offers 20% off Surf Club Sushi Chestnut. Use Postmates Discount Code with verified Dec 2026 deals.",
+      "Postmates Promo Code saves $8 at Nourish Cafe Hyde and offers 20% off Surf Club Sushi Chestnut. Use Postmates Discount Code with verified Jan 2027 deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1790238446/postmates-logo_lfkxjl.webp"],
     site: "@couponsbit",
   },
@@ -63,12 +63,12 @@ const postmatesSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/postmates-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/postmates-promo-code",
-      name: "Postmates Promo Code: Save $8 + Free Delivery | Dec 2026",
+      name: "Postmates Promo Code: Save $8 + Free Delivery | Jan 2027",
       description:
-        "Postmates Promo Code saves $8 at Nourish Cafe Hyde and offers 20% off Surf Club Sushi Chestnut. Use Postmates Discount Code with verified Dec 2026 deals.",
+        "Postmates Promo Code saves $8 at Nourish Cafe Hyde and offers 20% off Surf Club Sushi Chestnut. Use Postmates Discount Code with verified Jan 2027 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/postmates-promo-code#breadcrumb" },
     },

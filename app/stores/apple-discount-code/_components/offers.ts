@@ -23,7 +23,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The MacBook Neo starts at $599.",
       "Gives shoppers a lower-priced way into the MacBook lineup.",
@@ -41,7 +41,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The iPhone 16 starts at $799.",
       "Final price depends on the storage size you choose.",
@@ -59,7 +59,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "MacBook Air models start at $999.",
       "Offers a lightweight laptop option.",
@@ -77,7 +77,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The iPad Air starts at $699.",
       "Works for tasks like work, study, and entertainment.",
@@ -95,7 +95,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "MacBook Pro models start at $1,899.",
       "Covers Apple's higher-end laptop lineup.",
@@ -113,7 +113,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Apple Watch Series 11 starts at $359.",
       "Final price depends on the size and case you choose.",
@@ -131,7 +131,7 @@ export const OFFERS: Coupon[] = [
     code: "MSM",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code MSM to get 25% off qualifying products.",
       "Applies to selected Apple items only.",
@@ -149,7 +149,7 @@ export const OFFERS: Coupon[] = [
     code: "FEV",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter code FEV to get the AppleCare discount.",
       "Open to education customers who buy eligible products.",
@@ -167,7 +167,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Eligible customers can receive a gift card worth up to $150.",
       "Education pricing is available on qualifying products.",
@@ -185,7 +185,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Gives eligible students a 20% discount on select items.",
       "Lowers the cost of qualifying Apple purchases.",
@@ -203,7 +203,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The iPhone 17 Pro starts at $1,099.",
       "Final price depends on the storage size you choose.",
@@ -221,7 +221,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The case is priced at $49.",
       "Works with MagSafe accessories.",
@@ -239,7 +239,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The sleeve starts at $39.95.",
       "Lets you carry a MacBook in a light protective case.",
@@ -257,7 +257,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Adding AppleCare to a qualifying purchase gives you 20% off AppleCare.",
       "Education pricing applies to selected Mac and iPad models.",

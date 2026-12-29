@@ -110,7 +110,7 @@ export default function OutlnCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(18.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Make Christmas gifting sweeter with an OutIn Promo Code and save up to 29% on selected coffee gift sets and 20% on portable coffee machines. Holiday favourites include the Grind & Brew Gift Set for $297.49 and the Mino Traveler Gift Set for $224.99. You can also find seasonal discounts on accessories, plus special savings for students, military members, and healthcare professionals. These verified Christmas offers are available in Dec 2026. Check the latest OutIn Discount Code deals before completing your holiday shopping.
+                      Make Christmas gifting sweeter with an OutIn Promo Code and save up to 29% on selected coffee gift sets and 20% on portable coffee machines. Holiday favourites include the Grind & Brew Gift Set for $297.49 and the Mino Traveler Gift Set for $224.99. You can also find seasonal discounts on accessories, plus special savings for students, military members, and healthcare professionals. These verified Christmas offers are available in Jan 2027. Check the latest OutIn Discount Code deals before completing your holiday shopping.
                     </p>
                     <a
                       href={AFFILIATE_URL}

@@ -4,10 +4,10 @@ import HmCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "H&M Promo Code: Up to 72% Off + Beauty Deals | Dec 2026",
+    absolute: "H&M Promo Code: Up to 72% Off + Beauty Deals | Jan 2027",
   },
   description:
-    "Save up to 72% with an H&M Promo Code or use an H&M Discount Code for up to 70% off beauty products. Verified deals for Dec 2026.",
+    "Save up to 72% with an H&M Promo Code or use an H&M Discount Code for up to 70% off beauty products. Verified deals for Jan 2027.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/hm-promo-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/hm-promo-code",
-    title: "H&M Promo Code: Up to 72% Off + Beauty Deals | Dec 2026",
+    title: "H&M Promo Code: Up to 72% Off + Beauty Deals | Jan 2027",
     description:
-      "Save up to 72% with an H&M Promo Code or use an H&M Discount Code for up to 70% off beauty products. Verified deals for Dec 2026.",
+      "Save up to 72% with an H&M Promo Code or use an H&M Discount Code for up to 70% off beauty products. Verified deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "H&M Promo Code: Up to 72% Off + Beauty Deals | Dec 2026",
+    title: "H&M Promo Code: Up to 72% Off + Beauty Deals | Jan 2027",
     description:
-      "Save up to 72% with an H&M Promo Code or use an H&M Discount Code for up to 70% off beauty products. Verified deals for Dec 2026.",
+      "Save up to 72% with an H&M Promo Code or use an H&M Discount Code for up to 70% off beauty products. Verified deals for Jan 2027.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787124418/hm-logo_nn4tfs.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const hmSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/hm-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/hm-promo-code",
-      name: "H&M Promo Code: Up to 72% Off + Beauty Deals | Dec 2026",
+      name: "H&M Promo Code: Up to 72% Off + Beauty Deals | Jan 2027",
       description:
-        "Save up to 72% with an H&M Promo Code or use an H&M Discount Code for up to 70% off beauty products. Verified deals for Dec 2026.",
+        "Save up to 72% with an H&M Promo Code or use an H&M Discount Code for up to 70% off beauty products. Verified deals for Jan 2027.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/hm-promo-code#breadcrumb" },
     },

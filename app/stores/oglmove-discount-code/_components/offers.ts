@@ -29,7 +29,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 75% off eligible OGLmove fashion items.",
       "Shop comfy tops, dresses, and matching sets.",
@@ -47,7 +47,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off your next purchase after joining OGLmove text updates.",
       "Unlock mobile-only deals and early sale alerts.",
@@ -65,7 +65,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 15% on eligible storewide purchases.",
       "A minimum $100 order is required.",
@@ -83,7 +83,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 15% off eligible OGLmove purchases.",
       "Browse tops, dresses, pants, and coordinated outfits for less.",
@@ -101,7 +101,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A two-piece lounge set with a batwing sleeve top and wide-leg pants.",
       "Made for relaxed everyday wear.",
@@ -119,7 +119,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A two-piece outfit with wide-leg pants (with pockets) and a ruched tank.",
       "A coordinated look from the OGLmove collection.",
@@ -137,7 +137,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A long-sleeve top with a stylish tucked-waist design.",
       "A lightweight piece from the Eco-Mousse collection.",
@@ -155,7 +155,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A two-piece set with a drop-shoulder cardigan and high-rise flare pants.",
       "Add a coordinated outfit to your closet.",
@@ -173,7 +173,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get free standard shipping when your order meets the minimum.",
       "Shop eligible products across OGLmove collections with no shipping fee.",
@@ -191,7 +191,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse current discounts on clothing and fashion collections.",
       "Check eligible promotions before you complete your purchase.",
@@ -209,7 +209,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The LiteWarm Eco-Mousse Surplice dress features three-quarter sleeves.",
       "A side-tuck design gives it a stylish everyday look.",
@@ -227,7 +227,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A versatile layering top with multiple styling options.",
       "Shop this featured OGLmove piece at the listed price.",
@@ -245,7 +245,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on shipping once your purchase hits the minimum.",
       "Shop OGLmove clothing collections with delivery savings.",
@@ -263,7 +263,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A matching set with a cami and a surplice ruched top.",
       "A coordinated outfit from OGLmove.",
@@ -281,7 +281,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A criss-cross off-shoulder top at the listed price.",
       "A lightweight piece from the OGLmove collection.",
@@ -299,7 +299,7 @@ export const OGLMOVE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Made from a stretchy cotton blend fabric.",
       "A comfortable wide-leg design with a fly-front style.",

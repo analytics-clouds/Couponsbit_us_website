@@ -25,7 +25,7 @@ export const JACKERY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 52% off the Jackery Explorer 2000 v2.",
       "Pay $1,199 instead of $2,499, a $1,300 savings.",
@@ -44,7 +44,7 @@ export const JACKERY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save 45% on the Jackery HomePower 3000 power station.",
       "Run key devices with 3072Wh of capacity and 3600W of output.",
@@ -63,7 +63,7 @@ export const JACKERY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Keep $1,440 in your pocket with 36% off.",
       "Buy it for $2,559, down from $3,999.",
@@ -82,7 +82,7 @@ export const JACKERY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Receive 22% off, which works out to $1,100 in savings.",
       "Pay $3,899 rather than $4,999.",
@@ -101,7 +101,7 @@ export const JACKERY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get $1,710 off the power station and solar panel package.",
       "Store 3584Wh of energy and draw up to 3600W of output.",
@@ -120,7 +120,7 @@ export const JACKERY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take $230 off the Jackery FridgeGuard.",
       "Get 1024Wh of capacity with 800W of output.",
@@ -139,7 +139,7 @@ export const JACKERY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Knock $1,300 off the price of this model.",
       "Order it for $1,199, regularly $2,499.",
@@ -158,7 +158,7 @@ export const JACKERY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Spend $1,600 less on the HomePower 3000 power station.",
       "Get it for $1,899 instead of $3,499.",
@@ -177,7 +177,7 @@ export const JACKERY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Claim $1,100 off this power station.",
       "Your price is $3,899, compared with the usual $4,999.",
@@ -196,7 +196,7 @@ export const JACKERY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take $2,030 off the Solar Generator 3000 and 340 X Panel bundle.",
       "Pay $2,369, reduced from $4,399.",
@@ -215,7 +215,7 @@ export const JACKERY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Enjoy $2,030 in savings on the bundle.",
       "Buy it for $2,169 instead of $4,199.",
@@ -234,7 +234,7 @@ export const JACKERY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get $1,440 off the Basic package.",
       "Pay $2,559, regularly $3,999.",
@@ -253,7 +253,7 @@ export const JACKERY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Cut $1,710 from the Solar Generator 3600 Plus and 340 X Panel set.",
       "Order for $3,189 instead of $4,899.",

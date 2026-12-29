@@ -23,7 +23,7 @@ export const LYCA_COUPONS: Coupon[] = [
     code: 'LYCA10',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Get 30GB of data for just £5 instead of £10 for the first month.',
       'Save 50% and get an extra 10% off with code LYCA10.',
@@ -41,7 +41,7 @@ export const LYCA_COUPONS: Coupon[] = [
     code: 'LYCA10',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Get Unlimited Data for just £12.50 every 30 days instead of £25.',
       'Save 50% for the first 3 months.',
@@ -59,7 +59,7 @@ export const LYCA_COUPONS: Coupon[] = [
     code: 'LYCA10',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Get 75GB of 5G data for £7.50 every 30 days instead of £15.',
       'Save 50% for the first 3 months.',
@@ -77,7 +77,7 @@ export const LYCA_COUPONS: Coupon[] = [
     code: 'LYCA10',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Get 30GB of data for just £5.',
       'Save 50% and get an extra 10% off with LYCA10.',
@@ -95,7 +95,7 @@ export const LYCA_COUPONS: Coupon[] = [
     code: 'LYCA10',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Get up to 50% off for the first 6 months.',
       'Enjoy Unlimited 5G data on a 24-month contract.',
@@ -113,7 +113,7 @@ export const LYCA_COUPONS: Coupon[] = [
     code: 'LYCA10',
     verified: 'Verified',
     userType: 'New Customers',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save on Pay Monthly and 5G plans.',
       'Use LYCA10 on eligible offers.',
@@ -131,7 +131,7 @@ export const LYCA_COUPONS: Coupon[] = [
     code: 'LYCA10',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Pick from 30GB, 75GB, and Unlimited Data options.',
       'Save up to 50% on eligible plans.',
@@ -149,7 +149,7 @@ export const LYCA_COUPONS: Coupon[] = [
     code: 'LYCA10',
     verified: 'Verified',
     userType: 'New Customers',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save up to 50% on selected plans.',
       'Get an extra 10% off on eligible offers.',
@@ -167,7 +167,7 @@ export const LYCA_COUPONS: Coupon[] = [
     code: 'LYCA10',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Browse Pay Monthly, Pay As You Go, and 5G plans.',
       'Save with code LYCA10.',
@@ -185,7 +185,7 @@ export const LYCA_COUPONS: Coupon[] = [
     code: 'LYCA10',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Pick plans with up to Unlimited Data.',
       'Get special prices for a short time.',
@@ -203,7 +203,7 @@ export const LYCA_COUPONS: Coupon[] = [
     code: 'LYCA10',
     verified: 'Verified',
     userType: 'New Customers',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save on 5G, Unlimited, and Pay Monthly plans.',
       'Get extra discounts with LYCA10.',
@@ -221,7 +221,7 @@ export const LYCA_COUPONS: Coupon[] = [
     code: 'LYCA10',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Pick from several data options.',
       'Save up to 50% on eligible plans.',

@@ -23,7 +23,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "Browse bedding and decor to refresh a room.",
@@ -41,7 +41,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select pieces only.",
       "Options for patios, balconies, and gardens.",
@@ -59,7 +59,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select styles only.",
       "Browse designs for different rooms.",
@@ -77,7 +77,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "Browse lamps and fixtures for different rooms.",
@@ -95,7 +95,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Includes five pieces of cookware.",
       "Check the product page for materials and compatibility with your stove.",
@@ -113,7 +113,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A side plate for everyday meals and serving.",
       "Check the product page for size and care details.",
@@ -131,7 +131,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "Browse solutions for different rooms.",
@@ -149,7 +149,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "You must purchase a qualifying bed to get the discount.",
       "Applies to select bedroom furniture.",
@@ -167,7 +167,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only, not everything on the site.",
       "Browse furniture, accessories, and home essentials.",
@@ -185,7 +185,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Discounts vary by item.",
       "Browse select collections with reduced pricing.",
@@ -203,7 +203,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "IKEA Family",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "IKEA Family membership may be required, so check the terms.",
       "The biggest discounts apply to select items only.",
@@ -221,7 +221,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Covers items such as sofas, tables, and storage units.",
       "The biggest discounts apply to select pieces only.",
@@ -239,7 +239,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "Browse designs for different layouts.",
@@ -257,7 +257,7 @@ export const IKEA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible plants and pots only.",
       "Plant selection varies by store, so check local availability.",

@@ -23,7 +23,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Any 5 Original Line sleeves are priced at ₹4,490.",
       "Lets you stock up on your favorite Nespresso varieties.",
@@ -41,7 +41,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Bundles of 10 or 20 sleeves start at ₹7,990.",
       "Choose the bundle size that fits how much coffee you drink.",
@@ -59,7 +59,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "An Essenza Mini machine is included with an eligible purchase.",
       "Lets you make Nespresso coffee at home.",
@@ -77,7 +77,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 20% off the CitiZ machine bundle.",
       "Includes an Aeroccino milk frother for milk-based drinks.",
@@ -95,7 +95,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The CitiZ bundle is listed at ₹26,999.",
       "Includes five coffee sleeves along with the machine.",
@@ -113,7 +113,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 10% off a CitiZ machine purchase.",
       "Adds a Nespresso machine to your home setup.",
@@ -131,7 +131,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 10% off the latest Pixie machine.",
       "Has a compact design for everyday coffee.",
@@ -149,7 +149,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Lattissima bundles start at ₹36,999.",
       "Built for preparing milk-based drinks like cappuccinos and lattes.",
@@ -167,7 +167,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 10% off the Lattissima machine.",
       "Makes milk coffee drinks at home.",
@@ -185,7 +185,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 10% off eligible accessories.",
       "Helps you round out your coffee setup.",
@@ -203,7 +203,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 18% off the Essenza Mini bundle.",
       "Pairs a compact machine with coffee essentials.",
@@ -221,7 +221,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 10% off an Essenza Mini purchase.",
       "Adds a small machine to your kitchen.",
@@ -239,7 +239,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The complete office coffee setup is listed at ₹49,999.",
       "Gives your workplace a ready-to-use coffee solution.",
@@ -257,7 +257,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 10% off eligible accessories and essentials.",
       "Lets you restock products you use every day.",
@@ -275,7 +275,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A free Essenza Mini comes with an eligible order.",
       "Gives you a compact machine for brewing at home.",
@@ -293,7 +293,7 @@ export const NESPRESSO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 20% off the CitiZ machine bundle.",
       "Gives you what you need to prepare coffee at home.",

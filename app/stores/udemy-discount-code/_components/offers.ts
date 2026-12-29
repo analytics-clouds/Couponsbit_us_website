@@ -25,7 +25,7 @@ export const UDEMY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 80% off on eligible courses.",
       "Valid on eligible first-time purchases.",
@@ -44,7 +44,7 @@ export const UDEMY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 50% on select Udemy courses.",
       "Check out business, coding, design, and marketing topics.",
@@ -63,7 +63,7 @@ export const UDEMY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get select courses completely free.",
       "Learn from expert instructors online.",
@@ -82,7 +82,7 @@ export const UDEMY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 85% on eligible courses.",
       "Pick from technology, business, and creative topics.",
@@ -101,7 +101,7 @@ export const UDEMY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 25% on eligible Udemy plans and courses.",
       "Applied to qualifying purchases at checkout.",
@@ -120,7 +120,7 @@ export const UDEMY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off on qualifying annual plans.",
       "Applied to eligible subscriptions at checkout.",
@@ -139,7 +139,7 @@ export const UDEMY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 40% on certification exam vouchers.",
       "Get training for popular certification programs.",
@@ -158,7 +158,7 @@ export const UDEMY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 85% on your first year.",
       "Get access to thousands of premium courses.",
@@ -177,7 +177,7 @@ export const UDEMY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enroll for just ₹569 instead of ₹3,199.",
       "Learn Python from Dr. Angela Yu.",
@@ -196,7 +196,7 @@ export const UDEMY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Check out Data Science and Game Development programs.",
       "Learn from expert-led courses with hands-on practice.",
@@ -215,7 +215,7 @@ export const UDEMY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Bundle prices start at ₹1,328.",
       "Learn several skills with one purchase.",
@@ -234,7 +234,7 @@ export const UDEMY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop discounted courses in coding, business, design, and more.",
       "Learn from experienced instructors around the world.",

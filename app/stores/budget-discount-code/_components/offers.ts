@@ -23,7 +23,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy savings of up to 35% on eligible rental bookings.",
       "Pay now to get the biggest available discount.",
@@ -41,7 +41,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 25% off rentals of five days or longer.",
       "Perfect for vacations, business travel, or long road trips.",
@@ -59,7 +59,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $10 off eligible rentals worth $175 or more.",
       "A good way to save on longer or premium rentals.",
@@ -77,7 +77,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Cargo van rentals start at only $29.99 a day.",
       "Ideal for moving, deliveries, or hauling large items.",
@@ -95,7 +95,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 15% on qualifying rentals for young drivers.",
       "Eligible travelers can enjoy lower rental costs.",
@@ -113,7 +113,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 15% when you pay for your rental in advance.",
       "Paying upfront helps you lock in lower rental prices.",
@@ -131,7 +131,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rent a vehicle for seven days and pay for only five.",
       "Available on qualifying Budget rentals in Switzerland.",
@@ -149,7 +149,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rent for three days and pay for only two.",
       "Available on qualifying weekend vehicle rentals.",

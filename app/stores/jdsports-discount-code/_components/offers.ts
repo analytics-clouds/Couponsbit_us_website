@@ -27,7 +27,7 @@ export const JDSPORTS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 50% off accessories from Nike, adidas, Jordan, Puma, New Balance, and more.",
       "Covers bags, socks, and other accessories.",
@@ -45,7 +45,7 @@ export const JDSPORTS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Costs Rp275,000 instead of Rp550,000.",
       "A bag from the adidas Originals Adicolor Classics line.",
@@ -63,7 +63,7 @@ export const JDSPORTS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Costs Rp134,500 instead of Rp269,000.",
       "Comes as a pack of three pairs.",
@@ -81,7 +81,7 @@ export const JDSPORTS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Costs Rp341,400 instead of Rp569,000.",
       "A compact crossbody bag from Nike.",
@@ -99,7 +99,7 @@ export const JDSPORTS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 50% off eligible clothing.",
       "Covers apparel for sports and casual wear.",
@@ -117,7 +117,7 @@ export const JDSPORTS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Costs Rp729,500 instead of Rp1,459,000.",
       "A jersey from Jordan's apparel range.",
@@ -135,7 +135,7 @@ export const JDSPORTS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Costs Rp279,300 instead of Rp399,000.",
       "A graphic T-shirt with the New Balance logo.",
@@ -153,7 +153,7 @@ export const JDSPORTS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Costs Rp1,424,500.",
       "A Nike sneaker offered at a sale price.",
@@ -171,7 +171,7 @@ export const JDSPORTS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Costs Rp899,500 instead of Rp1,799,000.",
       "A junior-size Nike shoe.",
@@ -189,7 +189,7 @@ export const JDSPORTS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 10% off your first eligible purchase.",
       "Applies to your initial order only.",
@@ -207,7 +207,7 @@ export const JDSPORTS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Members can get early access to selected offers.",
       "Lets you see promotions before they open to everyone.",

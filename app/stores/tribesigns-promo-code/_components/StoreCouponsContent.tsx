@@ -91,7 +91,7 @@ export default function TribesignsCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(18.6k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more on stylish home furniture with the latest Tribesigns promo code CB12, which gives you an extra 12% OFF on eligible orders in Dec 2026. You can combine your savings with up to 80% OFF clearance items, up to 60% OFF the Christmas Sale, and discounts on executive desks, console tables, rugs, lighting, dining tables, and more. Looking for a Tribesigns discount code? We regularly verify working offers so you can confidently shop premium furniture and home décor while maximizing your savings with code CB12.
+                      Save more on stylish home furniture with the latest Tribesigns promo code CB12, which gives you an extra 12% OFF on eligible orders in Jan 2027. You can combine your savings with up to 80% OFF clearance items, up to 60% OFF the Christmas Sale, and discounts on executive desks, console tables, rugs, lighting, dining tables, and more. Looking for a Tribesigns discount code? We regularly verify working offers so you can confidently shop premium furniture and home décor while maximizing your savings with code CB12.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: BRAND }}>
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />

@@ -25,7 +25,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Customers",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pay nothing for delivery on your first DoorDash order.",
       "Open to eligible new customers.",
@@ -43,7 +43,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 30% off qualifying DoorDash orders.",
       "Applies to eligible restaurants.",
@@ -61,7 +61,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 20% on eligible chips and queso orders.",
       "Valid at participating restaurants.",
@@ -79,7 +79,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 15% off Taco Bell orders of $34 or more.",
       "Applies to eligible menu items.",
@@ -97,7 +97,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Starbucks Caramel Frappuccino starts at $7.15.",
       "Easy ordering through DoorDash.",
@@ -115,7 +115,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $5 off when your order hits $35 or more.",
       "Valid at participating Zio Al's Pizza & Pasta locations.",
@@ -133,7 +133,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take $15 off when you buy six bottles of eligible wine.",
       "Applies to participating wine selections.",
@@ -151,7 +151,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $1 when you buy two eligible 12 oz Red Bull cans.",
       "Applies to qualifying products.",
@@ -169,7 +169,7 @@ export const COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $6 off when your order reaches $40 or more.",
       "Valid at participating Jackson's Food Stores locations.",

@@ -23,7 +23,7 @@ export const HOKA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Sign up for the newsletter to receive the discount.",
       "Applies to qualifying orders only.",
@@ -41,7 +41,7 @@ export const HOKA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "Browse discounted shoes and accessories.",
@@ -59,7 +59,7 @@ export const HOKA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "You may need to verify your student status.",
       "Applies to qualifying purchases.",
@@ -77,7 +77,7 @@ export const HOKA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Military",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "You may need to verify your military status.",
       "Applies to qualifying orders.",
@@ -95,7 +95,7 @@ export const HOKA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A slide-style shoe for recovery and casual wear.",
       "Check sizing and fit details on the product page.",
@@ -113,7 +113,7 @@ export const HOKA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "Browse add-ons for your HOKA gear.",
@@ -131,7 +131,7 @@ export const HOKA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Check the product page for the intended use and terrain.",
       "Review the size guide, since running shoes can fit differently.",
@@ -149,7 +149,7 @@ export const HOKA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A running shoe for daily training.",
       "Check sizing and width options on the product page.",
@@ -167,7 +167,7 @@ export const HOKA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Check the product page for sizing and fit.",
       "Availability varies by size and color.",
@@ -185,7 +185,7 @@ export const HOKA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "You need to join to receive the discount.",
       "Applies to qualifying purchases.",
@@ -203,7 +203,7 @@ export const HOKA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $70 on select styles.",
       "Cushioned options for daily use.",
@@ -221,7 +221,7 @@ export const HOKA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "You need at least two qualifying items in your cart.",
       "Applies to eligible shoes and gear.",

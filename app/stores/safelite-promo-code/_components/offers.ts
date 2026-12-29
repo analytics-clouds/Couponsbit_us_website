@@ -23,7 +23,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "L45",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter L45 at checkout to apply the $45 discount.",
       "Covers: Qualifying auto glass repair and windshield replacement services.",
@@ -41,7 +41,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "5SL",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter 5SL at checkout to apply the discount.",
       "Covers: Qualifying windshield repair services.",
@@ -59,7 +59,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "U10",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter U10 to receive 10% off.",
       "Who qualifies: Military members, AAA members, AARP members, and first responders.",
@@ -77,7 +77,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "SEM",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter SEM to apply the discount.",
       "Covers: Qualifying auto glass replacements.",
@@ -95,7 +95,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "How to redeem: Apply the voucher code provided with this offer.",
       "Covers: Eligible Safelite auto glass services.",
@@ -113,7 +113,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "RCJ",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter RCJ to apply the discount.",
       "Covers: Eligible Safelite auto glass services.",
@@ -131,7 +131,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "R10",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter R10 to apply the discount.",
       "Covers: Qualifying Safelite services.",
@@ -149,7 +149,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "SEM",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter SEM to unlock the savings.",
       "Covers: Eligible auto glass replacement services.",
@@ -167,7 +167,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "SEM",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter SEM to receive the savings.",
       "Covers: Qualifying windshield and auto glass replacement.",
@@ -185,7 +185,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Covers: Qualifying windshield replacements.",
       "Savings: A flat $50 off your eligible replacement.",
@@ -203,7 +203,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "S100",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter S100 to access the savings.",
       "Covers: Qualifying auto glass replacement services.",
@@ -221,7 +221,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "FF25",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter FF25 to receive 25% off.",
       "Covers: Qualifying Safelite orders.",
@@ -239,7 +239,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "0SEM",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter 0SEM (starts with a zero) at checkout.",
       "Covers: Qualifying auto glass replacements.",
@@ -257,7 +257,7 @@ export const SAFELITE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Requirement: Your order must be over $380.",
       "Reward: A $10 gift card after you complete an eligible purchase.",

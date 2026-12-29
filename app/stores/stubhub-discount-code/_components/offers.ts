@@ -23,7 +23,7 @@ export const STUBHUB_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Get 10% off sitewide on orders over $40.',
       'Valid on eligible event ticket purchases.',
@@ -41,7 +41,7 @@ export const STUBHUB_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Get $20 off on your first eligible order.',
       'Just sign up before you book.',
@@ -59,7 +59,7 @@ export const STUBHUB_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Students',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Get a flat $25 off on eligible ticket bookings.',
       'Open to verified students.',
@@ -77,7 +77,7 @@ export const STUBHUB_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save up to 5% on select NBA Playoffs tickets.',
       'Book tickets for featured Western Conference games.',
@@ -95,7 +95,7 @@ export const STUBHUB_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Rock concert tickets start at $30.',
       'Browse shows by popular artists and bands.',
@@ -113,7 +113,7 @@ export const STUBHUB_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Tickets start at $171.',
       'Watch The Lion King live in New York.',
@@ -131,7 +131,7 @@ export const STUBHUB_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Tickets start at $582.',
       'Enjoy 3 days of live performances.',
@@ -149,7 +149,7 @@ export const STUBHUB_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Shop concerts, sports, theater, and festivals.',
       'Find tickets for popular upcoming events.',
@@ -167,7 +167,7 @@ export const STUBHUB_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Browse discounts on concerts and sports events.',
       'Shop tickets for theater shows and festivals.',
@@ -185,7 +185,7 @@ export const STUBHUB_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Browse tickets for concerts, sports, comedy, and theater.',
       'Grab your seats before events sell out.',
@@ -203,7 +203,7 @@ export const STUBHUB_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Save on concerts, festivals, sports, and theater.',
       'Find ticket promotions for a short time.',
@@ -221,7 +221,7 @@ export const STUBHUB_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Find tickets across major venues and events.',
       'Compare prices before you book.',

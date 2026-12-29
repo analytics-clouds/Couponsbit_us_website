@@ -23,7 +23,7 @@ export const WATERDROP_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '31 Dec 2026',
+    validTill: '31 Jan 2027',
     points: [
       'Take up to $500 off eligible products in the Christmas Sale.',
       'Browse markdowns on reverse osmosis systems, water coolers, and filters.',
@@ -41,7 +41,7 @@ export const WATERDROP_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '31 Dec 2026',
+    validTill: '31 Jan 2027',
     points: [
       'Save as much as 10% on every subscription order.',
       'Automatic shipments keep replacement filters on hand.',
@@ -59,7 +59,7 @@ export const WATERDROP_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '31 Dec 2026',
+    validTill: '31 Jan 2027',
     points: [
       'Join the program to receive exclusive benefits.',
       'Get member-only discounts on selected products.',
@@ -77,7 +77,7 @@ export const WATERDROP_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Members',
-    validTill: '31 Dec 2026',
+    validTill: '31 Jan 2027',
     points: [
       'Redeem free gifts using eligible reward points.',
       'Membership adds extra shopping benefits.',
@@ -95,7 +95,7 @@ export const WATERDROP_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Members',
-    validTill: '31 Dec 2026',
+    validTill: '31 Jan 2027',
     points: [
       'Trade eligible reward points for a 5% member discount.',
       'The discount covers qualifying purchases.',
@@ -113,7 +113,7 @@ export const WATERDROP_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Members',
-    validTill: '31 Dec 2026',
+    validTill: '31 Jan 2027',
     points: [
       'Redeem a stackable $3 discount in the rewards program.',
       'Pair it with eligible promotions where permitted.',
@@ -131,7 +131,7 @@ export const WATERDROP_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Members',
-    validTill: '31 Dec 2026',
+    validTill: '31 Jan 2027',
     points: [
       'Redeem a stackable $10 discount after collecting enough points.',
       'Apply it to eligible Waterdrop products.',
@@ -149,7 +149,7 @@ export const WATERDROP_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Members',
-    validTill: '31 Dec 2026',
+    validTill: '31 Jan 2027',
     points: [
       'Redeem a stackable $15 discount through the membership program.',
       'Available once you reach the required point balance.',
@@ -167,7 +167,7 @@ export const WATERDROP_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '31 Dec 2026',
+    validTill: '31 Jan 2027',
     points: [
       'Pay $209.99 for the CT01 Water Filter Dispenser, down from $289.99.',
       'Save about 28%.',
@@ -185,7 +185,7 @@ export const WATERDROP_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '31 Dec 2026',
+    validTill: '31 Jan 2027',
     points: [
       'Buy the Waterdrop Y1CH Reverse Osmosis Water Cooler for $489.00 instead of $689.00.',
       'Save about 29%.',
@@ -203,7 +203,7 @@ export const WATERDROP_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '31 Dec 2026',
+    validTill: '31 Jan 2027',
     points: [
       'Get the 3-Stage Whole House Water Filter System for $269.99, reduced from $369.99.',
       'Save about 27%.',

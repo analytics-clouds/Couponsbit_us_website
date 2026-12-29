@@ -25,7 +25,7 @@ export const TALKPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 25% off select Talkpal plans.",
       "Unlock premium AI language learning features.",
@@ -44,7 +44,7 @@ export const TALKPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 50% on eligible Premium subscriptions.",
       "Get unlimited AI conversations and learning tools.",
@@ -63,7 +63,7 @@ export const TALKPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 75% plus an extra 50% on the plan.",
       "Pay only ₹3,899 for the Premium 12-month plan.",
@@ -82,7 +82,7 @@ export const TALKPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 50% on the 1-month Premium plan.",
       "Get started for only ₹649 a month.",
@@ -101,7 +101,7 @@ export const TALKPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy a 14-day free trial before you subscribe.",
       "The Premium 24-month plan starts at $4.29 a month.",
@@ -120,7 +120,7 @@ export const TALKPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Start with a 14-day free trial.",
       "The Premium 12-month plan starts at $6.86 a month.",
@@ -139,7 +139,7 @@ export const TALKPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 69% off the annual Premium plan.",
       "Enjoy unlimited learning tools and AI conversations.",
@@ -158,7 +158,7 @@ export const TALKPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 17% on the monthly Premium plan.",
       "Includes a 14-day free trial for eligible users.",
@@ -177,7 +177,7 @@ export const TALKPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Cancel your Premium subscription at any time.",
       "No long-term commitment needed.",
@@ -196,7 +196,7 @@ export const TALKPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pick from budget-friendly Premium subscription options.",
       "Use AI-powered language learning tools.",
@@ -215,7 +215,7 @@ export const TALKPAL_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy special pricing on eligible Premium plans.",
       "Get all Premium learning features.",

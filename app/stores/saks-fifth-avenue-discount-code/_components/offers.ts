@@ -23,7 +23,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 20% on eligible orders over $250 for a limited time.",
       "Covers designer clothing, accessories, and other fashion items.",
@@ -41,7 +41,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Gives 25% off eligible Saks Fifth Avenue items.",
       "Includes clothing, accessories, and seasonal collections.",
@@ -59,7 +59,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Unlocks 15% off through the email sign-up offer.",
       "Applies to designer apparel, accessories, and beauty products.",
@@ -77,7 +77,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 10% when you register a new Saks Fifth Avenue account.",
       "Applies to fashion collections available on the site.",
@@ -95,7 +95,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Gives 15% off when you subscribe to Saks text messages.",
       "Sends updates and subscriber offers by text.",
@@ -113,7 +113,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 15% off featured designer fashion items and collections.",
       "Includes clothing, accessories, and other brands sold at Saks.",
@@ -131,7 +131,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Lists reduced prices on selected rag & bone clothing.",
       "Includes basics and everyday wardrobe pieces.",
@@ -149,7 +149,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Lists selected Santoni footwear styles at special prices.",
       "Santoni is an Italian footwear brand.",
@@ -167,7 +167,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Lists selected Ksubi jeans with available savings.",
       "Covers designer denim styles.",
@@ -185,7 +185,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Gives gift card rewards on qualifying orders.",
       "Adds extra value to your purchase.",
@@ -203,7 +203,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to $250 off qualifying items.",
       "Covers designer clothing, accessories, and other collections.",
@@ -221,7 +221,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Features designer brands and styles at lower prices.",
       "Includes clothing, accessories, and fashion essentials.",
@@ -239,7 +239,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Choose a gift card amount between $50 and $2,000.",
       "Can be used toward fashion, accessories, and other Saks products.",
@@ -257,7 +257,7 @@ export const SAKS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Earns extra gift card value on qualifying purchases.",
       "Applies to selected collections.",

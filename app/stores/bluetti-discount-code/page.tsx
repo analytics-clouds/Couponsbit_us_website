@@ -2,8 +2,8 @@
 import { Suspense } from "react";
 import BluettiCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "BLUETTI Promo Code: Get 10% Off + $200 off| Dec 2026";
-const DESCRIPTION = "Use the latest BLUETTI promo code and discount code to get $200 off Apex 300 bundles plus an extra 10% off. Verified offers for Dec 2026.";
+const TITLE = "BLUETTI Promo Code: Get 10% Off + $200 off| Jan 2027";
+const DESCRIPTION = "Use the latest BLUETTI promo code and discount code to get $200 off Apex 300 bundles plus an extra 10% off. Verified offers for Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -74,7 +74,7 @@ const bluettiSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

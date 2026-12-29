@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import One8CouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "One8 Promo Code: Up to 45% Off + Extra 5% Prepaid | Dec 2026";
+const TITLE = "One8 Promo Code: Up to 45% Off + Extra 5% Prepaid | Jan 2027";
 const DESCRIPTION =
-  "Use a One8 promo code and discount code to save up to 45% plus an extra 5% off prepaid orders on footwear and apparel in Dec 2026. Verified deals.";
+  "Use a One8 promo code and discount code to save up to 45% plus an extra 5% off prepaid orders on footwear and apparel in Jan 2027. Verified deals.";
 
 export const metadata: Metadata = {
   title: {
@@ -67,7 +67,7 @@ const one8Schema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

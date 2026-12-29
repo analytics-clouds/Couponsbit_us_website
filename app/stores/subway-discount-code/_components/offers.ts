@@ -23,7 +23,7 @@ export const SUBWAY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 20% off your first eligible Subway order.",
       "Open to new customers in the USA.",
@@ -41,7 +41,7 @@ export const SUBWAY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 20% on qualifying orders as a Subway member.",
       "Available on participating member accounts.",
@@ -59,7 +59,7 @@ export const SUBWAY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 10% off your first eligible purchase.",
       "Available to new customers.",
@@ -77,7 +77,7 @@ export const SUBWAY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $2 on select menu items.",
       "Enjoy Buy One, Get One offers at participating restaurants.",
@@ -95,7 +95,7 @@ export const SUBWAY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Meal prices start at only $4.99.",
       "Includes select meal combinations.",
@@ -113,7 +113,7 @@ export const SUBWAY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Meal of the Day starts at $6.99.",
       "Pick from select featured meals.",
@@ -131,7 +131,7 @@ export const SUBWAY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Bottled beverages start at just $2.39.",
       "Choose from select drink options.",
@@ -149,7 +149,7 @@ export const SUBWAY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Steak Philly Combo starts at $6.99.",
       "Available at participating Subway locations.",

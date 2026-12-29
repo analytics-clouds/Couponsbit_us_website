@@ -2,8 +2,8 @@
 import { Suspense } from "react";
 import InspiringVacationCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Inspiring Vacations Discount Code: Up to 50% Off | Dec 2026";
-const DESCRIPTION = "Use the latest Inspiring Vacations promo code and discount code to save up to 50% on select tours. Verified offers for Dec 2026.";
+const TITLE = "Inspiring Vacations Discount Code: Up to 50% Off | Jan 2027";
+const DESCRIPTION = "Use the latest Inspiring Vacations promo code and discount code to save up to 50% on select tours. Verified offers for Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -74,7 +74,7 @@ const inspiringVacationSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

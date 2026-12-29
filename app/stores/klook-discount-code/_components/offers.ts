@@ -24,7 +24,7 @@ export const KLOOK_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 50% off on participating NYC attractions",
       "Visit many attractions with just one Klook Pass",
@@ -42,7 +42,7 @@ export const KLOOK_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Book Singapore staycations from $130",
       "Choose from a variety of participating hotels",
@@ -60,7 +60,7 @@ export const KLOOK_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Book teamLab Borderless Tokyo tickets from $22.85",
       "Explore interactive digital art installations",
@@ -78,7 +78,7 @@ export const KLOOK_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get teamLab Planets Tokyo tickets from $22.99",
       "Discover immersive exhibits and interactive displays",
@@ -96,7 +96,7 @@ export const KLOOK_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy up to 11% off on selected destinations",
       "Pick from popular attractions and activities across the globe",
@@ -114,7 +114,7 @@ export const KLOOK_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Book the Statue of Liberty Express Cruise from $28.75",
       "Enjoy scenic views of New York Harbor",
@@ -132,7 +132,7 @@ export const KLOOK_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Book Shizuoka attractions from just $50",
       "Explore popular activities and local experiences",
@@ -150,7 +150,7 @@ export const KLOOK_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Day tour prices start from $61.95",
       "Visit one of Canada’s most famous attractions",
@@ -168,7 +168,7 @@ export const KLOOK_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Tickets are available from $80.85",
       "Enjoy thrilling rides and world-famous attractions",
@@ -186,7 +186,7 @@ export const KLOOK_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Book bus tickets from just $17.85",
       "Choose from available routes and travel schedules",
@@ -204,7 +204,7 @@ export const KLOOK_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Tickets start from $25.39",
       "Discover immersive digital art exhibitions in Tokyo",

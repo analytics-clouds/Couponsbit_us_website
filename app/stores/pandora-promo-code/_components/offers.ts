@@ -23,7 +23,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the sterling silver Spider-Man Mask Charm for $24.99 instead of $50.",
       "Enjoy half off this Marvel-inspired jewelry piece.",
@@ -41,7 +41,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 50% on this sterling silver charm.",
       "Pay just $24.99 compared to the original $50 price.",
@@ -59,7 +59,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Halloween-themed charm for $53.99 instead of $108.",
       "Add a festive Disney design to your charm bracelet.",
@@ -77,7 +77,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the ring for $84 instead of the original $120.",
       "Enjoy a stylish sterling jewelry design for less.",
@@ -95,7 +95,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a delicate Murano glass charm at a special price.",
       "Add a colorful jewelry accent to your Pandora bracelet.",
@@ -113,7 +113,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a special 15% discount on qualifying jewelry orders.",
       "Shop handcrafted Pandora pieces with extra savings.",
@@ -131,7 +131,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Explore different bracelet styles from the starting price.",
       "Find a design that matches your personal style.",
@@ -149,7 +149,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get this meaningful charm from the available collection.",
       "Add a symbolic design to your Pandora bracelet.",
@@ -167,7 +167,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Receive a complimentary tote bag when you buy an eligible bracelet.",
       "Shop full-price Pandora bracelets to earn the bonus gift.",
@@ -185,7 +185,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on delivery costs when your order qualifies.",
       "Shop Pandora jewelry without paying standard shipping fees.",
@@ -203,7 +203,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on eligible jewelry pieces during the promotion.",
       "Shop discounted Pandora items at lower prices.",
@@ -221,7 +221,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Apply the savings to eligible jewelry selections.",
       "Enjoy additional discounts on Pandora designs.",
@@ -239,7 +239,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on eligible handcrafted jewelry purchases.",
       "Enjoy lower prices across qualifying Pandora items.",
@@ -257,7 +257,7 @@ export const PANDORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Skip delivery charges on qualifying purchases.",
       "Shop Pandora jewelry with added checkout savings.",

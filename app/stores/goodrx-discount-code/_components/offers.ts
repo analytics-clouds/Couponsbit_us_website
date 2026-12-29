@@ -25,7 +25,7 @@ export const GOODRX_COUPONS: Coupon[] = [
     desc: "Take 20% off your first Chewy Pharmacy purchase through GoodRx.",
     verified: "Verified",
     userType: "New Customers",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Get 20% off your first eligible Chewy Pharmacy order.",
       "Enter the code at checkout to claim your discount.",
@@ -41,7 +41,7 @@ export const GOODRX_COUPONS: Coupon[] = [
     desc: "Try GoodRx Gold free for 60 days on an eligible monthly plan.",
     verified: "Verified",
     userType: "New Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Enjoy 60 free days of an individual GoodRx Gold monthly membership.",
       "Valid on monthly plans only.",
@@ -57,7 +57,7 @@ export const GOODRX_COUPONS: Coupon[] = [
     desc: "Save on eligible GoodRx purchases with a storewide discount.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Take 4% off eligible storewide purchases.",
       "Enter the code at checkout.",
@@ -73,7 +73,7 @@ export const GOODRX_COUPONS: Coupon[] = [
     desc: "Save big on eligible Apoquel purchases through GoodRx.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Get $50 off eligible Apoquel purchases.",
       "Use the code to claim your discount.",
@@ -91,7 +91,7 @@ export const GOODRX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get help with GLP-1 prescription treatment through online care",
       "Membership starts at $39 per month",
@@ -108,7 +108,7 @@ export const GOODRX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Unlock additional savings on prescriptions and eligible healthcare services",
       "Get discounts on dental, vision, laboratory, imaging and online care services",
@@ -125,7 +125,7 @@ export const GOODRX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Explore potential prescription savings through GoodRx in the USA",
       "Compare medication pricing and find lower-cost options where available",
@@ -142,7 +142,7 @@ export const GOODRX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Compare available prescription prices through GoodRx",
       "Explore savings options for eligible patients across the USA",
@@ -159,7 +159,7 @@ export const GOODRX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Explore available prescription savings through GoodRx in the USA",
       "Compare prices across participating pharmacies to find potential savings",
@@ -176,7 +176,7 @@ export const GOODRX_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find hundreds of additional medications priced under $10",
       "Access $19 online care visits 7 days a week",

@@ -4,10 +4,10 @@ import HarryAndDavidCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Harry and David Promo Code: 30% OFF Cookie Box | Dec 2026",
+    absolute: "Harry and David Promo Code: 30% OFF Cookie Box | Jan 2027",
   },
   description:
-    "Harry and David Promo Code saves 30% on Cheryl's Cookie Flavor Box and 25% on Berry Breakfast Box. Find Harry and David Discount Code deals verified Dec 2026.",
+    "Harry and David Promo Code saves 30% on Cheryl's Cookie Flavor Box and 25% on Berry Breakfast Box. Find Harry and David Discount Code deals verified Jan 2027.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/harry-and-david-promo-code",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/harry-and-david-promo-code",
-    title: "Harry and David Promo Code: 30% OFF Cookie Box | Dec 2026",
+    title: "Harry and David Promo Code: 30% OFF Cookie Box | Jan 2027",
     description:
-      "Harry and David Promo Code saves 30% on Cheryl's Cookie Flavor Box and 25% on Berry Breakfast Box. Find Harry and David Discount Code deals verified Dec 2026.",
+      "Harry and David Promo Code saves 30% on Cheryl's Cookie Flavor Box and 25% on Berry Breakfast Box. Find Harry and David Discount Code deals verified Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Harry and David Promo Code: 30% OFF Cookie Box | Dec 2026",
+    title: "Harry and David Promo Code: 30% OFF Cookie Box | Jan 2027",
     description:
-      "Harry and David Promo Code saves 30% on Cheryl's Cookie Flavor Box and 25% on Berry Breakfast Box. Find Harry and David Discount Code deals verified Dec 2026.",
+      "Harry and David Promo Code saves 30% on Cheryl's Cookie Flavor Box and 25% on Berry Breakfast Box. Find Harry and David Discount Code deals verified Jan 2027.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793688836/harryand-david-logo_psaq9y.webp"],
     site: "@couponsbit",
   },
@@ -67,12 +67,12 @@ const harryAndDavidSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/harry-and-david-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/harry-and-david-promo-code",
-      name: "Harry and David Promo Code: 30% OFF Cookie Box | Dec 2026",
+      name: "Harry and David Promo Code: 30% OFF Cookie Box | Jan 2027",
       description:
-        "Harry and David Promo Code saves 30% on Cheryl's Cookie Flavor Box and 25% on Berry Breakfast Box. Find Harry and David Discount Code deals verified Dec 2026.",
+        "Harry and David Promo Code saves 30% on Cheryl's Cookie Flavor Box and 25% on Berry Breakfast Box. Find Harry and David Discount Code deals verified Jan 2027.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/harry-and-david-promo-code#breadcrumb" },

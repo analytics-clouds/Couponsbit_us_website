@@ -24,7 +24,7 @@ export const VOOGLAM_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Razor Rectangle Black Sunglasses for only $108.50.",
       "Has a modern rectangular frame design.",
@@ -43,7 +43,7 @@ export const VOOGLAM_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 20% and pay only $36 instead of $45.",
       "Has a fashionable everyday frame.",
@@ -61,7 +61,7 @@ export const VOOGLAM_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the Ando Aviator Eyeglasses for just $65.",
       "Classic aviator frame with a timeless look.",
@@ -79,7 +79,7 @@ export const VOOGLAM_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Loos Geometric Silver Eyeglasses for only $65.",
       "Has a modern geometric frame.",
@@ -97,7 +97,7 @@ export const VOOGLAM_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the Scarpa Rectangle Silver Eyeglasses for just $65.",
       "Has a sleek rectangular frame.",
@@ -115,7 +115,7 @@ export const VOOGLAM_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Ando Aviator Silver Sunglasses for $100.",
       "Stylish aviator design with UV protection.",
@@ -133,7 +133,7 @@ export const VOOGLAM_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the Meridian Square Tortoise Eyeglasses for only $65.",
       "Part of the popular Nomads Collection.",
@@ -152,7 +152,7 @@ export const VOOGLAM_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pick from 20 unique lens tint colors.",
       "Customize your eyewear to match your style.",
@@ -170,7 +170,7 @@ export const VOOGLAM_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the Pierce Eyeglasses for just $85.",
       "One of Vooglam's bestselling frame styles.",

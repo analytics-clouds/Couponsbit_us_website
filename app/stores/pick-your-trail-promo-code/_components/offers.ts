@@ -23,7 +23,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes 3 nights, 4 hotel options, and 2 activities.',
       'Includes shared transfers and 24x7 concierge support.',
@@ -41,7 +41,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes 4 hotel options and 2 planned activities.',
       'Includes shared transfers and round-the-clock concierge support.',
@@ -59,7 +59,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes 3-star hotels and 7 activities.',
       'Includes shared transfers and 24x7 concierge support.',
@@ -77,7 +77,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes 3-star hotel options and 5 activities.',
       'Includes shared transfers and concierge support.',
@@ -95,7 +95,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes hotel stays and 4 activities.',
       'Includes shared transfers and 24x7 concierge support.',
@@ -113,7 +113,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes 3 hotel options and 5 activities.',
       'Includes shared transfers.',
@@ -131,7 +131,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes hotel stays and 2 activities.',
       'Includes private transfers and 24x7 concierge support.',
@@ -149,7 +149,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes stays at 5 hotels and 3 activities.',
       'Includes private transfers.',
@@ -167,7 +167,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes 16% off a Bali romantic holiday package.',
       'The offer is activated at booking.',
@@ -185,7 +185,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Saves up to ₹25,000 on eligible bookings with a bank offer.',
       'Applies when you book a holiday package.',
@@ -203,7 +203,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 15% off selected resort bookings.',
       'Covers a range of resort options.',
@@ -221,7 +221,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes up to ₹5,000 off Abu Dhabi tour packages.',
       'The bank offer is applied when you book.',
@@ -239,7 +239,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes 8 activities and stays at 3 hotels.',
       'Includes shared transfers and concierge support.',
@@ -257,7 +257,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes 7 activities and stays at 3-star hotels.',
       'Includes shared transfers.',
@@ -275,7 +275,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes 4 activities.',
       'Includes hotel stays, shared transfers, and concierge support.',
@@ -293,7 +293,7 @@ export const PICK_YOUR_TRAIL_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes 5 hotel options and 4 activities.',
       'Includes shared transfers and 24x7 concierge support.',

@@ -24,7 +24,7 @@ export const MERACHFIT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $250 and get the NovaRow 950 for just $469.99.",
       "Dual resistance gives you a realistic rowing workout at home.",
@@ -42,7 +42,7 @@ export const MERACHFIT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $260 and pay only $469.99 instead of $729.99.",
       "Enjoy interactive rowing workouts at home.",
@@ -61,7 +61,7 @@ export const MERACHFIT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 30% and get it for only $349.99.",
       "The compact design fits easily in a home or office.",
@@ -79,7 +79,7 @@ export const MERACHFIT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $170 and get it for just $279.99.",
       "Has a durable rubberwood frame with water resistance.",
@@ -97,7 +97,7 @@ export const MERACHFIT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $190 and pay only $269.99.",
       "The wooden build gives it a premium look and feel.",
@@ -115,7 +115,7 @@ export const MERACHFIT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the S23 Recumbent Bike for just $239.",
       "Made for low-impact cardio workouts.",
@@ -133,7 +133,7 @@ export const MERACHFIT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $109.99 and pay only $49.99.",
       "The foldable design makes storage simple and easy.",
@@ -151,7 +151,7 @@ export const MERACHFIT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the NovaRow RS3 for just $339.99.",
       "Magnetic resistance gives you smooth, quiet workouts.",

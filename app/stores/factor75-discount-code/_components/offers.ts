@@ -26,7 +26,7 @@ export const FACTOR75_COUPONS: Coupon[] = [
     code: "CB50FG",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Use code CB50FG at checkout.",
       "Get 50% off your first Factor box with this offer.",
@@ -47,7 +47,7 @@ export const FACTOR75_COUPONS: Coupon[] = [
     code: "CB50BFAST",
     verified: "Verified",
     userType: "New Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Enter code CB50BFAST to activate this limited-time deal.",
       "Take 50% off your first Factor meal box.",
@@ -67,7 +67,7 @@ export const FACTOR75_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get as much as 65% off eligible meal plans.",
       "Pick from a range of ready-to-eat meals made by chefs.",
@@ -86,7 +86,7 @@ export const FACTOR75_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Existing Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Existing customers can save up to 63% on eligible plans.",
       "Keep enjoying fresh, ready-made meals for less.",
@@ -106,7 +106,7 @@ export const FACTOR75_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "New customers can take up to 63% off eligible subscriptions.",
       "Look through a wide menu of fresh, prepared meals.",
@@ -126,7 +126,7 @@ export const FACTOR75_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Returning Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Returning customers can get up to 61% off selected subscriptions.",
       "Have ready-to-eat meals delivered to your door.",
@@ -146,7 +146,7 @@ export const FACTOR75_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save as much as 60% on selected meal subscriptions.",
       "Eat chef-prepared meals with no cooking involved.",
@@ -165,7 +165,7 @@ export const FACTOR75_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get a free 3-pack of Daily Greens with every eligible meal box.",
       "Requires an active Factor subscription.",
@@ -184,7 +184,7 @@ export const FACTOR75_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Choose from a range of High Protein meals.",
       "Made with active lifestyles and fitness goals in mind.",
@@ -203,7 +203,7 @@ export const FACTOR75_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Browse Calorie Smart meal options.",
       "A fit for customers who prefer lighter eating.",
@@ -222,7 +222,7 @@ export const FACTOR75_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Choose from several Keto meal options.",
       "Made with low-carb ingredients.",
@@ -241,7 +241,7 @@ export const FACTOR75_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Find a range of Vegan and Vegetarian meals.",
       "Freshly prepared with quality ingredients.",
@@ -261,7 +261,7 @@ export const FACTOR75_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Explore Chef's Choice meals picked by Factor chefs.",
       "Taste a different mix of flavors each week.",

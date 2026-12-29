@@ -23,7 +23,7 @@ export const UBER_EATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take up to 50% off qualifying orders of $15 or more.",
       "Save on meals from participating restaurants.",
@@ -41,7 +41,7 @@ export const UBER_EATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 37% on eligible 7-Eleven Chocolate Chunk Cookies.",
       "Valid on qualifying Uber Eats orders.",
@@ -59,7 +59,7 @@ export const UBER_EATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 20% off, up to $12, on eligible Dunkin orders.",
       "A minimum order of $15 is required.",
@@ -77,7 +77,7 @@ export const UBER_EATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 50% on eligible orders of $20 or more.",
       "Available at participating restaurants.",
@@ -95,7 +95,7 @@ export const UBER_EATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $10 off your first qualifying order.",
       "Open to new Uber Eats customers.",
@@ -113,7 +113,7 @@ export const UBER_EATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take $15 off eligible Denny’s orders over $35.",
       "Great for family meals or group orders.",
@@ -131,7 +131,7 @@ export const UBER_EATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 30% off the Caribbean Wrap.",
       "Valid on eligible orders from Stuytown Marketplace INC.",
@@ -149,7 +149,7 @@ export const UBER_EATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Receive free fries or another eligible free item on qualifying orders.",
       "A minimum purchase of $30 is required.",
@@ -167,7 +167,7 @@ export const UBER_EATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy 20% off eligible Hollywood Diner orders of $20 or more.",
       "A good fit for breakfast, lunch, or dinner deliveries.",
@@ -185,7 +185,7 @@ export const UBER_EATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 60% off qualifying orders of $15 or more.",
       "Available at participating restaurants.",

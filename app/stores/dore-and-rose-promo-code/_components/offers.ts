@@ -23,7 +23,7 @@ export const DORE_AND_ROSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 65% on select sleep essentials.",
       "Browse exclusive End of Summer Clearance deals.",
@@ -41,7 +41,7 @@ export const DORE_AND_ROSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 65% off and pay just $143.85.",
       "Regular price was $411.",
@@ -59,7 +59,7 @@ export const DORE_AND_ROSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Kids Deep Sleep Bundle for $64.80.",
       "That’s 60% off the original $162 price.",
@@ -77,7 +77,7 @@ export const DORE_AND_ROSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 55% off and pay only $121.95.",
       "Regular bundle price was $271.",
@@ -95,7 +95,7 @@ export const DORE_AND_ROSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Scalloped Silk Pillowcase for $89.",
       "Marked down from $304.",
@@ -113,7 +113,7 @@ export const DORE_AND_ROSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 50% off and pay $35.50 for the Aura Silk Sleep Mask.",
       "Regular price was $71.",
@@ -131,7 +131,7 @@ export const DORE_AND_ROSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Pointelle Baby Tee & Pants Set for $75.65.",
       "Regular price was $89.",
@@ -149,7 +149,7 @@ export const DORE_AND_ROSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 30% on the Short Tencel PJ Set.",
       "Pay $65.80 instead of $94.",
@@ -167,7 +167,7 @@ export const DORE_AND_ROSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 35% off the Lunara Silk Bridal Kimono.",
       "Pay $155.35 instead of $239.",
@@ -185,7 +185,7 @@ export const DORE_AND_ROSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 40% off select sleep wellness products.",
       "Browse a wide range of sleep accessories and essentials.",

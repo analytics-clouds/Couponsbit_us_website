@@ -23,7 +23,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 30% off select Galaxy laptop models.",
       "Upgrade your setup with laptops built for everyday computing.",
@@ -41,7 +41,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get cashback savings through the exclusive booking promotion.",
       "Add value when you buy qualifying Samsung products.",
@@ -59,7 +59,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get discounts on Galaxy accessories and device essentials.",
       "Personalize and protect your Samsung products for less.",
@@ -77,7 +77,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on select Samsung computers and monitors.",
       "Improve your setup with discounted display and computing options.",
@@ -95,7 +95,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Explore the Galaxy Z Fold8 with Galaxy AI technology.",
       "Experience Samsung’s latest foldable smartphone design.",
@@ -113,7 +113,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get major savings on this large-screen OLED television.",
       "Upgrade your home entertainment setup with Samsung technology.",
@@ -131,7 +131,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get discounts on eligible Samsung monitor models.",
       "Upgrade your workspace or gaming setup for less.",
@@ -149,7 +149,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Upgrade your smartwatch and get eligible trade-in savings.",
       "Apply instant credit toward your Galaxy Watch8 Classic purchase.",
@@ -167,7 +167,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Galaxy Watch9 for $142.00 after qualifying bundle savings.",
       "Receive extra Samsung credit with the offer.",
@@ -185,7 +185,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Receive trade-in savings toward your next Samsung upgrade.",
       "Swap qualifying Galaxy devices for instant account credit.",
@@ -203,7 +203,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop a premium large-screen tablet from Samsung.",
       "Enjoy advanced features for productivity and entertainment.",
@@ -221,7 +221,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Protect and personalize your Galaxy devices with Samsung accessories.",
       "Choose from select cases and device add-ons.",
@@ -239,7 +239,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Add the Galaxy Watch Ultra2 to your cart at the listed price.",
       "Enjoy advanced smartwatch features from Samsung.",
@@ -257,7 +257,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Add device protection at a reduced price.",
       "Protect eligible Samsung products with coverage benefits.",
@@ -275,7 +275,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get discounts on eligible Samsung refrigerator models.",
       "Upgrade your kitchen with Samsung appliances at lower prices.",
@@ -293,7 +293,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get discounts on eligible Samsung smartwatch models.",
       "Explore wearable tech made for health and daily use.",
@@ -311,7 +311,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Secure launch benefits with a $50 reservation commitment.",
       "Get Samsung credit toward eligible future purchases.",
@@ -329,7 +329,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get discounts on Samsung health tracking accessories.",
       "Shop wearables made for fitness monitoring.",
@@ -347,7 +347,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Employees",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get employee discounts on select Samsung products.",
       "Shop eligible devices at reduced prices.",
@@ -365,7 +365,7 @@ export const SAMSUNG_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get major discounts on premium Samsung OLED televisions.",
       "Upgrade your viewing experience with large-screen TV options.",

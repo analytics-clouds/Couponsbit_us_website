@@ -34,7 +34,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the women’s Adizero Control Running Short Leggings for $78.",
       "Take 40% off the regular price.",
@@ -53,7 +53,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get an extra 30% off full-price and sale apparel.",
       "Shop eligible men’s, women’s, and kids’ apparel.",
@@ -71,7 +71,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy up to 40% off select favorite styles.",
       "Shop popular collections for every season.",
@@ -90,7 +90,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the JENNIE Superstar SQ Ballet Shoes for $130.",
       "Features a ballet-inspired design.",
@@ -109,7 +109,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Samba OG C Shoes for just $70.",
       "Part of the Back to School collection.",
@@ -128,7 +128,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 50% on select adidas styles.",
       "Includes products for men, women, and kids.",
@@ -147,7 +147,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the adidas Swift Run 1.0 Shoes for $60.",
       "Enjoy 25% off select styles.",
@@ -166,7 +166,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get adidas Minecraft Pro Shoes for children for $45.",
       "Save 25% on this featured style.",
@@ -185,7 +185,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Lite Racer Adapt 8.0 Wide Shoes for $49.",
       "Enjoy 30% off the regular price.",
@@ -204,7 +204,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the adidas Breaknet Sleek Shoes for just $46.",
       "Save 25% on eligible purchases.",
@@ -223,7 +223,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the adidas Campus 00s Shoes for $83.",
       "Enjoy 20% off this popular style.",
@@ -242,7 +242,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy an extra 30% off select soccer jerseys.",
       "Shop eligible national and club team apparel.",
@@ -261,7 +261,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Argentina 26 Home Authentic Jersey for $105.",
       "Save 30% on this featured jersey.",
@@ -280,7 +280,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the adidas Gazelle Bold Shoes for $84.",
       "Enjoy 30% off the regular price.",
@@ -299,7 +299,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop new adidas arrivals starting at just $15.",
       "Browse clothing, footwear, and accessories.",
@@ -318,7 +318,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the adidas Terrex Anylander Rain.Rdy Hiking Shoes for $75.",
       "Enjoy 10% off these featured hiking shoes.",
@@ -337,7 +337,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop the Pixar Toy Story Samba Jane Shoes for $110.",
       "Features a fun, Toy Story-inspired design.",
@@ -356,7 +356,7 @@ export const ADIDAS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Argentina 26 Home Jersey for kids for just $56.",
       "Enjoy 30% off the regular price.",

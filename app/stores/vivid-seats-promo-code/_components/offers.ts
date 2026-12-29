@@ -23,7 +23,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to select tickets for concerts, sports, and theater.",
       "A simple way to lower the cost of a night out.",
@@ -41,7 +41,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "See listings that fall below the $100 mark.",
       "Compare lower-priced options for concerts and sports.",
@@ -59,7 +59,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The game takes place at Canvas Stadium in Fort Collins.",
       "Compare available seating sections for the matchup.",
@@ -77,7 +77,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Your order must reach the $200 minimum.",
       "Lowers the cost of larger ticket purchases.",
@@ -95,7 +95,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The festival is held at Meadow Creek in Buena Vista, Colorado.",
       "A multi-day live music experience.",
@@ -113,7 +113,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse listings for upcoming NFL games.",
       "Compare seating options to match your preferences.",
@@ -131,7 +131,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to your first eligible order.",
       "A way to see more live events while spending less.",
@@ -149,7 +149,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "See what tickets are currently available for top games.",
       "Compare seating choices and prices across listings.",
@@ -167,7 +167,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse tickets for Yankees home and away games.",
       "Compare seat locations and prices.",
@@ -185,7 +185,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse tickets for upcoming Mets games.",
       "Find seats for live MLB action.",
@@ -203,7 +203,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find available tickets for upcoming Cowboys games.",
       "Compare seating sections and prices.",
@@ -221,7 +221,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse popular music events in one place.",
       "Compare listings across different venues.",
@@ -239,7 +239,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find upcoming Morgan Wallen performances.",
       "Compare seats and prices for each show.",
@@ -257,7 +257,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse available BTS events.",
       "Compare seating choices for upcoming shows.",
@@ -275,7 +275,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find upcoming Chris Brown shows.",
       "Compare available seats and prices.",
@@ -293,7 +293,7 @@ export const VIVID_SEATS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse tickets for upcoming Red Sox games.",
       "Compare seating options and prices.",

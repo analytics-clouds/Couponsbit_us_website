@@ -4,10 +4,10 @@ import GoodRxCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "GoodRx Promo Code: Get 20% Off + $50 Off on Apoquel | Dec 2026",
+    absolute: "GoodRx Promo Code: Get 20% Off + $50 Off on Apoquel | Jan 2027",
   },
   description:
-    "Save with a GoodRx Promo Code or GoodRx Discount Code to get 20% off your first Chewy Pharmacy order and Get $50 off eligible Apoquel purchases. Verified Dec 2026. ",
+    "Save with a GoodRx Promo Code or GoodRx Discount Code to get 20% off your first Chewy Pharmacy order and Get $50 off eligible Apoquel purchases. Verified Jan 2027. ",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/goodrx-discount-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/goodrx-discount-code",
-    title: "GoodRx Promo Code: Get 20% Off + $50 Off on Apoquel | Dec 2026  ",
+    title: "GoodRx Promo Code: Get 20% Off + $50 Off on Apoquel | Jan 2027  ",
     description:
-      "Save with a GoodRx Promo Code or GoodRx Discount Code to get 20% off your first Chewy Pharmacy order and Get $50 off eligible Apoquel purchases. Verified Dec 2026. ",
+      "Save with a GoodRx Promo Code or GoodRx Discount Code to get 20% off your first Chewy Pharmacy order and Get $50 off eligible Apoquel purchases. Verified Jan 2027. ",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "GoodRx Promo Code: Get 20% Off + $50 Off on Apoquel | Dec 2026  ",
+    title: "GoodRx Promo Code: Get 20% Off + $50 Off on Apoquel | Jan 2027  ",
     description:
-      "Save with a GoodRx Promo Code or GoodRx Discount Code to get 20% off your first Chewy Pharmacy order and Get $50 off eligible Apoquel purchases. Verified Dec 2026. ",
+      "Save with a GoodRx Promo Code or GoodRx Discount Code to get 20% off your first Chewy Pharmacy order and Get $50 off eligible Apoquel purchases. Verified Jan 2027. ",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787050069/goodrx-logo_ibgfjr.webp"],
     site: "@couponsbit",
   },
@@ -69,12 +69,12 @@ const goodRxSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/goodrx-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/goodrx-discount-code",
-      name: "GoodRx Promo Code: Get 20% Off + $50 Off on Apoquel | Dec 2026  ",
+      name: "GoodRx Promo Code: Get 20% Off + $50 Off on Apoquel | Jan 2027  ",
       description:
-        "Save with a GoodRx Promo Code or GoodRx Discount Code to get 20% off your first Chewy Pharmacy order and Get $50 off eligible Apoquel purchases. Verified Dec 2026. ",
+        "Save with a GoodRx Promo Code or GoodRx Discount Code to get 20% off your first Chewy Pharmacy order and Get $50 off eligible Apoquel purchases. Verified Jan 2027. ",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/goodrx-discount-code#breadcrumb" },
     },

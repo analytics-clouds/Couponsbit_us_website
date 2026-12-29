@@ -23,7 +23,7 @@ export const PLANET_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The no-commitment deal is available to new members and ends today; additional fees and restrictions may apply.",
       "Check Planet Fitness deals and membership cost details at participating USA Planet Fitness locations.",
@@ -39,7 +39,7 @@ export const PLANET_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Members can access any participating club, bring a guest anytime and use PF+ premium digital workouts.",
       "Compare Planet Fitness prices and Planet Fitness gym membership benefits before joining.",
@@ -55,7 +55,7 @@ export const PLANET_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy unlimited access to your selected home club with this standard Planet Fitness membership.",
       "Check Planet Fitness hours, Planet Fitness hrs and club availability at your preferred location.",
@@ -71,7 +71,7 @@ export const PLANET_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Both membership options provide access to The Judgement Free Zone and cardio and strength equipment.",
       "Compare Planet Fitness membership cost, Planet Fitness coupons and available Planet Fitness deals before signing up.",
@@ -87,7 +87,7 @@ export const PLANET_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Check the nearest Planet Fitness club for current Planet Fitness hours and available membership options.",
       "Use the official club locator to compare nearby locations, membership prices and access details.",
@@ -103,7 +103,7 @@ export const PLANET_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A summer pass Planet Fitness promotion can provide a flexible way for eligible visitors to enjoy participating clubs.",
       "Check current Planet Fitness summer pass availability, terms and participating USA locations.",
@@ -119,7 +119,7 @@ export const PLANET_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Visitor access and guest policies can vary depending on membership type and individual club rules.",
       "Contact or check your nearest Planet Fitness location for current pass options and requirements.",
@@ -135,7 +135,7 @@ export const PLANET_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Check Planet Fitness 24 hours availability before planning a late-night or early-morning workout.",
       "Search your local Planet Fitness gym for current hours, including any available 24 hour Planet Fitness near me options.",

@@ -91,7 +91,7 @@ export default function CarharttCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(19.6k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Carhartt promo code, featuring up to 15% off eligible workwear plus free shipping on orders over $125 in Dec 2026. You'll also find extra 15% off selected items and storewide savings on jackets, hoodies, boots, pants, and accessories. Looking for a Carhartt discount code? We regularly update and verify working offers, making it easy to grab dependable workwear and outdoor gear at lower prices before these limited-time deals end.
+                      Save more with the latest Carhartt promo code, featuring up to 15% off eligible workwear plus free shipping on orders over $125 in Jan 2027. You'll also find extra 15% off selected items and storewide savings on jackets, hoodies, boots, pants, and accessories. Looking for a Carhartt discount code? We regularly update and verify working offers, making it easy to grab dependable workwear and outdoor gear at lower prices before these limited-time deals end.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: BRAND }}>
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -361,7 +361,7 @@ export default function CarharttCouponsContent() {
           savings: "STOREWIDE DEAL",
           userType: "All Users",
           condition: "Find special pricing on workwear, jackets, boots, and accessories.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "carhartt2",
@@ -369,7 +369,7 @@ export default function CarharttCouponsContent() {
           savings: "FREE SHIPPING",
           userType: "All Users",
           condition: "Valid on eligible orders of $125 or more.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "carhartt3",
@@ -377,7 +377,7 @@ export default function CarharttCouponsContent() {
           savings: "FREE SHIPPING",
           userType: "All Users",
           condition: "No shipping fees on eligible storewide orders.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "carhartt4",
@@ -385,7 +385,7 @@ export default function CarharttCouponsContent() {
           savings: "FREE SHIPPING",
           userType: "All Users",
           condition: "Covers selected apparel and accessories.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "carhartt5",
@@ -393,7 +393,7 @@ export default function CarharttCouponsContent() {
           savings: "UP TO 15% OFF",
           userType: "All Users",
           condition: "Save up to 15% on workwear, outerwear, and daily basics.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "carhartt6",
@@ -401,7 +401,7 @@ export default function CarharttCouponsContent() {
           savings: "EXTRA 15% OFF",
           userType: "All Users",
           condition: "Take an extra 15% off eligible selected items.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "carhartt7",
@@ -409,7 +409,7 @@ export default function CarharttCouponsContent() {
           savings: "UP TO 10% OFF",
           userType: "All Users",
           condition: "Receive up to 10% off qualifying Carhartt merchandise.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "carhartt8",
@@ -417,7 +417,7 @@ export default function CarharttCouponsContent() {
           savings: "WORKWEAR DEAL",
           userType: "All Users",
           condition: "Discounts cover selected jackets, hoodies, pants, and boots.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "carhartt9",
@@ -425,7 +425,7 @@ export default function CarharttCouponsContent() {
           savings: "FREE SHIPPING",
           userType: "All Users",
           condition: "Applies to eligible products and qualifying order totals.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "carhartt10",
@@ -433,7 +433,7 @@ export default function CarharttCouponsContent() {
           savings: "SEASONAL DEAL",
           userType: "All Users",
           condition: "Limited-time savings across popular clothing categories.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "carhartt11",
@@ -441,7 +441,7 @@ export default function CarharttCouponsContent() {
           savings: "STOREWIDE SALE",
           userType: "All Users",
           condition: "Available while supplies last on men's and women's styles.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
       ].map((item, i, arr) => {
         const isLast = i === arr.length - 1;

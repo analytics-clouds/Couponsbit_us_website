@@ -23,7 +23,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes up to 30% off selected Pelago travel experiences and activities.',
       'Pelago is a travel experiences platform backed by Singapore Airlines Group.',
@@ -41,7 +41,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes 10% off eligible bookings made through the Pelago app.',
       'Applies to selected experiences and activities.',
@@ -59,7 +59,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The Singtel Best 5G+ eSIM starts at INR 636.',
       'Offers up to 27% off eligible eSIM purchases.',
@@ -77,7 +77,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The 1-year plan starts at INR 2,162.',
       'Offers up to 25% off eligible plans.',
@@ -95,7 +95,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The World War II Introduction Private Tour starts at INR 84,161.',
       'The Singapore City Tour in German starts at INR 50,636.',
@@ -113,7 +113,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes 15% off eligible Pelago bookings.',
       'The discount is applied at checkout.',
@@ -131,7 +131,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Earns an additional 6 KrisFlyer miles for every SGD 1 spent.',
       'Requires a minimum purchase of $80.',
@@ -149,7 +149,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes 10% off eligible bookings.',
       'Valid on participating bookings only.',
@@ -167,7 +167,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes 10% off selected brands.',
       'Applies to eligible participating partners.',
@@ -185,7 +185,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 50% off eligible clearance items.',
       'Available while supplies last.',
@@ -203,7 +203,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes 10% off after you sign up.',
       'Includes email-only deals and promotions.',
@@ -221,7 +221,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes 10% off your next eligible order after you subscribe.',
       'Includes mobile-only offers and promotions.',
@@ -239,7 +239,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 52% off the Singapore Attraction Pass.',
       'Covers several attractions with one pass.',
@@ -257,7 +257,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 50% off eligible Pelago Pass bookings.',
       'Gives access to participating attractions in Singapore.',
@@ -275,7 +275,7 @@ export const PELAGO_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 50% off selected attractions.',
       'Includes a range of experiences and activities.',

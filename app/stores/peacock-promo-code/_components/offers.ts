@@ -29,7 +29,7 @@ export const PEACOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off eligible purchases.",
       "The discount applies at checkout.",
@@ -47,7 +47,7 @@ export const PEACOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 65% on qualifying Peacock purchases.",
       "The discount applies for a limited time.",
@@ -65,7 +65,7 @@ export const PEACOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off at checkout.",
       "Valid on eligible Peacock purchases only.",
@@ -83,7 +83,7 @@ export const PEACOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 8% off at checkout.",
       "Available on qualifying purchases.",
@@ -101,7 +101,7 @@ export const PEACOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Military",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Military members can subscribe to eligible Peacock plans from $2.99 per month.",
       "Stream at a lower monthly price.",
@@ -119,7 +119,7 @@ export const PEACOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Peacock Premium Plan from $7.99 per month.",
       "Access a wide selection of entertainment.",
@@ -137,7 +137,7 @@ export const PEACOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Monthly Peacock plans start at $7.99.",
       "Choose the plan that fits your streaming needs.",
@@ -155,7 +155,7 @@ export const PEACOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Peacock Premium Monthly Plan for $7.99.",
       "Stream movies, TV shows, and live entertainment.",
@@ -173,7 +173,7 @@ export const PEACOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Subscribe to Peacock Premium Plus for $13.99 per month.",
       "Get extra premium streaming benefits.",
@@ -191,7 +191,7 @@ export const PEACOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Peacock Gift Cards start at $25.",
       "A handy gift for streaming fans.",
@@ -209,7 +209,7 @@ export const PEACOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Peacock Premium Plus Annual Plans start at $169.99.",
       "Stream without interruption with annual billing.",
@@ -227,7 +227,7 @@ export const PEACOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "First Responders",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Peacock Premium for $6.99 per month if you qualify.",
       "Open to eligible medical professionals and first responders.",
@@ -245,7 +245,7 @@ export const PEACOCK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Eligible Walmart+ members get Peacock Premium at no additional cost.",
       "Streaming comes as part of your membership.",

@@ -27,7 +27,7 @@ export const JOCKEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 40% off selected clothing and essentials.",
       "Browse innerwear, activewear, sleepwear, and more.",
@@ -45,7 +45,7 @@ export const JOCKEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save 40% on eligible merchandise.",
       "Get free standard shipping on qualifying orders.",
@@ -63,7 +63,7 @@ export const JOCKEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 25% off eligible Jockey products.",
       "Shop innerwear, clothing, and accessories.",
@@ -81,7 +81,7 @@ export const JOCKEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 25% off when your order reaches $100 or more.",
       "Ideal for stocking up on daily basics.",
@@ -99,7 +99,7 @@ export const JOCKEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Receive 20% off qualifying purchases.",
       "Buy premium Jockey essentials for less.",
@@ -117,7 +117,7 @@ export const JOCKEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 15% off eligible Jockey merchandise.",
       "Shop clothing, underwear, and activewear.",
@@ -135,7 +135,7 @@ export const JOCKEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get an extra 15% off clearance products.",
       "There's no minimum purchase.",
@@ -153,7 +153,7 @@ export const JOCKEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Buy Marvel Doctor Doom Graphic Printed T-Shirts from ₹1,099.",
       "Shop Marvel Avengers Graphic Printed styles from ₹1,099.",
@@ -171,7 +171,7 @@ export const JOCKEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "The Boy's Super Combed Cotton Graphic Jacket starts at ₹1,399.",
       "The Boy's French Terry Graphic Hoodie Jacket starts at ₹1,209.",
@@ -189,7 +189,7 @@ export const JOCKEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "The Tactel Microfiber Period Panty starts at ₹599.",
       "A pack of 3 Cotton Hipsters starts at ₹529.",
@@ -207,7 +207,7 @@ export const JOCKEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Shop Marvel apparel, essentials, kidswear, and innerwear.",
       "Save on selected clothing and accessories.",

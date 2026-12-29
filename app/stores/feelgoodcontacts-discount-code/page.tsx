@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import FeelGoodContactsCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Feel Good Contacts Discount Code: 70% OFF Glasses | Dec 2026";
+const TITLE = "Feel Good Contacts Discount Code: 70% OFF Glasses | Jan 2027";
 const DESCRIPTION =
-  "Get the latest Feel Good Contacts Discount Code and Feel Good Contacts Promo Code for December 2026. Save up to 70% OFF glasses, 50% OFF contact lenses, and more.";
+  "Get the latest Feel Good Contacts Discount Code and Feel Good Contacts Promo Code for January 2027. Save up to 70% OFF glasses, 50% OFF contact lenses, and more.";
 
 export const metadata: Metadata = {
   title: {
@@ -82,7 +82,7 @@ const feelgoodSchema = {
       description: DESCRIPTION,
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       about: { "@type": "Brand", name: "Feel Good Contacts" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       inLanguage: "en-GB",
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code#breadcrumb" },
     },

@@ -23,7 +23,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 92% off selected Delhi to Moscow flights.',
       'Fares start from $412 per passenger.',
@@ -41,7 +41,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 77% off selected Jaipur to Bangkok flights.',
       'Fares start from $314 per passenger.',
@@ -59,7 +59,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 72% off selected Kochi to Male flights.',
       'Prices start from $133 per passenger.',
@@ -77,7 +77,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 64% off selected Mumbai to Kathmandu flights.',
       'Fares start from $118 per passenger.',
@@ -95,7 +95,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes $36 off eligible bookings.',
       'Available after you download the app and register.',
@@ -113,7 +113,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 28% off eligible domestic flights.',
       'Covers participating destinations.',
@@ -131,7 +131,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 20% off eligible hotel reservations.',
       'Includes accommodation options listed on Airpaz.',
@@ -149,7 +149,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 18% off eligible international flights.',
       'Covers several international routes.',
@@ -167,7 +167,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes 9% off eligible Bangalore flights.',
       'Selected flights start from $86.',
@@ -185,7 +185,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes 6% off eligible Abu Dhabi flights.',
       'Applies to selected routes.',
@@ -203,11 +203,11 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '31 Dec 2026',
+    validTill: '31 Jan 2027',
     points: [
       'Takes 3% off eligible flights.',
       'Requires a minimum order of $550.',
-      'Valid until 31 December 2026.',
+      'Valid until 31 January 2027.',
       'The discount is applied at checkout.',
     ],
   },
@@ -221,7 +221,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes 3% off eligible flights.',
       'The maximum saving is PHP 1,500.',
@@ -239,7 +239,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes 2% off eligible flights.',
       'Applies to selected flight purchases.',
@@ -257,7 +257,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes $4 off qualifying bookings.',
       'Requires a minimum order of $60.',
@@ -275,7 +275,7 @@ export const AIRPAZ_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes RM3 off selected flights.',
       'A small discount on your total.',

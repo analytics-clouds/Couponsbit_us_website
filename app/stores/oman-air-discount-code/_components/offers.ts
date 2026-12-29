@@ -25,7 +25,7 @@ export const OMAN_AIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Up to 50% off eligible flights, depending on the route.",
       "How it works: The discount comes with the purchase of an Oman Air Pass.",
@@ -43,7 +43,7 @@ export const OMAN_AIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Route: Dhaka to Muscat, one way.",
       "Fare: Starting from $328.",
@@ -61,7 +61,7 @@ export const OMAN_AIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Route: Chennai to Muscat, one way.",
       "Fare: Starting from $165.",
@@ -79,7 +79,7 @@ export const OMAN_AIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Route: Muscat to Jakarta, one way.",
       "Fare: Starting from $705.",
@@ -97,7 +97,7 @@ export const OMAN_AIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: A flat 25% off eligible flight bookings.",
       "Cabins: Available in both Economy and Business Class.",
@@ -115,7 +115,7 @@ export const OMAN_AIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Up to 20% off selected flight bookings.",
       "Cabins: Discounted fares across Business and Economy Class.",
@@ -133,7 +133,7 @@ export const OMAN_AIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Fares: Lower prices on selected routes.",
       "Destinations: Offers on trending destinations.",
@@ -151,7 +151,7 @@ export const OMAN_AIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Discounts on selected Oman Air flight bookings.",
       "Cabins: Offers across Economy and Business Class fares.",

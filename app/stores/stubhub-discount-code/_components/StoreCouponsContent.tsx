@@ -175,7 +175,7 @@ export default function StubHubCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(18k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
-                      Save more on live events with the latest StubHub Discount Code and StubHub Promo Code for December 2026. Enjoy 10% OFF sitewide ticket orders over $40 or get $20 OFF your first booking as a new customer. Students can also save $25 OFF eligible ticket purchases. Browse verified StubHub deals on NBA Playoffs, The Lion King, Under The Big Sky Festival, rock concerts, sports events, theater shows, and thousands of live experiences at great prices.
+                      Save more on live events with the latest StubHub Discount Code and StubHub Promo Code for January 2027. Enjoy 10% OFF sitewide ticket orders over $40 or get $20 OFF your first booking as a new customer. Students can also save $25 OFF eligible ticket purchases. Browse verified StubHub deals on NBA Playoffs, The Lion King, Under The Big Sky Festival, rock concerts, sports events, theater shows, and thousands of live experiences at great prices.
                     </p>
                     <a
                       href="https://performance.gotrackier.com/click?campaign_id=3250&pub_id=1015"
@@ -570,7 +570,7 @@ export default function StubHubCouponsContent() {
         
         {/* Main Title - Top Heading in H2 */}
         <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-          StubHub Promo Code (December 2026) — What Actually Works
+          StubHub Promo Code (January 2027) — What Actually Works
         </h2>
 
         
@@ -811,7 +811,7 @@ export default function StubHubCouponsContent() {
           </p>
 
           <p>
-            Couponsbit tracks active ticket platform offers for US shoppers. Last verified: December 2026.
+            Couponsbit tracks active ticket platform offers for US shoppers. Last verified: January 2027.
           </p>
 
         </div>

@@ -91,7 +91,7 @@ export default function PumaCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(41.3k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Upgrade your sportswear for less with the latest Puma promo code, offering up to 55% off Club Kayzer Sneakers and an extra 10% off your first order in Dec 2026. You'll also find 50% off Glidepacer Pro running shoes, 53% off R78 Soft Sneakers, and 55% off selected hoodies. Looking for a Puma discount code? We regularly verify and update working offers, helping you save on shoes, apparel, activewear, and accessories with confidence.
+                      Upgrade your sportswear for less with the latest Puma promo code, offering up to 55% off Club Kayzer Sneakers and an extra 10% off your first order in Jan 2027. You'll also find 50% off Glidepacer Pro running shoes, 53% off R78 Soft Sneakers, and 55% off selected hoodies. Looking for a Puma discount code? We regularly verify and update working offers, helping you save on shoes, apparel, activewear, and accessories with confidence.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: BRAND }}>
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -340,7 +340,7 @@ export default function PumaCouponsContent() {
           savings: "EXTRA 10% OFF",
           userType: "All Users",
           condition: "Add any 2 eligible shoes, apparel, or accessories.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma2",
@@ -348,7 +348,7 @@ export default function PumaCouponsContent() {
           savings: "EXTRA 10% OFF",
           userType: "New Users",
           condition: "Valid on eligible first-time Puma orders.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma3",
@@ -356,7 +356,7 @@ export default function PumaCouponsContent() {
           savings: "EXTRA 5% OFF",
           userType: "All Users",
           condition: "Online prepaid orders; save up to ₹400 on qualifying buys.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma4",
@@ -364,7 +364,7 @@ export default function PumaCouponsContent() {
           savings: "30% OFF DEAL",
           userType: "All Users",
           condition: "Applies to men's and women's Ekiden running editions.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma5",
@@ -372,7 +372,7 @@ export default function PumaCouponsContent() {
           savings: "50% OFF DEAL",
           userType: "All Users",
           condition: "Available on eligible Glidepacer Pro running shoes.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma6",
@@ -380,7 +380,7 @@ export default function PumaCouponsContent() {
           savings: "55% OFF DEAL",
           userType: "All Users",
           condition: "Valid while supplies last on Club Kayzer Sneakers.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma7",
@@ -388,7 +388,7 @@ export default function PumaCouponsContent() {
           savings: "50% OFF DEAL",
           userType: "All Users",
           condition: "Applies to PROFOAM Galactic Sneakers for a limited time.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma8",
@@ -396,7 +396,7 @@ export default function PumaCouponsContent() {
           savings: "53% OFF DEAL",
           userType: "All Users",
           condition: "Available while stock lasts on R78 Soft Cushioned Sneakers.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma9",
@@ -404,7 +404,7 @@ export default function PumaCouponsContent() {
           savings: "RUNNING DEAL",
           userType: "All Users",
           condition: "Includes selected performance and NITRO™ running models.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma10",
@@ -412,7 +412,7 @@ export default function PumaCouponsContent() {
           savings: "FOOTWEAR DEAL",
           userType: "All Users",
           condition: "Selected sneakers and trainers while sizes remain in stock.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma11",
@@ -420,7 +420,7 @@ export default function PumaCouponsContent() {
           savings: "UP TO 55% OFF",
           userType: "All Users",
           condition: "Covers selected running and lifestyle footwear.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma12",
@@ -428,7 +428,7 @@ export default function PumaCouponsContent() {
           savings: "45% OFF DEAL",
           userType: "All Users",
           condition: "Applies to Men's Slim Fit Polo T-Shirts in select colors.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma13",
@@ -436,7 +436,7 @@ export default function PumaCouponsContent() {
           savings: "40% OFF DEAL",
           userType: "All Users",
           condition: "Valid on Sport Men's Relaxed Colourblocked Tee while stock lasts.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma14",
@@ -444,7 +444,7 @@ export default function PumaCouponsContent() {
           savings: "55% OFF DEAL",
           userType: "All Users",
           condition: "Covers Essentials No. 1 Logo Men's Hoodie in select colors.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma15",
@@ -452,7 +452,7 @@ export default function PumaCouponsContent() {
           savings: "APPAREL DEAL",
           userType: "All Users",
           condition: "Selected men's tees, polos, hoodies, and collections.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma16",
@@ -460,7 +460,7 @@ export default function PumaCouponsContent() {
           savings: "COLLECTION DEAL",
           userType: "All Users",
           condition: "Includes selected NITRO™ training and race-day shoes.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma17",
@@ -468,7 +468,7 @@ export default function PumaCouponsContent() {
           savings: "SNEAKERS DEAL",
           userType: "All Users",
           condition: "Marked-down casual sneakers across select colors and sizes.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma18",
@@ -476,7 +476,7 @@ export default function PumaCouponsContent() {
           savings: "ACTIVEWEAR DEAL",
           userType: "All Users",
           condition: "Discounts on sportswear tees, hoodies, and training gear.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma19",
@@ -484,7 +484,7 @@ export default function PumaCouponsContent() {
           savings: "ESSENTIALS DEAL",
           userType: "All Users",
           condition: "Selected clothing and footwear markdowns online.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma20",
@@ -492,7 +492,7 @@ export default function PumaCouponsContent() {
           savings: "SPORTWEAR DEAL",
           userType: "All Users",
           condition: "Promotional pricing across apparel, shoes, and accessories.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma21",
@@ -500,7 +500,7 @@ export default function PumaCouponsContent() {
           savings: "BEST VALUE DEAL",
           userType: "All Users",
           condition: "Best-selling casual, sport, and lifestyle styles.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "puma22",
@@ -508,7 +508,7 @@ export default function PumaCouponsContent() {
           savings: "APPAREL & SHOES",
           userType: "All Users",
           condition: "Eligible promotions may stack on select styles while supplies last.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
       ].map((item, i, arr) => {
         const isLast = i === arr.length - 1;

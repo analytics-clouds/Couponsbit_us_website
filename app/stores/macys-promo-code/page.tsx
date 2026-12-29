@@ -4,10 +4,10 @@ import MacysCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Macy’s Promo Code: Up to 60% Off Home Event | Dec 2026",
+    absolute: "Macy’s Promo Code: Up to 60% Off Home Event | Jan 2027",
   },
   description:
-    "Save with a Macy’s Promo Code or Macy’s Discount Code to get up to 60% off the Big Home Event and 75% off Diamond Sale jewelry. Verified Dec 2026. ",
+    "Save with a Macy’s Promo Code or Macy’s Discount Code to get up to 60% off the Big Home Event and 75% off Diamond Sale jewelry. Verified Jan 2027. ",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/macys-promo-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/macys-promo-code",
-    title: "Macy’s Promo Code: Up to 60% Off Home Event | Dec 2026",
+    title: "Macy’s Promo Code: Up to 60% Off Home Event | Jan 2027",
     description:
-      "Save with a Macy’s Promo Code or Macy’s Discount Code to get up to 60% off the Big Home Event and 75% off Diamond Sale jewelry. Verified Dec 2026. ",
+      "Save with a Macy’s Promo Code or Macy’s Discount Code to get up to 60% off the Big Home Event and 75% off Diamond Sale jewelry. Verified Jan 2027. ",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Macy’s Promo Code: Up to 60% Off Home Event | Dec 2026",
+    title: "Macy’s Promo Code: Up to 60% Off Home Event | Jan 2027",
     description:
-      "Save with a Macy’s Promo Code or Macy’s Discount Code to get up to 60% off the Big Home Event and 75% off Diamond Sale jewelry. Verified Dec 2026. ",
+      "Save with a Macy’s Promo Code or Macy’s Discount Code to get up to 60% off the Big Home Event and 75% off Diamond Sale jewelry. Verified Jan 2027. ",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1786949027/macys-logo_uscyzw.webp"],
     site: "@couponsbit",
   },
@@ -69,12 +69,12 @@ const macysSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/macys-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/macys-promo-code",
-      name: "Macy’s Promo Code: Up to 60% Off Home Event | Dec 2026",
+      name: "Macy’s Promo Code: Up to 60% Off Home Event | Jan 2027",
       description:
-        "Save with a Macy’s Promo Code or Macy’s Discount Code to get up to 60% off the Big Home Event and 75% off Diamond Sale jewelry. Verified Dec 2026. ",
+        "Save with a Macy’s Promo Code or Macy’s Discount Code to get up to 60% off the Big Home Event and 75% off Diamond Sale jewelry. Verified Jan 2027. ",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/macys-promo-code#breadcrumb" },
     },

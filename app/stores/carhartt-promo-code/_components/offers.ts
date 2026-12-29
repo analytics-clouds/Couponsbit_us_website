@@ -27,7 +27,7 @@ export const CARHARTT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Find special pricing across the Carhartt store.",
       "Browse workwear, jackets, boots, and accessories.",
@@ -45,7 +45,7 @@ export const CARHARTT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get free shipping on orders of $125 or more.",
       "Valid on eligible Carhartt purchases.",
@@ -63,7 +63,7 @@ export const CARHARTT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Enjoy free shipping on eligible storewide orders.",
       "Look through clothing, footwear, and work gear.",
@@ -81,7 +81,7 @@ export const CARHARTT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get free shipping on eligible items.",
       "Covers selected apparel and accessories.",
@@ -99,7 +99,7 @@ export const CARHARTT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save as much as 15% on eligible products.",
       "Shop workwear, outerwear, and daily basics.",
@@ -117,7 +117,7 @@ export const CARHARTT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take an extra 15% off eligible purchases.",
       "A good time to buy premium workwear for less.",
@@ -135,7 +135,7 @@ export const CARHARTT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Receive up to 10% off your order.",
       "Valid on qualifying Carhartt merchandise.",
@@ -153,7 +153,7 @@ export const CARHARTT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save on jackets, hoodies, pants, and boots.",
       "Browse workwear made to last.",
@@ -171,7 +171,7 @@ export const CARHARTT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Enjoy free shipping on selected Carhartt purchases.",
       "Applies to eligible products and order totals.",
@@ -189,7 +189,7 @@ export const CARHARTT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Look for discounts across popular product categories.",
       "Shop durable clothing and accessories.",
@@ -207,7 +207,7 @@ export const CARHARTT_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Shop discounted workwear, outerwear, and accessories.",
       "Save on selected men's and women's styles.",

@@ -169,7 +169,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                 </div>
 
                 <p className="text-gray-500 font-bold text-sm md:text-base max-w-3xl leading-relaxed mb-6">
-                  Looking for the latest Qatar Holidays discount code? Save up to 40% on Doha holiday packages and book Doha stopover packages from just $76. Explore verified deals that include flights, hotels, and unforgettable experiences, making your trip more affordable. Whether you're planning a short stopover, a family vacation, or a luxury getaway, Qatar Holidays offers exclusive savings on premium travel packages and popular destinations throughout Dec 2026, helping you enjoy more while spending less.
+                  Looking for the latest Qatar Holidays discount code? Save up to 40% on Doha holiday packages and book Doha stopover packages from just $76. Explore verified deals that include flights, hotels, and unforgettable experiences, making your trip more affordable. Whether you're planning a short stopover, a family vacation, or a luxury getaway, Qatar Holidays offers exclusive savings on premium travel packages and popular destinations throughout Jan 2027, helping you enjoy more while spending less.
                 </p>
 
                 <a href="https://www.tkqlhce.com/click-100938140-15736270?sid=1015" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: "#056bfa" }}>

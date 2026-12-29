@@ -29,7 +29,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off eligible Holland Pavers included in the promotion.",
       "Upgrade your outdoor spaces with marked-down paving materials.",
@@ -47,7 +47,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 50% off qualifying bathroom vanities and faucets.",
       "Refresh your bathroom with discounted fixtures and accessories.",
@@ -65,7 +65,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy free same-day delivery on select power tools and equipment.",
       "Shop qualifying accessories and products with no delivery fees.",
@@ -83,7 +83,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get discounts on eligible power tools and related accessories.",
       "Shop equipment made for home projects and repairs.",
@@ -101,7 +101,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the 5-ft motion-activated talking lighted skeleton for $199.",
       "Build a creepy display with this animated Halloween decoration.",
@@ -119,7 +119,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Receive seven home maintenance services with the HomeCare+ plan.",
       "Includes two annual visits for eligible home care needs.",
@@ -137,7 +137,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get lower prices on eligible ceiling fans and accessories.",
       "Shop cooling solutions for different rooms and home styles.",
@@ -155,7 +155,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to $600 off qualifying major appliance purchases.",
       "Shop appliances for kitchens, laundry rooms, and more.",
@@ -173,7 +173,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $300 on the select Hisense 18-cu. ft. refrigerator.",
       "A counter-depth appliance made for modern kitchens.",
@@ -191,7 +191,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to $300 off qualifying appliance purchases.",
       "Shop essentials for cooking, cleaning, and laundry.",
@@ -209,7 +209,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get discounts on eligible outdoor furniture.",
       "Upgrade your patio and outdoor areas with clearance savings.",
@@ -227,7 +227,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 40% off eligible kitchen faucet models.",
       "Enjoy free shipping on qualifying faucet purchases.",
@@ -245,7 +245,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Add eligible items to your Lowe’s cart to qualify.",
       "Skip delivery costs on select products.",
@@ -263,7 +263,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Add qualifying appliances to your cart and check current savings.",
       "Cut costs on select kitchen and laundry products.",
@@ -281,7 +281,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Explore discounts on tools, appliances, décor, and outdoor products.",
       "Shop select items included in current Lowe’s promotions.",
@@ -299,7 +299,7 @@ export const LOWES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse deals across multiple home improvement categories.",
       "Find discounts on eligible products throughout the store.",

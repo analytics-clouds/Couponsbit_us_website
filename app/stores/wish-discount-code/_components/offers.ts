@@ -25,7 +25,7 @@ export const WISH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 60% on popular products every day.",
       "Browse deals across many shopping categories.",
@@ -44,7 +44,7 @@ export const WISH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 67% and pay only $0.79.",
       "Helps keep your hands busy all day.",
@@ -63,7 +63,7 @@ export const WISH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 43% on the Self-Warming Pet Bed.",
       "Prices start at just $7.29.",
@@ -82,7 +82,7 @@ export const WISH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 44% on the USB-C PD 60W Charging Cable.",
       "Get it for only $3.57.",
@@ -101,7 +101,7 @@ export const WISH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 44% on the Outdoor Raised Dog Bed.",
       "Get it for only $36.23.",
@@ -120,7 +120,7 @@ export const WISH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 40% on the Waterproof Handlebar Bag.",
       "Prices start at just $12.75.",
@@ -138,7 +138,7 @@ export const WISH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "DIY Nail Art Stones start at only $3.12.",
       "Add sparkle to your manicure at home.",
@@ -157,7 +157,7 @@ export const WISH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 22% on the Voice Activated Recorder.",
       "Get it for only $17.35.",
@@ -176,7 +176,7 @@ export const WISH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 21% on the Headwear Storage Organizer.",
       "Get it for only $34.66.",
@@ -195,7 +195,7 @@ export const WISH_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 29% on Progressive Multifocal Reading Glasses.",
       "Get them for only $5.42.",

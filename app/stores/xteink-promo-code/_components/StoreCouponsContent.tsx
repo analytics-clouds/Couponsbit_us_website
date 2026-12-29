@@ -161,7 +161,7 @@ export default function XteinkCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(800+ Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
-                      Xteink Promo Code helps readers save on portable eReaders with offers like 25% off the X4 Classic eReader and 20% off eligible storewide products. Shop compact reading devices and accessories designed for convenient everyday use while checking verified deals in Dec 2026. These hand-picked offers make it easier to compare discounts before purchasing an Xteink device. Xteink Deals also include extra 15% savings and free shipping options, giving shoppers more ways to reduce checkout costs on selected electronics and accessories.
+                      Xteink Promo Code helps readers save on portable eReaders with offers like 25% off the X4 Classic eReader and 20% off eligible storewide products. Shop compact reading devices and accessories designed for convenient everyday use while checking verified deals in Jan 2027. These hand-picked offers make it easier to compare discounts before purchasing an Xteink device. Xteink Deals also include extra 15% savings and free shipping options, giving shoppers more ways to reduce checkout costs on selected electronics and accessories.
                     </p>
                     <a
                       href={STORE_URL}

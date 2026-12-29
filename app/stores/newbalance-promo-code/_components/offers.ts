@@ -23,7 +23,7 @@ export const NEWBALANCE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 60% off selected New Balance footwear.',
       'Sold through Amazon, not through New Balance directly.',
@@ -41,7 +41,7 @@ export const NEWBALANCE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 70% off selected footwear.',
       'Sold through Flipkart, not through New Balance directly.',
@@ -59,7 +59,7 @@ export const NEWBALANCE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers at least 30% off on shoes and other products.',
       'New users get an extra ₹300 off on orders above ₹2,999.',
@@ -77,7 +77,7 @@ export const NEWBALANCE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 50% off selected New Balance footwear.',
       'Adds extra savings on orders of ₹3,990 or more.',
@@ -95,7 +95,7 @@ export const NEWBALANCE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       "Offers up to 50% off selected men's footwear and apparel.",
       'Extra savings may apply on qualifying orders.',
@@ -113,7 +113,7 @@ export const NEWBALANCE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       "Offers up to 50% off selected women's products.",
       'Extra savings may apply on orders that meet a minimum spend.',
@@ -131,7 +131,7 @@ export const NEWBALANCE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes 15% off your first eligible online purchase.',
       'Requires subscribing to receive the welcome discount.',
@@ -149,7 +149,7 @@ export const NEWBALANCE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The 2002W costs RM429 instead of RM739.',
       'Takes about 42% off the original price.',
@@ -167,7 +167,7 @@ export const NEWBALANCE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The New Balance 1000 starts at RM299.',
       'Offers up to 57% off on selected color options.',
@@ -185,7 +185,7 @@ export const NEWBALANCE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The New Balance T500 starts at RM299.',
       'Offers up to 45% off on selected styles.',
@@ -203,7 +203,7 @@ export const NEWBALANCE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 53% off selected T-shirts and clothing.',
       "Covers men's and women's apparel.",
@@ -221,7 +221,7 @@ export const NEWBALANCE_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Lists discounts on sneakers, apparel, and accessories.',
       "Covers selected men's, women's, and unisex styles.",

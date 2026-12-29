@@ -4,10 +4,10 @@ import AriatCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Ariat Promo Code: Sale from $9 + Extra 25% Off| Dec 2026",
+    absolute: "Ariat Promo Code: Sale from $9 + Extra 25% Off| Jan 2027",
   },
   description:
-    "Find the latest Ariat promo code and Ariat discount code to get 25% OFF your cart and 20% OFF sale styles. Verified December 2026 deals.",
+    "Find the latest Ariat promo code and Ariat discount code to get 25% OFF your cart and 20% OFF sale styles. Verified January 2027 deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/ariat-promo-code",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/ariat-promo-code",
-    title: "Ariat Promo Code: Sale from $9 + Extra 25% Off| Dec 2026",
+    title: "Ariat Promo Code: Sale from $9 + Extra 25% Off| Jan 2027",
     description:
-      "Find the latest Ariat promo code and Ariat discount code to get 25% OFF your cart and 20% OFF sale styles. Verified December 2026 deals.",
+      "Find the latest Ariat promo code and Ariat discount code to get 25% OFF your cart and 20% OFF sale styles. Verified January 2027 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Ariat Promo Code: Sale from $9 + Extra 25% Off| Dec 2026",
+    title: "Ariat Promo Code: Sale from $9 + Extra 25% Off| Jan 2027",
     description:
-      "Find the latest Ariat promo code and Ariat discount code to get 25% OFF your cart and 20% OFF sale styles. Verified December 2026 deals.",
+      "Find the latest Ariat promo code and Ariat discount code to get 25% OFF your cart and 20% OFF sale styles. Verified January 2027 deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1793614080/Ariat-Logo_fsk8nx.webp"],
     site: "@couponsbit",
   },
@@ -64,12 +64,12 @@ const ariatSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/ariat-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/ariat-promo-code",
-      name: "Ariat Promo Code: Sale from $9 + Extra 25% Off| Dec 2026",
+      name: "Ariat Promo Code: Sale from $9 + Extra 25% Off| Jan 2027",
       description:
-        "Find the latest Ariat promo code and Ariat discount code to get 25% OFF your cart and 20% OFF sale styles. Verified December 2026 deals.",
+        "Find the latest Ariat promo code and Ariat discount code to get 25% OFF your cart and 20% OFF sale styles. Verified January 2027 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/ariat-promo-code#breadcrumb" },
     },

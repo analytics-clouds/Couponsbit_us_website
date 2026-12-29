@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import HostingerCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Hostinger Discount Code: Get 80% OFF Hosting | Dec 2026";
+const TITLE = "Hostinger Discount Code: Get 80% OFF Hosting | Jan 2027";
 const DESCRIPTION =
-  "Get the latest Hostinger Discount Code and Hostinger Promo Code for December 2026. Save up to 80% OFF hosting or get plans from $2.99/month.";
+  "Get the latest Hostinger Discount Code and Hostinger Promo Code for January 2027. Save up to 80% OFF hosting or get plans from $2.99/month.";
 
 export const metadata: Metadata = {
   title: {
@@ -72,7 +72,7 @@ const hostingerSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

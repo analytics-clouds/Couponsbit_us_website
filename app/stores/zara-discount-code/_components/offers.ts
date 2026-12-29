@@ -27,7 +27,7 @@ export const OFFERS: Offer[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take an impressive 80% off this elegant dress.",
       "The price drops from $69.90 to $13.98 for a limited time.",
@@ -45,7 +45,7 @@ export const OFFERS: Offer[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy 80% off this fashionable striped shirt.",
       "It was $49.90 and is now just $9.98.",
@@ -63,7 +63,7 @@ export const OFFERS: Offer[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 80% off this trendy halter top.",
       "Marked down from $49.90 to $9.98.",
@@ -81,7 +81,7 @@ export const OFFERS: Offer[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get this elegant dress for $41.94, down from $69.90.",
       "Enjoy 40% off the regular price.",
@@ -99,7 +99,7 @@ export const OFFERS: Offer[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Satin Effect Cut Out Dress for $49.90.",
       "Designed with a V-neck and delicate spaghetti straps.",
@@ -117,7 +117,7 @@ export const OFFERS: Offer[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 50% on eligible coats and jackets.",
       "Women’s outerwear starts at $23.96.",
@@ -135,7 +135,7 @@ export const OFFERS: Offer[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Women’s halter tops start at $14.",
       "Offered in a variety of colors and fits.",
@@ -153,7 +153,7 @@ export const OFFERS: Offer[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get this stylish shirt for $45.90.",
       "Save 46% for a limited time.",
@@ -171,7 +171,7 @@ export const OFFERS: Offer[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Basic Knit Sweater for $39.90.",
       "Features a classic round neck and long sleeves.",
@@ -189,7 +189,7 @@ export const OFFERS: Offer[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get this elegant dress for $49.90.",
       "Features a flattering V-neck with spaghetti straps.",

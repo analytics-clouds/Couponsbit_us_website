@@ -4,10 +4,10 @@ import BookingCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Booking Promo Code: Up to 40% Off Hotels & Cruises | Dec 2026",
+    absolute: "Booking Promo Code: Up to 40% Off Hotels & Cruises | Jan 2027",
   },
   description:
-    "Use a Booking promo code to save up to 40% on hotels and cruises, plus enjoy a discount code for 20% off eligible stays. Verified deals for Dec 2026.",
+    "Use a Booking promo code to save up to 40% on hotels and cruises, plus enjoy a discount code for 20% off eligible stays. Verified deals for Jan 2027.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/booking-promo-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/booking-promo-code",
-    title: "Booking Promo Code: Up to 40% Off Hotels & Cruises | Dec 2026",
+    title: "Booking Promo Code: Up to 40% Off Hotels & Cruises | Jan 2027",
     description:
-      "Use a Booking promo code to save up to 40% on hotels and cruises, plus enjoy a discount code for 20% off eligible stays. Verified deals for Dec 2026.",
+      "Use a Booking promo code to save up to 40% on hotels and cruises, plus enjoy a discount code for 20% off eligible stays. Verified deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Booking Promo Code: Up to 40% Off Hotels & Cruises | Dec 2026",
+    title: "Booking Promo Code: Up to 40% Off Hotels & Cruises | Jan 2027",
     description:
-      "Use a Booking promo code to save up to 40% on hotels and cruises, plus enjoy a discount code for 20% off eligible stays. Verified deals for Dec 2026.",
+      "Use a Booking promo code to save up to 40% on hotels and cruises, plus enjoy a discount code for 20% off eligible stays. Verified deals for Jan 2027.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787639269/booking-logo_dtnn30.webp"],
     site: "@couponsbit",
   },
@@ -71,12 +71,12 @@ const bookingSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/booking-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/booking-promo-code",
-      name: "Booking Promo Code: Up to 40% Off Hotels & Cruises | Dec 2026",
+      name: "Booking Promo Code: Up to 40% Off Hotels & Cruises | Jan 2027",
       description:
-        "Use a Booking promo code to save up to 40% on hotels and cruises, plus enjoy a discount code for 20% off eligible stays. Verified deals for Dec 2026.",
+        "Use a Booking promo code to save up to 40% on hotels and cruises, plus enjoy a discount code for 20% off eligible stays. Verified deals for Jan 2027.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/booking-promo-code#breadcrumb" },

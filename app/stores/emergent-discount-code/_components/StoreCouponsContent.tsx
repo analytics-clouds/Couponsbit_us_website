@@ -99,7 +99,7 @@ export default function EmergentCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Get the best value with the latest Emergent promo code, featuring 85% off the 7-Day Standard Pass and 20% off the Pro Plan in Dec 2026. You can also start with the Monthly Trial Plan from Rs. 249, subscribe to the Standard Plan for Rs. 1,649 per month, or save Rs. 1,000 with eligible card offers. Looking for an Emergent discount code? We regularly verify working deals to help you save on subscriptions with confidence.
+                      Get the best value with the latest Emergent promo code, featuring 85% off the 7-Day Standard Pass and 20% off the Pro Plan in Jan 2027. You can also start with the Monthly Trial Plan from Rs. 249, subscribe to the Standard Plan for Rs. 1,649 per month, or save Rs. 1,000 with eligible card offers. Looking for an Emergent discount code? We regularly verify working deals to help you save on subscriptions with confidence.
                     </p>
                     <a
                       href="https://emergent.sjv.io/zz9jDe"

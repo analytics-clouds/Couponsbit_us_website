@@ -27,7 +27,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 70% off selected dining room lights.",
       "Covers lighting options for different home setups.",
@@ -45,7 +45,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 67% off selected light strips.",
       "Works for decorative lighting in rooms and entertainment areas.",
@@ -63,7 +63,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to Rs.1000 cashback on eligible purchases.",
       "Requires paying with Mobikwik to receive the cashback.",
@@ -81,7 +81,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 20% on selected items throughout the store.",
       "Includes lighting, personal care, and home appliances.",
@@ -99,7 +99,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 20% on eligible Philips items.",
       "Covers products across several Philips categories.",
@@ -117,7 +117,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 20% off the Sonicare DiamondClean 9000.",
       "This is a rechargeable electric toothbrush.",
@@ -135,7 +135,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shipping is free on orders over £40.",
       "Applies to products bought on the Philips online store.",
@@ -153,7 +153,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Baristina Espresso Machine is priced at £379.99.",
       "Makes espresso-based drinks at home.",
@@ -171,7 +171,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Costs £329.99 instead of £449.99.",
       "Saves £120 on this rechargeable toothbrush.",
@@ -189,7 +189,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Costs £329.99 instead of £449.99.",
       "Saves £120 on the electric shaver.",
@@ -207,7 +207,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Payments start from £47.99 per month.",
       "Applies to the Lumea IPL 9900 Pro at-home device.",
@@ -225,7 +225,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The 7000 Series Contact Grill is priced at £119.99.",
       "Cooks grilled meals at home.",
@@ -243,7 +243,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The 5000 Series Contact Grill is priced at £74.99.",
       "A compact appliance for grilled meals.",
@@ -261,7 +261,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Costs £119.99 instead of £149.99.",
       "Saves £30 on this cleaning appliance.",
@@ -279,7 +279,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 15% after you sign up for the first-order offer.",
       "Applies to your first online order only.",
@@ -297,7 +297,7 @@ export const PHILIPS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Gives £10 off your next purchase after you sign up.",
       "Sends Philips updates and promotional information.",

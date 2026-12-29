@@ -23,7 +23,7 @@ export const REST_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 30% off selected cooling bedding and sleep essentials.",
       "Covers bedding and sleepwear products.",
@@ -41,7 +41,7 @@ export const REST_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 40% off the Evercool Cooling Pajamas Shorts Set.",
       "The sale price is $77.",
@@ -59,7 +59,7 @@ export const REST_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 40% off the Evercool Cooling Pajamas Pants Set.",
       "Prices start at $83.",
@@ -77,7 +77,7 @@ export const REST_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 25% off the Evercool+ Cooling Starter Sheet Set.",
       "The sale price is $134.",
@@ -95,7 +95,7 @@ export const REST_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 25% off the Evercool Cooling Comforter.",
       "Lowers the price of a seasonal bedding update.",
@@ -113,7 +113,7 @@ export const REST_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 25% off the Evercool+ Cooling Starter Sheet Set.",
       "Priced at $134 during the offer.",
@@ -131,7 +131,7 @@ export const REST_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 15% off the Evercool Cooling Pillow.",
       "The sale price is $169.",
@@ -149,7 +149,7 @@ export const REST_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 10% off the Evercool+ Cooling Pillowcases.",
       "The sale price is $71.",

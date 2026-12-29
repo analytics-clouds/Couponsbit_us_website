@@ -23,7 +23,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A set price on a scrub top made for daily shifts.",
       "Check the product page for available sizes and colors.",
@@ -41,7 +41,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "This is a final-sale offer, so returns may not be accepted. Check the terms first.",
       "A jogger-style pant with a relaxed fit.",
@@ -59,7 +59,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The $100 minimum applies to the first qualifying order.",
       "Share the referral link to pass along the offer.",
@@ -77,7 +77,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The discount applies to select FIGS medical apparel.",
       "You may need to verify your student status.",
@@ -95,7 +95,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The lower price applies to select styles and colors.",
       "A classic straight-leg cut for everyday wear.",
@@ -113,7 +113,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to selected collections.",
       "Covers scrubs, outerwear, and accessories that qualify.",
@@ -131,7 +131,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying products in your first order.",
       "Works across eligible FIGS collections.",
@@ -149,7 +149,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select styles only.",
       "Browse reduced-price styles across the collection.",
@@ -167,7 +167,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "This is a seasonal event, so the offer runs only during Nurses Week.",
       "Applies to qualifying medical apparel.",
@@ -185,7 +185,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Share your referral link with friends.",
       "Rewards depend on eligible referrals.",
@@ -203,7 +203,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Military",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to select scrubs and accessories.",
       "You may need to verify your military status.",
@@ -221,7 +221,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse outerwear made for healthcare settings.",
       "Select jackets and vests are available at the starting price.",
@@ -239,7 +239,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Choose from several styles.",
       "A simple way to match or finish your uniform.",
@@ -257,7 +257,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse a range of top styles.",
       "Find everyday basics at a lower starting price.",
@@ -275,7 +275,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to selected products.",
       "Covers scrubs, jackets, and accessories that qualify.",
@@ -293,7 +293,7 @@ export const FIGS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse seasonal styles at accessible starting prices.",
       "Find lighter-weight options for warmer weather.",

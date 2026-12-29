@@ -28,7 +28,7 @@ export const HELIUM10_COUPONS: Coupon[] = [
     code2: "ACLOUDS20",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Use code ACLOUDS10 for 10% off every month for life on eligible plans, as listed.",
       "Use code ACLOUDS20 for 20% off your first 6 months.",
@@ -48,7 +48,7 @@ export const HELIUM10_COUPONS: Coupon[] = [
     code2: "ACLOUDS20",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Apply ACLOUDS10 for 10% off every month for life, as listed.",
       "Or use ACLOUDS20 for 20% off during your first 6 months.",
@@ -69,7 +69,7 @@ export const HELIUM10_COUPONS: Coupon[] = [
     code2: "ACLOUDS20",
     verified: "Verified",
     userType: "New Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Enter ACLOUDS20 to get 20% off for your first 6 months.",
       "Prefer a long-term discount? Use ACLOUDS10 for 10% off every month for life.",
@@ -89,7 +89,7 @@ export const HELIUM10_COUPONS: Coupon[] = [
     code2: "ACLOUDS20",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Use ACLOUDS20 for 20% off for the first 6 months.",
       "Or apply ACLOUDS10 for 10% off every month for life, as listed.",
@@ -110,7 +110,7 @@ export const HELIUM10_COUPONS: Coupon[] = [
     code2: "ACLOUDS20",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Use ACLOUDS10 for 10% off every month for life, as listed.",
       "New users can instead choose ACLOUDS20 for 20% off during the first 6 months.",
@@ -131,7 +131,7 @@ export const HELIUM10_COUPONS: Coupon[] = [
     code2: "ACLOUDS20",
     verified: "Verified",
     userType: "New Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "The headline lists 25% off, but the listed codes are ACLOUDS20 for 20% off the first 6 months and ACLOUDS10 for 10% off every month for life.",
       "Use ACLOUDS20 where applicable for the first 6 months.",
@@ -152,7 +152,7 @@ export const HELIUM10_COUPONS: Coupon[] = [
     code2: "ACLOUDS20",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Enter ACLOUDS10 for 10% off every month for life, as listed.",
       "New subscribers may also use ACLOUDS20 for 20% off during the first 6 months.",
@@ -172,7 +172,7 @@ export const HELIUM10_COUPONS: Coupon[] = [
     code2: "ACLOUDS20",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "The offer lists up to 50% off the Diamond Annual Plan.",
       "Use ACLOUDS10 for 10% lifetime monthly savings on eligible plans.",
@@ -192,7 +192,7 @@ export const HELIUM10_COUPONS: Coupon[] = [
     code2: "ACLOUDS20",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "The listing mentions up to 50% off on eligible plans, which may not apply to every plan.",
       "Use ACLOUDS10 for 10% off every month for life.",
@@ -212,7 +212,7 @@ export const HELIUM10_COUPONS: Coupon[] = [
     code2: "ACLOUDS20",
     verified: "Verified",
     userType: "New Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Apply ACLOUDS20 for 20% off your first 6 months.",
       "Use ACLOUDS10 for 10% off every month for life.",
@@ -232,7 +232,7 @@ export const HELIUM10_COUPONS: Coupon[] = [
     code2: "ACLOUDS20",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Apply ACLOUDS20 to get 20% off your first 6 months.",
       "Choose ACLOUDS10 for 10% off every month for life.",

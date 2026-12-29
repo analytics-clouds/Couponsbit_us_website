@@ -23,7 +23,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 70% off fine jewelry on purchases of $1,500 or more.",
       "Shop rings, necklaces, bracelets, and more online.",
@@ -41,7 +41,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop clearance apparel, shoes, accessories, and home essentials.",
       "Discounts apply to select markdown items.",
@@ -59,7 +59,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off eligible styles with a qualifying purchase.",
       "Available on select products only.",
@@ -77,7 +77,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 60% off when you spend $800 or more.",
       "Shop earrings, rings, necklaces, and bracelets.",
@@ -95,7 +95,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop the Back-to-School collection with savings of up to $500.",
       "Includes select apparel, shoes, backpacks, and accessories.",
@@ -113,7 +113,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the St. John’s Bay Split Tie Neck Blouse for $24.99.",
       "Save 43% for a limited time.",
@@ -131,7 +131,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 50% on select fall styles.",
       "Shop clothing and accessories for the new season.",
@@ -149,7 +149,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Women’s tops start at just $18.",
       "Pick from a variety of styles and colors.",
@@ -167,7 +167,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop the Semi-Annual Hairspray Sale from $14.99.",
       "Save on select hair care products.",
@@ -185,7 +185,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop select women’s jeans from just $23.",
       "Multiple fits and washes available.",
@@ -203,7 +203,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse casual and occasion-ready dresses.",
       "Prices start at just $32.",
@@ -221,7 +221,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get select women’s pants from $31.",
       "Pick from a variety of fits and styles.",
@@ -239,7 +239,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop select women’s dress shoes from $31.",
       "Find styles for work, parties, and special occasions.",
@@ -257,7 +257,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Pop Women’s Ellary Block Heel Cowboy Boots for $54.99.",
       "Enjoy 45% off the regular price.",
@@ -275,7 +275,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Shu by Shu Shop Samira Women’s Sneakers for $59.99.",
       "Enjoy 33% off select styles.",
@@ -293,7 +293,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 50% off, plus an extra 30% off select home products.",
       "Shop bedding, décor, furniture, and more.",
@@ -311,7 +311,7 @@ export const JCPENNEY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 30% off eligible Levi’s apparel.",
       "Shop jeans, tops, jackets, and more.",

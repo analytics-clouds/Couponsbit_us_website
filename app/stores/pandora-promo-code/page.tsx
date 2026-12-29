@@ -4,10 +4,10 @@ import PandoraCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Pandora Promo Code: Marvel Spider-Man Mask Charm 50% OFF | Dec 2026",
+    absolute: "Pandora Promo Code: Marvel Spider-Man Mask Charm 50% OFF | Jan 2027",
   },
   description:
-    "Use Pandora Promo Code and Pandora Discount Code to save 50% on Spider-Man charms and 30% on rings. Verified Dec 2026 jewelry deals.",
+    "Use Pandora Promo Code and Pandora Discount Code to save 50% on Spider-Man charms and 30% on rings. Verified Jan 2027 jewelry deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/pandora-promo-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/pandora-promo-code",
-    title: "Pandora Promo Code: Marvel Spider-Man Mask Charm 50% OFF | Dec 2026",
+    title: "Pandora Promo Code: Marvel Spider-Man Mask Charm 50% OFF | Jan 2027",
     description:
-      "Use Pandora Promo Code and Pandora Discount Code to save 50% on Spider-Man charms and 30% on rings. Verified Dec 2026 jewelry deals.",
+      "Use Pandora Promo Code and Pandora Discount Code to save 50% on Spider-Man charms and 30% on rings. Verified Jan 2027 jewelry deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Pandora Promo Code: Marvel Spider-Man Mask Charm 50% OFF | Dec 2026",
+    title: "Pandora Promo Code: Marvel Spider-Man Mask Charm 50% OFF | Jan 2027",
     description:
-      "Use Pandora Promo Code and Pandora Discount Code to save 50% on Spider-Man charms and 30% on rings. Verified Dec 2026 jewelry deals.",
+      "Use Pandora Promo Code and Pandora Discount Code to save 50% on Spider-Man charms and 30% on rings. Verified Jan 2027 jewelry deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1788951742/pandora-logo_gnbedt.webp"],
     site: "@couponsbit",
   },
@@ -66,12 +66,12 @@ const pandoraSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/pandora-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/pandora-promo-code",
-      name: "Pandora Promo Code: Marvel Spider-Man Mask Charm 50% OFF | Dec 2026",
+      name: "Pandora Promo Code: Marvel Spider-Man Mask Charm 50% OFF | Jan 2027",
       description:
-        "Use Pandora Promo Code and Pandora Discount Code to save 50% on Spider-Man charms and 30% on rings. Verified Dec 2026 jewelry deals.",
+        "Use Pandora Promo Code and Pandora Discount Code to save 50% on Spider-Man charms and 30% on rings. Verified Jan 2027 jewelry deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/pandora-promo-code#breadcrumb" },
     },

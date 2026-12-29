@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import AdidasCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "adidas Coupon Code: Up to 50% Off Fall Refresh | Dec 2026 ✅";
+const TITLE = "adidas Coupon Code: Up to 50% Off Fall Refresh | Jan 2027 ✅";
 const DESCRIPTION =
-  "Use an adidas promo code and adidas discount code to get up to 50% off Fall Refresh styles plus an extra 30% off summer apparel. Verified Dec 2026. Shop now.";
+  "Use an adidas promo code and adidas discount code to get up to 50% off Fall Refresh styles plus an extra 30% off summer apparel. Verified Jan 2027. Shop now.";
 const CANONICAL = "https://www.couponsbit.us/stores/adidas-promo-code";
 
 export const metadata: Metadata = {
@@ -75,7 +75,7 @@ const adidasSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
     },

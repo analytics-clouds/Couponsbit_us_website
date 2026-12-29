@@ -4,10 +4,10 @@ import WalmartCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Walmart Promo Code: Get up to 65% Off on Electronics | Dec 2026",
+    absolute: "Walmart Promo Code: Get up to 65% Off on Electronics | Jan 2027",
   },
   description:
-    "Use a Walmart Promo Code to get up to 65% off Electronics and the Acer Nitro 27' Curved Gaming Monitor for $119. Verified Walmart Discount Code deals for Dec 2026.",
+    "Use a Walmart Promo Code to get up to 65% off Electronics and the Acer Nitro 27' Curved Gaming Monitor for $119. Verified Walmart Discount Code deals for Jan 2027.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/walmart-promo-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/walmart-promo-code",
-    title: "Walmart Promo Code: Get up to 65% Off on Electronics | Dec 2026",
+    title: "Walmart Promo Code: Get up to 65% Off on Electronics | Jan 2027",
     description:
-      "Use a Walmart Promo Code to get up to 65% off Electronics and the Acer Nitro 27' Curved Gaming Monitor for $119. Verified Walmart Discount Code deals for Dec 2026.",
+      "Use a Walmart Promo Code to get up to 65% off Electronics and the Acer Nitro 27' Curved Gaming Monitor for $119. Verified Walmart Discount Code deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Walmart Promo Code: Get up to 65% Off on Electronics | Dec 2026",
+    title: "Walmart Promo Code: Get up to 65% Off on Electronics | Jan 2027",
     description:
-      "Use a Walmart Promo Code to get up to 65% off Electronics and the Acer Nitro 27' Curved Gaming Monitor for $119. Verified Walmart Discount Code deals for Dec 2026.",
+      "Use a Walmart Promo Code to get up to 65% off Electronics and the Acer Nitro 27' Curved Gaming Monitor for $119. Verified Walmart Discount Code deals for Jan 2027.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787037375/walamrt-logo_upfxvc.webp"],
     site: "@couponsbit",
   },
@@ -69,12 +69,12 @@ const walmartSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/walmart-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/walmart-promo-code",
-      name: "Walmart Promo Code: Get up to 65% Off on Electronics | Dec 2026",
+      name: "Walmart Promo Code: Get up to 65% Off on Electronics | Jan 2027",
       description:
-        "Use a Walmart Promo Code to get up to 65% off Electronics and the Acer Nitro 27' Curved Gaming Monitor for $119. Verified Walmart Discount Code deals for Dec 2026.",
+        "Use a Walmart Promo Code to get up to 65% off Electronics and the Acer Nitro 27' Curved Gaming Monitor for $119. Verified Walmart Discount Code deals for Jan 2027.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/walmart-promo-code#breadcrumb" },
     },

@@ -27,7 +27,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Add any 2 eligible products to receive an extra 10% off.",
       "Works with selected shoes, clothing, and accessories.",
@@ -45,7 +45,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get an extra 10% off your first Puma order.",
       "Valid on eligible purchases.",
@@ -63,7 +63,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Receive an extra 5% off prepaid orders.",
       "Save as much as ₹400 on qualifying purchases.",
@@ -81,7 +81,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 30% off the FAST-R NITRO™ Elite running shoe.",
       "Choose from the men's and women's Ekiden editions.",
@@ -99,7 +99,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 50% off the PUMA Glidepacer Pro.",
       "The lightweight design suits daily runs.",
@@ -117,7 +117,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 55% off the PUMA Club Kayzer Sneakers.",
       "A stylish design for everyday outfits.",
@@ -135,7 +135,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 50% off the PROFOAM Galactic Sneakers.",
       "Lightweight cushioning supports daily use.",
@@ -153,7 +153,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 53% off the PUMA R78 Soft Cushioned Sneakers.",
       "Built for lasting comfort.",
@@ -171,7 +171,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Browse reductions on selected running shoes.",
       "Find savings on premium Nitro models.",
@@ -189,7 +189,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "See discounted sneakers and trainers.",
       "Several styles are part of the promotion.",
@@ -207,7 +207,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save up to 55% on selected shoes.",
       "Covers both running and lifestyle collections.",
@@ -225,7 +225,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 45% off Men's Slim Fit Polo T-Shirts.",
       "Pick from several colors.",
@@ -243,7 +243,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 40% off the Puma Sport Men's Relaxed Colourblocked Tee.",
       "Available in selected colors.",
@@ -261,7 +261,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 55% off the Essentials No. 1 Logo Men's Hoodie.",
       "Choose from multiple colors.",
@@ -279,7 +279,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Shop T-shirts, polos, hoodies, and more.",
       "Save on selected men's clothing.",
@@ -297,7 +297,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Browse reduced prices on performance running shoes.",
       "Includes selected NITRO™ models.",
@@ -315,7 +315,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Shop marked-down casual sneakers.",
       "Save across selected lifestyle collections.",
@@ -333,7 +333,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Find discounts on sportswear essentials.",
       "Shop workout-ready T-shirts and hoodies.",
@@ -351,7 +351,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save on selected clothing and shoes.",
       "See new markdowns as the sale continues.",
@@ -369,7 +369,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save on apparel, footwear, and accessories.",
       "Many categories are included in the sale.",
@@ -387,7 +387,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Find discounts on best-selling styles.",
       "Shop casual, sport, and lifestyle ranges.",
@@ -405,7 +405,7 @@ export const PUMA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Shop discounted shoes, hoodies, polos, and T-shirts.",
       "Combine eligible promotions for bigger savings.",

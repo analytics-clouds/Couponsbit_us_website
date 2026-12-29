@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import HostingCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Hosting Promo Code: Save up to 75% on Web Hosting | Dec 2026";
+const TITLE = "Hosting Promo Code: Save up to 75% on Web Hosting | Jan 2027";
 const DESCRIPTION =
-  "Use the latest Hosting promo code and discount code to get 75% off Starter Web Hosting or launch your website from just $2.99/month. Verified offers for Dec 2026.";
+  "Use the latest Hosting promo code and discount code to get 75% off Starter Web Hosting or launch your website from just $2.99/month. Verified offers for Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -71,12 +71,12 @@ const hostingSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/hosting-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/hosting-discount-code",
-      name: "Hosting Discount Code: 75% Off at $2.99/mo | Dec 2026",
+      name: "Hosting Discount Code: 75% Off at $2.99/mo | Jan 2027",
       description:
-        "Find the latest Hosting discount codes and web hosting deals for December 2026. Get up to 75% off Starter hosting at $2.99/month, 70% off Pro at $6.99/month, plus Node.js, WordPress, email and AI hosting deals.",
+        "Find the latest Hosting discount codes and web hosting deals for January 2027. Get up to 75% off Starter hosting at $2.99/month, 70% off Pro at $6.99/month, plus Node.js, WordPress, email and AI hosting deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

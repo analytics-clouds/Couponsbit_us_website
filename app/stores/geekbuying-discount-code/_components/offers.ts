@@ -25,7 +25,7 @@ export const GEEKBUYING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 56% and pay just $79 instead of $179.99.",
       "Enjoy clear wireless audio for videos and streaming.",
@@ -44,7 +44,7 @@ export const GEEKBUYING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 53% and get it for only $26.",
       "Perfect as a spare or replacement transmitter.",
@@ -62,7 +62,7 @@ export const GEEKBUYING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Joyor S5-Z for only $592.27.",
       "Ships from US stock for faster delivery.",
@@ -81,7 +81,7 @@ export const GEEKBUYING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 40% and pay only $59.99 instead of $99.99.",
       "Has four charging ports for extra convenience.",
@@ -99,7 +99,7 @@ export const GEEKBUYING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy the Joyor S10-S-Z for only $885.61.",
       "Ships from US stock for quick delivery.",
@@ -118,7 +118,7 @@ export const GEEKBUYING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 40% on today's Deal of the Day.",
       "Featured products start at just $59.99.",
@@ -137,7 +137,7 @@ export const GEEKBUYING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 46% and pay only $749 instead of $1,399.99.",
       "Has a powerful 30W laser for precise engraving.",
@@ -156,7 +156,7 @@ export const GEEKBUYING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 18% and pay only $229 instead of $279.99.",
       "Has a large 14.1-inch Android display.",

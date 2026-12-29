@@ -4,10 +4,10 @@ import DiscountTireCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Grab Up to $130 Off with Discount Tire Promo Code | Dec 2026",
+    absolute: "Grab Up to $130 Off with Discount Tire Promo Code | Jan 2027",
   },
   description:
-    "Use a Discount Tire Promo Code and Discount Tire Discount Code to save up to $130 or get $80 off a set of 4 tires. Verified Dec 2026. ",
+    "Use a Discount Tire Promo Code and Discount Tire Discount Code to save up to $130 or get $80 off a set of 4 tires. Verified Jan 2027. ",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/discounttire-discount-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/discounttire-discount-code",
-    title: "Grab Up to $130 Off with Discount Tire Promo Code | Dec 2026",
+    title: "Grab Up to $130 Off with Discount Tire Promo Code | Jan 2027",
     description:
-      "Use a Discount Tire Promo Code and Discount Tire Discount Code to save up to $130 or get $80 off a set of 4 tires. Verified Dec 2026. ",
+      "Use a Discount Tire Promo Code and Discount Tire Discount Code to save up to $130 or get $80 off a set of 4 tires. Verified Jan 2027. ",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Grab Up to $130 Off with Discount Tire Promo Code | Dec 2026",
+    title: "Grab Up to $130 Off with Discount Tire Promo Code | Jan 2027",
     description:
-      "Use a Discount Tire Promo Code and Discount Tire Discount Code to save up to $130 or get $80 off a set of 4 tires. Verified Dec 2026. ",
+      "Use a Discount Tire Promo Code and Discount Tire Discount Code to save up to $130 or get $80 off a set of 4 tires. Verified Jan 2027. ",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/discounttie-logo_lcrloj.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const discountTireSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/discounttire-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/discounttire-discount-code",
-      name: "Grab Up to $130 Off with Discount Tire Promo Code | Dec 2026",
+      name: "Grab Up to $130 Off with Discount Tire Promo Code | Jan 2027",
       description:
-        "Use a Discount Tire Promo Code and Discount Tire Discount Code to save up to $130 or get $80 off a set of 4 tires. Verified Dec 2026. ",
+        "Use a Discount Tire Promo Code and Discount Tire Discount Code to save up to $130 or get $80 off a set of 4 tires. Verified Jan 2027. ",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

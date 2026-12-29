@@ -27,7 +27,7 @@ export const VANS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get an extra 50% off eligible sale items.",
       "The deal is available online while supplies last.",
@@ -45,7 +45,7 @@ export const VANS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "See 30% off eligible items right in your cart.",
       "Look through shoes, apparel, and accessories.",
@@ -63,7 +63,7 @@ export const VANS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 30% off the Sk8-Hi GORE-TEX Insulated Shoe.",
       "GORE-TEX construction keeps water out.",
@@ -81,7 +81,7 @@ export const VANS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 30% off these insulated, waterproof shoes.",
       "Pick from selected colors and styles.",
@@ -99,7 +99,7 @@ export const VANS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Buy the Crosspath XC GORE-TEX Shoe for $89.95.",
       "Waterproof design suits all-weather adventures.",
@@ -117,7 +117,7 @@ export const VANS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take an extra 50% off final sale pairs.",
       "The price falls from $144.98 to $72.49.",
@@ -135,7 +135,7 @@ export const VANS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 40% off the Cut Your Own Long Sleeve T-Shirt.",
       "Save on other selected apparel as well.",
@@ -153,7 +153,7 @@ export const VANS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 30% off the KPop Demon Hunters Kids Sweatpant.",
       "A comfy pick for everyday wear.",
@@ -171,7 +171,7 @@ export const VANS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get an extra 50% off the Queens High Pile Jacket.",
       "The final sale price drops to $42.49.",
@@ -189,7 +189,7 @@ export const VANS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 40% off the Off The Wall Backpack.",
       "Choose from selected colors.",
@@ -207,7 +207,7 @@ export const VANS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 40% off Slated Canoodle Socks.",
       "Choose from several colors.",

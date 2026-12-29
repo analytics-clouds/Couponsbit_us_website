@@ -4,10 +4,10 @@ import KrispCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Krisp Discount Code: Get Up to 80% OFF | Dec 2026",
+    absolute: "Krisp Discount Code: Get Up to 80% OFF | Jan 2027",
   },
   description:
-    "Get the latest Krisp Discount Code and Krisp Promo Code for December 2026. Save up to 80% OFF AI meeting, noise cancellation, and business plans.",
+    "Get the latest Krisp Discount Code and Krisp Promo Code for January 2027. Save up to 80% OFF AI meeting, noise cancellation, and business plans.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/krisp-discount-code",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/krisp-discount-code",
-    title: "Krisp Discount Code: Get Up to 80% OFF | Dec 2026",
+    title: "Krisp Discount Code: Get Up to 80% OFF | Jan 2027",
     description:
-      "Get the latest Krisp Discount Code and Krisp Promo Code for December 2026. Save up to 80% OFF AI meeting, noise cancellation, and business plans.",
+      "Get the latest Krisp Discount Code and Krisp Promo Code for January 2027. Save up to 80% OFF AI meeting, noise cancellation, and business plans.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_PH", "en_IN", "de_DE"],
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Krisp Discount Code: Get Up to 80% OFF | Dec 2026",
+    title: "Krisp Discount Code: Get Up to 80% OFF | Jan 2027",
     description:
-      "Get the latest Krisp Discount Code and Krisp Promo Code for December 2026. Save up to 80% OFF AI meeting, noise cancellation, and business plans.",
+      "Get the latest Krisp Discount Code and Krisp Promo Code for January 2027. Save up to 80% OFF AI meeting, noise cancellation, and business plans.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1782730730/krisp-logo_ajv3iv.webp"],
     site: "@couponsbit",
   },
@@ -64,12 +64,12 @@ const krispSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/krisp-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/krisp-discount-code",
-      name: "Krisp Discount Code: Get Up to 80% OFF | Dec 2026",
+      name: "Krisp Discount Code: Get Up to 80% OFF | Jan 2027",
       description:
-        "Get the latest Krisp Discount Code and Krisp Promo Code for December 2026. Save up to 80% OFF AI meeting, noise cancellation, and business plans.",
+        "Get the latest Krisp Discount Code and Krisp Promo Code for January 2027. Save up to 80% OFF AI meeting, noise cancellation, and business plans.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

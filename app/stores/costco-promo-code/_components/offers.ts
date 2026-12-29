@@ -23,7 +23,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible products only.",
       "Discounts start at 25% and may be higher on some items.",
@@ -41,7 +41,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying orders only, so not every item is included.",
       "Check the terms and exclusions, since a discount this large is likely to have limits.",
@@ -59,7 +59,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The price reflects $500 off.",
       "Check the specs, including the processor, graphics card, memory, and storage, on the product page.",
@@ -77,7 +77,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy 5 or more select items to get $20 off.",
       "The full $50 savings requires qualifying purchases.",
@@ -95,7 +95,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The card value depends on what you buy.",
       "Applies to eligible prepaid purchases.",
@@ -113,7 +113,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The amount depends on the product.",
       "Applies to select items sold through Costco Direct.",
@@ -131,7 +131,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying orders only.",
       "Check the terms to see what the minimum spend is.",
@@ -149,7 +149,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible models only.",
       "Compare specs, including processor, memory, and storage, before you choose.",
@@ -167,7 +167,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Your order must go over $125.",
       "Applies to qualifying everyday-essentials items.",
@@ -185,7 +185,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Your order must go over $2,499.",
       "Applies to select shopping deals.",
@@ -203,7 +203,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Your order must go over $1,499.",
       "Applies to eligible home appliances.",
@@ -221,7 +221,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Your purchase must go over $999.",
       "Applies to select jewelry items.",
@@ -239,7 +239,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to this specific model.",
       "Check battery life and attachment details on the product page.",
@@ -257,7 +257,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The amount depends on the product and offer terms.",
       "Applies to eligible orders across select categories.",
@@ -275,7 +275,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $100 when you buy two items.",
       "Savings grow as you add more, up to $400 with five qualifying items.",
@@ -293,7 +293,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The amount depends on the item.",
       "Applies to select furniture only.",
@@ -311,7 +311,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Membership fees and offers can change, so confirm the current price.",
       "Executive members get access to added member benefits.",
@@ -329,7 +329,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "This is an annual fee.",
       "Membership gives you access to Costco's warehouses and services.",
@@ -347,7 +347,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The amount depends on the item.",
       "Covers select outdoor furniture and accessories.",
@@ -365,7 +365,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible rug styles.",
       "Check size and material details on each listing.",
@@ -383,7 +383,7 @@ export const COSTCO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Executive Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying Costco Travel bookings.",
       "Available to Executive Members only.",

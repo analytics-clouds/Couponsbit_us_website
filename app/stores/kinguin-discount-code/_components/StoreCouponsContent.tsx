@@ -170,7 +170,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                 </div>
 
                 <p className="text-gray-500 font-bold text-sm md:text-base max-w-3xl leading-relaxed mb-6">
-                  Looking for the latest Kinguin discount code? Save up to 97% on PC games, software, gift cards, and digital content with verified Kinguin deals. Enjoy instant digital delivery on thousands of game keys, software licenses, subscriptions, and in-game items from top brands. Whether you're a casual gamer or a dedicated PC enthusiast, Kinguin makes it easy to unlock massive savings on your favorite titles and digital products with exclusive offers available throughout Dec 2026.
+                  Looking for the latest Kinguin discount code? Save up to 97% on PC games, software, gift cards, and digital content with verified Kinguin deals. Enjoy instant digital delivery on thousands of game keys, software licenses, subscriptions, and in-game items from top brands. Whether you're a casual gamer or a dedicated PC enthusiast, Kinguin makes it easy to unlock massive savings on your favorite titles and digital products with exclusive offers available throughout Jan 2027.
                 </p>
 
                 <a href="https://kinguin.sjv.io/c/4303217/3827272/50048?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: "#056bfa" }}>

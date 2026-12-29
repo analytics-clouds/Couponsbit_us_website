@@ -27,7 +27,7 @@ export const ABERCROMBIE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy up to 30% off almost everything across eligible collections.",
       "Shop clothing, accessories, and seasonal essentials.",
@@ -46,7 +46,7 @@ export const ABERCROMBIE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy one eligible kids’ item and get a second one at 50% off.",
       "Applies to almost everything in the Abercrombie Kids collection.",
@@ -65,7 +65,7 @@ export const ABERCROMBIE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the A&F Archive 100% Cotton Short-Sleeve Denim Button-Up Shirt for $39.99.",
       "The original price was $75.",
@@ -84,7 +84,7 @@ export const ABERCROMBIE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the 100% Cotton Fallout Vintage-Inspired Graphic Tee for $24.99.",
       "The regular price was $45.",
@@ -103,7 +103,7 @@ export const ABERCROMBIE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the New England Patriots Denim Button-Up Shirt for $100.",
       "Part of the NFL by Abercrombie collection.",
@@ -122,7 +122,7 @@ export const ABERCROMBIE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Lace Mini Skort for just $18.99.",
       "The original price was $34.95.",
@@ -141,7 +141,7 @@ export const ABERCROMBIE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get free standard shipping and handling on orders above $99.",
       "Available on eligible online purchases.",
@@ -160,7 +160,7 @@ export const ABERCROMBIE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 20% off eligible purchases.",
       "Available for a limited time.",
@@ -179,7 +179,7 @@ export const ABERCROMBIE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 15% off qualifying purchases.",
       "Available for a limited time.",
@@ -198,7 +198,7 @@ export const ABERCROMBIE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 10% on eligible orders.",
       "Available for a limited time.",
@@ -217,7 +217,7 @@ export const ABERCROMBIE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 15% off at checkout.",
       "Applies to almost everything on eligible orders.",
@@ -236,7 +236,7 @@ export const ABERCROMBIE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 15% off select products across the site.",
       "Valid for a limited time only.",

@@ -161,7 +161,7 @@ export default function FytooCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save more with the latest Fytoo Discount Code and Fytoo Promo Code for December 2026. Enjoy Buy 1 Frame, Get the 2nd 50% OFF or save up to 40% OFF during the Weekly Savings Event. You can also shop Flash Sale and Clearance frames from just $1, get 20% OFF prescription glasses, and explore Premium Frames from $109. Browse verified Fytoo offers to find stylish prescription glasses, trendy frames, and everyday eyewear at unbeatable prices.
+                      Save more with the latest Fytoo Discount Code and Fytoo Promo Code for January 2027. Enjoy Buy 1 Frame, Get the 2nd 50% OFF or save up to 40% OFF during the Weekly Savings Event. You can also shop Flash Sale and Clearance frames from just $1, get 20% OFF prescription glasses, and explore Premium Frames from $109. Browse verified Fytoo offers to find stylish prescription glasses, trendy frames, and everyday eyewear at unbeatable prices.
                     </p>
                     <a
                       href="http://fytoo.sjv.io/c/4303217/1383992/16551?subid=1016b"
@@ -516,7 +516,7 @@ export default function FytooCouponsContent() {
           All Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Selected High-Index Lenses during Christmas Sale; valid till 30 Dec 2026
+          Selected High-Index Lenses during Christmas Sale; valid till 30 Jan 2027
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
           Selected High-Index Lenses
@@ -538,7 +538,7 @@ export default function FytooCouponsContent() {
           All Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Selected Gilded Lenses during Christmas Sale; limited time till 30 Dec 2026
+          Selected Gilded Lenses during Christmas Sale; limited time till 30 Jan 2027
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
           Selected Gilded Lenses
@@ -580,7 +580,7 @@ export default function FytooCouponsContent() {
           All Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Buy one frame and get the second at 50% off; valid till 30 Nov 2026
+          Buy one frame and get the second at 50% off; valid till 30 Jan 2027
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
           Eligible eyewear styles
@@ -600,7 +600,7 @@ export default function FytooCouponsContent() {
           All Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Premium eyewear starting at $109; valid till 30 Nov 2026
+          Premium eyewear starting at $109; valid till 30 Jan 2027
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
           Premium eyewear frames
@@ -620,7 +620,7 @@ export default function FytooCouponsContent() {
           All Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Customer-favorite styles for men and women; valid till 30 Nov 2026
+          Customer-favorite styles for men and women; valid till 30 Jan 2027
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
           Bestselling eyewear frames
@@ -640,7 +640,7 @@ export default function FytooCouponsContent() {
           All Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Select Flash Sale styles while stock lasts; valid till 30 Nov 2026
+          Select Flash Sale styles while stock lasts; valid till 30 Jan 2027
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
           Select Flash Sale frames
@@ -660,7 +660,7 @@ export default function FytooCouponsContent() {
           All Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Clearance collection on select styles while stock lasts; valid till 30 Nov 2026
+          Clearance collection on select styles while stock lasts; valid till 30 Jan 2027
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
           Clearance eyewear styles
@@ -680,7 +680,7 @@ export default function FytooCouponsContent() {
           All Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Flat 20% off prescription glasses; valid till 30 Nov 2026
+          Flat 20% off prescription glasses; valid till 30 Jan 2027
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
           Prescription glasses &amp; frames
@@ -700,7 +700,7 @@ export default function FytooCouponsContent() {
           All Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Weekly sale on selected frames for a limited time; valid till 30 Nov 2026
+          Weekly sale on selected frames for a limited time; valid till 30 Jan 2027
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
           Selected eyewear frames
@@ -720,7 +720,7 @@ export default function FytooCouponsContent() {
           All Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Seasonal and new-arrival promotions for a limited time; valid till 30 Nov 2026
+          Seasonal and new-arrival promotions for a limited time; valid till 30 Jan 2027
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
           Selected eyewear collections
@@ -740,7 +740,7 @@ export default function FytooCouponsContent() {
           All Users
         </td>
         <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Selected collections and modern frame styles; valid till 30 Nov 2026
+          Selected collections and modern frame styles; valid till 30 Jan 2027
         </td>
         <td className="max-w-[220px] p-5 align-middle text-gray-500">
           Selected eyewear collections

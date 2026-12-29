@@ -2,8 +2,8 @@
 import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Qatar Holidays Discount Code: 40% Off + Doha from $76 | Dec 2026";
-const DESCRIPTION = "Save up to 40% with the latest Qatar Holidays discount code. Book Doha stopover packages from just $76 and enjoy verified holiday deals this Dec 2026.";
+const TITLE = "Qatar Holidays Discount Code: 40% Off + Doha from $76 | Jan 2027";
+const DESCRIPTION = "Save up to 40% with the latest Qatar Holidays discount code. Book Doha stopover packages from just $76 and enjoy verified holiday deals this Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1783502778/qatar-coupon-code_maxmdi.jpg",
         width: 1200,
         height: 630,
-        alt: "Qatar Holidays Promo Codes & Vacation Deals December 2026",
+        alt: "Qatar Holidays Promo Codes & Vacation Deals January 2027",
       },
     ],
   },

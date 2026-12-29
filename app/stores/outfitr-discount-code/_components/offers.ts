@@ -25,7 +25,7 @@ export const OUTFITR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 62% on the 2-Bike Hitch Rack Lite Edition.",
       "Holds up to 80 lbs with a sturdy hitch-mount design.",
@@ -44,7 +44,7 @@ export const OUTFITR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 50% on the Single Hitch E-Bike Rack Lite Edition.",
       "Made for steady and safe e-bike transport.",
@@ -63,7 +63,7 @@ export const OUTFITR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $189.99 on the Single Hitch E-Bike Rack with Ramp.",
       "Load heavy e-bikes with less effort.",
@@ -82,7 +82,7 @@ export const OUTFITR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $15 off your next qualifying purchase.",
       "Shop bike racks, cargo carriers, and accessories.",
@@ -101,7 +101,7 @@ export const OUTFITR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 41% on the 2-Bike E-Bike Rack with Ramp.",
       "Carry two electric bikes safely.",
@@ -120,7 +120,7 @@ export const OUTFITR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 47% on the 2-Bike Hitch Rack with Bike Lock.",
       "Holds up to 200 lbs.",
@@ -139,7 +139,7 @@ export const OUTFITR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 47% on select cargo carriers.",
       "Carry camping gear, luggage, and outdoor equipment.",
@@ -158,7 +158,7 @@ export const OUTFITR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 40% on the 2-Bike Hitch Bike Rack.",
       "Made for safe and secure travel.",
@@ -177,7 +177,7 @@ export const OUTFITR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 36% on the Foldable 2-Bike E-Bike Rack.",
       "The foldable design saves storage space.",
@@ -196,7 +196,7 @@ export const OUTFITR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 32% on the Tire-Clamp E-Bike Rack.",
       "The tire-clamp design adds extra stability.",
@@ -215,7 +215,7 @@ export const OUTFITR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 27% on the Foldable & Tiltable 2-Bike Rack.",
       "Comes with a built-in bike lock.",

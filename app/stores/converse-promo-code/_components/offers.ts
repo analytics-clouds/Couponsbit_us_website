@@ -23,7 +23,7 @@ export const CONVERSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A leather version of the classic Chuck Taylor with a platform sole.",
       "Check size availability, since sale sizes can run out.",
@@ -41,7 +41,7 @@ export const CONVERSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A lighter canvas take on the classic Chuck Taylor look.",
       "Check the size guide for fit details.",
@@ -59,7 +59,7 @@ export const CONVERSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A leather sneaker in a matching, single-tone finish.",
       "Check the product page for care instructions for leather.",
@@ -77,7 +77,7 @@ export const CONVERSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A cropped shirt from a Converse apparel collection.",
       "Check the size chart before you order.",
@@ -95,7 +95,7 @@ export const CONVERSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A casual shoe for everyday wear.",
       "Check sizing and fit on the product page.",
@@ -113,7 +113,7 @@ export const CONVERSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Membership may be required, so check the terms.",
       "Applies to select sneakers, clothing, and accessories.",
@@ -131,7 +131,7 @@ export const CONVERSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible products only.",
       "Browse discounted styles across several collections.",
@@ -149,7 +149,7 @@ export const CONVERSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying orders.",
       "Covers footwear and apparel collections that are included.",
@@ -167,7 +167,7 @@ export const CONVERSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible footwear and other products.",
       "Browse the select designs that are included.",
@@ -185,7 +185,7 @@ export const CONVERSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $29.99 on select items.",
       "Browse sneakers at reduced prices.",
@@ -203,7 +203,7 @@ export const CONVERSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "Browse casual sneakers and apparel.",
@@ -221,7 +221,7 @@ export const CONVERSE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Covers footwear, clothing, and accessories that qualify.",
       "Promotions change often, so check what's live.",

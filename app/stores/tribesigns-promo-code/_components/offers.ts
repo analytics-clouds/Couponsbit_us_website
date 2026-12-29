@@ -27,7 +27,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Enter code CB12 to receive an extra 12% off eligible purchases.",
       "Use it across a wide range of Tribesigns furniture and home décor.",
@@ -45,7 +45,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "XMAS16",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 16% off when your order goes over $149.",
       "Enter code XMAS16 at checkout to claim it.",
@@ -63,7 +63,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "XMAS18",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 18% off orders above $199.",
       "Type in code XMAS18 during checkout.",
@@ -81,7 +81,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "XMAS20",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Receive 20% off once your order exceeds $299.",
       "Activate the offer with code XMAS20.",
@@ -99,7 +99,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save as much as 60% during the Tribesigns Christmas Sale.",
       "Enter code CB12 for an extra 12% off eligible items.",
@@ -117,7 +117,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "New Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "First-time shoppers get 16% off their first eligible purchase.",
       "Use code CB12 for an extra 12% off where applicable.",
@@ -135,7 +135,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 25% off selected wall light fixtures.",
       "Add code CB12 for an extra 12% off eligible orders.",
@@ -153,7 +153,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 14% off selected linear pendant lights.",
       "Use code CB12 for an extra 12% off where eligible.",
@@ -171,7 +171,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 12% off selected chandelier styles.",
       "Enter code CB12 for an extra 12% off eligible purchases.",
@@ -189,7 +189,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save 21% on selected vanity lights.",
       "Apply code CB12 for an extra 12% off qualifying orders.",
@@ -207,7 +207,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 54% off selected jute area rugs.",
       "Use code CB12 for an extra 12% off where eligible.",
@@ -225,7 +225,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save up to 19% on Southwestern rugs.",
       "Add code CB12 for an extra 12% off eligible purchases.",
@@ -243,7 +243,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get up to 80% off clearance furniture and décor.",
       "Enter code CB12 for an extra 12% off eligible items.",
@@ -261,7 +261,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 18% off selected console tables.",
       "Use code CB12 for an extra 12% off where eligible.",
@@ -279,7 +279,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 20% off executive desks.",
       "Add code CB12 for an extra 12% off eligible orders.",
@@ -297,7 +297,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save 12% on selected end tables.",
       "Apply code CB12 for an extra 12% off where applicable.",
@@ -315,7 +315,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 27% off rustic sofa tables.",
       "Use code CB12 for an extra 12% off eligible purchases.",
@@ -333,7 +333,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save 23% on farmhouse dining tables.",
       "Enter code CB12 for an extra 12% off qualifying orders.",
@@ -351,7 +351,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 33% off selected L-shaped desks.",
       "Apply code CB12 for an extra 12% off eligible purchases.",
@@ -369,7 +369,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Take 30% off selected shoe cabinets.",
       "Use code CB12 for an extra 12% off where eligible.",
@@ -387,7 +387,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Save 29% on conference and executive desks.",
       "Enter code CB12 for an extra 12% off eligible purchases.",
@@ -405,7 +405,7 @@ export const TRIBESIGNS_COUPONS: Coupon[] = [
     code: "CB12",
     verified: "",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Get 23% off selected wooden console tables.",
       "Apply code CB12 for an extra 12% off qualifying orders.",

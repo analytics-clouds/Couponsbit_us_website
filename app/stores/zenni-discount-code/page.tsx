@@ -4,10 +4,10 @@ import ZenniCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Zenni Optical Promo Code: Up to 75% Off Lenses | Dec 2026",
+    absolute: "Zenni Optical Promo Code: Up to 75% Off Lenses | Jan 2027",
   },
   description:
-    "Save with Zenni Optical Promo Code deals featuring 75% off Blokz lenses and eyeglasses under $30. Get a verified Zenni Optical Discount Code Dec 2026.",
+    "Save with Zenni Optical Promo Code deals featuring 75% off Blokz lenses and eyeglasses under $30. Get a verified Zenni Optical Discount Code Jan 2027.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/zenni-discount-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/zenni-discount-code",
-    title: "Zenni Optical Promo Code: Up to 75% Off Lenses | Dec 2026",
+    title: "Zenni Optical Promo Code: Up to 75% Off Lenses | Jan 2027",
     description:
-      "Save with Zenni Optical Promo Code deals featuring 75% off Blokz lenses and eyeglasses under $30. Get a verified Zenni Optical Discount Code Dec 2026.",
+      "Save with Zenni Optical Promo Code deals featuring 75% off Blokz lenses and eyeglasses under $30. Get a verified Zenni Optical Discount Code Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Zenni Optical Promo Code: Up to 75% Off Lenses | Dec 2026",
+    title: "Zenni Optical Promo Code: Up to 75% Off Lenses | Jan 2027",
     description:
-      "Save with Zenni Optical Promo Code deals featuring 75% off Blokz lenses and eyeglasses under $30. Get a verified Zenni Optical Discount Code Dec 2026.",
+      "Save with Zenni Optical Promo Code deals featuring 75% off Blokz lenses and eyeglasses under $30. Get a verified Zenni Optical Discount Code Jan 2027.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1788951742/zenni-logo_ktqkou.webp"],
     site: "@couponsbit",
   },
@@ -66,12 +66,12 @@ const zenniSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/zenni-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/zenni-discount-code",
-      name: "Zenni Optical Promo Code: Up to 75% Off Lenses | Dec 2026",
+      name: "Zenni Optical Promo Code: Up to 75% Off Lenses | Jan 2027",
       description:
-        "Save with Zenni Optical Promo Code deals featuring 75% off Blokz lenses and eyeglasses under $30. Get a verified Zenni Optical Discount Code Dec 2026.",
+        "Save with Zenni Optical Promo Code deals featuring 75% off Blokz lenses and eyeglasses under $30. Get a verified Zenni Optical Discount Code Jan 2027.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/zenni-discount-code#breadcrumb" },
     },

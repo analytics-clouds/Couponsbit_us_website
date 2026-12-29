@@ -23,7 +23,7 @@ export const ETSY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy a flat 75% discount on eligible custom neon signs.",
       "Browse personalized designs from participating Etsy sellers.",
@@ -41,7 +41,7 @@ export const ETSY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 70% on eligible keepsake gifts.",
       "Get select designs for only $12.",
@@ -59,7 +59,7 @@ export const ETSY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 65% on select new arrivals.",
       "Browse handmade and one-of-a-kind products.",
@@ -77,7 +77,7 @@ export const ETSY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop marked-down rings, necklaces, and earrings.",
       "Applies to participating sellers.",
@@ -95,7 +95,7 @@ export const ETSY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the lights from $31.87+, down from $42.50+.",
       "A lovely pick for home décor and events.",
@@ -113,7 +113,7 @@ export const ETSY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 50% off the regular $26.99 price.",
       "A thoughtful pick for personalized home gifts.",
@@ -131,7 +131,7 @@ export const ETSY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 40% on eligible purchases.",
       "Shop handmade and vintage products.",
@@ -149,7 +149,7 @@ export const ETSY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Explore discounted fashion and wedding rings.",
       "Available to shoppers in the USA.",
@@ -167,7 +167,7 @@ export const ETSY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 30% off qualifying Etsy orders.",
       "The discount applies at checkout.",
@@ -185,7 +185,7 @@ export const ETSY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 20% off eligible orders.",
       "The discount applies at checkout.",
@@ -203,7 +203,7 @@ export const ETSY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 40% on select items.",
       "Includes handmade and personalized gifts.",
@@ -221,7 +221,7 @@ export const ETSY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off at checkout.",
       "Valid on qualifying products.",

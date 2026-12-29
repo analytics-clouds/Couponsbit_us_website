@@ -132,7 +132,7 @@ export default function AirpazCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(2.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
-                      Find better flight savings with an Airpaz promo code in Dec 2026. Verified deals include Delhi to Moscow flights up to 92% off, Jaipur to Bangkok flights up to 77% off, and Kochi to Male flights up to 72% off on selected routes. Looking for a discount code? Airpaz helps travelers discover discounted international flights with fares starting from ₹9,927, making it easier to compare options and plan budget-friendly trips.
+                      Find better flight savings with an Airpaz promo code in Jan 2027. Verified deals include Delhi to Moscow flights up to 92% off, Jaipur to Bangkok flights up to 77% off, and Kochi to Male flights up to 72% off on selected routes. Looking for a discount code? Airpaz helps travelers discover discounted international flights with fares starting from ₹9,927, making it easier to compare options and plan budget-friendly trips.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors">
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />

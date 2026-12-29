@@ -2,8 +2,8 @@
 import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Expedia USA Discount Code: 40% Off + $464 Off | Dec 2026";
-const DESCRIPTION = "Save up to 40% with the latest Expedia USA discount code. Get up to $464 off hotels, plus verified deals on flights, car rentals, and vacation packages this Dec 2026.";
+const TITLE = "Expedia USA Discount Code: 40% Off + $464 Off | Jan 2027";
+const DESCRIPTION = "Save up to 40% with the latest Expedia USA discount code. Get up to $464 off hotels, plus verified deals on flights, car rentals, and vacation packages this Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1783502778/Expedia-coupon-code_k8dosy.jpg",
         width: 1200,
         height: 630,
-        alt: "Expedia Promo Codes & Travel Deals December 2026",
+        alt: "Expedia Promo Codes & Travel Deals January 2027",
       },
     ],
   },

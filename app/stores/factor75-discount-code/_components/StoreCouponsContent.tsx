@@ -167,7 +167,7 @@ export default function Factor75CouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-  Save more on healthy meals this December 2026 with the latest Factor coupon code offers. Use{" "}
+  Save more on healthy meals this January 2027 with the latest Factor coupon code offers. Use{" "}
   <strong className="font-bold text-[#056bfa]">CB50FG</strong> to get{" "}
   <strong className="font-bold text-[#056bfa]">
     50% off your first meal box plus a free 3-pack of Daily Greens

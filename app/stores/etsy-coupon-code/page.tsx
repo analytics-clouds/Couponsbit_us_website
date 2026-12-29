@@ -5,10 +5,10 @@ import EtsyCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Etsy Promo Code: Get 75% Off on Custom Neon Signs | Dec 2026  ",
+    absolute: "Etsy Promo Code: Get 75% Off on Custom Neon Signs | Jan 2027  ",
   },
   description:
-    "Use an Etsy Promo Code to get 75% off Custom Neon Signs and 70% off Custom Keepsake Gifts. Verified Etsy Discount Code deals for Dec 2026.",
+    "Use an Etsy Promo Code to get 75% off Custom Neon Signs and 70% off Custom Keepsake Gifts. Verified Etsy Discount Code deals for Jan 2027.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/etsy-coupon-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/etsy-coupon-code",
-    title: "Etsy Promo Code: Get 75% Off on Custom Neon Signs | Dec 2026  ",
+    title: "Etsy Promo Code: Get 75% Off on Custom Neon Signs | Jan 2027  ",
     description:
-      "Use an Etsy Promo Code to get 75% off Custom Neon Signs and 70% off Custom Keepsake Gifts. Verified Etsy Discount Code deals for Dec 2026.",
+      "Use an Etsy Promo Code to get 75% off Custom Neon Signs and 70% off Custom Keepsake Gifts. Verified Etsy Discount Code deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Etsy Promo Code: Get 75% Off on Custom Neon Signs | Dec 2026  ",
+    title: "Etsy Promo Code: Get 75% Off on Custom Neon Signs | Jan 2027  ",
     description:
-      "Use an Etsy Promo Code to get 75% off Custom Neon Signs and 70% off Custom Keepsake Gifts. Verified Etsy Discount Code deals for Dec 2026.",
+      "Use an Etsy Promo Code to get 75% off Custom Neon Signs and 70% off Custom Keepsake Gifts. Verified Etsy Discount Code deals for Jan 2027.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787205138/etsy-logo_rpfkzs.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const etsySchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/etsy-coupon-code#webpage",
       url: "https://www.couponsbit.us/stores/etsy-coupon-code",
-      name: "Etsy Promo Code: Get 75% Off on Custom Neon Signs | Dec 2026  ",
+      name: "Etsy Promo Code: Get 75% Off on Custom Neon Signs | Jan 2027  ",
       description:
-        "Use an Etsy Promo Code to get 75% off Custom Neon Signs and 70% off Custom Keepsake Gifts. Verified Etsy Discount Code deals for Dec 2026.",
+        "Use an Etsy Promo Code to get 75% off Custom Neon Signs and 70% off Custom Keepsake Gifts. Verified Etsy Discount Code deals for Jan 2027.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/etsy-coupon-code#breadcrumb" },

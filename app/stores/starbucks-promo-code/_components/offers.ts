@@ -23,7 +23,7 @@ export const STARBUCKS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 50% off eligible orders.',
       'Includes seasonal drinks, snacks, and merchandise in the promotion.',
@@ -41,7 +41,7 @@ export const STARBUCKS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes 20% off selected holiday merchandise.',
       'The discount is applied automatically in your cart.',
@@ -59,7 +59,7 @@ export const STARBUCKS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Prices begin at Rs 325 on participating drinks.',
       'Includes a selection of bestselling beverages.',
@@ -77,7 +77,7 @@ export const STARBUCKS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Selected non-veg menu items start at Rs 194.',
       'Includes sandwiches, wraps, and other savory items.',
@@ -95,7 +95,7 @@ export const STARBUCKS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Selected coffee drinks start at Rs 194.',
       'Includes both hot and cold coffee.',
@@ -113,7 +113,7 @@ export const STARBUCKS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Rewards Members',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Green members earn 1 Star for every $1 spent.',
       'Gold members earn 1.2 Stars per $1 spent.',
@@ -131,7 +131,7 @@ export const STARBUCKS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Rewards Members',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Earn 10 Bonus Stars when you reload $30 or more.',
       'Earn 25 Bonus Stars on digital reloads of $50 or more.',
@@ -149,7 +149,7 @@ export const STARBUCKS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Rewards Members',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Gives one free customization each month, valued up to $2 before tax.',
       'Available at participating Starbucks cafés.',
@@ -167,7 +167,7 @@ export const STARBUCKS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'Rewards Members',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Green members can redeem the reward on their birthday.',
       'Gold members get a 7-day redemption window.',
@@ -185,7 +185,7 @@ export const STARBUCKS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The hoodie is priced at $69.95.',
       'Features a seasonal Bearista design.',
@@ -203,7 +203,7 @@ export const STARBUCKS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The youth crewneck is priced at $49.95.',
       'Features a cake pop graphic on the front.',
@@ -221,7 +221,7 @@ export const STARBUCKS_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The sticker set is priced at $9.95.',
       'Includes holiday-themed Bearista character designs.',

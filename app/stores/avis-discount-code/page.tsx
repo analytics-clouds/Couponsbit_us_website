@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import AvisCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Avis Promo Code: Up to 40% Off Late Pickup Rentals | Dec 2026";
+const TITLE = "Avis Promo Code: Up to 40% Off Late Pickup Rentals | Jan 2027";
 const DESCRIPTION =
-  "Use an Avis Promo Code and Avis Discount Code to save up to 40% on late-night pickups and up to 35% on eligible rentals. Verified Dec 2026 offers. Save now.";
+  "Use an Avis Promo Code and Avis Discount Code to save up to 40% on late-night pickups and up to 35% on eligible rentals. Verified Jan 2027 offers. Save now.";
 
 export const metadata: Metadata = {
   title: {
@@ -73,7 +73,7 @@ const avisSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

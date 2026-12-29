@@ -23,7 +23,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "Browse products for different skincare routines.",
@@ -41,7 +41,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "Browse several categories in one place.",
@@ -59,7 +59,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select sets only.",
       "Sets can combine skincare, makeup, and personal care.",
@@ -77,7 +77,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible makeup, skincare, and fragrance items.",
       "Includes everyday products.",
@@ -95,7 +95,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "Browse products for different hair routines.",
@@ -113,7 +113,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A small discount on a single product.",
       "Check available shades on the product page.",
@@ -131,7 +131,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Cards start at $10.",
       "A flexible gift for beauty fans.",
@@ -149,7 +149,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $15.80 on select items.",
       "Includes makeup, skincare, and other beauty essentials.",
@@ -167,7 +167,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Cards start at $25.",
       "Delivered digitally, which suits last-minute gifts.",
@@ -185,7 +185,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A blush product at a set price.",
       "Check shades and ingredients on the product page.",
@@ -203,7 +203,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "That is 50% off the original price.",
       "Check available shades.",
@@ -221,7 +221,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Beauty Insiders",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Requires Beauty Insider membership.",
       "Shipping speed and minimum order amounts may vary, so check the terms.",
@@ -239,7 +239,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "Covers makeup, skincare, and other categories.",
@@ -257,7 +257,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Includes products for everyday and special looks.",
       "Find a range of makeup types and brands.",
@@ -275,7 +275,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Includes a wide range of scents.",
       "Choose by scent family, occasion, or style.",
@@ -293,7 +293,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Includes curated sets for different celebrations.",
       "Covers skincare and makeup bundles.",
@@ -311,7 +311,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Available through Sephora at Kohl’s locations and online at Kohl’s.",
       "Includes select makeup and skincare items.",
@@ -329,7 +329,7 @@ export const SEPHORA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Choose from a range of lip products.",
       "Browse by finish, color, and product type.",

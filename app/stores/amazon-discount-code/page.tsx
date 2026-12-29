@@ -2,8 +2,8 @@
 import { Suspense } from "react";
 import AmazonCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Amazon Promo Code: 70% Off COOLNUT Power Banks | Dec 2026";
-const DESCRIPTION = "Use an Amazon Promo Code and Amazon Discount Code to get up to 70% off COOLNUT Power Banks and 50% off eligible products. Verified deals for Dec 2026.";
+const TITLE = "Amazon Promo Code: 70% Off COOLNUT Power Banks | Jan 2027";
+const DESCRIPTION = "Use an Amazon Promo Code and Amazon Discount Code to get up to 70% off COOLNUT Power Banks and 50% off eligible products. Verified deals for Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -74,7 +74,7 @@ const amazonSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

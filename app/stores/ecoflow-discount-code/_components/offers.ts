@@ -27,7 +27,7 @@ export const ECOFLOW_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 57% off selected power stations and add-ons.",
       "Covers energy backup products.",
@@ -45,7 +45,7 @@ export const ECOFLOW_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 35% off the regular price.",
       "Costs $859 instead of $1,329.",
@@ -63,7 +63,7 @@ export const ECOFLOW_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes about 27% off the regular price.",
       "Costs $4,199 instead of $5,799.",
@@ -81,7 +81,7 @@ export const ECOFLOW_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 27% off the listed price.",
       "Costs $2,799.",
@@ -99,7 +99,7 @@ export const ECOFLOW_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes about 28% off the regular price.",
       "The 3072Wh model costs $1,579 instead of $2,199.",
@@ -117,7 +117,7 @@ export const ECOFLOW_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 27% off the regular price.",
       "Starts at $2,399.",
@@ -135,7 +135,7 @@ export const ECOFLOW_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes about 6% off the regular price.",
       "Costs $279.99 instead of $299.",
@@ -153,7 +153,7 @@ export const ECOFLOW_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The DELTA Pro Ultra X starts at $7,999.",
       "Sits at the high end of EcoFlow's power station lineup.",
@@ -171,7 +171,7 @@ export const ECOFLOW_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The solar panel starts at $399.",
       "Lets you add solar charging to your EcoFlow setup.",
@@ -189,7 +189,7 @@ export const ECOFLOW_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Subscribe to the EcoFlow newsletter to get 5% off.",
       "Applies to your first order only.",
@@ -207,7 +207,7 @@ export const ECOFLOW_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to $500 in cash rewards through referrals.",
       "Pays 5% cashback on each successful purchase by a referred friend.",

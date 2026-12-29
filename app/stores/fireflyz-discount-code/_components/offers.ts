@@ -25,7 +25,7 @@ export const FIREFLYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 60% on pre-booked extra baggage.",
       "Available when you book baggage online in advance.",
@@ -44,7 +44,7 @@ export const FIREFLYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 30% on eligible student fares.",
       "Valid on select domestic and international routes.",
@@ -63,7 +63,7 @@ export const FIREFLYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 10% off with eligible BNPL payment methods.",
       "Available on qualifying flight bookings.",
@@ -81,7 +81,7 @@ export const FIREFLYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "One-way fares start at $29.",
       "Available on select U.S. routes.",
@@ -99,7 +99,7 @@ export const FIREFLYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Redeem 3,500 Reward Points on hotel bookings.",
       "Valid at participating hotel partners.",
@@ -118,7 +118,7 @@ export const FIREFLYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Earn 10% extra Reward Points on eligible conversions.",
       "Available with participating bank rewards programs.",
@@ -137,7 +137,7 @@ export const FIREFLYZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save an extra 5% on select U.S. flight bookings.",
       "Earn double Reward Points on eligible purchases.",

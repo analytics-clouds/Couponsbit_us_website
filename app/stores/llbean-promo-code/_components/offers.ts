@@ -23,7 +23,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The deepest discounts apply to select items only.",
       "Browse clothing, footwear, and outdoor gear.",
@@ -41,7 +41,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Covers select clothing, footwear, and seasonal styles.",
       "Markdowns are added over time, so selection changes.",
@@ -59,7 +59,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying purchases only.",
       "Browse holiday deals across eligible products.",
@@ -77,7 +77,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Discounts vary by item, and not everything is included.",
       "Shop apparel, footwear, and outdoor essentials.",
@@ -95,7 +95,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible merchandise.",
       "Browse discounted items across several categories.",
@@ -113,7 +113,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "You need to register to get the offer.",
       "Applies to qualifying products.",
@@ -131,7 +131,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to select apparel, accessories, and outdoor products.",
       "Offered for a limited time.",
@@ -149,7 +149,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Requires approval, and approval is not guaranteed.",
       "Cardholders may get additional benefits.",
@@ -167,7 +167,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible home products.",
       "Browse practical items for living spaces.",
@@ -185,7 +185,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Covers jackets and other cold-weather layers.",
       "Prices vary by style.",
@@ -203,7 +203,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible styles.",
       "Browse swim options for children.",
@@ -221,7 +221,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A winter product for sledding and snow play.",
       "Check the product page for size and rider details.",
@@ -239,7 +239,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Cardholders",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The amount depends on the card offer.",
       "Cardholder benefits apply to qualifying purchases.",
@@ -257,7 +257,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Cardholders",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to qualifying purchases.",
       "You need to use the L.L.Bean card at checkout.",
@@ -275,7 +275,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible home products.",
       "Browse practical items for everyday use.",
@@ -293,7 +293,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Short-Sleeve Glow-in-the-Dark style starts at $9.99.",
       "A low-cost option for toddler clothing.",
@@ -311,7 +311,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A quilted design for added warmth.",
       "The sale price is $59.99.",
@@ -329,7 +329,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A classic plaid pattern.",
       "Flannel is a common choice for cooler nights.",
@@ -347,7 +347,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A waterproof, slip-on design in leather.",
       "Check the product page for sizing and care details.",
@@ -365,7 +365,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A flannel-lined coat for cooler weather.",
       "A classic L.L.Bean outerwear style.",
@@ -383,7 +383,7 @@ export const LLBEAN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "A well-known L.L.Bean slipper line.",
       "Made for comfort at home.",

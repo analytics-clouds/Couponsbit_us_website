@@ -2,8 +2,8 @@
 import { Suspense } from "react";
 import BlueCypressCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Blue Cypress Promo Code: 20% Off + Polos from $110 | Dec 2026";
-const DESCRIPTION = "Use the latest Blue Cypress promo code and discount code to get 20% off your first order or shop polos from $110. Verified offers for Dec 2026.";
+const TITLE = "Blue Cypress Promo Code: 20% Off + Polos from $110 | Jan 2027";
+const DESCRIPTION = "Use the latest Blue Cypress promo code and discount code to get 20% off your first order or shop polos from $110. Verified offers for Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -74,7 +74,7 @@ const blueCypressSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/blue-cypress-discount-code#breadcrumb" },
     },

@@ -5,10 +5,10 @@ import SubwayCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Subway Promo Code: 20% Off + Meals From $4.99 | Dec 2026",
+    absolute: "Subway Promo Code: 20% Off + Meals From $4.99 | Jan 2027",
   },
   description:
-    "Find the latest Subway discount code, promo code, and deals for Dec 2026. Save 20% as a new customer or member, with Subway meals from $4.99 and daily deals.",
+    "Find the latest Subway discount code, promo code, and deals for Jan 2027. Save 20% as a new customer or member, with Subway meals from $4.99 and daily deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/subway-discount-code",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/subway-discount-code",
-    title: "Subway Promo Code: 20% Off + Meals From $4.99 | Dec 2026",
+    title: "Subway Promo Code: 20% Off + Meals From $4.99 | Jan 2027",
     description:
-      "Find the latest Subway discount code, promo code, and deals for Dec 2026. Save 20% as a new customer or member, with Subway meals from $4.99 and daily deals.",
+      "Find the latest Subway discount code, promo code, and deals for Jan 2027. Save 20% as a new customer or member, with Subway meals from $4.99 and daily deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Subway Promo Code: 20% Off + Meals From $4.99 | Dec 2026",
+    title: "Subway Promo Code: 20% Off + Meals From $4.99 | Jan 2027",
     description:
-      "Find the latest Subway discount code, promo code, and deals for Dec 2026. Save 20% as a new customer or member, with Subway meals from $4.99 and daily deals.",
+      "Find the latest Subway discount code, promo code, and deals for Jan 2027. Save 20% as a new customer or member, with Subway meals from $4.99 and daily deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1787295215/subway-logo_eosuh6.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const subwaySchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/subway-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/subway-discount-code",
-      name: "Subway Promo Code: 20% Off + Meals From $4.99 | Dec 2026",
+      name: "Subway Promo Code: 20% Off + Meals From $4.99 | Jan 2027",
       description:
-        "Find the latest Subway discount code, promo code, and deals for Dec 2026. Save 20% as a new customer or member, with Subway meals from $4.99 and daily deals.",
+        "Find the latest Subway discount code, promo code, and deals for Jan 2027. Save 20% as a new customer or member, with Subway meals from $4.99 and daily deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/subway-discount-code#breadcrumb" },

@@ -4,10 +4,10 @@ import CarilohaCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Cariloha Discount Code: 50% OFF + Free Shipping | Dec 2026",
+    absolute: "Cariloha Discount Code: 50% OFF + Free Shipping | Jan 2027",
   },
   description:
-    "Get the latest Cariloha Discount Code and Cariloha Promo Code for December 2026. Save up to 50% OFF, enjoy free shipping over $100, and shop premium bamboo bedding.",
+    "Get the latest Cariloha Discount Code and Cariloha Promo Code for January 2027. Save up to 50% OFF, enjoy free shipping over $100, and shop premium bamboo bedding.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/cariloha-discount-code",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/cariloha-discount-code",
-    title: "Cariloha Discount Code: 50% OFF + Free Shipping | Dec 2026",
+    title: "Cariloha Discount Code: 50% OFF + Free Shipping | Jan 2027",
     description:
-      "Get the latest Cariloha Discount Code and Cariloha Promo Code for December 2026. Save up to 50% OFF, enjoy free shipping over $100, and shop premium bamboo bedding.",
+      "Get the latest Cariloha Discount Code and Cariloha Promo Code for January 2027. Save up to 50% OFF, enjoy free shipping over $100, and shop premium bamboo bedding.",
     siteName: "Couponsbit",
     locale: "en_US",
     images: [
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Cariloha Discount Code: 50% OFF + Free Shipping | Dec 2026",
+    title: "Cariloha Discount Code: 50% OFF + Free Shipping | Jan 2027",
     description:
-      "Get the latest Cariloha Discount Code and Cariloha Promo Code for December 2026. Save up to 50% OFF, enjoy free shipping over $100, and shop premium bamboo bedding.",
+      "Get the latest Cariloha Discount Code and Cariloha Promo Code for January 2027. Save up to 50% OFF, enjoy free shipping over $100, and shop premium bamboo bedding.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1782373660/cariloha-coupon-code_t4bwl4.jpg"],
     site: "@couponsbit",
   },
@@ -63,12 +63,12 @@ const carilohaSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/cariloha-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/cariloha-discount-code",
-      name: "Cariloha Discount Code: 50% OFF + Free Shipping | Dec 2026",
+      name: "Cariloha Discount Code: 50% OFF + Free Shipping | Jan 2027",
       description:
-        "Get the latest Cariloha Discount Code and Cariloha Promo Code for December 2026. Save up to 50% OFF, enjoy free shipping over $100, and shop premium bamboo bedding.",
+        "Get the latest Cariloha Discount Code and Cariloha Promo Code for January 2027. Save up to 50% OFF, enjoy free shipping over $100, and shop premium bamboo bedding.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

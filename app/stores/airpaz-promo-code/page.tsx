@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import AirpazCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Airpaz Promo Code: Delhi to Moscow Flights Up to 92% Off | Dec 2026";
+const TITLE = "Airpaz Promo Code: Delhi to Moscow Flights Up to 92% Off | Jan 2027";
 const DESCRIPTION =
-  "Use an Airpaz promo code to save on Delhi to Moscow flights up to 92% off and explore the latest discount code deals on affordable routes in Dec 2026.";
+  "Use an Airpaz promo code to save on Delhi to Moscow flights up to 92% off and explore the latest discount code deals on affordable routes in Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -68,7 +68,7 @@ const airpazSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/airpaz-promo-code#breadcrumb" },
     },

@@ -4,10 +4,10 @@ import ViatorCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Viator Promo Code: 15% OFF Tours + Experiences From $39 | Dec 2026",
+    absolute: "Viator Promo Code: 15% OFF Tours + Experiences From $39 | Jan 2027",
   },
   description:
-    "Save with Viator Promo Code and Viator Discount Code. Get 15% off Valley of Fire tours and explore Las Vegas experiences from $39. Verified Dec 2026 deals.",
+    "Save with Viator Promo Code and Viator Discount Code. Get 15% off Valley of Fire tours and explore Las Vegas experiences from $39. Verified Jan 2027 deals.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/viator-discount-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/viator-discount-code",
-    title: "Viator Promo Code: 15% OFF Tours + Experiences From $39 | Dec 2026",
+    title: "Viator Promo Code: 15% OFF Tours + Experiences From $39 | Jan 2027",
     description:
-      "Save with Viator Promo Code and Viator Discount Code. Get 15% off Valley of Fire tours and explore Las Vegas experiences from $39. Verified Dec 2026 deals.",
+      "Save with Viator Promo Code and Viator Discount Code. Get 15% off Valley of Fire tours and explore Las Vegas experiences from $39. Verified Jan 2027 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Viator Promo Code: 15% OFF Tours + Experiences From $39 | Dec 2026",
+    title: "Viator Promo Code: 15% OFF Tours + Experiences From $39 | Jan 2027",
     description:
-      "Save with Viator Promo Code and Viator Discount Code. Get 15% off Valley of Fire tours and explore Las Vegas experiences from $39. Verified Dec 2026 deals.",
+      "Save with Viator Promo Code and Viator Discount Code. Get 15% off Valley of Fire tours and explore Las Vegas experiences from $39. Verified Jan 2027 deals.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1788951742/viator-logo_tvu8qa.webp"],
     site: "@couponsbit",
   },
@@ -66,12 +66,12 @@ const viatorSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/viator-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/viator-discount-code",
-      name: "Viator Promo Code: 15% OFF Tours + Experiences From $39 | Dec 2026",
+      name: "Viator Promo Code: 15% OFF Tours + Experiences From $39 | Jan 2027",
       description:
-        "Save with Viator Promo Code and Viator Discount Code. Get 15% off Valley of Fire tours and explore Las Vegas experiences from $39. Verified Dec 2026 deals.",
+        "Save with Viator Promo Code and Viator Discount Code. Get 15% off Valley of Fire tours and explore Las Vegas experiences from $39. Verified Jan 2027 deals.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/viator-discount-code#breadcrumb" },
     },

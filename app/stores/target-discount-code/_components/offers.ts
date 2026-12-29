@@ -23,7 +23,7 @@ export const TARGET_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Discover limited-time savings on popular Apple products",
       "Shop eligible devices online and find great technology deals",
@@ -40,7 +40,7 @@ export const TARGET_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Refresh your bedroom with comfortable and stylish bedding essentials",
       "Online-only savings are available on eligible products",
@@ -57,7 +57,7 @@ export const TARGET_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Discover everyday styles at reduced prices during the clearance event",
       "Shop seasonal fashion, wardrobe essentials and more",
@@ -74,7 +74,7 @@ export const TARGET_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Organize your home with practical storage solutions and essentials",
       "Find useful products for closets, rooms, garages and home projects",
@@ -91,7 +91,7 @@ export const TARGET_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $0.70 with an effective discount of 13% OFF",
       "Features black 0.7mm medium-tip ink for smooth everyday writing",
@@ -108,7 +108,7 @@ export const TARGET_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $73.20 with an effective discount of 40% OFF",
       "Discover an intense men's fragrance with rich, long-lasting notes",
@@ -125,7 +125,7 @@ export const TARGET_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $10.50 on this clearance footwear deal",
       "Designed with a memory foam insole for added everyday comfort",
@@ -142,7 +142,7 @@ export const TARGET_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Selected styles are available on clearance when purchased online",
       "A casual everyday tee featuring the recognizable Champion look",

@@ -30,7 +30,7 @@ export const IBERIA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a flight plus 3-night hotel package to Madrid from $1,019.",
       "Save on a convenient travel bundle with accommodation included.",
@@ -48,7 +48,7 @@ export const IBERIA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Book Los Angeles to Barcelona flights starting at $865.",
       "Enjoy convenient international travel with Iberia.",
@@ -66,7 +66,7 @@ export const IBERIA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get round-trip flights to Barcelona from $550.",
       "Explore flexible travel options with Iberia.",
@@ -84,7 +84,7 @@ export const IBERIA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get flights plus a 4-day, 3-night Tenerife hotel stay from $1,295.",
       "A complete vacation package with accommodation included.",
@@ -102,7 +102,7 @@ export const IBERIA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a Madrid flight and 6-day car rental package from $889.",
       "Travel and transportation in a single booking.",
@@ -120,7 +120,7 @@ export const IBERIA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find monthly flight deals starting at $258.",
       "Browse select routes with budget-friendly fares.",
@@ -138,7 +138,7 @@ export const IBERIA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Iberia flights to Paris starting at €87.",
       "Enjoy international travel at a lower fare.",
@@ -156,7 +156,7 @@ export const IBERIA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Book flights to New York starting at €328.",
       "Travel with Iberia on select routes.",
@@ -174,7 +174,7 @@ export const IBERIA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 20% off eligible Iberia purchases.",
       "Available for a limited time.",
@@ -192,7 +192,7 @@ export const IBERIA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 15% on eligible purchases.",
       "A limited-time promotion for Iberia customers.",
@@ -210,7 +210,7 @@ export const IBERIA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 5% off qualifying travel purchases.",
       "Extra savings on select bookings.",
@@ -228,7 +228,7 @@ export const IBERIA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 25% off eligible Iberia offers.",
       "A limited-time discount on select bookings.",
@@ -246,7 +246,7 @@ export const IBERIA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy discounts on eligible travel offers.",
       "Shop flights and travel options at lower prices.",

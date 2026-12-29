@@ -23,7 +23,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $50 off your first qualifying order as a new member.",
       "Enjoy exclusive savings when you join Major Fitness.",
@@ -41,7 +41,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take $250 off the B52 PRO during the Fall Fitness Sale.",
       "Build your workout space with premium equipment.",
@@ -59,7 +59,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the B52 Standard for just $1,119.99.",
       "Upgrade your strength training setup for less.",
@@ -77,7 +77,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Spend $2,000 or more and get a free hoodie and T-shirt.",
       "Valid on qualifying sitewide purchases.",
@@ -95,7 +95,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the B17 Flying Fortress All-In-One for $3,999.99.",
       "Invest in a complete strength training solution.",
@@ -113,7 +113,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Urethane Octagonal-Shield Dumbbells for $1,949.99.",
       "Made for serious home and commercial gyms.",
@@ -131,7 +131,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Rubber Coated Olympic Cast Iron Grip Plates start at $139.99.",
       "Add durable weight plates to your training setup.",
@@ -149,7 +149,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Eligible participants can earn $500 by getting featured.",
       "Open to qualifying customers.",
@@ -167,7 +167,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Eligible participants may receive $1,500 to upgrade their setup.",
       "Open to selected applicants.",
@@ -185,7 +185,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The F35 All-In-One Home Gym starts at $949.99.",
       "A versatile solution for full-body workouts.",
@@ -203,7 +203,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Major Fitness Lever Arms for $379.99.",
       "Expand your workout options with versatile attachments.",
@@ -221,7 +221,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Adjustable Monolift Attachment for $169.99.",
       "Make heavy lifting sessions more convenient.",
@@ -239,7 +239,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Aluminum Pulley & Weight Stack Bundle for $949.99.",
       "Add more exercise options with one complete package.",
@@ -257,7 +257,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Heritage Series AH64 Apache Bench starts at $399.99.",
       "Great for a variety of strength training exercises.",
@@ -275,7 +275,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Heritage Series B17 Flying Fortress for $3,999.99.",
       "Made for comprehensive home gym workouts.",
@@ -293,7 +293,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Military & First Responders",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 5% if you’re an eligible military member or first responder.",
       "The discount applies to qualifying purchases.",
@@ -311,7 +311,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 5% off eligible purchases as a verified student.",
       "Save on home gym equipment and accessories.",
@@ -329,7 +329,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Color Change Plates 1.25LB–10LB Set for $169.99.",
       "A good fit for progressive strength training.",
@@ -347,7 +347,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Major Fitness Barbell Collars start at $29.99.",
       "Hold weight plates firmly in place during lifts.",
@@ -365,7 +365,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Heritage Series J-Hooks for $99.99.",
       "Made to support secure barbell storage.",
@@ -383,7 +383,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pick up Sandwich J-Hooks for just $49.99.",
       "Fits compatible Major Fitness racks.",
@@ -401,7 +401,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Aluminum Pulley & Weight Stack Bundle for $949.99.",
       "Add more workout variety with one accessory package.",
@@ -419,7 +419,7 @@ export const MAJOR_FITNESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop a wide range of strength training equipment.",
       "Find racks, benches, weights, and accessories in one place.",

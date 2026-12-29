@@ -149,7 +149,7 @@ export const DECATHLON_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes up to 50% off selected sports gear and equipment.',
       'Covers 70+ sports categories including cycling, running, and fitness.',
@@ -167,7 +167,7 @@ export const DECATHLON_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 40% off selected Decathlon products.',
       'Covers running, cycling, hiking, and winter sports gear.',
@@ -185,7 +185,7 @@ export const DECATHLON_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The hat is priced at $16.99.',
       'Part of the Kiprun running range.',
@@ -203,7 +203,7 @@ export const DECATHLON_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The Quechua Men\'s MH500 Synthetic Puffer Jacket costs $59.49.',
       'The Simond Men\'s MT500 Hooded Down Puffer Jacket costs $110.',
@@ -221,7 +221,7 @@ export const DECATHLON_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The Kiprun Women\'s Run 500 Warm Running Jacket costs $42.49.',
       'The Simond Women\'s MT500 Wilder Hooded Down Puffer Jacket costs $125.',
@@ -239,7 +239,7 @@ export const DECATHLON_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'New Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes a flat $1 off eligible purchases.',
       'Available to new customers only.',
@@ -257,7 +257,7 @@ export const DECATHLON_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Takes $2 off eligible orders.',
       'Requires an order total above $30.',
@@ -275,7 +275,7 @@ export const DECATHLON_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 40% off during the sale.',
       'Some offers include savings of up to $36.',
@@ -293,7 +293,7 @@ export const DECATHLON_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 70% off eligible products.',
       'Covers several sports categories.',
@@ -311,7 +311,7 @@ export const DECATHLON_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 70% off eligible women\'s tops.',
       'Comes in a range of styles and sizes.',
@@ -329,7 +329,7 @@ export const DECATHLON_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 65% off eligible fleeces and jackets.',
       'Covers outdoor and winter clothing.',
@@ -347,7 +347,7 @@ export const DECATHLON_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers up to 60% off sports collections.',
       'Includes gear and clothing for different activities.',

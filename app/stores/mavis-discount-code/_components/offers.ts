@@ -23,7 +23,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Selected all-season tires start at $61.49.",
       "Tire options are meant for everyday driving.",
@@ -41,7 +41,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to $150 off qualifying tire set purchases.",
       "Applies to selected tire brands and options.",
@@ -59,7 +59,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Deducts $160 from selected tire orders.",
       "Covers new tires for different vehicle types.",
@@ -77,7 +77,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to $250 off qualifying tire purchases.",
       "Includes options from popular tire brands.",
@@ -95,7 +95,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Earns a $25 reward on each eligible Mavis tire purchase.",
       "Applies to Mavis-brand products.",
@@ -113,7 +113,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers special financing on eligible purchases.",
       "Lets you split payments for vehicle maintenance.",
@@ -131,7 +131,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes $35 off eligible wheel alignment services.",
       "Proper alignment helps your vehicle drive straight.",
@@ -149,7 +149,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes $20 off qualifying oil change services.",
       "Regular oil changes are part of basic engine care.",
@@ -167,7 +167,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 25% on eligible exhaust system repairs.",
       "Covers an important part of vehicle upkeep.",
@@ -185,7 +185,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to $80 off qualifying brake repairs.",
       "Brake service is a key part of vehicle safety upkeep.",
@@ -203,7 +203,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to $150 off eligible tire purchases.",
       "Lets you choose from the brands included in the offer.",
@@ -221,7 +221,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to $250 off eligible premium tire sets.",
       "Lets you pick from the tire options included in the offer.",
@@ -239,7 +239,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Gives $25 back on qualifying Mavis-brand tire purchases.",
       "Adds a reward on top of your tire purchase.",
@@ -257,7 +257,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Helps you manage larger auto care costs.",
       "Applies to qualifying orders above $199.",
@@ -275,7 +275,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Includes savings on selected maintenance services.",
       "Supports routine care to keep your car in good shape.",
@@ -293,7 +293,7 @@ export const MAVIS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shows available tire offers and service discounts.",
       "Includes savings on selected products and services.",

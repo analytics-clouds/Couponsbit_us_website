@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import HollisterCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Hollister Promo Code: Up to 60% Off Clearance | Dec 2026";
+const TITLE = "Hollister Promo Code: Up to 60% Off Clearance | Jan 2027";
 const DESCRIPTION =
-  "Save with a Hollister Promo Code and Hollister Discount Code to get up to 60% off clearance and 10% loyalty rewards. Verified deals for Dec 2026.";
+  "Save with a Hollister Promo Code and Hollister Discount Code to get up to 60% off clearance and 10% loyalty rewards. Verified deals for Jan 2027.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -47,7 +47,7 @@ const hollisterSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-16",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/hollister-promo-code#breadcrumb" },

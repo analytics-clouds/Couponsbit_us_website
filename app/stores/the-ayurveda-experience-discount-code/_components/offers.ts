@@ -23,7 +23,7 @@ export const AYURVEDA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: Reduced from $48 to $24.",
       "Savings: 50% off, or $24 saved.",
@@ -41,7 +41,7 @@ export const AYURVEDA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: 20% off eligible products.",
       "How to redeem: Apply the available promo code at checkout.",
@@ -59,7 +59,7 @@ export const AYURVEDA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: 20% off qualifying skincare purchases.",
       "How to redeem: Use the available discount code to lower your order total.",
@@ -77,7 +77,7 @@ export const AYURVEDA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: 15% off eligible skincare products and beauty essentials.",
       "How to redeem: Apply the discount code at checkout.",
@@ -95,7 +95,7 @@ export const AYURVEDA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $81, reduced from the original $90.",
       "Savings: 10% off, or $9 saved.",
@@ -113,7 +113,7 @@ export const AYURVEDA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $45 for Balaayah Firming Body Oil.",
       "Product: An Ayurvedic body oil from The Ayurveda Experience.",
@@ -131,7 +131,7 @@ export const AYURVEDA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: Starting from $45.",
       "Product: Firm-Focus Neck Mask, a skincare product made for neck care routines.",
@@ -149,7 +149,7 @@ export const AYURVEDA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: Starting from $45.",
       "Product: Cerabuild Face & Neck Cream, an Ayurvedic cream for the face and neck.",
@@ -167,7 +167,7 @@ export const AYURVEDA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: $35 for the set.",
       "What's included: Five mini Ayurvedic skincare products.",
@@ -185,7 +185,7 @@ export const AYURVEDA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Discounted prices on selected Ayurvedic beauty products.",
       "Products: Oils, creams, masks, and skincare essentials.",
@@ -203,7 +203,7 @@ export const AYURVEDA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Reduced prices on selected Ayurvedic skincare items.",
       "Products: Face oils, creams, and body care products.",

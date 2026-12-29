@@ -25,7 +25,7 @@ export const MALAYSIA_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get an extra 5% off eligible international flight bookings.",
       "Earn double Enrich Points on qualifying reservations.",
@@ -44,7 +44,7 @@ export const MALAYSIA_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 35% on eligible international flights.",
       "Valid on select routes departing from the USA.",
@@ -63,7 +63,7 @@ export const MALAYSIA_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 15% on eligible online bookings.",
       "Available on select flights only.",
@@ -81,7 +81,7 @@ export const MALAYSIA_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "One-way fares start at $399.",
       "Available on select travel dates.",
@@ -100,7 +100,7 @@ export const MALAYSIA_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 10% on eligible flight bookings.",
       "Valid on website and app reservations.",
@@ -119,7 +119,7 @@ export const MALAYSIA_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 15% when you pay online.",
       "Valid on select flight bookings.",

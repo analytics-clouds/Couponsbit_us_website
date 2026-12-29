@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import PumaCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Puma Promo Code: 55% Off Sneakers + Extra 10% Off | Dec 2026";
+const TITLE = "Puma Promo Code: 55% Off Sneakers + Extra 10% Off | Jan 2027";
 const DESCRIPTION =
-  "Save with the latest Puma promo code and Puma discount code to get 55% off Club Kayzer Sneakers plus an extra 10% off your first order. Verified deals, Dec 2026.";
+  "Save with the latest Puma promo code and Puma discount code to get 55% off Club Kayzer Sneakers plus an extra 10% off your first order. Verified deals, Jan 2027.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -47,7 +47,7 @@ const pumaSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-16",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/puma-promo-code#breadcrumb" },

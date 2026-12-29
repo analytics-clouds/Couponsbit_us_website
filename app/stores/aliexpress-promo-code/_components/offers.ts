@@ -23,7 +23,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 93% off eligible items across a range of categories.",
       "Shop limited-time discounts during this seasonal sale.",
@@ -41,7 +41,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get welcome savings on qualifying first-time orders.",
       "Explore products from many categories at lower prices.",
@@ -59,7 +59,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find trending products priced from just $0.99.",
       "Browse top-selling items across different categories.",
@@ -77,7 +77,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop marked-down items with prices beginning at $0.99.",
       "Explore affordable deals across various product collections.",
@@ -95,7 +95,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy special discounts through the AliExpress welcome offer.",
       "Shop qualifying products at reduced prices on new purchases.",
@@ -113,7 +113,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on popular items in the best seller collection.",
       "Browse in-demand products at lower prices.",
@@ -131,7 +131,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get discounts on eligible automotive products.",
       "Shop custom parts and accessories at lower prices.",
@@ -149,7 +149,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on furniture items included in the AliExpress sale.",
       "Shop home furniture with added delivery savings.",
@@ -167,7 +167,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop marked-down gaming devices at promotional starting prices.",
       "Explore console deals from AliExpress sellers.",
@@ -185,7 +185,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find stylish footwear at affordable starting prices.",
       "Browse a range of women’s shoe designs and collections.",
@@ -203,7 +203,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get discounts on eligible mobile accessories.",
       "Shop phone cases, chargers, and related products for less.",
@@ -221,7 +221,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $61.58 on this Hagibis wireless accessory kit.",
       "A transmitter and receiver solution for compatible devices.",
@@ -239,7 +239,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find major savings across select product categories.",
       "Review available promotions before you complete your order.",
@@ -257,7 +257,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop affordable products included in the Dollar Express promotion.",
       "Add budget-friendly items across different categories.",
@@ -275,7 +275,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Discover savings across electronics, fashion, home, and lifestyle.",
       "Shop select best sellers at promotional prices.",
@@ -293,7 +293,7 @@ export const ALIEXPRESS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find discounts across multiple product categories.",
       "Shop everyday essentials and lifestyle products for less.",

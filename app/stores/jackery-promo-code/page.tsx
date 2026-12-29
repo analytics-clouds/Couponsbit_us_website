@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import JackeryCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Jackery Promo Code: Save $1,600 + 52% Off Power Stations | Dec 2026";
+const TITLE = "Jackery Promo Code: Save $1,600 + 52% Off Power Stations | Jan 2027";
 const DESCRIPTION =
-  "Jackery Promo Code saves you 52% on Explorer 2000 v2 and $1,600 on HomePower 3000. Grab verified Jackery Discount Code deals in Dec 2026.";
+  "Jackery Promo Code saves you 52% on Explorer 2000 v2 and $1,600 on HomePower 3000. Grab verified Jackery Discount Code deals in Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -73,7 +73,7 @@ const jackerySchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-10",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

@@ -2,8 +2,8 @@
 import { Suspense } from "react";
 import LulusCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Lulus Promo Code: 80% Off Flirt Bustier Top | Dec 2026";
-const DESCRIPTION = "Save with a Lulus Promo Code or Lulus Discount Code to get 80% off the Flirt Bustier Top and the Purple Sequin Mini Dress for $35. Verified Dec 2026.";
+const TITLE = "Lulus Promo Code: 80% Off Flirt Bustier Top | Jan 2027";
+const DESCRIPTION = "Save with a Lulus Promo Code or Lulus Discount Code to get 80% off the Flirt Bustier Top and the Purple Sequin Mini Dress for $35. Verified Jan 2027.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -68,7 +68,7 @@ const lulusSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/lulus-promo-code#breadcrumb" },
     },

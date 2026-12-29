@@ -28,7 +28,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: 10% off eligible student flight bookings.",
       "Who qualifies: Students booking eligible Singapore Airlines fares.",
@@ -46,7 +46,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Up to 10% off, depending on the route and fare.",
       "How to redeem: Apply an available Singapore Airlines promo code when you book.",
@@ -64,7 +64,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: 30% off selected saver award flights.",
       "How to redeem: Use your KrisFlyer miles to book discounted reward flights.",
@@ -82,7 +82,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Business",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Reward: Up to 38,000 HighFlyer points with the eligible card offer.",
       "Extra value: Additional rewards on Singapore Airlines business travel.",
@@ -100,7 +100,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Benefit: Up to 50 kg baggage allowance through eligible student benefits.",
       "Who qualifies: Students who meet the program's requirements.",
@@ -118,7 +118,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Reward: Up to 5,400 KrisFlyer miles.",
       "How to earn: Complete qualifying A+ Strive classes.",
@@ -136,7 +136,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Route: Singapore (SIN) to Amsterdam (AMS).",
       "Fare: Starting from SGD 1,475.",
@@ -154,7 +154,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Route: Singapore (SIN) to Jakarta (CGK).",
       "Fare: Starting from SGD 298.",
@@ -172,7 +172,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Reward: Airline rewards through available referral programs.",
       "Use: Apply your rewards toward future Singapore Airlines travel.",
@@ -190,7 +190,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Reward: Benefits linked to eligible referral activities.",
       "Value: Perks that can add value to future bookings.",
@@ -208,7 +208,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Route: Singapore (SIN) to Los Angeles (LAX).",
       "Fare: Starting from SGD 1,045.",
@@ -226,7 +226,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Route: Singapore (SIN) to Melbourne (MEL).",
       "Fare: Starting from SGD 697.",
@@ -244,7 +244,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Route: Singapore (SIN) to Osaka (KIX).",
       "Fare: Starting from SGD 713.",
@@ -262,7 +262,7 @@ export const SINGAPORE_AIRLINES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Route: Singapore (SIN) to Cebu (CEB).",
       "Fare: Starting from SGD 343.",

@@ -160,7 +160,7 @@ export default function IsinwheelCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(5.2k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Ride for less with an iSinwheel Promo Code and unlock up to 50% off during the Autumn Ride Sale, plus 20% storewide on eligible orders. Shop electric scooters, commuter e-bikes, dual-motor scooters, and riding accessories at discounted prices, including deals on the GT4 S, H7 PRO, and EB3 Commuter Bike. These verified offers are available in Dec 2026 and are regularly updated for maximum savings. Use an iSinwheel Discount Code before checkout to secure the best available price.
+                      Ride for less with an iSinwheel Promo Code and unlock up to 50% off during the Autumn Ride Sale, plus 20% storewide on eligible orders. Shop electric scooters, commuter e-bikes, dual-motor scooters, and riding accessories at discounted prices, including deals on the GT4 S, H7 PRO, and EB3 Commuter Bike. These verified offers are available in Jan 2027 and are regularly updated for maximum savings. Use an iSinwheel Discount Code before checkout to secure the best available price.
                     </p>
                     <a
                       href={STORE_URL}

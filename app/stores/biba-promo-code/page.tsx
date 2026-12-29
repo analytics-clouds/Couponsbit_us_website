@@ -3,9 +3,9 @@ import { Suspense } from "react";
 import BibaCouponsContent from "./_components/StoreCouponsContent";
 import { BIBA_COUPONS } from "./_components/offers";
 
-const TITLE = "Biba Promo Code: Up to 60% Off Ethnic Wear | Dec 2026";
+const TITLE = "Biba Promo Code: Up to 60% Off Ethnic Wear | Jan 2027";
 const DESCRIPTION =
-  "Use a Biba promo code to save up to 60% on ethnic wear, including Anarkali suits from ₹2,599. Find the latest discount code deals in Dec 2026.";
+  "Use a Biba promo code to save up to 60% on ethnic wear, including Anarkali suits from ₹2,599. Find the latest discount code deals in Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -82,7 +82,7 @@ const bibaSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/biba-promo-code#breadcrumb" },
     },

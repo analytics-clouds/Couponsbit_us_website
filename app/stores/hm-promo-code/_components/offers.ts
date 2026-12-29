@@ -19,7 +19,7 @@ export const OFFERS: Offer[] = [
     desc: "Give your closet a fresh look with up to 72% off select women’s summer styles.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Save up to 72% on select women’s summer clothing.",
       "Snag the Layered Crop Top for $16.99, marked down from $59.99.",
@@ -35,7 +35,7 @@ export const OFFERS: Offer[] = [
     desc: "Save big on maternity basics with this limited-time deal.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Get the MAMA 2-Piece Textured Jersey Set for $14.99.",
       "That’s 70% off the regular $49.99 price.",
@@ -51,7 +51,7 @@ export const OFFERS: Offer[] = [
     desc: "Find stylish summer staples at prices that are hard to beat.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Save up to 72% on select summer fashion.",
       "Browse women’s clothing, dresses, and seasonal must-haves.",
@@ -67,7 +67,7 @@ export const OFFERS: Offer[] = [
     desc: "Kick off summer with marked-down footwear.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Get Jelly Flip-Flops for only $7.49.",
       "That’s 70% off the regular $24.99 price.",
@@ -83,7 +83,7 @@ export const OFFERS: Offer[] = [
     desc: "Stock up on your H&M beauty favorites for less.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Take up to 70% off select beauty products.",
       "Shop makeup and beauty basics at lower prices.",
@@ -99,7 +99,7 @@ export const OFFERS: Offer[] = [
     desc: "Add to your activewear lineup and save extra.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Get H&M MOVE Sports Leggings for $16.99.",
       "That’s 62% off the regular $44.99 price.",
@@ -115,7 +115,7 @@ export const OFFERS: Offer[] = [
     desc: "Pick up casual basics at reduced prices.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Grab the Relaxed-Fit Printed T-Shirt for $12.99.",
       "Save up to 62% on select styles.",
@@ -131,7 +131,7 @@ export const OFFERS: Offer[] = [
     desc: "Update your denim lineup and save more.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Save up to 62% on select denim styles.",
       "Pick up Baggy Regular Waist Jeans for $34.99.",
@@ -147,7 +147,7 @@ export const OFFERS: Offer[] = [
     desc: "Score stylish men’s shirts at standout prices.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Get the Regular-Fit Jacquard Resort Shirt for $6.99.",
       "That’s 77% off the regular $29.99 price.",
@@ -163,7 +163,7 @@ export const OFFERS: Offer[] = [
     desc: "Refresh your wardrobe with marked-down men’s essentials.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Pick up the Relaxed-Fit Open-Knit Polo Shirt for $14.99.",
       "That’s 70% off the regular $49.99 price.",
@@ -179,7 +179,7 @@ export const OFFERS: Offer[] = [
     desc: "Pick up everyday accessories for less.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Save up to 35% on select men’s accessories.",
       "Get the 2-Pack Socks for just $6.49.",
@@ -195,7 +195,7 @@ export const OFFERS: Offer[] = [
     desc: "Restock your basics with discounted men’s apparel.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Save up to 60% on select T-shirts and tops.",
       "Pick up the Linen-Blend Polo Shirt for $19.99.",
@@ -211,7 +211,7 @@ export const OFFERS: Offer[] = [
     desc: "Save on comfy shorts for any occasion.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Take up to 67% off select men’s shorts.",
       "Grab Loose-Fit Cotton Cargo Shorts for $14.99.",
@@ -227,7 +227,7 @@ export const OFFERS: Offer[] = [
     desc: "Build out your formal wardrobe with major savings.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Save up to 65% on select blazers and suits.",
       "Get the Double-Breasted Jacket for $34.99.",
@@ -243,7 +243,7 @@ export const OFFERS: Offer[] = [
     desc: "Find stylish footwear at lower prices.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Save up to 58% on select men’s shoes.",
       "Pick up Canvas Espadrilles for $20.99.",
@@ -259,7 +259,7 @@ export const OFFERS: Offer[] = [
     desc: "Give your home a fresh look with marked-down bedding.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Save up to 70% on select bedding products.",
       "Get the Linen-Blend Bedspread for $20.99.",
@@ -275,7 +275,7 @@ export const OFFERS: Offer[] = [
     desc: "Score big savings on makeup must-haves.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Save up to 70% on select beauty products.",
       "Pick up the Mattifying Powder for just $4.49.",
@@ -291,7 +291,7 @@ export const OFFERS: Offer[] = [
     desc: "Save on select fragrances and perfumes.",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     bullets: [
       "Take up to 69% off select fragrances.",
       "Get Eau de Toilette for just $2.49.",

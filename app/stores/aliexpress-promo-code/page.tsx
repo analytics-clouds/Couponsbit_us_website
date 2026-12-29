@@ -4,10 +4,10 @@ import AliexpressCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "AliExpress Promo Code: Up to 70% OFF Welcome Deal | Dec 2026",
+    absolute: "AliExpress Promo Code: Up to 70% OFF Welcome Deal | Jan 2027",
   },
   description:
-    "Save with AliExpress Promo Code and AliExpress Discount Code. Get up to 70% off Welcome Deals and best sellers from $0.99. Verified Dec 2026 savings.",
+    "Save with AliExpress Promo Code and AliExpress Discount Code. Get up to 70% off Welcome Deals and best sellers from $0.99. Verified Jan 2027 savings.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/aliexpress-promo-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/aliexpress-promo-code",
-    title: "AliExpress Promo Code: Up to 70% OFF Welcome Deal | Dec 2026",
+    title: "AliExpress Promo Code: Up to 70% OFF Welcome Deal | Jan 2027",
     description:
-      "Save with AliExpress Promo Code and AliExpress Discount Code. Get up to 70% off Welcome Deals and best sellers from $0.99. Verified Dec 2026 savings.",
+      "Save with AliExpress Promo Code and AliExpress Discount Code. Get up to 70% off Welcome Deals and best sellers from $0.99. Verified Jan 2027 savings.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "AliExpress Promo Code: Up to 70% OFF Welcome Deal | Dec 2026",
+    title: "AliExpress Promo Code: Up to 70% OFF Welcome Deal | Jan 2027",
     description:
-      "Save with AliExpress Promo Code and AliExpress Discount Code. Get up to 70% off Welcome Deals and best sellers from $0.99. Verified Dec 2026 savings.",
+      "Save with AliExpress Promo Code and AliExpress Discount Code. Get up to 70% off Welcome Deals and best sellers from $0.99. Verified Jan 2027 savings.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1788783184/aliexpress-logo_uued0o.webp"],
     site: "@couponsbit",
   },
@@ -66,12 +66,12 @@ const aliexpressSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/aliexpress-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/aliexpress-promo-code",
-      name: "AliExpress Promo Code: Up to 70% OFF Welcome Deal | Dec 2026",
+      name: "AliExpress Promo Code: Up to 70% OFF Welcome Deal | Jan 2027",
       description:
-        "Save with AliExpress Promo Code and AliExpress Discount Code. Get up to 70% off Welcome Deals and best sellers from $0.99. Verified Dec 2026 savings.",
+        "Save with AliExpress Promo Code and AliExpress Discount Code. Get up to 70% off Welcome Deals and best sellers from $0.99. Verified Jan 2027 savings.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/aliexpress-promo-code#breadcrumb" },
     },

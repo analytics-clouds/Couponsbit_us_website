@@ -23,7 +23,7 @@ export const HARRY_DAVID_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 25% off as you add eligible gifts to your order.",
       "Covers gourmet baskets, fruit gifts, sweets, and specialty treats.",
@@ -41,7 +41,7 @@ export const HARRY_DAVID_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 20% on eligible gourmet gifts.",
       "Includes fruit baskets, chocolates, and specialty foods.",
@@ -59,7 +59,7 @@ export const HARRY_DAVID_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 20% off eligible fruit subscription options.",
       "Delivers fresh fruit gifts throughout the year.",
@@ -77,7 +77,7 @@ export const HARRY_DAVID_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Harry's Gift Box is available for $59.99.",
       "Features a selection of Harry and David favorites.",
@@ -95,7 +95,7 @@ export const HARRY_DAVID_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 30% on this selected cookie gift box.",
       "Cookies come packed for gifting or sharing.",
@@ -113,7 +113,7 @@ export const HARRY_DAVID_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Saves 25% on this breakfast gift selection.",
       "Includes berry-inspired treats for the morning.",
@@ -131,7 +131,7 @@ export const HARRY_DAVID_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 33% off this popcorn gift tin.",
       "Puts three popcorn flavors in one package.",
@@ -149,7 +149,7 @@ export const HARRY_DAVID_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Founders' Favorites Gift Box is priced at $129.99.",
       "Brings together a curated selection of Harry and David treats.",
@@ -167,7 +167,7 @@ export const HARRY_DAVID_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The gift basket is available for $99.99.",
       "Pairs fresh fruit with sweet treats in one gift.",
@@ -185,7 +185,7 @@ export const HARRY_DAVID_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Celebration Banquet gift set is available for $54.99.",
       "A food collection for memorable occasions.",
@@ -203,7 +203,7 @@ export const HARRY_DAVID_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The signature gift tower is available for $69.99.",
       "Offers a selection of gourmet treats in one tower.",
@@ -221,7 +221,7 @@ export const HARRY_DAVID_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop gift baskets, fresh fruit, chocolates, and specialty foods.",
       "Find curated gift options for different occasions.",

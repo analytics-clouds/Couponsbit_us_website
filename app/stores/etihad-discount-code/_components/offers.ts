@@ -25,7 +25,7 @@ export const ETIHAD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 20% on eligible international flights.",
       "Available on select routes worldwide.",
@@ -43,7 +43,7 @@ export const ETIHAD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Round-trip fares start at $522.",
       "Fly to Málaga at a lower price.",
@@ -62,7 +62,7 @@ export const ETIHAD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 30% on Business Class tickets.",
       "Valid on select departures from the USA.",
@@ -81,7 +81,7 @@ export const ETIHAD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 25% on participating European hotels.",
       "Valid on select hotel bookings.",
@@ -99,7 +99,7 @@ export const ETIHAD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Economy fares start at $769.",
       "Available on select international routes.",
@@ -118,7 +118,7 @@ export const ETIHAD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 10% on Economy Class fares.",
       "Available on eligible student bookings.",
@@ -137,7 +137,7 @@ export const ETIHAD_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 15% when you book in advance.",
       "Valid on select flight routes.",

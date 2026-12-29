@@ -159,7 +159,7 @@ export default function PickYourTrailContent() {
                       <span className="text-gray-600 font-bold text-sm">(1.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
-                      Pickyourtrail Promo Code helps travelers book curated holidays with savings like up to ₹25,000 bank offers and 16% off Bali romantic packages. Explore Australia, Kenya, Maldives, and Asia trips with stays, activities, transfers, and concierge support. I found these hand-picked deals working in Dec 2026, including packages from ₹17,284 per person. The Pickyourtrail Discount Code options can help reduce travel costs on eligible bookings, making trip planning easier for couples, families, and adventure seekers. Choose suitable itineraries after reviewing package details and available inclusions.
+                      Pickyourtrail Promo Code helps travelers book curated holidays with savings like up to ₹25,000 bank offers and 16% off Bali romantic packages. Explore Australia, Kenya, Maldives, and Asia trips with stays, activities, transfers, and concierge support. I found these hand-picked deals working in Jan 2027, including packages from ₹17,284 per person. The Pickyourtrail Discount Code options can help reduce travel costs on eligible bookings, making trip planning easier for couples, families, and adventure seekers. Choose suitable itineraries after reviewing package details and available inclusions.
                     </p>
                     <a
                       href={STORE_URL}

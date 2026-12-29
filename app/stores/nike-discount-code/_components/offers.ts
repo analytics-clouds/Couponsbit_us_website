@@ -23,7 +23,7 @@ export const NIKE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Nike One Women’s High-Rise Leggings for $23.97, down from $60.",
       "Enjoy 60% off during the Nike Clearance Sale.",
@@ -41,7 +41,7 @@ export const NIKE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pick up Nike Ava Rover Premium Men’s Shoes for $87.97, marked down from $155.",
       "Save 43% on this premium footwear style.",
@@ -59,7 +59,7 @@ export const NIKE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Nike Motiva Women’s Walking Shoes for $66.97, down from $115.",
       "Take 41% off this comfortable walking shoe.",
@@ -77,7 +77,7 @@ export const NIKE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pick up the Nike Mercurial Superfly 11 Elite “Kylian Mbappé” for $305.",
       "Built for players chasing elite-level performance.",
@@ -95,7 +95,7 @@ export const NIKE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Nike Dri-FIT One Big Kids’ Leggings for $17.97, down from $30.",
       "Enjoy breathable comfort for sports and daily activities.",
@@ -113,7 +113,7 @@ export const NIKE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Nike Air Max Excee Men’s Shoes for $59.97, down from $100.",
       "Save 40% during the Nike Clearance Sale.",
@@ -131,7 +131,7 @@ export const NIKE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Nike Club Men’s Pullover Fleece Hoodie for $45.97, down from $70.",
       "Save 34% on this everyday essential.",
@@ -149,7 +149,7 @@ export const NIKE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Air Jordan 1 Low SE Big Kids’ Shoes for $65.97, down from $110.",
       "Enjoy iconic Jordan style for less.",
@@ -167,7 +167,7 @@ export const NIKE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Jordan Sport Hoop Fleece Men’s Dri-FIT Pants for $64.97, down from $100.",
       "Enjoy 35% off this athletic essential.",
@@ -185,7 +185,7 @@ export const NIKE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get Nike Sportswear Women’s Mid-Rise Poly-Knit Track Shorts for $38.97, down from $55.",
       "Save 29% on this versatile activewear style.",
@@ -203,7 +203,7 @@ export const NIKE_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy free shipping on eligible orders of $50 or more.",
       "Available exclusively to Nike Members.",

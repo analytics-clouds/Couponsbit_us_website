@@ -24,7 +24,7 @@ export const SPIRIT_HALLOWEEN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 75% and pay only $9.97 instead of $39.99.",
       "Add a spooky collectible to your Halloween decor.",
@@ -42,7 +42,7 @@ export const SPIRIT_HALLOWEEN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 72% on the Killer Cornfield Garage Double Door Cover.",
       "Get it for only $49.97, down from $179.99.",
@@ -60,7 +60,7 @@ export const SPIRIT_HALLOWEEN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 50% on the 21-Inch LED Black Jumping Spider Animatronic.",
       "Get it for just $49.99 instead of $99.99.",
@@ -78,7 +78,7 @@ export const SPIRIT_HALLOWEEN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 66% on the \"My Art Is Dangerous\" sign.",
       "Inspired by the popular Beetlejuice theme.",
@@ -96,7 +96,7 @@ export const SPIRIT_HALLOWEEN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 60% on the Trick 'r Treat Lollipop Crossbody Bag.",
       "Get it for only $9.97 instead of $24.99.",
@@ -114,7 +114,7 @@ export const SPIRIT_HALLOWEEN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 36% on the 4 Ft 6 In Scary Sitting Scarecrow Animatronic.",
       "Available for only $119.99.",
@@ -132,7 +132,7 @@ export const SPIRIT_HALLOWEEN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the 3 Ft Bog Monster Animatronic for $299.99.",
       "Has a detailed monster-inspired design.",
@@ -150,7 +150,7 @@ export const SPIRIT_HALLOWEEN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 32% on the 10 Ft Wolfie Animatronic.",
       "Get it for only $249.98 instead of $369.99.",
@@ -169,7 +169,7 @@ export const SPIRIT_HALLOWEEN_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get free shipping on eligible orders over $40.",
       "Save more on Halloween decorations and costumes.",

@@ -23,7 +23,7 @@ export const TURO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Reduces the price of qualifying Turo bookings by 20%.",
       "Applies to vehicles listed on Turo that meet the offer terms.",
@@ -41,7 +41,7 @@ export const TURO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to $1,000 off qualifying long-term bookings.",
       "Applies to monthly rentals made through Turo.",
@@ -59,7 +59,7 @@ export const TURO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Deducts $20 from qualifying Tesla Model 3 rentals.",
       "Applies to participating electric vehicle listings.",
@@ -77,7 +77,7 @@ export const TURO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes $83 off qualifying BMW reservations.",
       "Applies to selected BMW models listed on Turo.",
@@ -95,7 +95,7 @@ export const TURO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers savings of up to $57 on qualifying reservations.",
       "Covers a range of vehicles for different travel plans.",
@@ -113,7 +113,7 @@ export const TURO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Deducts $25 from qualifying car rentals.",
       "Works on available vehicles listed on Turo.",
@@ -131,7 +131,7 @@ export const TURO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to $16 off qualifying reservations.",
       "Applies to vehicles for both everyday and travel use.",
@@ -149,7 +149,7 @@ export const TURO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Gift cards start at $50.",
       "Makes a flexible gift for travelers and drivers.",
@@ -167,7 +167,7 @@ export const TURO_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Lists selected vehicles from $62 and up.",
       "Gives you a range of cars to pick from for your trip.",

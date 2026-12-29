@@ -23,7 +23,7 @@ export const WAYFAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop the 48-Hour Clearance Sale with savings of up to 70%.",
       "Browse marked-down furniture, décor, and home essentials.",
@@ -41,7 +41,7 @@ export const WAYFAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 80% on eligible closeout items.",
       "Shop limited-stock furniture and home décor.",
@@ -59,7 +59,7 @@ export const WAYFAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 50% on beds, dressers, nightstands, and more.",
       "Applies to select bedroom collections.",
@@ -77,7 +77,7 @@ export const WAYFAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 70% off select area rugs.",
       "Pick from a variety of sizes, colors, and styles.",
@@ -95,7 +95,7 @@ export const WAYFAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop furniture, storage, and décor from $20.",
       "A great fit for college dorms and small spaces.",
@@ -113,7 +113,7 @@ export const WAYFAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop outdoor décor starting at just $15.",
       "Browse planters, lighting, accents, and more.",
@@ -131,7 +131,7 @@ export const WAYFAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Discover vases, urns, jars, and decorative bottles under $50.",
       "Choose from a wide selection of home décor.",
@@ -149,7 +149,7 @@ export const WAYFAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get an extra 10% off after subscribing.",
       "Open to new subscribers only.",
@@ -167,7 +167,7 @@ export const WAYFAIR_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy free shipping on eligible orders over $35.",
       "Available on a wide range of furniture and home products.",

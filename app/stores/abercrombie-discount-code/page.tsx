@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import AbercrombieCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Abercrombie Promo Code: BOGO 50% Off Kids | Dec 2026";
+const TITLE = "Abercrombie Promo Code: BOGO 50% Off Kids | Jan 2027";
 const DESCRIPTION =
-  "Use an Abercrombie promo code and Abercrombie discount code to get up to 30% off almost everything plus Buy 1, Get 1 50% off kids. Verified Dec 2026. Shop now.";
+  "Use an Abercrombie promo code and Abercrombie discount code to get up to 30% off almost everything plus Buy 1, Get 1 50% off kids. Verified Jan 2027. Shop now.";
 const CANONICAL = "https://www.couponsbit.us/stores/abercrombie-discount-code";
 
 export const metadata: Metadata = {
@@ -82,7 +82,7 @@ const abercrombieSchema = {
         name: "Couponsbit",
         url: "https://www.couponsbit.us",
       },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: {
         "@id": `${CANONICAL}#breadcrumb`,

@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import RedWeekCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "RedWeek Promo Code: Timeshare Rentals from $42/Night | Dec 2026";
+const TITLE = "RedWeek Promo Code 2027: Is There One? Fees & Deals";
 const DESCRIPTION =
-  "Find the latest RedWeek promo code and RedWeek discount code with verified timeshare rentals from $42/night at top resorts in Hawaii, Aruba, Florida, and more. Dec 2026 deals.";
+  "Looking for a RedWeek promo code in 2027? Browse rentals without one, compare membership fees and rental costs, and check discount code options before booking.";
 
 export const metadata: Metadata = {
   title: {
@@ -72,7 +72,7 @@ const redweekSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-15",      speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
+      dateModified: "2027-01-01",      speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/redweek-promo-code#breadcrumb" },
     },

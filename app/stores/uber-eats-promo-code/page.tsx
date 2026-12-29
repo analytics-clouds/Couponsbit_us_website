@@ -4,10 +4,10 @@ import UberEatsCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Uber Eats Promo Code: Up to 60% Off Orders | Dec 2026 ",
+    absolute: "Uber Eats Promo Code: Up to 60% Off Orders | Jan 2027 ",
   },
   description:
-    "Use an Uber Eats Promo Code to get up to 60% off orders over $15 and $10 off your first order. Verified Uber Eats Discount Code deals for Dec 2026.",
+    "Use an Uber Eats Promo Code to get up to 60% off orders over $15 and $10 off your first order. Verified Uber Eats Discount Code deals for Jan 2027.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/uber-eats-promo-code",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/uber-eats-promo-code",
-    title: "Uber Eats Promo Code: Up to 60% Off Orders | Dec 2026 ",
+    title: "Uber Eats Promo Code: Up to 60% Off Orders | Jan 2027 ",
     description:
-      "Use an Uber Eats Promo Code to get up to 60% off orders over $15 and $10 off your first order. Verified Uber Eats Discount Code deals for Dec 2026.",
+      "Use an Uber Eats Promo Code to get up to 60% off orders over $15 and $10 off your first order. Verified Uber Eats Discount Code deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB", "en_IN"],
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Uber Eats Promo Code: Up to 60% Off Orders | Dec 2026 ",
+    title: "Uber Eats Promo Code: Up to 60% Off Orders | Jan 2027 ",
     description:
-      "Use an Uber Eats Promo Code to get up to 60% off orders over $15 and $10 off your first order. Verified Uber Eats Discount Code deals for Dec 2026.",
+      "Use an Uber Eats Promo Code to get up to 60% off orders over $15 and $10 off your first order. Verified Uber Eats Discount Code deals for Jan 2027.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1786949027/uber-eats-logo_d4dwih.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const uberEatsSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/uber-eats-promo-code#webpage",
       url: "https://www.couponsbit.us/stores/uber-eats-promo-code",
-      name: "Uber Eats Promo Code: Up to 60% Off Orders | Dec 2026 ",
+      name: "Uber Eats Promo Code: Up to 60% Off Orders | Jan 2027 ",
       description:
-        "Use an Uber Eats Promo Code to get up to 60% off orders over $15 and $10 off your first order. Verified Uber Eats Discount Code deals for Dec 2026.",
+        "Use an Uber Eats Promo Code to get up to 60% off orders over $15 and $10 off your first order. Verified Uber Eats Discount Code deals for Jan 2027.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/uber-eats-promo-code#breadcrumb" },
     },

@@ -23,7 +23,7 @@ export const TETR_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'A summer program where students explore career interests.',
       'The academic fee is USD 28,000 and covers tuition, business immersions, and cultural immersions.',
@@ -41,7 +41,7 @@ export const TETR_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Covers the management of technology across three different economies.',
       'Includes global learning experiences.',
@@ -59,7 +59,7 @@ export const TETR_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The total program fee is USD 62,790, including applicable taxes.',
       'Academic fees cover tuition and global immersions across seven countries.',
@@ -77,7 +77,7 @@ export const TETR_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'The yearly program fee is USD 55,000.',
       'Academic fees include tuition, academic immersions, and business immersions.',
@@ -95,7 +95,7 @@ export const TETR_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes study in countries such as Dubai, India, China, Ghana, the United States, Argentina, and parts of Europe.',
       'Includes Cornell University and FITT-IIT immersion programs.',
@@ -113,7 +113,7 @@ export const TETR_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Student teams launch crowdfunding campaigns with mentor guidance.',
       'Teams aim to raise over USD 75,000 collectively.',
@@ -131,7 +131,7 @@ export const TETR_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       "Includes master's, gap year, leadership, and summer programs.",
       'Combines global travel, business projects, and classroom learning.',
@@ -149,7 +149,7 @@ export const TETR_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes international travel and business projects.',
       'Includes hands-on learning alongside coursework.',

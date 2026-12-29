@@ -24,7 +24,7 @@ export const HOSTING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 75% on the Starter Web Hosting plan.",
       "Pay only $2.99/month against the usual $11.99/month.",
@@ -42,7 +42,7 @@ export const HOSTING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 70% off on the Pro Web Hosting plan.",
       "Pay just $6.99/month instead of $22.99/month.",
@@ -60,7 +60,7 @@ export const HOSTING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 69% on Max Node.js Hosting.",
       "Start at only $5.61/month instead of $17.99/month.",
@@ -78,7 +78,7 @@ export const HOSTING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy 68% off on the Max Web Hosting plan.",
       "Pay only $8.99/month instead of $27.99/month.",
@@ -96,7 +96,7 @@ export const HOSTING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 52% off on the Managed WordPress Medium Plan.",
       "Pricing starts at only $9.96/month instead of $20.75/month.",
@@ -114,7 +114,7 @@ export const HOSTING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Plans start from $49.99/month.",
       "Deploy, secure, and manage your AI applications with ease.",
@@ -132,7 +132,7 @@ export const HOSTING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "WordPress Hosting plans start at $12.49/month.",
       "Enjoy managed hosting for better website performance.",
@@ -150,7 +150,7 @@ export const HOSTING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Managed cPanel 160GB plan for $580/month.",
       "Made for businesses that need managed server resources.",
@@ -168,7 +168,7 @@ export const HOSTING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 43% on Premium Business Email.",
       "Pay only $3.99 per mailbox instead of $6.99.",
@@ -186,7 +186,7 @@ export const HOSTING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Managed Server 64GB plan for $209/month.",
       "Built for websites and applications that need dedicated resources.",
@@ -204,7 +204,7 @@ export const HOSTING_COUPONS: Coupon[] = [
     code: "",
     verified: "Yes",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Subscribe to Managed cPanel 256GB hosting for $915/month.",
       "Suitable for enterprise-level websites and applications.",

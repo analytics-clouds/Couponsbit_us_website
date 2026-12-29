@@ -27,7 +27,7 @@ export const HERTZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Hertz Gold Plus Rewards members can save up to 10% on eligible rentals.",
       "Savings are available through the year.",
@@ -45,7 +45,7 @@ export const HERTZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Eligible ICAEW members get 10% off qualifying Hertz rentals.",
       "Applies to car hire bookings worldwide.",
@@ -63,7 +63,7 @@ export const HERTZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Volkswagen ID.7 Pro S Match Plus starts at £349.",
       "Offered through Hertz Rent2Buy, which lets you rent a car with the option to buy it.",
@@ -81,7 +81,7 @@ export const HERTZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "PCO-ready cars are available through Hertz Rent2Buy.",
       "Made for drivers who need a vehicle for private hire in London.",
@@ -99,7 +99,7 @@ export const HERTZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes $50 off qualifying weekly SUV and minivan rentals.",
       "Lowers the cost of larger vehicle bookings.",
@@ -117,7 +117,7 @@ export const HERTZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 25% off qualifying Hertz car rentals.",
       "Lowers your travel costs.",
@@ -135,7 +135,7 @@ export const HERTZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 20% off your next qualifying Hertz rental.",
       "Applies to the best available rate.",
@@ -153,7 +153,7 @@ export const HERTZ_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Mastercard Standard, Gold, and Business cardholders can save up to 15%.",
       "Applies to car hire bookings worldwide.",

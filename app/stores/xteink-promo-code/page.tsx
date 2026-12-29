@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import XteinkCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Xteink Promo Code: 25% Off X4 Classic eReader | Dec 2026";
+const TITLE = "Xteink Promo Code: 25% Off X4 Classic eReader | Jan 2027";
 const DESCRIPTION =
-  "Xteink Promo Code saves 25% on X4 Classic eReader and 20% off storewide products. Grab verified Xteink Deals with Dec 2026 savings.";
+  "Xteink Promo Code saves 25% on X4 Classic eReader and 20% off storewide products. Grab verified Xteink Deals with Jan 2027 savings.";
 
 export const metadata: Metadata = {
   title: {
@@ -68,7 +68,7 @@ const xteinkSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

@@ -27,7 +27,7 @@ export const REDWEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Find timeshare rentals starting at $42 a night.",
       "Look at beach, resort, and family-friendly destinations.",
@@ -45,7 +45,7 @@ export const REDWEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Rentals begin at $199 per night.",
       "The resort is in beautiful Kapolei, Hawaii.",
@@ -63,7 +63,7 @@ export const REDWEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Stays start at $275 per night.",
       "Select from 353 timeshare rentals.",
@@ -81,7 +81,7 @@ export const REDWEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Rentals start at $240 a night.",
       "See 393 vacation rentals.",
@@ -99,7 +99,7 @@ export const REDWEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Stays start at $225 a night.",
       "Choose from 222 rentals.",
@@ -117,7 +117,7 @@ export const REDWEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Rentals start at $200 per night.",
       "Browse 1,745 timeshare rentals.",
@@ -135,7 +135,7 @@ export const REDWEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Stays start at just $42 a night.",
       "Pick from 963 rentals.",
@@ -153,7 +153,7 @@ export const REDWEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Rentals begin at $47 a night.",
       "See 468 vacation rentals.",
@@ -171,7 +171,7 @@ export const REDWEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Stays start at $55 a night.",
       "Choose from 109 rentals.",
@@ -189,7 +189,7 @@ export const REDWEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Rentals start at $175 per night.",
       "Browse 887 timeshare rentals.",
@@ -207,7 +207,7 @@ export const REDWEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Explore rentals in Hawaii, Aruba, Florida, California, and elsewhere.",
       "Compare prices across hundreds of resorts.",
@@ -225,7 +225,7 @@ export const REDWEEK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "31 Dec 2026",
+    validTill: "31 Jan 2027",
     points: [
       "Browse highly rated resorts in popular destinations.",
       "Find lodging for couples, families, and groups.",

@@ -23,7 +23,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Half off a single, selected charm.",
       "A small way to personalize your Crocs.",
@@ -41,7 +41,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse eligible footwear and charms in the lower price range.",
       "Look for everyday styles that fit a tighter budget.",
@@ -59,7 +59,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Discounts apply to eligible items only, and the biggest markdowns won't cover everything.",
       "Browse shoes, sandals, and accessories at reduced prices.",
@@ -77,7 +77,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse women's sandals, clogs, and shoes at reduced prices.",
       "Look for comfortable styles suited to everyday wear.",
@@ -95,7 +95,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Add three qualifying items to your cart to get the discount.",
       "Mix footwear and accessories to build your order.",
@@ -113,7 +113,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The discount applies to select footwear and accessories.",
       "You may need to verify your student status.",
@@ -131,7 +131,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse reduced-price women's shoes and sandals.",
       "Find comfortable styles for daily wear.",
@@ -149,7 +149,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on eligible men's clogs, sandals, and shoes.",
       "Browse relaxed styles for daily wear.",
@@ -167,7 +167,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pick from a wide range of charm designs.",
       "Add your own personality to your Crocs.",
@@ -185,7 +185,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "See the latest footwear and accessory releases.",
       "Find new styles at accessible starting prices.",
@@ -203,7 +203,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Pricing depends on the style and color you choose.",
       "A fashion-forward sandal made for everyday wear.",
@@ -221,7 +221,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Half off a single, selected charm.",
       "A floral accent for your Crocs.",
@@ -239,7 +239,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Your cart must pass the minimum to qualify.",
       "Cuts delivery costs on qualifying orders.",
@@ -257,7 +257,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Available in the Bone colorway at this price.",
       "Designed for outdoor use and rugged terrain.",
@@ -275,7 +275,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Browse comfortable shoes for everyday wear.",
       "Find styles made for younger children.",
@@ -293,7 +293,7 @@ export const CROCS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Explore fuzzy Crocs, Crocs Echo, and other standout styles.",
       "Browse collections with distinct designs.",

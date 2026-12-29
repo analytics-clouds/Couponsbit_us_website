@@ -23,7 +23,7 @@ export const BURGER_KING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 2X Crowns on eligible King Jr. Kids Meals.",
       "Valid August 24–30, 2026.",
@@ -41,7 +41,7 @@ export const BURGER_KING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Choose from eligible menu items priced at $1.",
       "Available at participating Burger King restaurants.",
@@ -59,7 +59,7 @@ export const BURGER_KING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a regular Whopper for $3.98 before taxes and fees.",
       "Available every Wednesday.",
@@ -77,7 +77,7 @@ export const BURGER_KING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Buy one Original Chicken Sandwich and get a second one free.",
       "The free sandwich must be of equal or lesser value.",
@@ -95,7 +95,7 @@ export const BURGER_KING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Choose any two eligible menu items with the $5 Duo deal.",
       "Great value for a quick meal.",
@@ -113,7 +113,7 @@ export const BURGER_KING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Choose three eligible menu items with the $7 Trio deal.",
       "A convenient way to build a full meal.",
@@ -131,7 +131,7 @@ export const BURGER_KING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Spend $10 or more to qualify for the Spotify Premium offer.",
       "Open to eligible Royal Perks members.",
@@ -149,7 +149,7 @@ export const BURGER_KING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get one free Whopper with a qualifying purchase every three months.",
       "Open to eligible Walmart+ members.",
@@ -167,7 +167,7 @@ export const BURGER_KING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Receive free fries in any size with a purchase of $5 or more.",
       "Available to select Royal Perks members.",
@@ -185,7 +185,7 @@ export const BURGER_KING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off when your order is above Rs 199.",
       "The discount applies to eligible purchases.",
@@ -203,7 +203,7 @@ export const BURGER_KING_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "King Savers menu items start at Rs 49.",
       "Pick from select value meal options.",

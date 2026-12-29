@@ -27,7 +27,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Up to 15% off selected eSIM plans, depending on the plan.",
       "How to redeem: Apply an available Saily promo code at checkout.",
@@ -45,7 +45,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: 15% off eligible Saily eSIM plans.",
       "How to redeem: Apply the available promo code at checkout.",
@@ -63,7 +63,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "IFAY",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter IFAY at checkout to claim the discount.",
       "Savings: 15% off qualifying Saily travel data plans.",
@@ -81,7 +81,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "PIN",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter PIN at checkout to redeem the offer.",
       "Savings: 15% off eligible Saily eSIM purchases.",
@@ -99,7 +99,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: 15% off selected Saily services.",
       "How to redeem: Enter an available voucher code during checkout.",
@@ -117,7 +117,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Discounts on eligible Saily data plans and travel services.",
       "How to redeem: Use an available voucher offer to lower your order cost.",
@@ -135,7 +135,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "REK",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter REK at checkout to claim the discount.",
       "Savings: 15% off selected Saily eSIM plans when eligible.",
@@ -153,7 +153,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: 15% off qualifying Saily travel data purchases.",
       "How to redeem: Apply an available coupon code at checkout.",
@@ -171,7 +171,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Reward: Up to US$10 in credits for successful referrals.",
       "How it works: Share Saily with friends to unlock referral rewards.",
@@ -189,7 +189,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Reward: Credits added after successful referrals through the Saily program.",
       "Benefit for friends: They get access to international eSIM service.",
@@ -207,7 +207,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Plan: Saily Ultra, a premium plan with unlimited international data.",
       "Best for: Extended trips and heavy data use abroad.",
@@ -225,7 +225,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Students",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: 15% off the first eligible Saily student plan.",
       "Who qualifies: Students making their first eligible purchase.",
@@ -243,7 +243,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "Saily5",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Code: Enter Saily5 at checkout to receive the offer.",
       "Savings: 5% off qualifying Saily plans.",
@@ -261,7 +261,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Savings: Discounts on selected Saily eSIM plans and services.",
       "How to redeem: Apply eligible checkout savings when you complete your purchase.",
@@ -279,7 +279,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Price: Starting at $1.99 per month.",
       "How to get it: Purchase the number through the Saily eSIM app.",
@@ -297,7 +297,7 @@ export const SAILY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Value: A voucher worth $30.",
       "Use: Apply it toward eligible Saily travel services.",

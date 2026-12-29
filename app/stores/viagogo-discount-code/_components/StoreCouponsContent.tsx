@@ -166,7 +166,7 @@ export default function ViaggogoCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(12k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Save on live entertainment with the latest Viagogo Discount Code and Viagogo Promo Code for December 2026. Book event tickets from just $49 or grab World Cup tickets from $120 and Coachella Music Festival tickets from $603. You can also find deals on Westlife concerts, Katseye Governors Ball, Madonna parking passes, sports events, theater shows, and thousands of live experiences worldwide. Browse verified Viagogo offers to secure your seats before tickets sell out.
+                      Save on live entertainment with the latest Viagogo Discount Code and Viagogo Promo Code for January 2027. Book event tickets from just $49 or grab World Cup tickets from $120 and Coachella Music Festival tickets from $603. You can also find deals on Westlife concerts, Katseye Governors Ball, Madonna parking passes, sports events, theater shows, and thousands of live experiences worldwide. Browse verified Viagogo offers to secure your seats before tickets sell out.
                     </p>
                     <a
                       href="https://performance.gotrackier.com/click?campaign_id=3186&pub_id=1015"
@@ -508,7 +508,7 @@ export default function ViaggogoCouponsContent() {
         
         {/* Main Title - Top Heading in H2 */}
         <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-          Viagogo Promo Code (December 2026) — What to Know Before You Buy
+          Viagogo Promo Code (January 2027) — What to Know Before You Buy
         </h2>
 
         <div className="text-gray-600 font-normal leading-relaxed space-y-6">
@@ -742,7 +742,7 @@ export default function ViaggogoCouponsContent() {
           </p>
 
           <p>
-            Couponsbit tracks active ticket offers for US shoppers. Last verified: December 2026.
+            Couponsbit tracks active ticket offers for US shoppers. Last verified: January 2027.
           </p>
 
         </div>

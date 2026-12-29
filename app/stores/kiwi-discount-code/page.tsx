@@ -4,10 +4,10 @@ import KiwiCouponsContent from "./_components/StoreCouponsContent";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Kiwi Discount Code: Get Flights from $64 | Dec 2026",
+    absolute: "Kiwi Discount Code: Get Flights from $64 | Jan 2027",
   },
   description:
-    "Get the latest Kiwi Discount Code and Kiwi Promo Code for December 2026. Book flights from $64 and unlock travel rewards worth up to $580 with Kiwi.com Club.",
+    "Get the latest Kiwi Discount Code and Kiwi Promo Code for January 2027. Book flights from $64 and unlock travel rewards worth up to $580 with Kiwi.com Club.",
 
   alternates: {
     canonical: "https://www.couponsbit.us/stores/kiwi-discount-code",
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://www.couponsbit.us/stores/kiwi-discount-code",
-    title: "Kiwi Discount Code: Get Flights from $64 | Dec 2026",
+    title: "Kiwi Discount Code: Get Flights from $64 | Jan 2027",
     description:
-      "Get the latest Kiwi Discount Code and Kiwi Promo Code for December 2026. Book flights from $64 and unlock travel rewards worth up to $580 with Kiwi.com Club.",
+      "Get the latest Kiwi Discount Code and Kiwi Promo Code for January 2027. Book flights from $64 and unlock travel rewards worth up to $580 with Kiwi.com Club.",
     siteName: "Couponsbit",
     locale: "en_US",
     alternateLocale: ["en_GB"],
@@ -39,9 +39,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Kiwi Discount Code: Get Flights from $64 | Dec 2026",
+    title: "Kiwi Discount Code: Get Flights from $64 | Jan 2027",
     description:
-      "Get the latest Kiwi Discount Code and Kiwi Promo Code for December 2026. Book flights from $64 and unlock travel rewards worth up to $580 with Kiwi.com Club.",
+      "Get the latest Kiwi Discount Code and Kiwi Promo Code for January 2027. Book flights from $64 and unlock travel rewards worth up to $580 with Kiwi.com Club.",
     images: ["https://res.cloudinary.com/couponsbit/image/upload/v1782730730/kiwi-logo_egovdr.webp"],
     site: "@couponsbit",
   },
@@ -65,12 +65,12 @@ const kiwiSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/kiwi-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/kiwi-discount-code",
-      name: "Kiwi Discount Code: Get Flights from $64 | Dec 2026",
+      name: "Kiwi Discount Code: Get Flights from $64 | Jan 2027",
       description:
-        "Get the latest Kiwi Discount Code and Kiwi Promo Code for December 2026. Book flights from $64 and unlock travel rewards worth up to $580 with Kiwi.com Club.",
+        "Get the latest Kiwi Discount Code and Kiwi Promo Code for January 2027. Book flights from $64 and unlock travel rewards worth up to $580 with Kiwi.com Club.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".store-description", ".top-offers", ".faq-section"] },
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",

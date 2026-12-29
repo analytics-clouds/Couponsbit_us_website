@@ -31,7 +31,7 @@ export const FLIXBUS_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.flixbus.com.au/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c2",
@@ -50,7 +50,7 @@ export const FLIXBUS_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.flixbus.com.au/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c3",
@@ -69,7 +69,7 @@ export const FLIXBUS_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.flixbus.com.au/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c4",
@@ -88,7 +88,7 @@ export const FLIXBUS_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.flixbus.com.au/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c5",
@@ -107,7 +107,7 @@ export const FLIXBUS_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.flixbus.com.au/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
   {
     id: "c6",
@@ -126,7 +126,7 @@ export const FLIXBUS_COUPONS: Coupon[] = [
     affiliateUrl: "https://www.flixbus.com.au/",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
   },
 ];
 

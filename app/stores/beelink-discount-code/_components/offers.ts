@@ -23,7 +23,7 @@ export const BEELINK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save $450 on the Beelink GTR9 Pro AI Mini PC.",
       "Powered by the AMD Ryzen™ AI Max+ 395 processor.",
@@ -41,7 +41,7 @@ export const BEELINK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 35% on the Beelink ME Mini NAS PC.",
       "Prices start at $329.",
@@ -59,7 +59,7 @@ export const BEELINK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 30% on the SSD Upgrade Kit.",
       "The starting price is $189.",
@@ -77,7 +77,7 @@ export const BEELINK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 21% on select AI Mini PCs.",
       "Pick from AMD Ryzen™ AI and Intel-powered models.",
@@ -95,7 +95,7 @@ export const BEELINK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 21% on the Beelink EQR7 Mini PC.",
       "Prices start at $539.",
@@ -113,7 +113,7 @@ export const BEELINK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 21% on the SER10 OpenClaw Edition.",
       "The starting price is $1,339.",
@@ -131,7 +131,7 @@ export const BEELINK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 19% on the SER10 MAX AI PC.",
       "Prices start at $1,299.",
@@ -149,7 +149,7 @@ export const BEELINK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 18% on the Beelink SER9 Pro.",
       "The starting price is $739.",
@@ -167,7 +167,7 @@ export const BEELINK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 17% on the EX Mate Pro.",
       "Available from just $199.",
@@ -185,7 +185,7 @@ export const BEELINK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 10% off eligible Beelink products.",
       "Available on select Mini PCs and accessories.",
@@ -203,7 +203,7 @@ export const BEELINK_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 10% on the Beelink SER9 Pro.",
       "Powered by AMD Ryzen™ for dependable performance.",

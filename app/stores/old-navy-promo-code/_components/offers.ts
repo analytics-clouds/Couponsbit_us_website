@@ -23,7 +23,7 @@ export const OLD_NAVY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop clearance apparel with savings of up to 89%.",
       "Find deals on clothing for women, men, and kids.",
@@ -41,7 +41,7 @@ export const OLD_NAVY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop the $5 & Under Clearance collection with savings of up to 89%.",
       "Browse marked-down apparel and everyday essentials.",
@@ -59,7 +59,7 @@ export const OLD_NAVY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 60% off select fashion collections.",
       "Take an extra 40% off eligible purchases.",
@@ -77,7 +77,7 @@ export const OLD_NAVY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 89% on select women’s dresses.",
       "Shop casual, work, and seasonal styles.",
@@ -95,7 +95,7 @@ export const OLD_NAVY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 83% off select clearance tops.",
       "Pick from a variety of colors and designs.",
@@ -113,7 +113,7 @@ export const OLD_NAVY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop Halloween-themed clothing and accessories.",
       "Browse spooky-cute styles for kids and adults.",
@@ -131,7 +131,7 @@ export const OLD_NAVY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy up to 55% off select toddler Halloween styles.",
       "Shop festive costumes and seasonal apparel.",
@@ -149,7 +149,7 @@ export const OLD_NAVY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 60% on select activewear styles.",
       "Shop leggings, tops, shorts, and more.",
@@ -167,7 +167,7 @@ export const OLD_NAVY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 60% on select sweatshirts.",
       "Shop everyday styles for the whole family.",
@@ -185,7 +185,7 @@ export const OLD_NAVY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take 40% off select wide-leg trousers.",
       "Available in multiple sizes and colors.",
@@ -203,7 +203,7 @@ export const OLD_NAVY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 40% on select maternity sleepwear.",
       "Pick from soft, comfy styles.",
@@ -221,7 +221,7 @@ export const OLD_NAVY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get up to 40% off select school uniforms.",
       "Shop uniforms for kids in a range of sizes.",
@@ -239,7 +239,7 @@ export const OLD_NAVY_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enjoy up to 60% off select family fashion styles.",
       "Shop apparel for women, men, and kids.",

@@ -128,7 +128,7 @@ export default function PelagoCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(1.5k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
-                      Plan your next adventure for less with a Pelago promo code in Dec 2026. Verified offers include up to 52% off the Singapore Attraction Pass, giving you access to multiple attractions with one pass, plus 10% off eligible bookings made through the Pelago app. Looking for a discount code? Pelago regularly updates its travel deals, helping you save on attraction passes, tours, experiences, and activities while making the most of your trip.
+                      Plan your next adventure for less with a Pelago promo code in Jan 2027. Verified offers include up to 52% off the Singapore Attraction Pass, giving you access to multiple attractions with one pass, plus 10% off eligible bookings made through the Pelago app. Looking for a discount code? Pelago regularly updates its travel deals, helping you save on attraction passes, tours, experiences, and activities while making the most of your trip.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors">
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />

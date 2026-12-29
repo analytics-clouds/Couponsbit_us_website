@@ -153,7 +153,7 @@ export default function Helium10CouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(11.3k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Grow your Amazon business for less with Helium 10 Promo Code ACLOUDS20, which gives 20% off your first 6 months on eligible plans. Prefer long-term savings? Use ACLOUDS10 to receive 10% off every month for life. Helium 10 includes powerful tools for product research, keyword tracking, listing optimization, analytics, and inventory management. These verified offers are available in Dec 2026. If you're searching for a Helium 10 Discount Code, these hand-picked deals help reduce your subscription costs while scaling your business.
+                      Grow your Amazon business for less with Helium 10 Promo Code ACLOUDS20, which gives 20% off your first 6 months on eligible plans. Prefer long-term savings? Use ACLOUDS10 to receive 10% off every month for life. Helium 10 includes powerful tools for product research, keyword tracking, listing optimization, analytics, and inventory management. These verified offers are available in Jan 2027. If you're searching for a Helium 10 Discount Code, these hand-picked deals help reduce your subscription costs while scaling your business.
                     </p>
                     <a
                       href={STORE_URL}

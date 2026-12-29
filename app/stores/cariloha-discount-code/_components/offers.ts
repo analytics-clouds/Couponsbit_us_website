@@ -24,7 +24,7 @@ export const CARILOHA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get free shipping on eligible orders over $100.",
       "Try qualifying products risk-free with a 100-night trial.",
@@ -43,7 +43,7 @@ export const CARILOHA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop Retreat Bamboo Sheets from $339.",
       "Super-soft bamboo fabric stays comfortable for the long haul.",
@@ -62,7 +62,7 @@ export const CARILOHA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 50% on select clearance items.",
       "Find deals on bedding, clothing, and home products.",
@@ -81,7 +81,7 @@ export const CARILOHA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 49% on the Women's Bamboo Sleep Robe.",
       "Made from soft bamboo fabric for everyday comfort.",
@@ -100,7 +100,7 @@ export const CARILOHA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Signature Fragrance for only $32.",
       "Add a fresh, relaxing scent to your space.",
@@ -119,7 +119,7 @@ export const CARILOHA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 30% on the Bamboo Comfort Polo.",
       "Breathable bamboo fabric is great for everyday wear.",
@@ -138,7 +138,7 @@ export const CARILOHA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop the Bamboo Sateen Duvet Cover Set from $239.",
       "Soft, breathable bamboo fabric feels great.",
@@ -157,7 +157,7 @@ export const CARILOHA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Bamboo Bath Towel for only $39.",
       "Soft, absorbent bamboo fabric feels great after a shower.",
@@ -176,7 +176,7 @@ export const CARILOHA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 22% on the Bamboo Boyshort Brief.",
       "Soft bamboo fabric stays comfy all day.",
@@ -195,7 +195,7 @@ export const CARILOHA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 20% on Men's Bamboo Woven Sleep Shorts.",
       "Lightweight bamboo fabric adds comfort.",
@@ -214,7 +214,7 @@ export const CARILOHA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get the Resort Pillow from $139.",
       "Made to give soft, supportive comfort.",

@@ -23,7 +23,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 80% off eligible Grubhub orders.",
       "Enjoy lower prices on food delivery purchases.",
@@ -41,7 +41,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 25% on eligible orders, with a maximum discount of $5.",
       "Open to new diners only.",
@@ -59,7 +59,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a flat $4 off qualifying new diner orders.",
       "Lower your total when you order food through Grubhub.",
@@ -77,7 +77,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 20% off your first qualifying Grubhub purchase.",
       "Explore food options from participating restaurants.",
@@ -95,7 +95,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a flat $8 off qualifying dinner purchases.",
       "Order from participating restaurants and cut your checkout total.",
@@ -113,7 +113,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Take a flat $5 off eligible lunch orders.",
       "Save on select meals during lunchtime.",
@@ -131,7 +131,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get a flat $5 off qualifying pizza purchases.",
       "Order your favorite pizza and lower your total cost.",
@@ -149,7 +149,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save a flat $5 on qualifying Mexican cuisine orders.",
       "Enjoy discounted meals from participating Mexican restaurants.",
@@ -167,7 +167,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Join Grubhub+ to get free delivery on eligible orders.",
       "Save on delivery fees from participating restaurants.",
@@ -185,7 +185,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Sign up for Grubhub+ to unlock delivery savings.",
       "Order from participating restaurants without paying eligible delivery fees.",
@@ -203,7 +203,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Order select hamburger meals starting at $25.",
       "Save on delivery costs with eligible free delivery offers.",
@@ -221,7 +221,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get $5 off qualifying Famosa Taqueria purchases.",
       "Order Mexican favorites and lower your total bill.",
@@ -239,7 +239,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Review available promotions before you complete your order.",
       "Lower your checkout total with eligible discounts.",
@@ -257,7 +257,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shop select breakfast meals at low prices.",
       "Find morning food options from participating restaurants.",
@@ -275,7 +275,7 @@ export const GRUBHUB_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Find discounts across different food categories and restaurants.",
       "Save on eligible orders through current promotions.",

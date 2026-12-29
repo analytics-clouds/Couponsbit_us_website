@@ -25,7 +25,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select clearance styles only.",
       "Browse clothing, home items, and seasonal products.",
@@ -43,7 +43,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select models only.",
       "Browse appliances for everyday cooking.",
@@ -61,7 +61,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only, not everything in the store.",
       "Browse clothing, home goods, and accessories.",
@@ -79,7 +79,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible styles only.",
       "Browse seasonal styles for different occasions.",
@@ -97,7 +97,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Rewards Members",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Your toy purchase must reach $50.",
       "Kohl’s Rewards membership may be required.",
@@ -115,7 +115,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Your order must reach the $75 minimum.",
       "Applies to eligible categories.",
@@ -133,7 +133,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "New markdowns are added over time, so selection changes.",
@@ -151,7 +151,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Your order must reach the $25 minimum.",
       "Applies to eligible clothing, home products, and other items.",
@@ -169,7 +169,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to first-time customers only.",
       "Covers fashion, home, and other categories that qualify.",
@@ -187,7 +187,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select styles only.",
       "Browse denim and other apparel.",
@@ -205,7 +205,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select pieces only.",
       "Browse pieces for different rooms.",
@@ -223,7 +223,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select styles only.",
       "Browse casual, athletic, and everyday styles.",
@@ -241,7 +241,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $14 on select pieces.",
       "Includes accessories for everyday outfits and gifts.",
@@ -259,7 +259,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select pieces only.",
       "Browse outdoor seating and decor.",
@@ -277,7 +277,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only, not everything on the site.",
       "Browse fashion, home, and accessories.",
@@ -295,7 +295,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select styles only.",
       "Includes dresses, tops, and other basics.",
@@ -313,7 +313,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible items only.",
       "Browse items that help complete a dining setup.",
@@ -331,7 +331,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Applies to eligible Jockey styles only.",
       "Browse everyday basics.",
@@ -349,7 +349,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Kohl’s Cash is typically redeemable only within a set window, so check the dates.",
       "Earn it on qualifying purchases.",
@@ -367,7 +367,7 @@ export const KOHLS_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "Cardholders",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Requires a Kohl’s Card, and card approval is not guaranteed.",
       "Applies to eligible purchases made with the card.",

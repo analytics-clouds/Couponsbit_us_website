@@ -25,7 +25,7 @@ export const SINTRA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "New Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 50% off on your first Sintra order.",
       "Open to new customers only.",
@@ -44,7 +44,7 @@ export const SINTRA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Plans start at $15.60 per month with top AI features.",
       "Use AI helpers for business, marketing, and daily work.",
@@ -63,7 +63,7 @@ export const SINTRA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 50% on the Sintra 1-month plan.",
       "Get full access to premium AI features.",
@@ -82,7 +82,7 @@ export const SINTRA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 70% on the 12-month Sintra plan.",
       "Use premium AI tools without any break.",
@@ -101,7 +101,7 @@ export const SINTRA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 60% on the Sintra 3-month plan.",
       "Use advanced AI tools for the whole plan period.",
@@ -120,7 +120,7 @@ export const SINTRA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 60% on the Sintra Soshie AI tool.",
       "Create and manage social posts with less effort.",
@@ -139,7 +139,7 @@ export const SINTRA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Eligible plans come with a money-back guarantee.",
       "Try premium AI tools with confidence.",
@@ -158,7 +158,7 @@ export const SINTRA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Compare Monthly, Quarterly, and Annual plans.",
       "Pick the plan that suits your work and budget.",
@@ -177,7 +177,7 @@ export const SINTRA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 70% on selected subscriptions.",
       "Check out special prices across several plans.",
@@ -196,7 +196,7 @@ export const SINTRA_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save on Monthly, Quarterly, and Annual subscriptions.",
       "Get strong AI tools for work and business.",

@@ -2,8 +2,8 @@
 import { Suspense } from "react";
 import DreameCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Dreame Discount Code: 45% Off AirStyle Pro | Dec 2026";
-const DESCRIPTION = "Use the latest Dreame discount code and promo code to get 45% off the AirStyle Pro plus an extra 10% off eligible orders. Verified offers for Dec 2026.";
+const TITLE = "Dreame Discount Code: 45% Off AirStyle Pro | Jan 2027";
+const DESCRIPTION = "Use the latest Dreame discount code and promo code to get 45% off the AirStyle Pro plus an extra 10% off eligible orders. Verified offers for Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
@@ -74,7 +74,7 @@ const dreameSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import GamsGoCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "GamsGo Promo Code: Up to 85% Off Subscriptions | Dec 2026";
+const TITLE = "GamsGo Promo Code: Up to 85% Off Subscriptions | Jan 2027";
 const DESCRIPTION =
-  "Use a GamsGo promo code and GamsGo discount code to save up to 85% on premium subscriptions or get ChatGPT GPT-5.6 Sol for $5/month. Verified Dec 2026. Shop now.";
+  "Use a GamsGo promo code and GamsGo discount code to save up to 85% on premium subscriptions or get ChatGPT GPT-5.6 Sol for $5/month. Verified Jan 2027. Shop now.";
 const CANONICAL = "https://www.couponsbit.us/stores/gamsgo-discount-code";
 
 export const metadata: Metadata = {
@@ -76,7 +76,7 @@ const gamsGoSchema = {
       description: DESCRIPTION,
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": `${CANONICAL}#breadcrumb` },
     },

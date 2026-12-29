@@ -25,7 +25,7 @@ export const OPENART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save up to 27% on the Wonder Annual Plan.",
       "Get 106,000 credits every month.",
@@ -44,7 +44,7 @@ export const OPENART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Save 22% on the Infinite Annual Plan.",
       "Get 24,000 credits each month.",
@@ -63,7 +63,7 @@ export const OPENART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Plans start at $14 a month.",
       "Create AI images, videos, and audio.",
@@ -82,7 +82,7 @@ export const OPENART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Subscribe for $29 a month.",
       "Train your own AI models and characters.",
@@ -101,7 +101,7 @@ export const OPENART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 24,000 credits every month.",
       "Use premium AI generation tools.",
@@ -120,7 +120,7 @@ export const OPENART_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Get 106,000 credits every month.",
       "Use advanced storytelling features.",

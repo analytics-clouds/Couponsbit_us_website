@@ -23,7 +23,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 40% off selected swimsuits and discontinued styles.",
       "Includes clearance collections with reduced prices.",
@@ -41,7 +41,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 15% off through member discounts.",
       "Earns reward points on your purchases.",
@@ -59,7 +59,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Standard shipping is free on qualifying purchases.",
       "The shipping savings apply automatically at checkout.",
@@ -77,7 +77,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Gives you access to subscriber-only discounts.",
       "Sends sale updates to your inbox.",
@@ -95,7 +95,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Lists discounted Andie Swim items on Amazon.",
       "Prime-eligible items may include free shipping.",
@@ -113,7 +113,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The Support Edit features swimsuit designs with adjustable straps.",
       "10% of profits are donated to breast cancer research.",
@@ -131,7 +131,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Costs $112 on the US storefront.",
       "Comes with a free gift.",
@@ -149,7 +149,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Costs $112 on the US site.",
       "Comes with a free gift.",
@@ -167,7 +167,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 60% off selected Lanikai One Piece styles.",
       "The Lanikai Long Torso costs $57 instead of $142.",
@@ -185,7 +185,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 60% off eligible Lucaya One Piece styles.",
       "Includes sale swimwear from Andie Swim.",
@@ -203,7 +203,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 50% off selected accessories.",
       "Includes swim essentials in the sale.",
@@ -221,7 +221,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 40% off eligible Amalfi One Piece styles.",
       "Comes from the US sale collection.",
@@ -239,7 +239,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 39% off Andie Swim bikini tops.",
       "Includes pieces from the sale collection.",
@@ -257,7 +257,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Takes 20% off eligible Amalfi Swim Dress designs.",
       "Includes textured styles from the collection.",
@@ -275,7 +275,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Offers up to 30% off selected Devon One Piece styles.",
       "Part of the Mom Edit collection.",
@@ -293,7 +293,7 @@ export const OFFERS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Shipping is free on eligible US orders over $150.",
       "Cuts delivery costs on larger orders.",

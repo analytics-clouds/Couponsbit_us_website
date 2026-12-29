@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import LoveJerkyCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "LovesJerkyCo Promo Code: Get 15% Off + Free Shipping | Dec 2026";
+const TITLE = "LovesJerkyCo Promo Code: Get 15% Off + Free Shipping | Jan 2027";
 const DESCRIPTION =
-  "Use a LovesJerkyCo Promo Code and LovesJerkyCo Discount Code to save up to 15% plus free shipping over $66. Verified Dec 2026. Shop now.";
+  "Use a LovesJerkyCo Promo Code and LovesJerkyCo Discount Code to save up to 15% plus free shipping over $66. Verified Jan 2027. Shop now.";
 
 export const metadata: Metadata = {
   title: {
@@ -71,12 +71,12 @@ const loveJerkySchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/lovejurky-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/lovejurky-discount-code",
-      name: "LovesJerky Discount Code: Free Shipping + $50 Sample | Dec 2026",
+      name: "LovesJerky Discount Code: Free Shipping + $50 Sample | Jan 2027",
       description:
-        "Find the latest LovesJerky discount codes and deals for Dec 2026. Get free shipping on orders over $66, a 6-flavor sample pack for $50 with free shipping, plus seasonings from $10 and more.",
+        "Find the latest LovesJerky discount codes and deals for Jan 2027. Get free shipping on orders over $66, a 6-flavor sample pack for $50 with free shipping, plus seasonings from $10 and more.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: {
         "@id": "https://www.couponsbit.us/#website",
       },

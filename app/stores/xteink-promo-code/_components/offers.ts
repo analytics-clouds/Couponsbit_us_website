@@ -23,7 +23,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'A compact eReader made to be carried easily.',
       'Check the product page for screen size, weight, storage, and supported formats.',
@@ -41,7 +41,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies across eligible items in the store.',
       'Check the offer page for any code requirements before you pay.',
@@ -59,7 +59,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible storewide items.',
       'Check the offer details for any code requirements.',
@@ -77,7 +77,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible storewide purchases.',
       'Check whether a minimum order amount or region limit applies.',
@@ -95,7 +95,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible storewide items.',
       'Covers devices and accessories that qualify.',
@@ -113,7 +113,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible storewide products.',
       'Check whether it can be combined with other offers.',
@@ -131,7 +131,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible storewide purchases.',
       'Check the offer details for any coupon requirements.',
@@ -149,7 +149,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies across available store items.',
       'A small saving that may add up on a larger order.',
@@ -167,7 +167,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'A fixed amount off your order.',
       'Check whether a minimum order amount applies.',
@@ -185,7 +185,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Offers vary, so check what\'s currently available.',
       'Review the offer details for any referral requirements.',
@@ -203,7 +203,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Discounts range from 5% to 20% on select offers.',
       'Check the terms of each offer, since they differ.',
@@ -221,7 +221,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Includes both percentage-off and fixed-dollar savings.',
       'Applies to eligible storewide products.',
@@ -239,7 +239,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Check the cart page for any code requirements.',
       'The discount reduces your final cart total.',
@@ -257,7 +257,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Applies to eligible products only.',
       'Check whether it can be combined with other offers.',
@@ -275,7 +275,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Browse available store promotions.',
       'Includes eReaders made for portable reading.',
@@ -293,7 +293,7 @@ export const XTEINK_COUPONS: Coupon[] = [
     code: '',
     verified: 'Verified',
     userType: 'All Users',
-    validTill: '30 Nov 2026',
+    validTill: '30 Jan 2027',
     points: [
       'Promotions change often, so check what\'s live.',
       'Applies to eligible electronics.',

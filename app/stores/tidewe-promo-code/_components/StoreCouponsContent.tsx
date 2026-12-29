@@ -90,7 +90,7 @@ export default function TideweCouponsContent() {
                       <span className="text-gray-600 font-bold text-sm">(22.4k Ratings)</span>
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Gear up for your next adventure with the latest Tidewe promo code, featuring up to 62% off the VisTrilogy Hunting Blind and up to 20% off hunting gear in Dec 2026. You can also save up to 50% on the Vis360 Hunting Blind and shop hunting jackets from $99.99 or heated waders from $149.99. Looking for a Tidewe discount code? We regularly verify working offers to help you save on hunting blinds, waders, apparel, and outdoor equipment.
+                      Gear up for your next adventure with the latest Tidewe promo code, featuring up to 62% off the VisTrilogy Hunting Blind and up to 20% off hunting gear in Jan 2027. You can also save up to 50% on the Vis360 Hunting Blind and shop hunting jackets from $99.99 or heated waders from $149.99. Looking for a Tidewe discount code? We regularly verify working offers to help you save on hunting blinds, waders, apparel, and outdoor equipment.
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: BRAND }}>
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -366,7 +366,7 @@ export default function TideweCouponsContent() {
           savings: "UP TO 20% OFF",
           userType: "All Users",
           condition: "Take up to 20% off blinds, waders, boots, and outdoor gear.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "tidewe2",
@@ -374,7 +374,7 @@ export default function TideweCouponsContent() {
           savings: "UP TO 18% OFF",
           userType: "All Users",
           condition: "Take up to 18% off eligible hunting and outdoor equipment.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "tidewe3",
@@ -382,7 +382,7 @@ export default function TideweCouponsContent() {
           savings: "BOGO 30% OFF",
           userType: "All Users",
           condition: "Buy one qualifying item, then take 30% off the second.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "tidewe4",
@@ -390,7 +390,7 @@ export default function TideweCouponsContent() {
           savings: "UP TO 50% OFF",
           userType: "All Users",
           condition: "Take up to 50% off the Vis360 See-Through Hunting Blind.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "tidewe5",
@@ -398,7 +398,7 @@ export default function TideweCouponsContent() {
           savings: "UP TO 62% OFF",
           userType: "All Users",
           condition: "Save up to 62% on the VisTrilogy 4-6 Person Hunting Blind.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "tidewe6",
@@ -406,7 +406,7 @@ export default function TideweCouponsContent() {
           savings: "FROM $449.99 DEAL",
           userType: "All Users",
           condition: "Buy DeepWade Breathable Front Zip Waders from $449.99.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "tidewe7",
@@ -414,7 +414,7 @@ export default function TideweCouponsContent() {
           savings: "FROM $359.99 DEAL",
           userType: "All Users",
           condition: "QuestWade Elite Comfort Waders start at $359.99.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "tidewe8",
@@ -422,7 +422,7 @@ export default function TideweCouponsContent() {
           savings: "FROM $459.99 DEAL",
           userType: "All Users",
           condition: "TIZIP® Duck Hunting Waders start at $459.99.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "tidewe9",
@@ -430,7 +430,7 @@ export default function TideweCouponsContent() {
           savings: "FROM $99.99 DEAL",
           userType: "All Users",
           condition: "Shop the FowlStorm Elite Hunting Jacket from $99.99.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "tidewe10",
@@ -438,7 +438,7 @@ export default function TideweCouponsContent() {
           savings: "FROM $89.99 DEAL",
           userType: "All Users",
           condition: "Get the ThermShift Women's Heated Vest from $89.99 (reg. $128.99).",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "tidewe11",
@@ -446,7 +446,7 @@ export default function TideweCouponsContent() {
           savings: "UP TO 37% OFF",
           userType: "All Users",
           condition: "Shop TorridSeeker Heated Waders from $149.99.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "tidewe12",
@@ -454,7 +454,7 @@ export default function TideweCouponsContent() {
           savings: "MEMBER DEAL",
           userType: "Members",
           condition: "Eligible members get reduced pricing on the Vis360 Hunting Blind.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "tidewe13",
@@ -462,7 +462,7 @@ export default function TideweCouponsContent() {
           savings: "WADERS SALE DEAL",
           userType: "All Users",
           condition: "Choose from DeepWade, QuestWade, and TIZIP® collections.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
         {
           id: "tidewe14",
@@ -470,7 +470,7 @@ export default function TideweCouponsContent() {
           savings: "APPAREL SALE DEAL",
           userType: "All Users",
           condition: "Shop hunting jackets, heated apparel, and performance clothing.",
-          validTill: "31 Dec 2026",
+          validTill: "31 Jan 2027",
         },
       ].map((item, i, arr) => {
         const isLast = i === arr.length - 1;

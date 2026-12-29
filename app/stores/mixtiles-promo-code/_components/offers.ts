@@ -23,7 +23,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "T50",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code T50 at checkout.",
       "Your order must go over £199.",
@@ -41,7 +41,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select items only.",
       "Enter the code shown with the offer at checkout.",
@@ -59,7 +59,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "S26",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code S26 at checkout.",
       "Your cart must reach £129 to qualify.",
@@ -77,7 +77,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "S26",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code S26 at checkout, as listed with this offer.",
       "Your order must go over £149.",
@@ -95,7 +95,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "T26",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code T26 at checkout, as listed with this offer.",
       "Your order must go over £199.",
@@ -113,7 +113,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "DEC",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code DEC at checkout.",
       "The biggest discount may apply only to certain order sizes or items.",
@@ -131,7 +131,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "S35",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Use code S35 at checkout.",
       "Your cart must go over £139 to qualify.",
@@ -149,7 +149,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The biggest discounts apply to select collections only.",
       "Create displays using your own photos.",
@@ -167,7 +167,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "The discount depends on your order size.",
       "Browse products for building larger photo displays.",
@@ -185,7 +185,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Your order must go over $59.",
       "Shipping speed and eligibility may vary by location.",
@@ -203,7 +203,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $164.25.",
       "Create a gallery wall with artwork from the collection.",
@@ -221,7 +221,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Prices start at $105.75.",
       "A set for creating a photo arrangement on your wall.",
@@ -239,7 +239,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter the cart code shown with the offer at checkout.",
       "A discount this large may have order minimums or exclusions, so check the terms.",
@@ -257,7 +257,7 @@ export const MIXTILES_COUPONS: Coupon[] = [
     code: "",
     verified: "Verified",
     userType: "All Users",
-    validTill: "30 Nov 2026",
+    validTill: "30 Jan 2027",
     points: [
       "Enter the cart code shown with the offer at checkout.",
       "Applies to select collections, so check which ones are included.",

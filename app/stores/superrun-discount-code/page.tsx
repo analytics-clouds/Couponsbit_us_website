@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import SuperrunCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Superun Promo Code: Up to 65% Off + Free Shipping | Dec 2026";
+const TITLE = "Superun Promo Code: Up to 65% Off + Free Shipping | Jan 2027";
 const DESCRIPTION =
-  "Use a Superun Promo Code and Superun Discount Code to save up to 65% or enjoy free shipping storewide. Verified Dec 2026. Shop now.";
+  "Use a Superun Promo Code and Superun Discount Code to save up to 65% or enjoy free shipping storewide. Verified Jan 2027. Shop now.";
 
 export const metadata: Metadata = {
   title: {
@@ -71,12 +71,12 @@ const superrunSchema = {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/superrun-discount-code#webpage",
       url: "https://www.couponsbit.us/stores/superrun-discount-code",
-      name: "Superun Discount Code - Save $30 on treadmill + Save $20 | Dec 2026",
+      name: "Superun Discount Code - Save $30 on treadmill + Save $20 | Jan 2027",
       description:
-        "Find the latest Superun discount code, promo code, and treadmill deals for Dec 2026.  Save $30 on this Superun treadmill deal, Save $20 from the regular price and and $10 on the WALK Urban at $129.",
+        "Find the latest Superun discount code, promo code, and treadmill deals for Jan 2027.  Save $30 on this Superun treadmill deal, Save $20 from the regular price and and $10 on the WALK Urban at $129.",
       inLanguage: "en-US",
       author: { "@type": "Organization", name: "Couponsbit", url: "https://www.couponsbit.us" },
-      dateModified: "2026-12-02",
+      dateModified: "2027-01-01",
       isPartOf: { "@id": "https://www.couponsbit.us/#website" },
       breadcrumb: { "@id": "https://www.couponsbit.us/stores/superrun-discount-code#breadcrumb" },
     },
