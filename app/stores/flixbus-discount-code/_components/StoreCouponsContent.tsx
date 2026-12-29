@@ -172,31 +172,9 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                   Looking for the latest FlixBus discount code? Save up to 50% on eligible bus tickets and use coupon code FLXAUGND to get an extra 20% off app bookings. Travel across Australia with affordable fares, including routes starting from $9.99, and enjoy comfortable coaches with modern amenities. Whether you're planning a weekend getaway, daily commute, or holiday trip, FlixBus offers verified discounts and budget-friendly travel options to help you save more throughout Dec 2026.
                 </p>
 
-                {/* Badges / Micro-stats */}
-                <div className="flex flex-wrap items-center justify-center md:justify-start gap-6 text-xs font-black text-gray-500 uppercase tracking-widest border-t border-[#f0f0f0] pt-6">
-                  <div className="flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    <span className="text-black">{FLIXBUS_COUPONS.length} Offers Available</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Clock className="w-3.5 h-3.5 text-gray-400" />
-                    <span>Updated December 2026</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Users className="w-3.5 h-3.5 text-gray-400" />
-                    <span>2.4k Used Today</span>
-                  </div>
-                  <button
-                    onClick={() => setIsFavorite(!isFavorite)}
-                    className={cn(
-                      "flex items-center gap-1.5 transition-colors cursor-pointer ml-auto md:ml-0",
-                      isFavorite ? "text-red-500 font-black" : "hover:text-black"
-                    )}
-                  >
-                    <Heart className={cn("w-3.5 h-3.5", isFavorite && "fill-current")} />
-                    <span>{isFavorite ? "Favorited" : "Save Store"}</span>
-                  </button>
-                </div>
+                <a href="https://www.flixbus.com.au/" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: "#056bfa" }}>
+                  Visit Store <ExternalLink className="w-3.5 h-3.5" />
+                </a>
               </div>
             </div>
           </div>

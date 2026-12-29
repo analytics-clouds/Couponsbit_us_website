@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import Factor75CouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Factor Coupon Code CB50FG: 50% Off First Box | Dec 2026";
+const TITLE = "Factor Promo Code CB50BFAST: 50% Off + Free Breakfast";
 const DESCRIPTION =
-  "Use Factor coupon code CB50FG to get 50% off your first meal box plus free Daily Greens. Try CB50BFAST for 50% off and Free Breakfast for 1 Year. Verified promo codes, updated for Dec 2026.";
+  "Use Factor promo code CB50BFAST for 50% off your first box plus free breakfast for 1 year. Check Factor75 discount code terms and renewal costs.";
 
 export const metadata: Metadata = {
   title: {
@@ -102,60 +102,52 @@ const factor75Schema = {
       ],
     },
 
+   {
+  "@type": "FAQPage",
+  "@id": "https://www.couponsbit.us/stores/factor75-discount-code#faq",
+  "mainEntity": [
     {
-      "@type": "FAQPage",
-      "@id": "https://www.couponsbit.us/stores/factor75-discount-code#faq",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "What is UniPin?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "UniPin is a digital entertainment payment platform that allows users to purchase gaming currencies, digital content, game credits, and gift cards for popular games and services.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What games can I top up on UniPin?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "UniPin supports a variety of games, including Mobile Legends, Free Fire, PUBG Mobile, Roblox, and many other popular gaming titles.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Where can I find UniPin coupon codes?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "You can find the latest UniPin coupon codes, promo offers, and gaming deals on Couponsbit.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Is UniPin safe to use?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "UniPin is a widely recognized gaming payment platform used by millions of players worldwide for digital purchases and game top-ups.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Does UniPin offer digital gift cards?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Yes. UniPin offers access to various gaming-related digital products and gift card options.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Is Couponsbit free to use?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Absolutely. Couponsbit is completely free and helps users discover coupon codes, promo offers, and discounts from leading brands and digital platforms.",
-          },
-        },
-      ],
+      "@type": "Question",
+      "name": "What is the Factor 75 promo code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Factor promo code CBY50BFAST offers new customers 50% off their first box along with one free breakfast item per box for one year, subject to the promotional terms."
+      }
     },
+    {
+      "@type": "Question",
+      "name": "Is the entire first Factor box 50% off?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 50% discount applies to eligible meal costs. Shipping, taxes, premium meals, upgrades and additional purchases may be charged separately."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can existing Factor customers use this promo code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The CBY50BFAST offer is intended for new Factor customers. Existing subscribers can check their accounts for other available promotions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I cancel my Factor subscription after the first box?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can skip deliveries or cancel your subscription, provided you follow the applicable order cutoff. Make sure to cancel before the next delivery is processed to avoid additional charges. Cancelling also ends the free breakfast benefit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my Factor promo code not working?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check that you've entered CBY50BFAST correctly and that you're eligible as a new customer. Also, verify that you've selected an eligible subscription plan. If the discount still doesn't appear, the promotion may have changed or expired."
+      }
+    }
+  ]
+},
   ],
 };
 

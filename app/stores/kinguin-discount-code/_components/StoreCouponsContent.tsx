@@ -173,31 +173,9 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                   Looking for the latest Kinguin discount code? Save up to 97% on PC games, software, gift cards, and digital content with verified Kinguin deals. Enjoy instant digital delivery on thousands of game keys, software licenses, subscriptions, and in-game items from top brands. Whether you're a casual gamer or a dedicated PC enthusiast, Kinguin makes it easy to unlock massive savings on your favorite titles and digital products with exclusive offers available throughout Dec 2026.
                 </p>
 
-                {/* Badges / Micro-stats */}
-                <div className="flex flex-wrap items-center justify-center md:justify-start gap-6 text-xs font-black text-gray-500 uppercase tracking-widest border-t border-[#f0f0f0] pt-6">
-                  <div className="flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    <span className="text-black">{KINGUIN_COUPONS.length} Offers Available</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Clock className="w-3.5 h-3.5 text-gray-400" />
-                    <span>Updated December 2026</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Users className="w-3.5 h-3.5 text-gray-400" />
-                    <span>3.8k Used Today</span>
-                  </div>
-                  <button
-                    onClick={() => setIsFavorite(!isFavorite)}
-                    className={cn(
-                      "flex items-center gap-1.5 transition-colors cursor-pointer ml-auto md:ml-0",
-                      isFavorite ? "text-red-500 font-black" : "hover:text-black"
-                    )}
-                  >
-                    <Heart className={cn("w-3.5 h-3.5", isFavorite && "fill-current")} />
-                    <span>{isFavorite ? "Favorited" : "Save Store"}</span>
-                  </button>
-                </div>
+                <a href="https://kinguin.sjv.io/c/4303217/3827272/50048?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: "#056bfa" }}>
+                  Visit Store <ExternalLink className="w-3.5 h-3.5" />
+                </a>
               </div>
             </div>
           </div>

@@ -3,18 +3,12 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import {
-  ShoppingBag,
-  Ticket,
-  Users,
-  BadgeCheck,
   Facebook,
   Instagram,
   Twitter,
   Youtube,
   MessageCircle,
   Linkedin,
-  Gift,
-  Headset,
   Mail,
   Globe
 } from "lucide-react";
@@ -120,13 +114,6 @@ export const Footer = () => {
     { name: "Partner With Us", href: "/partner" }
   ];
 
-  const stats = [
-    { icon: ShoppingBag, value: "2000+", label: "Stores" },
-    { icon: Ticket, value: "15K+", label: "Coupons" },
-    { icon: Users, value: "500K+", label: "Shoppers" },
-    { icon: BadgeCheck, value: "100%", label: "Verified" },
-    { icon: Headset, value: "24/7", label: "Support" },
-  ];
 
   return (
     <footer className="w-full">
@@ -284,30 +271,6 @@ export const Footer = () => {
                 ))}
               </ul>
             </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Layer 3: Bottom Stats Bar */}
-      <div className="bg-[#0a2545] py-8 border-y border-white/5">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="grid grid-cols-2 lg:grid-cols-5 gap-6 lg:gap-4 items-center">
-            {stats.map((stat, idx) => (
-              <React.Fragment key={stat.label}>
-                <div className="flex items-center justify-center gap-4 group">
-                  <div className="p-2.5 bg-brand-primary/10 rounded-xl text-brand-primary group-hover:bg-brand-primary group-hover:text-white transition-all duration-300">
-                    <stat.icon className="w-6 h-6" />
-                  </div>
-                  <div className="flex flex-col">
-                    <span className="text-white font-extrabold text-xl leading-none">{stat.value}</span>
-                    <span className="text-gray-400 text-[13px] font-bold mt-1 uppercase tracking-wider">{stat.label}</span>
-                  </div>
-                </div>
-                {idx < stats.length - 1 && (
-                  <div className="hidden lg:block w-px h-10 bg-white/10" />
-                )}
-              </React.Fragment>
-            ))}
           </div>
         </div>
       </div>

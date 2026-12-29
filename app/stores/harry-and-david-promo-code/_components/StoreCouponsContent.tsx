@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState } from "react";
 import Link from "next/link";
@@ -95,22 +95,6 @@ export default function HarryAndDavidCouponsContent() {
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
                     </a>
                   </div>
-                </div>
-                <div className="hidden md:grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4 gap-4 mb-8 md:pl-[136px]">
-                  {[
-                    { icon: Tag, val: "7", label: "Offers" },
-                    { icon: Percent, val: "40+", label: "Deals" },
-                    { icon: Users, val: "800K+", label: "Shoppers" },
-                    { icon: BadgeCheck, val: "100%", label: "Verified" }
-                  ].map((stat, i) => (
-                    <div key={i} className="flex items-center gap-2">
-                      <stat.icon className="w-4.5 h-4.5 text-[#056bfa]" />
-                      <div>
-                        <div className="text-black font-black text-xs leading-none">{stat.val}</div>
-                        <p className="text-gray-500 font-bold text-[12px] uppercase mt-0.5">{stat.label}</p>
-                      </div>
-                    </div>
-                  ))}
                 </div>
               </div>
 

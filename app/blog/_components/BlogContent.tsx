@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { BookOpen, Users, TrendingUp, Clock, ArrowRight, Search } from "lucide-react";
+import { Clock, ArrowRight, Search } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 
@@ -308,23 +308,6 @@ export default function BlogContent() {
             <p className="text-white/80 text-lg md:text-xl max-w-3xl mx-auto mt-8 mb-16 leading-relaxed">
               Discover shopping tips, money-saving ideas, deal guides, and expert insights to help you save more every time you shop online.
             </p>
-            <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
-              {[
-                { icon: BookOpen, text: "50+ Articles Published" },
-                { icon: Users, text: "500K+ Monthly Readers" },
-                { icon: TrendingUp, text: "Updated Weekly" },
-              ].map((item, i) => (
-                <div
-                  key={i}
-                  className="bg-white px-6 py-3 rounded-full shadow-lg flex items-center gap-2.5 min-w-[220px]"
-                >
-                  <item.icon className="w-5 h-5 text-[#056bfa]" />
-                  <span className="text-black font-black text-sm whitespace-nowrap">
-                    {item.text}
-                  </span>
-                </div>
-              ))}
-            </div>
           </div>
           <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-[0]">
             <svg

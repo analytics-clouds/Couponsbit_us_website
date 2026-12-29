@@ -3,14 +3,7 @@ import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import {
   Search,
-  ShoppingBag,
-  Ticket,
-  Users,
-  BadgeCheck,
   Store,
-  Tag,
-  BadgeCheck as BadgeCheckIcon,
-  Clock,
   LayoutGrid,
   Flame,
   Zap,
@@ -390,50 +383,6 @@ export default function HomePageContent() {
 
       <main>
         <Hero />
-
-        {/* Section 1: Trust Stats Bar */}
-        <section className="bg-gradient-to-r from-slate-50 to-white py-6 md:py-8">
-          <div className="container mx-auto max-w-7xl px-4">
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
-              {[
-                { icon: Store, val: "2,000+", label: "Top Stores" },
-                { icon: Tag, val: "15,000+", label: "Coupons & Deals" },
-                { icon: Users, val: "500K+", label: "Happy Shoppers" },
-                { icon: BadgeCheck, val: "100%", label: "Verified Coupons" },
-              ].map((stat, i) => (
-                <div
-                  key={i}
-                  className="
-            bg-white
-            rounded-xl
-            border border-gray-100
-            shadow-sm
-            hover:shadow-md
-            transition-all
-            duration-300
-            p-4 md:p-5
-          "
-                >
-                  <div className="flex flex-col sm:flex-row items-center sm:items-center gap-3">
-                    <div className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-[#056bfa]/10 flex items-center justify-center shrink-0">
-                      <stat.icon className="w-6 h-6 md:w-7 md:h-7 text-[#056bfa]" />
-                    </div>
-
-                    <div className="text-center sm:text-left">
-                      <div className="text-xl md:text-2xl lg:text-3xl font-extrabold text-gray-900 leading-none">
-                        {stat.val}
-                      </div>
-
-                      <p className="text-xs md:text-sm text-gray-500 mt-1">
-                        {stat.label}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
 
         <section className="bg-gradient-to-b from-gray-50 to-white py-14 border-y border-gray-100">
           <div className="container mx-auto px-4 max-w-7xl">

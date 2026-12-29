@@ -336,9 +336,6 @@ export default function StoresPageContent() {
                           <IconComp className="w-4 h-4 text-gray-400 group-hover:text-[#056bfa] transition-colors shrink-0" />
                           <span className="text-xs font-bold">{cat.label}</span>
                         </div>
-                        <span className="text-[10px] font-black text-gray-400 bg-gray-100 px-2.5 py-1 rounded-full group-hover:bg-[#e8f6f8] group-hover:text-[#056bfa] transition-colors leading-none">
-                          {cat.count}
-                        </span>
                       </Link>
                     );
                   })}

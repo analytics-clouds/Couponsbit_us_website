@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import TribesignsCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Tribesigns Promo Code CB12: Extra 12% OFF + Up to 80% OFF | Dec 2026";
+const TITLE = "Tribesigns Promo Code CB12: Extra 12% Off |January 2027";
 const DESCRIPTION =
-  "Use Tribesigns promo code CB12 to get an extra 12% OFF eligible orders, plus up to 80% OFF clearance and up to 60% OFF Christmas Sale. Verified deals for Dec 2026.";
+  "Use Tribesigns promo code CB12 for an extra 12% off eligible furniture. Get the latest Tribesigns discount code and January 2027 deals on desks and tables.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -68,66 +68,42 @@ const tribesignsSchema = {
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does Tribesigns offer a discount code for new customers?",
+      "name": "What is the latest Tribesigns promo code?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Tribesigns advertises a 15% discount for shoppers who subscribe to its email updates. Check the official website for the current signup offer and applicable conditions."
+        "text": "You can use C12 as the Tribesigns promo code for additional savings on eligible purchases. Check the terms at checkout to confirm its availability and applicable discount."
       }
     },
     {
       "@type": "Question",
-      "name": "How can I get a Tribesigns coupon code?",
+      "name": "Where can I find the latest Tribesigns deals?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You can check CouponsBit for available Tribesigns coupon codes and deals. You can also subscribe to the brand's email updates or join its free rewards program to explore additional savings opportunities."
+        "text": "You can explore the latest Tribesigns discounts, sale offers and promo code updates on CouponsBit. Review the available deals before shopping to find an offer that suits your purchase."
       }
     },
     {
       "@type": "Question",
-      "name": "Does Tribesigns offer free shipping?",
+      "name": "Does Tribesigns offer a discount to new subscribers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Tribesigns offers free standard shipping to most locations in the United States. However, certain destinations, including Alaska, Hawaii, Guam, Puerto Rico, and APO/FPO/DPO addresses, may be excluded. Confirm the shipping cost at checkout."
+        "text": "Yes. Tribesigns offers a 15% discount when you subscribe to its email newsletter. Check the subscription terms and your welcome offer for eligibility details."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the Tribesigns return policy?",
+      "name": "Does Tribesigns offer free shipping in the United States?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tribesigns offers a 30-day return policy for eligible products. Items must generally be unused and returned in their original packaging. For personal-reason returns, customers are responsible for return shipping costs. Tribesigns covers return shipping for damaged, defective, or incorrectly shipped products. Customized orders are excluded from the standard 30-day return policy."
+        "text": "Tribesigns provides free standard shipping across most US locations. However, certain destinations, including Alaska, Hawaii, Guam, Puerto Rico and APO/FPO/DPO addresses, are excluded."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I use multiple Tribesigns discount codes on one order?",
+      "name": "Can I combine the Tribesigns promo code with other discounts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Generally, only one primary discount code can be applied per order. However, eligible members may be able to combine a cash voucher with an applied discount code. Check the current promotional terms before checkout."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does Tribesigns have a rewards program?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Tribesigns offers a free rewards program where shoppers can earn points through eligible purchases, referrals, reviews, and other activities. You can redeem 100 points for a $1 discount."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What types of furniture does Tribesigns sell?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tribesigns sells a variety of home and office furniture, including executive desks, computer desks, dining tables, console tables, bookcases, coffee tables, shoe cabinets, nightstands, sideboards, and storage furniture."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does Tribesigns offer a warranty?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Tribesigns lists an 18-month warranty for board products, such as desktops and shelves, and a 12-month warranty for lighting products. Check the individual product's warranty terms for details."
+        "text": "Whether promo code C12 can be combined with another offer depends on the applicable terms. Review the conditions of each promotion and check the final order total before completing your purchase."
       }
     }
   ]

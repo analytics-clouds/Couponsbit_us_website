@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import Link from "next/link";
@@ -174,22 +174,6 @@ export default function ParallelsCouponsContent() {
                   </div>
                 </div>
 
-                <div className="hidden md:grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4 gap-4 mb-8 md:pl-32">
-                  {[
-                    { icon: Tag, val: "8", label: "Coupons" },
-                    { icon: Percent, val: "40%", label: "Max Off" },
-                    { icon: Users, val: "1M+", label: "Users" },
-                    { icon: BadgeCheck, val: "100%", label: "Verified" }
-                  ].map((stat, i) => (
-                    <div key={i} className="flex items-center gap-2">
-                      <stat.icon className="w-4.5 h-4.5 text-[#056bfa]" />
-                      <div>
-                        <p className="text-black font-black text-xs leading-none">{stat.val}</p>
-                        <p className="text-gray-500 font-bold text-[12px] uppercase mt-0.5">{stat.label}</p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
               </div>
 
               {/* Banner */}
@@ -211,27 +195,6 @@ export default function ParallelsCouponsContent() {
           </div>
         </section>
 
-        {/* Section 3: Trust Bar */}
-        <section className="hidden md:block bg-[#f5f5f5] py-5 border-y border-[#f0f0f0]">
-          <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-0">
-              {[
-                { icon: Star, title: "Top Deals", sub: "Best offers handpicked for you" },
-                { icon: ShieldCheck, title: "Verified Coupons", sub: "100% working & tested codes" },
-                { icon: PiggyBank, title: "Big Savings", sub: "Save more on every purchase" },
-                { icon: RefreshCw, title: "Updated Daily", sub: "New offers every single day" }
-              ].map((item, i) => (
-                <div key={i} className="flex items-center gap-3 justify-center md:border-r last:border-0 border-[#e0e0e0] px-4">
-                  <item.icon className="w-6 h-6 text-[#056bfa] shrink-0" />
-                  <div className="text-left">
-                    <p className="text-black font-black text-sm leading-none">{item.title}</p>
-                    <p className="text-gray-500 font-bold text-[12px] mt-0.5">{item.sub}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
 
         {/* Section 4: Coupons Section + Right Sidebar */}
         <section className="py-6 md:py-16 bg-white overflow-hidden">

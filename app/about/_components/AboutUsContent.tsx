@@ -6,9 +6,7 @@ import {
   ChevronRight,
   Store,
   Tag,
-  Users,
   BadgeCheck,
-  TrendingUp,
   ArrowRight,
   Target,
   Eye,
@@ -18,9 +16,6 @@ import {
   Heart,
   Bell,
   Search,
-  Clock,
-  Shield,
-  Star,
   Quote,
   Linkedin,
   Twitter
@@ -128,29 +123,6 @@ export default function AboutUsContent() {
 
           </motion.p>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 max-w-5xl mx-auto">
-            {[
-              { label: "2000+ Stores", value: "2000+", icon: Store },
-              { label: "15,000+ Coupons", value: "15000+", icon: Tag },
-              { label: "500K+ Shoppers", value: "500000+", icon: Users },
-              { label: "100% Verified", value: "100%", icon: BadgeCheck }
-            ].map((stat, i) => (
-              <motion.div 
-                key={i}
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 0.4 + (i * 0.1) }}
-                whileHover={{ scale: 1.05 }}
-                className="bg-white p-6 md:p-8 rounded-3xl shadow-2xl flex flex-col items-center justify-center relative group overflow-hidden"
-              >
-                <stat.icon className="absolute top-4 right-4 w-5 h-5 text-[#056bfa] opacity-40 group-hover:opacity-100 group-hover:scale-125 transition-all" />
-                <span className="text-[#056bfa] font-black text-2xl md:text-4xl mb-1">
-                  <CountUp end={stat.value} />
-                </span>
-                <span className="text-gray-500 text-xs md:text-sm font-bold uppercase tracking-widest">{stat.label.split(' ').slice(1).join(' ')}</span>
-              </motion.div>
-            ))}
-          </div>
         </div>
 
         {/* Wave Divider */}
@@ -378,193 +350,6 @@ export default function AboutUsContent() {
         </div>
       </section>
 
-      {/* Section 7: Our Numbers */}
-      <section className="py-24 bg-white overflow-hidden">
-        <div className="container mx-auto px-4 max-w-7xl">
-          <div className="text-center mb-20">
-            <span className="inline-block px-4 py-1.5 bg-[#e8f6f8] text-[#056bfa] rounded-full text-xs font-black uppercase tracking-widest mb-6">BY THE NUMBERS</span>
-            <h2 className="text-4xl md:text-5xl font-black text-black">Couponsbit in Numbers</h2>
-          </div>
-
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              { icon: Store, value: "2,000+", label: "Partner Stores", sub: "And growing every day" },
-              { icon: Tag, value: "15,000+", label: "Active Coupons", sub: "Updated in real time" },
-              { icon: Users, value: "500,000+", label: "Happy Shoppers", sub: "Across all of India" },
-              { icon: BadgeCheck, value: "100%", label: "Verified Deals", sub: "No fake codes ever" },
-              { icon: Clock, value: "24/7", label: "Deal Updates", sub: "Never miss a saving" },
-              { icon: TrendingUp, value: "50 Cr+", label: "Saved by Users", sub: "And counting daily" },
-              { icon: Star, value: "4.8/5", label: "User Rating", sub: "From 10,000+ reviews" },
-              { icon: Shield, value: "4+", label: "Years of Trust", sub: "Since 2020" }
-            ].map((item, i) => (
-              <motion.div 
-                key={i}
-                whileHover={{ y: -8, scale: 1.03, border: "2px solid #056bfa" }}
-                className="bg-white p-8 md:p-10 rounded-[40px] border border-[#f0f0f0] text-center shadow-sm group transition-all duration-300 flex flex-col items-center"
-              >
-                <div className="w-14 h-14 bg-[#e8f6f8] rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                  <item.icon className="w-8 h-8 text-[#056bfa]" />
-                </div>
-                <div className="text-[#056bfa] font-black text-4xl md:text-5xl mb-2">
-                  <CountUp end={item.value} />
-                </div>
-                <p className="text-black font-extrabold text-sm mb-1">{item.label}</p>
-                <p className="text-gray-400 text-[10px] font-black uppercase tracking-widest">{item.sub}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Section 8: Meet The Team */}
-      <section className="py-24 bg-[#f5f5f5]">
-        <div className="container mx-auto px-4 max-w-7xl">
-          <div className="text-center mb-20">
-            <span className="inline-block px-4 py-1.5 bg-[#e8f6f8] text-[#056bfa] rounded-full text-xs font-black uppercase tracking-widest mb-6">OUR TEAM</span>
-            <h2 className="text-4xl md:text-5xl font-black text-black mb-4">The People Behind Couponsbit</h2>
-            <p className="text-gray-500 text-lg max-w-2xl mx-auto">A passionate team of deal hunters, developers and designers working to save India money</p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[
-              { 
-                name: "Rahul Kumar", role: "Founder & CEO", initials: "RK", 
-                grad: "from-[#056bfa] to-[#0451c4]", bio: "Deal hunter by passion, entrepreneur by choice. Building India's best coupon platform." 
-              },
-              { 
-                name: "Priya Sharma", role: "Head of Deals", initials: "PS", 
-                grad: "from-[#FF6B9D] to-[#C44B8A]", bio: "Personally verifies every coupon before it goes live. Saved users over ₹10 crore." 
-              },
-              { 
-                name: "Arjun Verma", role: "Tech Lead", initials: "AV", 
-                grad: "from-[#4A90E2] to-[#1a5fb4]", bio: "Built the platform from scratch. Makes sure deals load in milliseconds." 
-              },
-              { 
-                name: "Sneha Mehta", role: "Marketing Head", initials: "SM", 
-                grad: "from-[#F39C12] to-[#d35400]", bio: "Tells the world about Couponsbit and grows our community of savers."
-              }
-            ].map((member, i) => (
-              <motion.div 
-                key={i}
-                whileHover={{ y: -10, border: "2px solid #056bfa" }}
-                className="bg-white p-8 rounded-[48px] text-center border border-[#f0f0f0] shadow-sm flex flex-col items-center group transition-all duration-500"
-              >
-                <div className={cn("w-24 h-24 rounded-full flex items-center justify-center text-white text-3xl font-black shadow-lg mb-6 group-hover:scale-110 transition-transform bg-gradient-to-br", member.grad)}>
-                  {member.initials}
-                </div>
-                <h3 className="text-xl font-black text-black mb-1">{member.name}</h3>
-                <p className="text-[#056bfa] font-bold text-sm mb-4 uppercase tracking-tighter">{member.role}</p>
-                <p className="text-gray-500 text-xs leading-relaxed max-w-[200px] mb-8">{member.bio}</p>
-                <div className="flex gap-3 justify-center">
-                   {[Linkedin, Twitter].map((Icon, idx) => (
-                     <button key={idx} className="w-10 h-10 rounded-full border border-[#f0f0f0] flex items-center justify-center text-gray-400 hover:border-[#056bfa] hover:text-[#056bfa] transition-all">
-                       <Icon className="w-4 h-4" />
-                     </button>
-                   ))}
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Section 9: Testimonials */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-4 max-w-7xl">
-          <div className="text-center mb-20">
-            <span className="inline-block px-4 py-1.5 bg-[#e8f6f8] text-[#056bfa] rounded-full text-xs font-black uppercase tracking-widest mb-6">WHAT PEOPLE SAY</span>
-            <h2 className="text-4xl md:text-5xl font-black text-black">Loved by 500,000+ Shoppers</h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              { 
-                name: "Amit Kumar", role: "Shopaholic from Delhi", initials: "AK", grad: "from-[#056bfa] to-[#0451c4]",
-                quote: "Couponsbit saved me over ₹8,000 last month alone! Every coupon I tried actually worked. I will never shop online without checking here first."
-              },
-              { 
-                name: "Riya Patel", role: "Fashion Lover from Mumbai", initials: "RP", grad: "from-[#FF6B9D] to-[#C44B8A]",
-                quote: "Finally a coupon site where the codes actually work! I saved ₹3,500 on my Myntra order and ₹2,000 on MakeMyTrip. Absolutely love Couponsbit!"
-              },
-              { 
-                name: "Vikram Singh", role: "Tech Enthusiast from Bangalore", initials: "VS", grad: "from-[#4A90E2] to-[#1a5fb4]",
-                quote: "I was skeptical at first but Couponsbit blew me away. The deals are real, the codes work and the website is super easy to use. Highly recommended!" 
-              }
-            ].map((ts, i) => (
-              <motion.div 
-                key={i}
-                whileHover={{ y: -10, border: "2px solid #056bfa" }}
-                className="bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm relative group transition-all duration-300"
-              >
-                <div className="absolute top-6 left-6 text-[#e8f6f8] -z-0">
-                  <Quote className="w-16 h-16 fill-current rotate-180 opacity-50" />
-                </div>
-                
-                <div className="flex gap-1 mb-6 relative z-10">
-                  {[1, 2, 3, 4, 5].map(s => <Star key={s} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                </div>
-                
-                <p className="text-gray-700 text-lg italic leading-relaxed mb-10 relative z-10">
-                  "{ts.quote}"
-                </p>
-                
-                <div className="h-px bg-gray-100 w-full mb-8" />
-                
-                <div className="flex items-center gap-4">
-                  <div className={cn("w-14 h-14 rounded-full flex items-center justify-center text-white font-black text-xl shadow-md shrink-0 bg-gradient-to-br", ts.grad)}>
-                    {ts.initials}
-                  </div>
-                  <div>
-                    <h4 className="text-black font-black text-base">{ts.name}</h4>
-                    <p className="text-gray-500 text-xs font-bold uppercase tracking-widest">{ts.role}</p>
-                  </div>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Section 10: Partners / Trusted By Marquee */}
-      <section className="py-20 bg-[#f5f5f5] overflow-hidden">
-        <div className="container mx-auto px-4 max-w-7xl text-center mb-12">
-          <h3 className="text-2xl md:text-3xl font-black text-black">Trusted by India's Biggest Brands</h3>
-        </div>
-
-        <div className="relative flex overflow-x-hidden group">
-          <motion.div 
-            animate={{ x: ["0%", "-100%"] }}
-            transition={{ 
-              duration: 40, 
-              repeat: Infinity, 
-              ease: "linear"
-            }}
-            className="flex gap-6 px-6 py-4"
-          >
-            {[
-              "Amazon", "Flipkart", "Myntra", "Nykaa", "Ajio", "Nike", "Puma", "Adidas", 
-              "MakeMyTrip", "Goibibo", "Zomato", "Swiggy", "Samsung", "Dell", "HP", "Lenovo", 
-              "BookMyShow", "Uber", "Redbus", "Healthkart"
-            ].map((store, i) => (
-              <div key={i} className="inline-flex items-center gap-3 bg-white px-8 py-4 rounded-full shadow-sm border border-[#f0f0f0] group-hover:border-[#056bfa] transition-all shrink-0">
-                <div className="w-2 h-2 rounded-full bg-[#056bfa]" />
-                <span className="text-black font-black text-base uppercase tracking-tighter">{store}</span>
-              </div>
-            ))}
-            {/* Duplicated for smooth loop */}
-            {[
-              "Amazon", "Flipkart", "Myntra", "Nykaa", "Ajio", "Nike", "Puma", "Adidas", 
-              "MakeMyTrip", "Goibibo", "Zomato", "Swiggy", "Samsung", "Dell", "HP", "Lenovo", 
-              "BookMyShow", "Uber", "Redbus", "Healthkart"
-            ].map((store, i) => (
-              <div key={`dup-${i}`} className="inline-flex items-center gap-3 bg-white px-8 py-4 rounded-full shadow-sm border border-[#f0f0f0] group-hover:border-[#056bfa] transition-all shrink-0">
-                <div className="w-2 h-2 rounded-full bg-[#056bfa]" />
-                <span className="text-black font-black text-base uppercase tracking-tighter">{store}</span>
-              </div>
-            ))}
-          </motion.div>
-        </div>
-      </section>
 
       {/* Section 11: Bottom CTA */}
       <section className="bg-gradient-to-br from-[#056bfa] to-[#0451c4] py-24 text-center text-white relative overflow-hidden">

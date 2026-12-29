@@ -12,9 +12,7 @@ import {
   ChevronDown,
   CheckCircle,
   Flame,
-  BadgeCheck,
   Store,
-  Users,
   Code,
   HeartPulse,
   Home,
@@ -324,26 +322,6 @@ export default function CategoriesPageContent() {
           >
             Verified coupon codes and exclusive deals across every category — all in one place.
           </motion.p>
-
-          {/* Stats row */}
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.15 }}
-            className="flex flex-wrap items-center justify-center gap-3 mb-12"
-          >
-            {[
-              { icon: Store, label: "2,000+ Stores" },
-              { icon: BadgeCheck, label: "15K+ Coupons" },
-              { icon: Users, label: "500K+ Shoppers" },
-              { icon: CheckCircle, label: "100% Verified" }
-            ].map((s, i) => (
-              <div key={i} className="flex items-center gap-2 bg-white/10 border border-white/20 text-white text-sm font-bold px-4 py-2 rounded-full backdrop-blur-sm">
-                <s.icon className="w-4 h-4" />
-                {s.label}
-              </div>
-            ))}
-          </motion.div>
 
           {/* Search */}
           <motion.div

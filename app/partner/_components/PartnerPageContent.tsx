@@ -3,17 +3,14 @@
 import React, { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import { 
-  Users, 
-  Store, 
-  TrendingUp, 
-  Star, 
-  Zap, 
-  BadgeCheck, 
-  ChevronRight, 
-  Eye, 
-  ShoppingBag, 
-  Clock, 
-  Globe, 
+  Users,
+  Store,
+  TrendingUp,
+  Star,
+  Zap,
+  BadgeCheck,
+  ChevronRight,
+  Globe,
   Crown, 
   Megaphone, 
   CheckCircle, 
@@ -32,13 +29,6 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 // --- Types ---
-interface PartnerStat {
-  icon: any;
-  number: string;
-  label: string;
-  subtext: string;
-}
-
 interface PartnershipOption {
   id: string;
   name: string;
@@ -52,17 +42,6 @@ interface PartnershipOption {
 }
 
 // --- Data ---
-const STAT_CARDS: PartnerStat[] = [
-  { icon: Users, number: "500K+", label: "Monthly Visitors", subtext: "Active deal hunters" },
-  { icon: Eye, number: "2M+", label: "Monthly Page Views", subtext: "Massive brand exposure" },
-  { icon: TrendingUp, number: "₹50 Cr+", label: "Sales Generated", subtext: "For our partners" },
-  { icon: Star, number: "4.8/5", label: "Partner Satisfaction", subtext: "From 500+ reviews" },
-  { icon: ShoppingBag, number: "35%", label: "Avg Conversion Boost", subtext: "vs industry average" },
-  { icon: Clock, number: "24/7", label: "Deal Monitoring", subtext: "Always up to date" },
-  { icon: Globe, number: "15+", label: "Cities Covered", subtext: "Across all of India" },
-  { icon: BadgeCheck, number: "100%", label: "Verified Traffic", subtext: "Real shoppers only" }
-];
-
 const OPTIONS: PartnershipOption[] = [
   {
     id: "listing",
@@ -289,25 +268,6 @@ export default function PartnerPageContent() {
             We work with global brands, eCommerce businesses, service providers, and affiliate networks to promote verified offers and increase brand visibility.
           </motion.p>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 max-w-5xl mx-auto">
-            {[
-              { icon: Users, text: "500K+ Active Shoppers" },
-              { icon: Store, text: "2000+ Partner Stores" },
-              { icon: TrendingUp, text: "₹50 Cr+ Sales Generated" },
-              { icon: Star, text: "4.8/5 Partner Rating" }
-            ].map((item, i) => (
-              <motion.div 
-                key={i}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.2 + (i * 0.1) }}
-                className="bg-white px-6 py-4 rounded-full shadow-xl flex items-center gap-3 justify-center"
-              >
-                <item.icon className="w-5 h-5 text-[#056bfa] shrink-0" />
-                <span className="text-black font-black text-sm whitespace-nowrap">{item.text}</span>
-              </motion.div>
-            ))}
-          </div>
         </div>
 
         {/* Floating Cards */}
@@ -497,37 +457,6 @@ export default function PartnerPageContent() {
     </div>
   </div>
 </section>
-
-      {/* Section 3: Why Partner With Us (Stats Banner) */}
-      <section className="bg-[#0f1f22] py-24">
-        <div className="container mx-auto px-4 max-w-7xl text-center">
-          <span className="inline-block bg-[#056bfa] text-white px-4 py-1.5 rounded-full text-[10px] font-black tracking-widest uppercase mb-4">
-            BY THE NUMBERS
-          </span>
-          <h2 className="text-4xl md:text-5xl font-black text-white mb-16">Why Brands Choose Couponsbit</h2>
-          
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-            {STAT_CARDS.map((stat, i) => (
-              <motion.div 
-                key={i}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                whileHover={{ scale: 1.03, borderColor: "#056bfa" }}
-                className="bg-[#1a3a3e] rounded-3xl p-10 border border-[#056bfa]/30 text-center transition-all duration-300 group"
-              >
-                <div className="w-20 h-20 bg-[#056bfa]/20 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:bg-[#056bfa]/40 transition-colors">
-                  <stat.icon className="w-10 h-10 text-[#056bfa]" />
-                </div>
-                <p className="text-[#056bfa] font-black text-5xl mb-2">{stat.number}</p>
-                <p className="text-white font-black text-lg mb-2">{stat.label}</p>
-                <p className="text-gray-400 font-bold text-sm">{stat.subtext}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Section 4: Partnership Options */}
       <section className="py-24 bg-white">

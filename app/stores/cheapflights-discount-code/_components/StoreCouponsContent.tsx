@@ -171,31 +171,9 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                   Looking for the latest CheapFlights discount code? Save up to 60% on eligible flight bookings and enjoy up to 45% off Business Class fares with verified travel deals. Explore exclusive discounts on domestic and international flights, hotels, cruises, car rentals, and vacation packages throughout Dec 2026. Whether you're traveling for business, a family holiday, or a weekend escape, CheapFlights helps you compare fares, unlock exclusive savings, and book your next trip at the best available price.
                 </p>
 
-                {/* Badges / Micro-stats */}
-                <div className="flex flex-wrap items-center justify-center md:justify-start gap-6 text-xs font-black text-gray-500 uppercase tracking-widest border-t border-[#f0f0f0] pt-6">
-                  <div className="flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    <span className="text-black">{CHEAPFLIGHTS_COUPONS.length} Offers Available</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Clock className="w-3.5 h-3.5 text-gray-400" />
-                    <span>Updated December 2026</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Users className="w-3.5 h-3.5 text-gray-400" />
-                    <span>2.9k Used Today</span>
-                  </div>
-                  <button
-                    onClick={() => setIsFavorite(!isFavorite)}
-                    className={cn(
-                      "flex items-center gap-1.5 transition-colors cursor-pointer ml-auto md:ml-0",
-                      isFavorite ? "text-red-500 font-black" : "hover:text-black"
-                    )}
-                  >
-                    <Heart className={cn("w-3.5 h-3.5", isFavorite && "fill-current")} />
-                    <span>{isFavorite ? "Favorited" : "Save Store"}</span>
-                  </button>
-                </div>
+                <a href="https://www.anrdoezrs.net/click-100938140-15524726?sid=1015" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: "#056bfa" }}>
+                  Visit Store <ExternalLink className="w-3.5 h-3.5" />
+                </a>
               </div>
             </div>
           </div>

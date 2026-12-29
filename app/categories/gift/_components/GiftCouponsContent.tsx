@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState } from "react";
 import Link from "next/link";
@@ -144,7 +144,6 @@ export default function GiftCouponsContent() {
                           <cat.icon className={cn("w-4 h-4", cat.color)} />
                           <span className={cn("text-sm font-medium", cat.active ? "text-[#056bfa] font-bold" : "text-gray-700")}>{cat.name}</span>
                         </div>
-                        <span className="text-xs text-black font-bold">{cat.count}</span>
                       </Link>
                     ))}
                   </div>

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
@@ -45,6 +45,8 @@ const RELATED_STORES: StoreItem[] = [
   { name: "Little Caesars", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787571687/little-ceaser-pizza_mbcw0k.webp", dealText: "Up To 20% OFF", href: "/stores/little-caesars-promo-code" },
   { name: "Burger King", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787639269/burger-king-logo_m4nwmx.webp", dealText: "Up To 50% OFF", href: "/stores/burger-king-promo-code" },
 ];
+
+const BRAND = "#056bfa";
 
 export default function Factor75CouponsContent() {
   const [activeSlide, setActiveSlide] = useState(0);
@@ -189,22 +191,6 @@ export default function Factor75CouponsContent() {
                   </div>
                 </div>
 
-                <div className="hidden md:grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4 gap-4 mb-8 md:pl-[136px]">
-                  {[
-                    { icon: Tag, val: "2", label: "Coupons" },
-                    { icon: Percent, val: "2.5k", label: "Deals" },
-                    { icon: Users, val: "10M+", label: "Shoppers" },
-                    { icon: BadgeCheck, val: "100%", label: "Verified" }
-                  ].map((stat, i) => (
-                    <div key={i} className="flex items-center gap-2">
-                       <stat.icon className="w-4.5 h-4.5 text-[#056bfa]" />
-                       <div>
-                         <p className="text-black font-black text-xs leading-none">{stat.val}</p>
-                         <p className="text-gray-500 font-bold text-[12px] uppercase mt-0.5">{stat.label}</p>
-                       </div>
-                    </div>
-                  ))}
-                </div>
 
               </div>
 
@@ -251,27 +237,6 @@ export default function Factor75CouponsContent() {
           </div>
         </section>
 
-        {/* Section 3: Trust Bar */}
-        <section className="hidden md:block bg-[#f5f5f5] py-5 border-y border-[#f0f0f0]">
-          <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-0">
-              {[
-                { icon: Star, title: "Top Deals", sub: "Best offers handpicked for you" },
-                { icon: ShieldCheck, title: "Verified Coupons", sub: "100% working & tested codes" },
-                { icon: PiggyBank, title: "Big Savings", sub: "Save more on every order" },
-                { icon: RefreshCw, title: "Updated Daily", sub: "New offers every single day" }
-              ].map((item, i) => (
-                <div key={i} className="flex items-center gap-3 justify-center md:border-r last:border-0 border-[#e0e0e0] px-4">
-                  <item.icon className="w-6 h-6 text-[#056bfa] shrink-0" />
-                  <div className="text-left">
-                    <p className="text-black font-black text-sm leading-none">{item.title}</p>
-                    <p className="text-gray-500 font-bold text-[12px] mt-0.5">{item.sub}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
 
         {/* Section 4: Coupons Section + Right Sidebar */}
         <section className="py-6 md:py-16 bg-white">
@@ -375,64 +340,22 @@ export default function Factor75CouponsContent() {
                 </div>
 
                 
-                <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
-  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    What Can You Explore with Factor?
-  </h3>
-
-  <p className="text-xs font-semibold text-[#2C2C40] leading-relaxed mb-4">
-    Factor focuses on ready-to-eat meals designed to make everyday eating more convenient. Its menu includes options for different dietary preferences and food goals.
+                <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
+  <h3 className="text-black font-black text-lg mb-6">How Does the Free Breakfast Offer Work?</h3>
+  <p className="text-gray-500 font-medium text-sm leading-relaxed mb-4">
+    The free breakfast promotion is another benefit included with the Factor promo code. However, it&apos;s important to understand how it works.
   </p>
-
-  <div className="space-y-4 text-xs font-semibold text-[#2C2C40]">
-    <div>
-      <p className="font-extrabold text-[#1A1A2E] mb-1">
-        High Protein Meals
-      </p>
-      <p className="leading-relaxed">
-        For customers looking to include more protein in their meals, Factor offers high-protein options that can fit into a balanced eating routine.
-      </p>
-    </div>
-
-    <div>
-      <p className="font-extrabold text-[#1A1A2E] mb-1">
-        Calorie Smart Meals
-      </p>
-      <p className="leading-relaxed">
-        These meals are designed for people who want to keep an eye on their calorie intake while enjoying convenient prepared food.
-      </p>
-    </div>
-
-    <div>
-      <p className="font-extrabold text-[#1A1A2E] mb-1">
-        Keto Meals
-      </p>
-      <p className="leading-relaxed">
-        Factor also offers keto-friendly meal choices for customers following a low-carb eating approach.
-      </p>
-    </div>
-
-    <div>
-      <p className="font-extrabold text-[#1A1A2E] mb-1">
-        Vegan and Veggie Meals
-      </p>
-      <p className="leading-relaxed">
-        Customers who prefer plant-based food can explore vegan and vegetarian options from the menu.
-      </p>
-    </div>
-
-    <div>
-      <p className="font-extrabold text-[#1A1A2E] mb-1">
-        Chef's Choice
-      </p>
-      <p className="leading-relaxed">
-        If you enjoy trying different dishes, the Chef's Choice selection gives you another way to discover meals from Factor's menu.
-      </p>
-    </div>
-  </div>
-
-  <p className="mt-4 pt-3.5 border-t border-[#E8E8F0] text-xs font-semibold text-[#2C2C40] leading-relaxed">
-    Menu availability and selections may change, so check the current menu before choosing your box.
+  <p className="text-gray-500 font-medium text-sm leading-relaxed mb-4">
+    Customers receive one free breakfast item per eligible box, rather than a daily breakfast throughout the year.
+  </p>
+  <p className="text-gray-500 font-medium text-sm leading-relaxed mb-4">
+    For example, if you receive one box every week and keep your subscription active, you could receive up to 52 breakfast items over 12 months. If you skip deliveries, you&apos;ll receive fewer breakfast items because the benefit is linked to eligible boxes.
+  </p>
+  <p className="text-gray-500 font-medium text-sm leading-relaxed mb-4">
+    The promotional benefit is also subject to the subscription conditions. Cancelling your subscription ends the benefit, and reactivating your account does not automatically restore it.
+  </p>
+  <p className="text-gray-500 font-medium text-sm leading-relaxed">
+    Therefore, consider the free breakfast an additional saving on eligible deliveries rather than a separate year-long meal plan.
   </p>
 </div>
 
@@ -459,60 +382,34 @@ export default function Factor75CouponsContent() {
                    <Link href="/categories" className="block mt-6 text-[#056bfa] font-black text-[11px] uppercase tracking-widest hover:underline">View All Categories →</Link>
                 </div>
 
-                <div className="bg-white border border-[#E8E8F0] rounded-3xl p-6 shadow-xs text-left max-w-3xl mx-auto my-6">
-  <h3 className="font-extrabold text-[#1A1A2E] text-lg mb-4 tracking-tight border-b border-[#E8E8F0] pb-3 select-none">
-    Get 50% Off Your First Factor Box with Code CB50FG
-  </h3>
-
-  <div className="space-y-3 text-xs font-semibold text-[#2C2C40] leading-relaxed mb-4">
-    <p>
-      If you have been considering a Factor meal subscription, this offer is a good opportunity to try its prepared meals at a lower cost.
-    </p>
-    <p>
-      Apply the Factor75 promo code CB50FG to get 50% off your first box. You can explore different meal options, discover dishes that suit your preferences, and experience the convenience of having prepared meals delivered to your home.
-    </p>
-    <p>
-      The offer also includes free Daily Greens, giving eligible subscribers an additional benefit with their boxes.
-    </p>
-    <p className="font-extrabold text-[#1A1A2E] text-sm pt-2">
-      Get Free Daily Greens with Your Factor Subscription
-    </p>
-    <p>
-      Along with the first-box discount, Factor is offering a free 3-pack of Daily Greens with each box while the offer lasts.
-    </p>
-    <p className="font-extrabold text-[#1A1A2E] pt-1">
-      Here is what to know:
-    </p>
-  </div>
-
-  <ul className="space-y-3.5 text-xs font-semibold text-[#4A4A6A] list-disc list-inside mb-4">
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        One free 3-pack of Daily Greens per box.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        An active Factor subscription is required.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        The offer is available while supplies last.
-      </span>
-    </li>
-    <li className="leading-relaxed">
-      <span className="text-[#2C2C40]">
-        The stated offer period runs until March 31, 2030.
-      </span>
-    </li>
+               
+              <div className="bg-white rounded-[32px] border border-[#f0f0f0] p-8 shadow-sm">
+  <h3 className="text-black font-black text-lg mb-6">Is Factor Right for You?</h3>
+  <p className="text-gray-500 font-medium text-sm leading-relaxed mb-4">
+    Factor can be a convenient meal delivery option, particularly for people who want ready-made meals without the time commitment of traditional cooking.
+  </p>
+  <p className="text-gray-500 font-medium text-sm leading-relaxed mb-2">
+    Factor may be a good fit if you:
+  </p>
+  <ul className="list-disc pl-5 text-gray-500 font-medium text-sm leading-relaxed space-y-1.5 mb-4">
+    <li>Have a busy schedule and limited time to prepare meals.</li>
+    <li>Frequently order takeout for lunch or dinner.</li>
+    <li>Prefer individually portioned meals.</li>
+    <li>Want meal options based on preferences such as high-protein, keto or vegetarian.</li>
   </ul>
-
-  <p className="pt-3.5 border-t border-[#E8E8F0] text-xs font-semibold text-[#2C2C40] leading-relaxed">
-    This makes the promotion useful for customers who plan to continue their Factor subscription beyond their first delivery. Review the offer conditions to understand how the free product is applied to eligible boxes.
+  <p className="text-gray-500 font-medium text-sm leading-relaxed mb-2">
+    You may want to consider other options if you:
+  </p>
+  <ul className="list-disc pl-5 text-gray-500 font-medium text-sm leading-relaxed space-y-1.5 mb-4">
+    <li>Prepare meals for a family on a fixed grocery budget.</li>
+    <li>Enjoy cooking and prefer preparing food yourself.</li>
+    <li>Need larger portions and don&apos;t want to purchase additional food.</li>
+    <li>Prefer one-time purchases over recurring subscriptions.</li>
+  </ul>
+  <p className="text-gray-500 font-medium text-sm leading-relaxed">
+    If you have food allergies or specific dietary requirements, review individual meal ingredients and labels before ordering.
   </p>
 </div>
-              
 
 
               </div>
@@ -553,520 +450,337 @@ export default function Factor75CouponsContent() {
         {/* Section 7: SEO Text Section */}
       
 
-        <section className="py-24 bg-[#f5f5f5]">
+       {/* SEO Title: Factor Promo Code: 50% Off + Free Breakfast | CouponsBit */}
+{/* Meta Description: Use Factor promo code CB50BFAST for 50% off your first box plus free breakfast for 1 year. Check offer terms, subscription costs and savings. */}
+
+<section className="py-24 bg-[#f5f5f5]">
   <div className="container mx-auto px-4 max-w-7xl">
     <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
 
-      {/* Main Content Column */}
-      <div className="prose max-w-none">
-        
-        {/* Main Title - Top Heading in H2 */}
-        <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
-          Factor75 Promo Code: Get 50% Off Your First Box + Free Daily Greens
+      {/* Left */}
+      <div className="prose max-w-none text-left">
+        <h2 className="text-3xl font-black text-black mb-6 leading-tight italic">
+          Factor Promo Code CB50BFAST: 50% Off Your First Box
         </h2>
 
-        <div className="text-gray-600 font-normal leading-relaxed space-y-6">
-          <p>
-            Looking for a convenient way to enjoy chef-prepared meals without spending hours planning, shopping, and cooking? Factor makes eating well easier with ready-to-eat meals delivered to your doorstep. Whether you&apos;re following a high-protein diet, watching your calorie intake, or simply looking for convenient meal options, Factor offers a range of meals to fit different food preferences and routines.
-          </p>
-
-          <p>
-            With the Factor75 promo code CB50FG, you can get 50% off your first box plus free Daily Greens. CouponsBit brings you this offer to help you save on your Factor subscription while making convenient meals part of your routine.
-          </p>
-
-          <div className="my-12 overflow-x-auto rounded-[24px] border-2 border-gray-100 bg-white shadow-sm">
-  <table className="w-full min-w-[960px] border-collapse text-left">
+        <div className="my-12 overflow-x-auto rounded-[24px] border border-slate-200 bg-white shadow-md">
+  <table className="w-full text-left border-collapse min-w-[960px]">
     <thead>
-      <tr className="bg-[#056BFA] rounded-tl-[24px] rounded-tr-[24px] rounded-bl-none rounded-br-none">
-        <th className="p-5 text-[15px] font-black uppercase tracking-wider text-white rounded-l-xl">
-          Offer
-        </th>
-        <th className="p-5 text-[15px] font-black uppercase tracking-wider text-white">
-          Discount / Price
-        </th>
-        <th className="p-5 text-[15px] font-black uppercase tracking-wider text-white">
-          Coupon Code
-        </th>
-        <th className="p-5 text-[15px] font-black uppercase tracking-wider text-white">
-          Eligibility
-        </th>
-        <th className="p-5 text-[15px] font-black uppercase tracking-wider text-white">
-          Key Conditions
-        </th>
-        <th className="p-5 text-[15px] font-black uppercase tracking-wider text-white rounded-r-xl">
-          Applicable On
-        </th>
+      <tr className="bg-[#056bfa]">
+        <th className="p-5 text-[14px] font-black text-white uppercase tracking-wider rounded-tl-[20px]">Offer</th>
+        <th className="p-5 text-[14px] font-black text-white uppercase tracking-wider">Savings</th>
+        <th className="p-5 text-[14px] font-black text-white uppercase tracking-wider">Code</th>
+        <th className="p-5 text-[14px] font-black text-white uppercase tracking-wider">Eligibility</th>
+        <th className="p-5 text-[14px] font-black text-white uppercase tracking-wider">Key Conditions</th>
+        <th className="p-5 text-[14px] font-black text-white uppercase tracking-wider rounded-tr-[20px]">Valid Till</th>
       </tr>
     </thead>
-    <tbody className="text-[14px] font-bold text-gray-600">
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Coupon Code: 50% Off First Box + Free Daily Greens
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          50% OFF + Free Daily Greens
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50FG
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          New Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Pay 50% less on first box; free 3-pack of Daily Greens with each eligible box while supplies last
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          First Factor meal box &amp; Daily Greens
-        </td>
-      </tr>
+    <tbody className="text-[14px]">
+      {FACTOR75_COUPONS.map((item, i, arr) => {
+        const isLast = i === arr.length - 1;
+        const borderClass = !isLast ? "border-b border-slate-100" : "";
+        const zebraClass = i % 2 === 1 ? "bg-slate-50/40" : "bg-white";
+        const savingsLabel = `${item.topLabel ? `${item.topLabel} ` : ""}${item.mainValue}${item.offText ? ` ${item.offText}` : ""}`.trim();
+        const conditionText = item.points?.[0] || item.description;
 
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Promo Code: 50% Off First Box + Free Breakfast for 1 Year
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          50% OFF + Free Breakfast
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-blue-50 px-3 py-1 font-mono text-[13px] font-black text-[#056BFA]">
-            CB50BFAST
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          New Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Limited-time deal; Free Breakfast for 1 Year with a qualifying subscription
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          First box &amp; eligible meal plans
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Discount Code: Up to 65% Off Meal Plans
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          Up to 65% OFF
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
-            No Code Needed
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          All Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Applies to selected subscription plans; promotional offer is limited in time
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Eligible Factor meal plans
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Promo Code: Up to 63% Off for Existing Customers
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          Up to 63% OFF
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
-            No Code Needed
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          Existing Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Valid on selected meal subscriptions; available for a limited time
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Eligible Factor subscriptions
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Discount Code: Up to 63% Off for New Customers
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          Up to 63% OFF
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
-            No Code Needed
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          New Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Introductory discount for first-time subscribers; offer lasts for a short time
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Eligible Factor subscriptions
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Voucher Code: Up to 61% Off Returning Customer Plans
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          Up to 61% OFF
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
-            No Code Needed
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          Returning Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Special savings on selected subscriptions; available for a limited period
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Selected returning customer plans
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Offers: Up to 60% Off Meal Subscriptions
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          Up to 60% OFF
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
-            No Code Needed
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          All Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Save on selected chef-prepared meal subscriptions; valid for a limited time
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Eligible meal subscriptions
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Deals: Free Daily Greens With Every Eligible Box
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          Free Daily Greens
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
-            No Code Needed
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          Existing Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Requires active Factor subscription; free 3-pack of Daily Greens while supplies last
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Every eligible meal box
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Offers: High Protein Meal Plans
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          Special Offer
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
-            No Code Needed
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          All Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Protein-rich prepared meals; menu options rotate regularly
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          High Protein meal plans
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Deals: Calorie Smart Meals
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          Special Offer
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
-            No Code Needed
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          All Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Balanced, chef-prepared lighter meals; new menu items added often
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Calorie Smart meal options
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Offers: Keto-Friendly Meal Selection
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          Special Offer
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
-            No Code Needed
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          All Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Made with low-carb ingredients; ready-to-eat; menu availability can vary
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Keto meal options
-        </td>
-      </tr>
-
-      <tr className="border-b border-gray-200 transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Deals: Vegan &amp; Veggie Meals
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          Special Offer
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
-            No Code Needed
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          All Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Freshly prepared plant-based &amp; meat-free meals; new recipes arrive regularly
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Vegan &amp; Vegetarian meals
-        </td>
-      </tr>
-
-      <tr className="transition-colors hover:bg-gray-50/50">
-        <td className="max-w-[220px] p-5 align-middle font-black text-black">
-          Factor Offers: Chef's Choice Meals
-        </td>
-        <td className="p-5 align-middle font-black text-[#056BFA]">
-          Special Offer
-        </td>
-        <td className="p-5 align-middle">
-          <span className="inline-block rounded-lg bg-gray-100 px-3 py-1 font-mono text-[13px] font-black text-gray-500">
-            No Code Needed
-          </span>
-        </td>
-        <td className="p-5 align-middle text-gray-500">
-          All Users
-        </td>
-        <td className="max-w-[240px] p-5 align-middle text-gray-500">
-          Rotating lineup picked by Factor chefs; selection changes regularly
-        </td>
-        <td className="max-w-[220px] p-5 align-middle text-gray-500">
-          Chef's Choice meal plans
-        </td>
-      </tr>
+        return (
+          <tr key={item.id} className={`${zebraClass} ${borderClass} hover:bg-blue-50/40 transition-colors`}>
+            <td className="p-5 align-middle max-w-[260px] relative">
+              <div className="flex items-center gap-3">
+                <span aria-hidden="true" className="h-6 w-1 rounded-full bg-[#056bfa]/70 shrink-0" />
+                <span className="text-slate-950 font-black tracking-tight">{item.title}</span>
+              </div>
+            </td>
+            <td className="p-5 align-middle whitespace-nowrap">
+              <span className="inline-flex items-center rounded-full bg-[#056bfa]/10 px-3 py-1 text-[13px] font-black text-[#056bfa]">
+                {savingsLabel}
+              </span>
+            </td>
+            <td className="p-5 align-middle whitespace-nowrap">
+              {item.code ? (
+                <span className="inline-flex items-center rounded-md border border-slate-200 bg-slate-100 px-2.5 py-1 font-mono text-[12px] font-extrabold text-slate-800">
+                  {item.code}
+                </span>
+              ) : (
+                <span className="text-slate-400 font-semibold">Auto</span>
+              )}
+            </td>
+            <td className="p-5 align-middle font-bold text-slate-700 whitespace-nowrap">{item.userType}</td>
+            <td className="p-5 align-middle font-semibold text-slate-600 max-w-[260px]">{conditionText}</td>
+            <td className="p-5 align-middle font-semibold text-slate-600 whitespace-nowrap">{item.validTill}</td>
+          </tr>
+        );
+      })}
     </tbody>
   </table>
 </div>
 
-          <div>
-            <div className="space-y-4 text-slate-700">
-              <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                Latest Factor75 Promo Code and Offers
-              </h3>
-
-              <div className="overflow-x-auto my-8">
-                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-sm overflow-hidden">
-                  <thead>
-                    <tr className="bg-[#056bfa] text-white">
-                      <th className="p-4 font-bold">Factor75 Offer</th>
-                      <th className="p-4 font-bold">Discount Details</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-gray-100 text-sm text-gray-700">
-                    <tr>
-                      <td className="p-4 font-semibold">First Box Discount</td>
-                      <td className="p-4">Get 50% off your first box with code CB50FG</td>
-                    </tr>
-                    <tr className="bg-gray-50/50">
-                      <td className="p-4 font-semibold">Free Daily Greens</td>
-                      <td className="p-4">Receive one free 3-pack of Daily Greens per box with an active subscription</td>
-                    </tr>
-                    <tr>
-                      <td className="p-4 font-semibold">Offer Validity</td>
-                      <td className="p-4">Free Daily Greens offer available through March 31, 2030, while supplies last</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <p>
-                Disclaimer: The free Daily Greens offer includes one 3-pack per box with an active subscription, while supplies last, until 03/31/2030. Check the applicable offer terms before placing your order.
-              </p>
-
-              <hr className="my-6 border-slate-200" />
-
-              <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                How to Use a Factor75 Promo Code
-              </h3>
-
-              <p>
-                Redeeming your Factor discount code is straightforward:
-              </p>
-
-              <ol className="list-decimal pl-6 space-y-2">
-                <li>Visit the Factor website and explore the available meal plans.</li>
-                <li>Choose a plan and select the meals you want in your box.</li>
-                <li>Continue to the checkout page.</li>
-                <li>Enter the promo code CB50FG in the designated offer or promo code field.</li>
-                <li>Check that the applicable discount has been applied before completing your order.</li>
-              </ol>
-
-              <p>
-                Make sure you review your order summary and subscription details before confirming the purchase.
-              </p>
-
-              <hr className="my-6 border-slate-200" />
-
-              <h3 className="text-xl font-black text-[#056bfa] mb-4">
-                Why Find Factor Promo Codes on CouponsBit?
-              </h3>
-
-              <p>
-                A meal subscription can make everyday food planning easier, but finding a suitable offer can make getting started more affordable. CouponsBit helps shoppers discover available Factor promo codes, discounts, and subscription offers in one place.
-              </p>
-
-              <p>
-                Before ordering, check CouponsBit for the latest Factor75 coupon code and review the offer conditions. Using a verified code such as CB50FG can help you save on your first box while accessing the free Daily Greens promotion, subject to its terms and availability.
-              </p>
-            </div>
-          </div>
-
-          <hr className="my-10 border-gray-200" />
-
-          {/* FAQs Section Header in H3 */}
-          <h3 className="text-2xl font-black text-black mt-16 mb-8">
-            Factor75 Promo Code FAQs
-          </h3>
-
-          {/* FAQ List */}
+        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
           <div className="space-y-4">
-            
-            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-              <h3 className="font-black text-black text-base">
-                1. What is the latest Factor75 promo code?
-              </h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                You can use CB50FG to get 50% off your first Factor box, along with the free Daily Greens offer subject to its conditions.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-              <h3 className="font-black text-black text-base">
-                2. How much can I save with Factor promo code CB50FG?
-              </h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                The code offers 50% off your first box. The exact savings depend on your selected plan and order total.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-              <h3 className="font-black text-black text-base">
-                3. Does the Factor offer include free Daily Greens?
-              </h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                Yes. The promotion includes one free 3-pack of Daily Greens per box with an active subscription, while supplies last, until March 31, 2030.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-              <h3 className="font-black text-black text-base">
-                4. Do I need an active subscription to receive free Daily Greens?
-              </h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                Yes. The stated offer requires an active Factor subscription. The free 3-pack is provided per eligible box while supplies last.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-              <h3 className="font-black text-black text-base">
-                5. What types of meals does Factor offer?
-              </h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                Factor offers different meal selections, including High Protein, Calorie Smart, Keto, Vegan + Veggie, and Chef&apos;s Choice options. Menu availability can change.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-              <h3 className="font-black text-black text-base">
-                6. Where can I find Factor discount codes?
-              </h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                You can check CouponsBit for available Factor promo codes, coupon offers, and subscription discounts. Review the terms of each offer before using a code.
-              </p>
-            </div>
-
+            <h3 className="text-xl font-black text-[#056bfa] mb-2">Factor Offer at a Glance</h3>
+            <p>
+              Factor, also known as Factor 75, offers freshly prepared meals that can be heated and enjoyed without spending time shopping, cooking or cleaning up. New customers can use Factor promo code CB50BFAST to get 50% off their first box plus free breakfast for 1 year.
+            </p>
+            <p>
+              While the introductory discount makes the first order more affordable, subsequent deliveries come at different prices, and shipping is charged separately. Here&apos;s a closer look at the offer, its conditions and what you can expect to pay before subscribing.
+            </p>
+            <p className="text-[#056bfa] font-black">
+              [Get 50% Off Factor With Code CB50BFAST]
+            </p>
           </div>
 
-          <hr className="my-10 border-gray-200" />
+          <div className="space-y-6 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-10">
+            <h3 className="text-xl font-black text-[#056bfa] mb-2">Factor Promo Code and Offer Details</h3>
+            <h4 className="text-base font-black text-black">Offer Details</h4>
 
-          <h3 className="text-xl font-black text-[#056bfa] mb-4">
-            Save on Your First Factor Box with CouponsBit
-          </h3>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse">
+                <thead>
+                  <tr className="border-b border-[#f0f0f0] text-black font-black text-sm">
+                    <th className="py-3 pr-4">Offer Details</th>
+                    <th className="py-3 pl-4">Information</th>
+                  </tr>
+                </thead>
+                <tbody className="text-gray-700 font-bold text-sm divide-y divide-[#f0f0f0]">
+                  <tr>
+                    <td className="py-3 pr-4">Promo Code</td>
+                    <td className="py-3 pl-4">CB50BFAST</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">First Box Discount</td>
+                    <td className="py-3 pl-4">50% OFF</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">Boxes 2 to 5</td>
+                    <td className="py-3 pl-4">20% OFF</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">Free Breakfast</td>
+                    <td className="py-3 pl-4">1 breakfast item per box for 1 year</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">Eligibility</td>
+                    <td className="py-3 pl-4">New Factor customers</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">Subscription</td>
+                    <td className="py-3 pl-4">Auto-renewing subscription</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">Exclusions</td>
+                    <td className="py-3 pl-4">Premium meals, upgrades, add-ons, taxes and shipping</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">Availability</td>
+                    <td className="py-3 pl-4">United States</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
 
-          <p>
-            Ready to make meal planning more convenient? Explore Factor&apos;s menu and use promo code CB50FG to get 50% off your first box plus free Daily Greens with an eligible active subscription. Check the latest Factor offers on CouponsBit before placing your order and make the most of the available savings.
-          </p>
+            <p className="text-gray-700 font-bold leading-relaxed">
+              The discount may vary depending on your selected meal plan and box size. Factor can modify or discontinue promotional offers, so check the final discount and order total at checkout.
+            </p>
+          </div>
 
+          <div className="space-y-4">
+            <h3 className="text-xl font-black text-[#056bfa] mb-2">How to Use the Factor Promo Code</h3>
+            <p>Follow these steps to redeem your Factor discount:</p>
+            <ol className="list-decimal pl-6 space-y-2 text-gray-600 font-bold">
+              <li>Click Get Deal on CouponsBit to visit the Factor website.</li>
+              <li>Enter your ZIP code to check delivery availability.</li>
+              <li>Select your meal preferences and the number of meals you want per week.</li>
+              <li>Create your account and enter your delivery details.</li>
+              <li>Find the promo code field and enter CB50BFAST.</li>
+              <li>Check whether the 50% first-box discount and free breakfast benefit have been applied.</li>
+              <li>Add your eligible breakfast item and review the shipping charges and renewal price before completing your purchase.</li>
+            </ol>
+            <p>
+              If either promotional benefit is missing, review the offer conditions before placing your order.
+            </p>
+          </div>
+
+          <div className="space-y-6 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-10">
+            <h3 className="text-xl font-black text-[#056bfa] mb-2">What Does Factor Cost After the First Box?</h3>
+            <p className="text-gray-700 font-bold leading-relaxed">
+              Factor has advertised meal prices starting at $13.50 per serving. With the introductory 50% discount, that comes down to $6.75 per serving for the first box.
+            </p>
+            <p className="text-gray-700 font-bold leading-relaxed">
+              To understand how the discount affects your spending, here&apos;s an example based on a 10-meal weekly box at that starting rate.
+            </p>
+
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse">
+                <thead>
+                  <tr className="border-b border-[#f0f0f0] text-black font-black text-sm">
+                    <th className="py-3 pr-4">Box</th>
+                    <th className="py-3 px-4">Applicable Discount</th>
+                    <th className="py-3 pl-4">Estimated Meal Cost</th>
+                  </tr>
+                </thead>
+                <tbody className="text-gray-700 font-bold text-sm divide-y divide-[#f0f0f0]">
+                  <tr>
+                    <td className="py-3 pr-4">Box 1</td>
+                    <td className="py-3 px-4">50% OFF</td>
+                    <td className="py-3 pl-4">$67.50</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">Box 2</td>
+                    <td className="py-3 px-4">20% OFF</td>
+                    <td className="py-3 pl-4">$108.00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">Box 3</td>
+                    <td className="py-3 px-4">20% OFF</td>
+                    <td className="py-3 pl-4">$108.00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">Box 4</td>
+                    <td className="py-3 px-4">20% OFF</td>
+                    <td className="py-3 pl-4">$108.00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">Box 5</td>
+                    <td className="py-3 px-4">20% OFF</td>
+                    <td className="py-3 pl-4">$108.00</td>
+                  </tr>
+                  <tr>
+                    <td className="py-3 pr-4">Box 6 onward</td>
+                    <td className="py-3 px-4">No discount from this offer</td>
+                    <td className="py-3 pl-4">$135.00</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p className="text-gray-700 font-bold leading-relaxed">
+              Illustrative estimates before shipping and taxes, based on the stated $13.50 starting price per serving.
+            </p>
+            <p className="text-gray-700 font-bold leading-relaxed">
+              Under this example, your first five boxes would cost $499.50 before shipping and taxes.
+            </p>
+            <p className="text-gray-700 font-bold leading-relaxed">
+              The price difference is worth considering. Your second box costs $40.50 more than your first, while the sixth box costs twice as much as the introductory box.
+            </p>
+            <p className="text-gray-700 font-bold leading-relaxed">
+              If you&apos;re subscribing primarily to take advantage of the introductory offer, consider the regular renewal price before committing to weekly deliveries. Your actual cost will depend on your selected plan, meal choices and delivery location.
+            </p>
+          </div>
+
+          <div className="space-y-4">
+            <h3 className="text-xl font-black text-[#056bfa] mb-2">CouponsBit Tips to Get the Most Out of Your Factor Discount</h3>
+            <p>
+              A promotional discount is most useful when you understand the costs beyond your first purchase. Here are a few ways to manage your Factor subscription:
+            </p>
+            <ul className="list-disc pl-6 space-y-2 text-gray-600 font-bold">
+              <li>Compare meal plans: Check different box sizes and their per-meal costs before choosing a subscription.</li>
+              <li>Watch premium meal charges: Some premium selections may carry additional costs that aren&apos;t covered by the promotional discount.</li>
+              <li>Review add-ons: Check your weekly box for additional items before the order cutoff.</li>
+              <li>Skip unnecessary deliveries: If you don&apos;t need a particular week&apos;s delivery, review the skipping deadline in your account.</li>
+              <li>Monitor renewal prices: Check the regular subscription cost before your introductory discounts expire.</li>
+            </ul>
+          </div>
+
+          <div className="space-y-4">
+            <h3 className="text-xl font-black text-[#056bfa] mb-2">Claim Your Factor Promo Code on CouponsBit</h3>
+            <p>
+              Factor can be a convenient option if you want ready-to-eat meals and less time spent preparing food. With 50% off your first box and free breakfast for one year, code CB50BFAST offers an opportunity to try the service at a lower introductory cost.
+            </p>
+            <p>
+              Before subscribing, compare the first-box price with subsequent delivery charges and check the promotional conditions.
+            </p>
+            <p className="text-[#056bfa] font-black">
+              [Claim 50% Off Factor on CouponsBit – Use Code CB50BFAST]
+            </p>
+          </div>
+
+          {!isReadMore && (
+            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
+          )}
+        </div>
+
+        <button
+          onClick={() => setIsReadMore(!isReadMore)}
+          className="mt-10 flex items-center gap-2 text-[#056bfa] font-black text-xs uppercase tracking-widest hover:underline"
+        >
+          {isReadMore ? "Read Less" : "Read More"}{" "}
+          <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
+        </button>
+
+        {/* FAQ */}
+        <div className="faq-section mt-20 space-y-4">
+          <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions About Factor Promo Code</h3>
+          {[
+            {
+              q: "1. What is the Factor 75 promo code?",
+              a: "The Factor promo code CB50BFAST offers new customers 50% off their first box along with one free breakfast item per box for one year, subject to the promotional terms.",
+            },
+            {
+              q: "2. Is the entire first Factor box 50% off?",
+              a: "The 50% discount applies to eligible meal costs. Shipping, taxes, premium meals, upgrades and additional purchases may be charged separately.",
+            },
+            {
+              q: "3. Can existing Factor customers use this promo code?",
+              a: "No. The CB50BFAST offer is intended for new Factor customers. Existing subscribers can check their accounts for other available promotions.",
+            },
+            {
+              q: "4. Can I cancel my Factor subscription after the first box?",
+              a: "Yes. You can skip deliveries or cancel your subscription, provided you follow the applicable order cutoff. Make sure to cancel before the next delivery is processed to avoid additional charges. Cancelling also ends the free breakfast benefit.",
+            },
+            {
+              q: "5. Why is my Factor promo code not working?",
+              a: "Check that you've entered CB50BFAST correctly and that you're eligible as a new customer. Also, verify that you've selected an eligible subscription plan. If the discount still doesn't appear, the promotion may have changed or expired.",
+            },
+          ].map((faq, i) => (
+            <div key={i} className="bg-white rounded-[32px] overflow-hidden border border-[#f0f0f0] shadow-sm transition-all duration-300">
+              <button
+                onClick={() => setOpenFaq(openFaq === i ? null : i)}
+                className="w-full px-8 py-6 flex items-center justify-between text-left hover:bg-[#fcfcfc] transition-colors"
+              >
+                <span className="text-black font-black text-base">{faq.q}</span>
+                <span className={cn("inline-flex items-center justify-center bg-[#f0f0f0] p-2 rounded-xl transition-all", openFaq === i && "rotate-180")} style={openFaq === i ? { backgroundColor: BRAND } : {}}>
+                  <ChevronDown className={cn("w-4 h-4 text-gray-500", openFaq === i && "text-white")} />
+                </span>
+              </button>
+              <div className={cn("grid transition-all duration-300 px-8 bg-white", openFaq === i ? "grid-rows-[1fr] pb-8 opacity-100" : "grid-rows-[0fr] opacity-0 pb-0")}>
+                <div className="overflow-hidden">
+                  <p className="text-gray-500 font-bold text-sm leading-relaxed pt-2 border-t border-[#f0f0f0]">{faq.a}</p>
+                </div>
+              </div>
+            </div>
+          ))}
         </div>
       </div>
 
-      {/* Sidebar Column */}
+      {/* Right Sidebar */}
       <div className="space-y-10">
-        <div className="bg-[#E8F6F9] rounded-[40px] p-10 border border-[#056bfa]/5">
-          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">
-            Popular Factor75 Searches
-          </h3>
+        <div className="bg-red-50 rounded-[40px] p-10 border border-[#056bfa]/10">
+          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">Popular Factor Searches</h3>
           <div className="flex flex-wrap gap-2.5">
-            {["Factor75 Coupons", "CB50FG Code", "Meal Delivery Deals", "Free Daily Greens", "High Protein Meals", "Keto Meal Plans", "CouponsBit Home"].map(tag => (
-              <span
-                key={tag}
-                className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#056bfa] uppercase tracking-widest shadow-sm border border-white"
-              >
-                {tag}
-              </span>
+            {["Factor Promo Code CB50BFAST", "Factor 75 Meals", "50% Off First Box", "Free Breakfast", "Meal Delivery", "Keto Meals", "High Protein Meals", "Skip Delivery"].map(tag => (
+              <span key={tag} className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#056bfa] uppercase tracking-widest shadow-sm border border-white">{tag}</span>
+            ))}
+          </div>
+        </div>
+
+        <div className="bg-white rounded-[40px] p-10 border-2 border-[#f0f0f0] shadow-sm">
+          <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">Today's Top Factor Deals</h3>
+          <div className="space-y-6">
+            {FACTOR75_COUPONS.slice(0, 5).map((coupon, i) => (
+              <div key={i} className="flex items-center gap-4 group cursor-pointer">
+                <div className="w-12 h-12 bg-red-50 rounded-2xl flex items-center justify-center text-[#056bfa] font-black text-xl italic shadow-inner">F</div>
+                <div className="flex-1 min-w-0">
+                  <p className="text-black font-black text-[11px] uppercase tracking-widest leading-none group-hover:text-[#056bfa] transition-colors">{coupon.topLabel} {coupon.mainValue}</p>
+                  <p className="text-gray-600 font-medium text-[12px] truncate leading-none mt-0.5 normal-case">{coupon.title}</p>
+                </div>
+                <button
+                  onClick={() => handleCopy(coupon)}
+                  aria-label={`Get Factor deal: ${coupon.topLabel} ${coupon.mainValue}`}
+                  className="bg-red-50 text-[#056bfa] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90"
+                >
+                  Get Deal
+                </button>
+              </div>
             ))}
           </div>
         </div>

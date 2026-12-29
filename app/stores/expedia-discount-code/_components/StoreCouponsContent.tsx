@@ -172,32 +172,9 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                 <p className="text-gray-500 font-bold text-sm md:text-base max-w-3xl leading-relaxed mb-6">
                   Looking for the latest Expedia USA discount code? Save up to 40% on hotels, flights, vacation packages, and car rentals with verified Expedia travel deals. You can also enjoy up to $464 off select hotel stays in top destinations worldwide. Whether you're planning a family vacation, business trip, romantic getaway, or weekend escape, Expedia USA makes it easy to compare prices, earn travel rewards, and book your entire trip while saving more with exclusive offers throughout Dec 2026.
                 </p>
-
-                {/* Badges / Micro-stats */}
-                <div className="flex flex-wrap items-center justify-center md:justify-start gap-6 text-xs font-black text-gray-500 uppercase tracking-widest border-t border-[#f0f0f0] pt-6">
-                  <div className="flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                    <span className="text-black">{EXPEDIA_COUPONS.length} Offers Available</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Clock className="w-3.5 h-3.5 text-gray-400" />
-                    <span>Updated December 2026</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <Users className="w-3.5 h-3.5 text-gray-400" />
-                    <span>3.4k Used Today</span>
-                  </div>
-                  <button
-                    onClick={() => setIsFavorite(!isFavorite)}
-                    className={cn(
-                      "flex items-center gap-1.5 transition-colors cursor-pointer ml-auto md:ml-0",
-                      isFavorite ? "text-red-500 font-black" : "hover:text-black"
-                    )}
-                  >
-                    <Heart className={cn("w-3.5 h-3.5", isFavorite && "fill-current")} />
-                    <span>{isFavorite ? "Favorited" : "Save Store"}</span>
-                  </button>
-                </div>
+                <a href="https://www.dpbolvw.net/click-100938140-13852770?sid=1015" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: "#056bfa" }}>
+                  Visit Store <ExternalLink className="w-3.5 h-3.5" />
+                </a>
               </div>
             </div>
           </div>
