@@ -51,7 +51,6 @@ const STORE_URL = "https://www.amazon.com/s?k=old+navy&crid=39LCYWK3VKIGB&sprefi
 export default function OldNavyCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -585,7 +584,7 @@ export default function OldNavyCouponsContent() {
   </div>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <p>
             Old Navy is a well-known American <Link href="/stores/fashion-nova-discount-code">fashion retailer</Link> offering affordable clothing, accessories, footwear, and everyday essentials for women, men, kids, toddlers, and babies. Its assortment covers everything from jeans, T-shirts, dresses, and activewear to workwear, swimwear, outerwear, pajamas, shoes, and accessories. The brand is particularly popular with shoppers who want versatile styles for everyday life without having to spend a fortune on their wardrobe.
           </p>
@@ -596,7 +595,7 @@ export default function OldNavyCouponsContent() {
             Whether you are updating your wardrobe with new denim, preparing the kids for a new school year, shopping for seasonal clothing, or simply looking for everyday basics, checking the latest Old Navy offers can help you make your shopping budget go further.
           </p>
 
-          <div className={cn("text-gray-600 space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+          <div className="text-gray-600 space-y-6 relative">
   <div className="space-y-4">
     <h3 className="text-xl font-black text-[#056bfa]">Ways to Save When Shopping at Old Navy</h3>
     <p>
@@ -747,9 +746,6 @@ export default function OldNavyCouponsContent() {
     </p>
   </div>
 
-  {!isReadMore && (
-    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-white to-transparent pointer-events-none" />
-  )}
 </div>
 
           <div className="space-y-8 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-12">
@@ -804,14 +800,8 @@ export default function OldNavyCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button onClick={() => setIsReadMore(!isReadMore)} className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline">
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQ */}
         <div className="faq-section mt-20 space-y-4">

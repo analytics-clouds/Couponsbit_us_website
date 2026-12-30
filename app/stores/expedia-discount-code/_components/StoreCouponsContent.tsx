@@ -42,7 +42,6 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [filterType, setFilterType] = useState<"all" | "codes" | "deals">("all");
   const [sortOrder, setSortOrder] = useState<"featured" | "discount">("featured");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [isFavorite, setIsFavorite] = useState(false);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
@@ -589,7 +588,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
   </table>
 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <h3 className="text-xl font-black text-[#056BFA] mb-4">Save More on Every Journey with Expedia Coupon Codes</h3>
                   <p>
                     Whether you're planning a relaxing vacation, a business trip, a weekend getaway, or an international adventure, Expedia makes travel planning simple by bringing flights, <Link href="/stores/agoda-discount-code">hotels</Link>, <Link href="/stores/booking-promo-code" className="text-[#056bfa] hover:underline">vacation packages</Link>, car rentals, cruises, and activities together in one place. Before you book, visit Couponsbit to find the latest <strong>Expedia coupon codes, Expedia promo codes, and exclusive travel deals</strong> that can help you save on your next trip.
@@ -662,17 +661,8 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                     <p>Browse the latest Expedia coupon codes, promo codes, and exclusive travel deals on Couponsbit today and make every journey more affordable.</p>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#056BFA] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* FAQs Accordion */}
                 <div className="faq-section mt-20 space-y-4">

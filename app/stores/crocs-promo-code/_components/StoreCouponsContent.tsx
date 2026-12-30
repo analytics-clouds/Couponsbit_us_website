@@ -64,7 +64,6 @@ const STORE_URL = "https://www.amazon.com/s?k=crocs&rh=p_123%3A234857&dc=&ds=v1%
 export default function CrocsCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -373,7 +372,7 @@ export default function CrocsCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Some <Link href="/stores/nike-discount-code">shoes</Link> are made for a particular occasion. Crocs are made for pretty much everything. Whether you're heading out for a quick coffee, spending the day on your feet, packing for vacation, or looking for something comfortable to wear around the house, Crocs have become a go-to choice for shoppers who value comfort without giving up personality.
                   </p>
@@ -624,18 +623,8 @@ export default function CrocsCouponsContent() {
                     </div>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* Accordion FAQ Section */}
                 <div className="faq-section mt-20 space-y-4">

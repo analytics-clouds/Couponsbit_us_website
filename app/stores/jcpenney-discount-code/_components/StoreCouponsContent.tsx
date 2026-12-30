@@ -50,7 +50,6 @@ const STORE_URL = "https://www.jcpenney.com/";
 export default function JcpenneyCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -666,7 +665,7 @@ export default function JcpenneyCouponsContent() {
 </div>
 
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <p>
             JCPenney is a long-established American <Link href="/stores/macys-promo-code">department store</Link> offering fashion, beauty, home essentials, jewelry, accessories, and everyday products for the whole family. From women's and men's clothing to kids' apparel, footwear, bedding, furniture, appliances, beauty products, and seasonal merchandise, JCPenney gives shoppers plenty of options for refreshing their wardrobe or home.
           </p>
@@ -677,7 +676,7 @@ export default function JcpenneyCouponsContent() {
             JCPenney also runs different types of promotions throughout the year, from seasonal sales and clearance events to holiday campaigns, beauty offers, back-to-school promotions, and special shopping events. Because offers can change frequently, checking the latest savings before purchasing can help you make a better shopping decision.
           </p>
 
-          <div className={cn("text-gray-600 space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+          <div className="text-gray-600 space-y-6 relative">
   <div className="space-y-4">
     <h3 className="text-xl font-black text-[#056bfa]">Find a JCPenney Coupon Code</h3>
     <p>
@@ -921,9 +920,6 @@ export default function JcpenneyCouponsContent() {
     </div>
   </div>
 
-  {!isReadMore && (
-    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-white to-transparent pointer-events-none" />
-  )}
 </div>
 
           <div className="space-y-8 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-12">
@@ -987,14 +983,8 @@ export default function JcpenneyCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button onClick={() => setIsReadMore(!isReadMore)} className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline">
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQ */}
         <div className="faq-section mt-20 space-y-4">

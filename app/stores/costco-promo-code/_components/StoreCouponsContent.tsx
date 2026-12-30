@@ -64,7 +64,6 @@ const STORE_URL = "https://www.costco.com";
 export default function CostcoContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -388,12 +387,7 @@ export default function CostcoContent() {
                   Costco Promo Code, Coupon Code & Discount Offers
                 </h2>
 
-                <div
-                  className={cn(
-                    "text-gray-500 font-bold leading-relaxed space-y-6 relative",
-                    !isReadMore && "max-h-[500px] overflow-hidden"
-                  )}
-                >
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Costco is the kind of retailer where one shopping trip can cover groceries, household essentials, <Link href="/stores/amazon-discount-code" className="text-[#056bfa] hover:underline">electronics</Link>, clothing, <Link href="/stores/wayfair-discount-code">furniture</Link>, beauty products, and even your next vacation. With its warehouse model and extensive online selection, Costco gives members access to a wide range of products and services under one membership.
                   </p>
@@ -933,23 +927,8 @@ export default function CostcoContent() {
                     </div>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown
-                    className={cn(
-                      "w-4 h-4 transition-transform duration-300",
-                      isReadMore && "rotate-180"
-                    )}
-                  />
-                </button>
 
                 {/* Accordion FAQ Section */}
                 <div className="mt-20 space-y-4">

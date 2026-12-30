@@ -58,7 +58,6 @@ const STORE_URL = "https://jdsportsindonesia.pxf.io/c/4303217/2317816/29551?subI
 export default function JDSportsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -376,12 +375,7 @@ export default function JDSportsContent() {
                   </table>
                 </div>
 
-                <div
-                  className={cn(
-                    "text-gray-500 font-bold leading-relaxed space-y-6 relative",
-                    !isReadMore && "max-h-[500px] overflow-hidden"
-                  )}
-                >
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Looking for a JD Sports discount code to save on your next pair of sneakers, sportswear, or activewear? CouponsBit helps shoppers find the latest JD Sports discount codes, promo codes, coupons, and deals before placing an order. Whether you're refreshing your <Link href="/stores/old-navy-promo-code" className="text-[#056bfa] hover:underline">everyday wardrobe</Link>, picking up new trainers, or looking for sportswear from popular brands, checking for a deal before checkout can help you shop for less.
                   </p>
@@ -576,23 +570,8 @@ export default function JDSportsContent() {
                     </div>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown
-                    className={cn(
-                      "w-4 h-4 transition-transform duration-300",
-                      isReadMore && "rotate-180"
-                    )}
-                  />
-                </button>
 
                 {/* Accordion FAQ Section */}
                 <div className="mt-20 space-y-4">

@@ -65,7 +65,6 @@ const STORE_URL = "https://www.instacart.com";
 export default function InstacartCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -476,7 +475,7 @@ export default function InstacartCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Grocery shopping is one of those weekly tasks that has to get done, but that doesn't mean you always have to spend more than necessary. Instacart makes it possible to shop for <Link href="/stores/kroger-discount-code">groceries</Link> and everyday essentials from participating retailers through one online platform, giving customers a convenient way to order what they need for delivery or pickup.
                   </p>
@@ -637,14 +636,8 @@ export default function InstacartCouponsContent() {
                     </p>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button onClick={() => setIsReadMore(!isReadMore)} className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline">
-                  {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* FAQ */}
                 <div className="faq-section mt-20 space-y-4">

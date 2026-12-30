@@ -156,7 +156,6 @@ export default function OpenartCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCoupon, setExpandedCoupon] = useState<string | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [revealedCodes, setRevealedCodes] = useState<Set<string>>(new Set());
   const [open, setOpen] = useState(false);
@@ -647,7 +646,7 @@ export default function OpenartCouponsContent() {
   </table>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <h3 className="text-xl font-black text-[#056bfa] mb-4">Save More on AI Creativity with OpenArt AI Coupon Codes</h3>
           <p>
             Creating stunning AI-generated artwork has become easier than ever thanks to advanced AI image generation platforms. If you're looking to unlock premium features while keeping costs under control, the latest <strong>OpenArt AI coupon codes</strong> and promo offers on CouponsBit can help you save on your subscription.
@@ -740,17 +739,8 @@ export default function OpenartCouponsContent() {
             <p>Browse the latest OpenArt AI coupon codes, promo offers, and AI software deals on CouponsBit today and unlock more value from your next subscription.</p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button 
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-        >
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQs Accordion */}
         <div className="faq-section mt-20 space-y-4">

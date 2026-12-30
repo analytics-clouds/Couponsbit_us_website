@@ -191,7 +191,6 @@ export default function DeerValleyCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCoupon, setExpandedCoupon] = useState<string | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [revealedCodes, setRevealedCodes] = useState<Set<string>>(new Set());
   const [open, setOpen] = useState(false);
@@ -708,7 +707,7 @@ export default function DeerValleyCouponsContent() {
   </table>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <h3 className="text-xl font-black text-[#056bfa] mb-4">Upgrade Your Home for Less with Deer Valley Bath Coupon Codes</h3>
           <p>
             A well-designed bathroom combines comfort, functionality, and style. Whether you're remodeling your entire space or simply replacing a few fixtures, choosing high-quality products can make a lasting difference. With the latest <strong>Deer Valley Bath coupon codes</strong>, Couponsbit helps homeowners discover savings on premium <Link href="/stores/home-depot-discount-code">bathroom and kitchen fixtures</Link> without exceeding their renovation budget.
@@ -789,17 +788,8 @@ export default function DeerValleyCouponsContent() {
             <p>Browse the latest Deer Valley Bath coupon codes, promo offers, and bathroom fixture deals on Couponsbit today and enjoy smarter savings on your next home improvement project.</p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button 
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-        >
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQs Accordion */}
         <div className="faq-section mt-20 space-y-4">

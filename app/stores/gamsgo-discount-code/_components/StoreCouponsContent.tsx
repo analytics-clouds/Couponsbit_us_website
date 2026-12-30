@@ -86,7 +86,6 @@ export default function GamsGoCouponsContent() {
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [filterType, setFilterType] = useState<"all" | "codes" | "deals">("all");
   const [sortOrder, setSortOrder] = useState<"featured" | "discount">("featured");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [isFavorite, setIsFavorite] = useState(false);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
@@ -866,12 +865,7 @@ export default function GamsGoCouponsContent() {
                 </div>
 
                 {/* Expandable Content Area */}
-                <div
-                  className={cn(
-                    "text-gray-500 font-bold leading-relaxed space-y-6 relative transition-all",
-                    !isReadMore && "max-h-[500px] overflow-hidden"
-                  )}
-                >
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative transition-all">
                   <div className="space-y-4">
                     <p>
                       Looking for cheaper ways to access digital subscriptions, gaming products, gift cards, or online services? Before completing your next purchase, checking for a GamsGo promo code can help you find an additional way to save.
@@ -931,12 +925,7 @@ export default function GamsGoCouponsContent() {
                     </p>
                   </div>
 
-                  <div
-                    className={cn(
-                      "text-gray-600 space-y-8 relative",
-                      !isReadMore && "max-h-[500px] overflow-hidden"
-                    )}
-                  >
+                  <div className="text-gray-600 space-y-8 relative">
                     {/* Header & Overview */}
                     <div className="space-y-4">
                       <h2 className="text-2xl font-black text-[#056bfa]">
@@ -1327,9 +1316,6 @@ export default function GamsGoCouponsContent() {
                       </div>
                     </div>
 
-                    {!isReadMore && (
-                      <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-white to-transparent pointer-events-none" />
-                    )}
                   </div>
 
                   <div className="space-y-4">
@@ -1464,23 +1450,8 @@ export default function GamsGoCouponsContent() {
                     </ul>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}{" "}
-                  <ChevronDown
-                    className={cn(
-                      "w-4 h-4 transition-transform",
-                      isReadMore && "rotate-180"
-                    )}
-                  />
-                </button>
 
                 {/* Accordion FAQs */}
                 <div className="faq-section mt-20 space-y-4">

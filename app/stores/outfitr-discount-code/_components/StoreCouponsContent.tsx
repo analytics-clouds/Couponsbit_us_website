@@ -77,7 +77,6 @@ export default function OutfitrCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCoupon, setExpandedCoupon] = useState<string | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [revealedCodes, setRevealedCodes] = useState<Set<string>>(new Set());
   const [open, setOpen] = useState(false);
@@ -602,7 +601,7 @@ export default function OutfitrCouponsContent() {
   </table>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <h3 className="text-xl font-black text-[#056bfa] mb-4">Gear Up for Less with OutfitR Coupon Codes</h3>
           <p>
             The right outdoor gear can make every adventure safer, easier, and more enjoyable. Whether you're heading into the mountains, planning a camping trip, exploring new trails, or preparing for your next road trip, having reliable equipment is essential. With the latest <strong>OutfitR coupon codes</strong>, Couponsbit helps outdoor enthusiasts discover savings on premium adventure gear and camping essentials.
@@ -682,17 +681,8 @@ export default function OutfitrCouponsContent() {
             <p>Browse the latest OutfitR coupon codes, promo offers, and outdoor gear deals on Couponsbit today and save on the equipment you need for your next adventure.</p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button 
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-        >
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQs Accordion */}
         <div className="faq-section mt-20 space-y-4">

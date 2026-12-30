@@ -58,7 +58,6 @@ export default function SnapfishCouponsContent() {
   const [activeSlide, setActiveSlide] = useState(0);
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -514,7 +513,7 @@ export default function SnapfishCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Turn your favourite memories into personalised keepsakes with a Snapfish promo code. Whether you want to create a photo book, print pictures from a recent trip, design greeting cards, or surprise someone with a custom photo gift, Snapfish makes it easy to add a personal touch to everyday moments and special occasions.
                   </p>
@@ -611,18 +610,8 @@ export default function SnapfishCouponsContent() {
                     Compare the offers, check their terms, and apply a valid code at checkout to make your next personalised photo project even more rewarding.
                   </p>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* Accordion FAQ Section */}
                 <div className="faq-section mt-20 space-y-4">

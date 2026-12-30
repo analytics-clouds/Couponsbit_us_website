@@ -50,7 +50,6 @@ const STORE_URL = "https://itchotels.pxf.io/c/4303217/3739377/47033?subId1=1015"
 export default function ItcHotelsCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
   const [showModal, setShowModal] = useState(false);
@@ -453,12 +452,7 @@ export default function ItcHotelsCouponsContent() {
         </div>
 
         {/* Collapsible Content Area */}
-        <div
-          className={cn(
-            "relative transition-all duration-500 ease-in-out text-gray-600 font-medium space-y-8",
-            !isReadMore && "max-h-[600px] overflow-hidden"
-          )}
-        >
+        <div className="relative transition-all duration-500 ease-in-out text-gray-600 font-medium space-y-8">
           {/* Why Choose ITC Hotels? */}
           <div className="bg-white p-8 rounded-[32px] border border-gray-100 shadow-sm space-y-4">
             <h3 className="text-xl font-black text-black">Why Choose ITC Hotels?</h3>
@@ -787,24 +781,9 @@ export default function ItcHotelsCouponsContent() {
           </div>
 
           {/* Gradient Overlay when Collapsed */}
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-48 bg-gradient-to-t from-[#f5f5f5] via-[#f5f5f5]/80 to-transparent pointer-events-none" />
-          )}
         </div>
 
         {/* Read More / Read Less Button */}
-        <button
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-8 flex items-center gap-2 text-[#056bfa] font-black text-xs uppercase tracking-widest hover:underline focus:outline-none"
-        >
-          <span>{isReadMore ? "Read Less" : "Read Full Stay Guide"}</span>
-          <ChevronDown
-            className={cn(
-              "w-4 h-4 transition-transform duration-300",
-              isReadMore && "rotate-180"
-            )}
-          />
-        </button>
 
         {/* FAQ Accordion Section */}
         <div className="faq-section mt-20 space-y-4">

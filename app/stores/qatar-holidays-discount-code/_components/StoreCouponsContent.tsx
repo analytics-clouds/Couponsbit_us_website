@@ -41,7 +41,6 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [filterType, setFilterType] = useState<"all" | "codes" | "deals">("all");
   const [sortOrder, setSortOrder] = useState<"featured" | "discount">("featured");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [isFavorite, setIsFavorite] = useState(false);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
@@ -549,7 +548,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <h3 className="text-xl font-black text-[#056BFA] mb-4">Save More on Your Dream Vacation with Qatar Airways Holidays Promo Codes</h3>
                   <p>
                     Planning a relaxing beach escape, a luxury <Link href="/stores/klook-discount-code" className="text-[#056bfa] hover:underline">city break</Link>, or an unforgettable family vacation? Qatar Airways Holidays makes it easy to book complete travel packages that combine flights, hotels, and curated experiences in one convenient place. Before confirming your reservation, visit Couponsbit to discover the latest <strong>Qatar Airways Holidays promo codes, Qatar Airways Holidays coupon codes, and exclusive vacation deals</strong> that can help you save on your next getaway.
@@ -622,17 +621,8 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                     <p>Browse the latest Qatar Airways Holidays promo codes, coupon codes, and exclusive vacation deals on Couponsbit today and enjoy greater value on your next unforgettable journey.</p>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#056BFA] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* FAQs Accordion */}
                 <div className="faq-section mt-20 space-y-4">

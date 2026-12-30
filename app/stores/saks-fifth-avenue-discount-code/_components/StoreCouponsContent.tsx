@@ -34,7 +34,6 @@ const STORE_URL = "https://www.saksfifthavenue.com";
 export default function SaksFifthAvenueCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [open, setOpen] = useState(false);
 
@@ -424,7 +423,7 @@ export default function SaksFifthAvenueCouponsContent() {
   </table>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <p>
             Looking for a Saks Fifth Avenue promo code before shopping for your favourite designer brands? From luxury handbags and statement shoes to designer clothing, fine jewellery, and beauty products, Saks Fifth Avenue brings together premium fashion from established and emerging designers. Checking available promo codes and sale offers before checkout can help you find better value on your next luxury purchase.
           </p>
@@ -497,18 +496,8 @@ export default function SaksFifthAvenueCouponsContent() {
             Compare the available promotions, review product exclusions, and apply an eligible code at checkout. A little research before shopping can help you get more value from your favourite designer finds.
           </p>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-        >
-          {isReadMore ? "Read Less" : "Read More"}
-          <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* Accordion FAQ Section */}
         <div className="faq-section mt-20 space-y-4">

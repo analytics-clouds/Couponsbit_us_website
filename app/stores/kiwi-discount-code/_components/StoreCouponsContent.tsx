@@ -133,7 +133,6 @@ export default function KiwiCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCoupon, setExpandedCoupon] = useState<string | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [revealedCodes, setRevealedCodes] = useState<Set<string>>(new Set());
   const [open, setOpen] = useState(false);
@@ -631,7 +630,7 @@ export default function KiwiCouponsContent() {
           </table>
         </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <h3 className="text-xl font-black text-[#056bfa] mb-4">Fly Smarter for Less with Kiwi.com Promo Codes</h3>
           <p>
             Planning a trip doesn't have to mean paying premium prices. Whether you're booking a weekend getaway, a business trip, or a multi-country adventure, finding the right <Link href="/stores/cheapflights-discount-code">flight</Link> at the right price can make all the difference. With the latest <strong>Kiwi.com promo codes, Kiwi.com coupon codes, and travel deals</strong> available on Couponsbit, you can save more on flights while enjoying a seamless booking experience.
@@ -706,17 +705,8 @@ export default function KiwiCouponsContent() {
             <p>Browse the latest Kiwi.com promo codes, coupon codes, and flight deals on Couponsbit today and make your next journey even more affordable.</p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button 
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#056bfa] font-black text-xs uppercase tracking-widest hover:underline"
-        >
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQs Accordion */}
         <div className="faq-section mt-20 space-y-4">

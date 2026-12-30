@@ -50,7 +50,6 @@ const STORE_URL = "https://www.bk.com/";
 export default function BurgerKingCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -647,7 +646,7 @@ export default function BurgerKingCouponsContent() {
   </div>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <p>
             Burger King is one of the most recognized fast-food brands in the United States, known for flame-grilled burgers, chicken sandwiches, fries, breakfast favorites, beverages, and a variety of value-focused meal options. Whether you are picking up a quick lunch, ordering dinner for the family, grabbing breakfast on the go, or looking for a satisfying meal without stretching your budget, Burger King offers a wide range of choices.
           </p>
@@ -658,7 +657,7 @@ export default function BurgerKingCouponsContent() {
             Burger King also frequently uses app-based and digital promotions, limited-time menu campaigns, seasonal offers, and loyalty-related benefits. This means the best saving opportunity may not always be a traditional coupon code. Checking the available offers before ordering can help you find a promotion that fits your meal.
           </p>
 
-          <div className={cn("text-gray-600 space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+          <div className="text-gray-600 space-y-6 relative">
   <div className="space-y-4">
     <h3 className="text-xl font-black text-[#056bfa]">Find a Burger King Promo Code</h3>
     <p>
@@ -821,9 +820,6 @@ export default function BurgerKingCouponsContent() {
     </div>
   </div>
 
-  {!isReadMore && (
-    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-white to-transparent pointer-events-none" />
-  )}
 </div>
 
           <div className="space-y-8 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-12">
@@ -884,14 +880,8 @@ export default function BurgerKingCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button onClick={() => setIsReadMore(!isReadMore)} className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline">
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQ */}
         <div className="faq-section mt-20 space-y-4">

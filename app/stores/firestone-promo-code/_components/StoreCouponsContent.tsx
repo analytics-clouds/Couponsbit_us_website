@@ -50,7 +50,6 @@ const BRAND = "#056bfa";
 export default function FirestoneCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -136,10 +135,9 @@ export default function FirestoneCouponsContent() {
 
               {/* Right: Banner */}
               <div className="hidden md:block flex-1">
-                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg bg-gradient-to-br from-[#c8102e] to-[#8b0000] flex items-center justify-center">
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="flex flex-col items-center justify-center w-full h-full gap-4">
-                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797415764/firestone-logo.webp" alt="Firestone Promo Code" width={180} height={90} className="object-contain max-h-[100px]" fetchPriority="high" />
-                    <span className="text-white font-black text-lg tracking-widest uppercase">Book a Service</span>
+                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
+                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1798630438/firestone-promo-code.webp" alt="Firestone Promo Code" width={600} height={250} className="w-full h-full object-cover" fetchPriority="high" />
                   </a>
                 </div>
               </div>
@@ -351,12 +349,7 @@ export default function FirestoneCouponsContent() {
           Firestone Promo Codes, Tire Deals &amp; Auto Care Discounts
         </h2>
 
-        <div
-          className={cn(
-            "text-gray-600 font-semibold leading-relaxed space-y-8 relative transition-all duration-300",
-            !isReadMore && "max-h-[540px] overflow-hidden"
-          )}
-        >
+        <div className="text-gray-600 font-semibold leading-relaxed space-y-8 relative transition-all duration-300">
           <p>
             Looking for reliable tires, professional vehicle maintenance, or affordable automotive services? Firestone offers a wide range of tire options and auto care solutions to help keep your vehicle ready for the road. Whether you need new Firestone tires, a routine oil change, or professional vehicle maintenance, you can explore different products and services through Firestone Complete Auto Care. Before booking a service or shopping for your next set of tires, visit CouponsBit to find available Firestone promo codes, tire deals, and discount offers that can help you save on eligible purchases.
           </p>
@@ -556,24 +549,8 @@ export default function FirestoneCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-36 bg-gradient-to-t from-[#f5f5f5] via-[#f5f5f5]/80 to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button
-          type="button"
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-8 flex items-center gap-2 text-[#056bfa] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-        >
-          {isReadMore ? "Read Less" : "Read More"}
-          <ChevronDown
-            className={cn(
-              "w-4 h-4 transition-transform duration-200",
-              isReadMore && "rotate-180"
-            )}
-          />
-        </button>
 
         {/* FAQ Section */}
         <div className="faq-section mt-20 space-y-4">

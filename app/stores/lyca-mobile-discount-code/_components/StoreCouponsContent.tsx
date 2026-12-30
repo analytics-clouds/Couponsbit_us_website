@@ -66,7 +66,6 @@ export default function LycaCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [showModal, setShowModal] = useState(false);
   const [activeModalCoupon, setActiveModalCoupon] = useState<Coupon | null>(null);
@@ -502,7 +501,7 @@ export default function LycaCouponsContent() {
   </table>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <p>
             Looking for the latest <strong>Lyca Mobile coupon codes, promo codes, and prepaid wireless deals</strong>? You've come to the right place. At Couponsbit, we help customers save on prepaid phone plans, international calling packages, mobile data plans, and SIM card deals with verified Lyca Mobile discounts and exclusive offers.
           </p>
@@ -583,17 +582,8 @@ export default function LycaCouponsContent() {
             <p>Before activating your next plan, visit Couponsbit to explore the latest Lyca Mobile coupon codes, promo codes, and prepaid wireless deals. With verified discounts and regularly updated offers, Couponsbit helps you enjoy reliable mobile service while spending less.</p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button 
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#056bfa] font-black text-[11px] uppercase tracking-widest hover:underline"
-        >
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQs Accordion */}
         <div className="faq-section mt-20 space-y-4">

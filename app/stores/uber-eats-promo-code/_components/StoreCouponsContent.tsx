@@ -52,7 +52,6 @@ const STORE_URL = "https://www.ubereats.com/";
 export default function UberEatsCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
   const [showModal, setShowModal] = useState(false);
@@ -407,12 +406,7 @@ export default function UberEatsCouponsContent() {
         </div>
 
         {/* Expandable Text Content */}
-        <div
-          className={cn(
-            "text-gray-500 font-bold leading-relaxed space-y-6 relative",
-            !isReadMore && "max-h-[500px] overflow-hidden"
-          )}
-        >
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <p>
             Looking for the latest <strong>Uber Eats</strong> coupon code, Uber Eats promo code, or Uber Eats discount code? <strong>CouponsBit</strong> helps you discover current Uber Eats offers, restaurant deals, delivery promotions, and other ways to save on food, groceries, and everyday essentials.
           </p>
@@ -635,24 +629,9 @@ export default function UberEatsCouponsContent() {
           </div>
 
           {/* Gradient Mask when collapsed */}
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
         {/* Read More / Read Less Toggle Button */}
-        <button
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-        >
-          {isReadMore ? "Read Less" : "Read More"}
-          <ChevronDown
-            className={cn(
-              "w-4 h-4 transition-transform",
-              isReadMore && "rotate-180"
-            )}
-          />
-        </button>
 
         {/* FAQ Accordion Section */}
         <div className="faq-section mt-20 space-y-4">

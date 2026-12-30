@@ -34,7 +34,6 @@ const STORE_URL = "https://www.harryanddavid.com";
 export default function HarryAndDavidCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [open, setOpen] = useState(false);
 
@@ -328,7 +327,7 @@ export default function HarryAndDavidCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Looking for a thoughtful gift or gourmet treat? Harry and David offers premium gift baskets, fresh fruit, chocolates, and specialty foods for every occasion. Before shopping, check CouponsBit for a Harry and David promo code and explore available offers on gifts and food.
                   </p>
@@ -362,15 +361,8 @@ export default function HarryAndDavidCouponsContent() {
                   <p>From signature pear gift towers and chocolate assortments to wine pairings and holiday baskets, Harry and David offers premium gifting options for every occasion. Visit CouponsBit before placing your order to explore available Harry and David promo codes and discount offers.</p>
                   <p>Compare the offers, check their conditions, and apply an eligible code to your purchase. Send a thoughtful gift while making the most of your gifting budget.</p>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button onClick={() => setIsReadMore(!isReadMore)} className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline">
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 <div className="faq-section mt-20 space-y-4">
                   <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions About Harry and David Promo Codes</h3>

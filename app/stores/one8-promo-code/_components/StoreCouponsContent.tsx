@@ -54,7 +54,6 @@ export default function One8CouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [showModal, setShowModal] = useState(false);
   const [activeModalCoupon, setActiveModalCoupon] = useState<Coupon | null>(null);

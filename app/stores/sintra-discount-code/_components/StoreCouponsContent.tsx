@@ -54,7 +54,6 @@ export default function SintraCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [showModal, setShowModal] = useState(false);
   const [activeModalCoupon, setActiveModalCoupon] = useState<Coupon | null>(null);
@@ -512,7 +511,7 @@ export default function SintraCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Looking for the latest <strong>Sintra coupon codes, promo codes, and AI software deals</strong>? You've come to the right place. At Couponsbit, we help entrepreneurs, <Link href="/stores/upwork-discount-code" className="text-[#056bfa] hover:underline">freelancers</Link>, marketers, creators, and small business owners save on Sintra subscriptions with verified discounts and exclusive offers.
                   </p>
@@ -588,17 +587,8 @@ export default function SintraCouponsContent() {
                     <p>Before subscribing, visit Couponsbit to discover the latest Sintra coupon codes, promo codes, and software deals. With verified offers and regularly updated discounts, Couponsbit helps you get more value from your Sintra subscription.</p>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#056bfa] font-black text-[11px] uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* FAQs Accordion */}
                 <div className="faq-section mt-20 space-y-4">

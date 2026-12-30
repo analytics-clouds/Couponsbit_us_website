@@ -50,7 +50,6 @@ const STORE_URL = "https://subway.in/";
 export default function SubwayCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -455,7 +454,7 @@ export default function SubwayCouponsContent() {
 </div>
 
         {/* Collapsible Content Area */}
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           
           {/* Intro Section */}
           <div className="space-y-4">
@@ -768,19 +767,9 @@ export default function SubwayCouponsContent() {
             <p>Compare the available offers with the menu at your participating restaurant, check the terms, and make sure the promotion applies to your order before completing checkout. This simple step can help you make the most of your Subway budget while enjoying a meal customized to your preferences.</p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
         {/* Read More Button */}
-        <button 
-          onClick={() => setIsReadMore(!isReadMore)} 
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline focus:outline-none"
-        >
-          {isReadMore ? "Read Less" : "Read More"} 
-          <ChevronDown className={cn("w-4 h-4 transition-transform duration-200", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQ Section */}
         <div className="faq-section mt-20 space-y-4">

@@ -54,7 +54,6 @@ export default function CartersCouponsContent() {
   const [activeSlide, setActiveSlide] = useState(0);
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -504,7 +503,7 @@ export default function CartersCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Shopping for your little one becomes easier when you find comfortable clothes, cute designs, and useful savings in one place. With a Carter’s promo code, parents can look for extra savings on baby essentials, toddler outfits, sleepwear, and everyday kidswear. CouponsBit helps you discover available Carter’s offers and promotional deals so you can check for savings before placing your order.
                   </p>
@@ -602,18 +601,8 @@ export default function CartersCouponsContent() {
                     Compare the available deals, check the conditions, and apply an eligible code at checkout to make your next kidswear purchase more rewarding.
                   </p>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* Accordion FAQ Section */}
                 <div className="faq-section mt-20 space-y-4">

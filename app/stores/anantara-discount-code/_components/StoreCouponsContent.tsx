@@ -66,7 +66,6 @@ const STORE_URL = "https://anantara-hotels-and-resorts.pxf.io/c/3121737/1041167/
 export default function AnantaraCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
@@ -498,7 +497,7 @@ export default function AnantaraCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Planning a luxury getaway? An Anantara promo code can help you look for savings on a memorable stay, whether you dream of relaxing at a beachfront resort, exploring a vibrant city, or escaping to a private island. Before booking your next trip, visit CouponsClouds to check available Anantara promo codes, hotel deals, and special offers.
                   </p>
@@ -590,18 +589,8 @@ export default function AnantaraCouponsContent() {
                     Compare rates, review the included benefits, and check the booking conditions to make a more informed choice for your next getaway.
                   </p>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* Accordion FAQ Section */}
                 <div className="faq-section mt-20 space-y-4">

@@ -66,7 +66,6 @@ const STORE_URL = "https://www.walmart.com/";
 export default function WalmartCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
   const [showModal, setShowModal] = useState(false);
@@ -418,7 +417,7 @@ export default function WalmartCouponsContent() {
         </div>
 
         {/* Collapsible Text Container */}
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           
           <p>
             Looking for the latest Walmart coupon code, Walmart promo code, or Walmart discount code? CouponsBit helps shoppers discover Walmart deals, special offers, clearance savings, and promotions across electronics, groceries, fashion, beauty, home essentials, toys, appliances, and more.
@@ -637,19 +636,9 @@ export default function WalmartCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
         {/* Read More / Read Less Button */}
-        <button 
-          onClick={() => setIsReadMore(!isReadMore)} 
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-        >
-          {isReadMore ? "Read Less" : "Read More"} 
-          <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* Dynamic FAQ Accordion Section */}
         <div className="faq-section mt-20 space-y-4">

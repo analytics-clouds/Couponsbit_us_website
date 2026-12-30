@@ -50,7 +50,6 @@ const BRAND = "#056bfa";
 export default function VansCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -138,10 +137,9 @@ export default function VansCouponsContent() {
 
               {/* Right: Banner */}
               <div className="hidden md:block flex-1">
-                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg bg-gradient-to-br from-[#1a1a1a] to-[#333333] flex items-center justify-center">
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="flex flex-col items-center justify-center w-full h-full gap-4">
-                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797415763/vans-logo.webp" alt="Vans Promo Code" width={180} height={90} className="object-contain max-h-[100px]" fetchPriority="high" />
-                    <span className="text-white font-black text-lg tracking-widest uppercase">Shop Now</span>
+                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
+                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1798630438/vans-promo-code.webp" alt="Vans Promo Code" width={600} height={250} className="w-full h-full object-cover" fetchPriority="high" />
                   </a>
                 </div>
               </div>
@@ -338,12 +336,7 @@ export default function VansCouponsContent() {
 
 
 
-        <div
-          className={cn(
-            "text-gray-600 font-semibold leading-relaxed space-y-8 relative transition-all duration-300",
-            !isReadMore && "max-h-[540px] overflow-hidden"
-          )}
-        >
+        <div className="text-gray-600 font-semibold leading-relaxed space-y-8 relative transition-all duration-300">
           <p>
             Looking for a great pair of Vans without paying full price? CouponsBit helps you discover the latest Vans promo codes, discount offers, and sale deals to make your next sneaker purchase more affordable. Whether you&apos;re shopping for everyday footwear, skate-ready sneakers, or weather-ready styles, Vans offers a wide selection of shoes that combine streetwear appeal with practical design. Explore available Vans deals on CouponsBit and find ways to save on your favorite styles.
           </p>
@@ -506,24 +499,8 @@ export default function VansCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-36 bg-gradient-to-t from-[#f5f5f5] via-[#f5f5f5]/80 to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button
-          type="button"
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-8 flex items-center gap-2 text-[#056bfa] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-        >
-          {isReadMore ? "Read Less" : "Read More"}
-          <ChevronDown
-            className={cn(
-              "w-4 h-4 transition-transform duration-200",
-              isReadMore && "rotate-180"
-            )}
-          />
-        </button>
 
         {/* FAQ Section */}
         <div className="faq-section mt-20 space-y-4">

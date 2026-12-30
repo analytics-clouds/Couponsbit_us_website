@@ -50,7 +50,6 @@ const BRAND = "#056bfa";
 export default function RedWeekCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -354,7 +353,7 @@ export default function RedWeekCouponsContent() {
   </table>
 </section>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <p>
             A timeshare week can look like a bargain to a renter and an easy way to recover costs to an owner. The headline price is only part of the picture, though. Membership, posting charges, service fees and resort costs can all change what a week is really worth. Here&apos;s the CouponsBit breakdown to check before you commit.
           </p>
@@ -436,18 +435,8 @@ export default function RedWeekCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#056bfa] font-black text-xs uppercase tracking-widest hover:underline"
-        >
-          {isReadMore ? "Read Less" : "Read More"}{" "}
-          <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQ */}
         <div className="faq-section mt-20 space-y-4">

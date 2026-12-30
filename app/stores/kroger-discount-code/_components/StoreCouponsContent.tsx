@@ -50,7 +50,6 @@ const STORE_URL = "https://www.amazon.com/s?k=kroger&crid=WNM49R9P8GZF&sprefix=k
 export default function KrogerDigitalCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -577,7 +576,7 @@ export default function KrogerDigitalCouponsContent() {
   </div>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <p>
             Kroger is one of the largest grocery retailers in the United States, offering shoppers a convenient place to purchase groceries, household essentials, fresh foods, beverages, personal care products, pharmacy items, and more. From everyday pantry staples and fresh produce to bakery items, meat, dairy, snacks, frozen foods, and household supplies, Kroger caters to a wide range of everyday shopping needs.
           </p>
@@ -588,7 +587,7 @@ export default function KrogerDigitalCouponsContent() {
             Kroger also runs promotions around major US holidays, seasonal shopping periods, weekly grocery campaigns, fuel savings, digital coupons, and special events. Since available offers can change frequently, checking the latest promotions before shopping can help you identify opportunities that fit your grocery list.
           </p>
 
-          <div className={cn("text-gray-600 space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+          <div className="text-gray-600 space-y-6 relative">
   <div className="space-y-4">
     <h3 className="text-xl font-black text-[#056bfa]">Find a Kroger Discount Code</h3>
     <p>
@@ -729,12 +728,9 @@ export default function KrogerDigitalCouponsContent() {
     </p>
   </div>
 
-  {!isReadMore && (
-    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-white to-transparent pointer-events-none" />
-  )}
 </div>
 
-          <div className={cn("text-gray-600 space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+          <div className="text-gray-600 space-y-6 relative">
   <div className="space-y-4">
     <h3 className="text-xl font-black text-[#056bfa]">Kroger Seasonal Promotions and Major US Sales</h3>
     <p>
@@ -836,9 +832,6 @@ export default function KrogerDigitalCouponsContent() {
     </div>
   </div>
 
-  {!isReadMore && (
-    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-white to-transparent pointer-events-none" />
-  )}
 </div>
 
           <div className="space-y-8 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-12">
@@ -902,14 +895,8 @@ export default function KrogerDigitalCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button onClick={() => setIsReadMore(!isReadMore)} className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline">
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQ */}
         <div className="faq-section mt-20 space-y-4">

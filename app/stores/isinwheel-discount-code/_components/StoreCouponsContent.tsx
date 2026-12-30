@@ -64,7 +64,6 @@ const STORE_URL = "https://isinwheel.pxf.io/c/4303217/1289264/15800?subId1=1015"
 export default function IsinwheelCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
   const [showModal, setShowModal] = useState(false);
@@ -437,7 +436,7 @@ export default function IsinwheelCouponsContent() {
   </table>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <p>
             Looking for a more exciting way to get around, upgrade your daily commute, or explore electric mobility from home? isinwheel offers a growing range of electric scooters, e-bikes, and smart mobility products designed around convenience, technology, and everyday riding.
           </p>
@@ -662,18 +661,8 @@ export default function IsinwheelCouponsContent() {
             </div>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-        >
-          {isReadMore ? "Read Less" : "Read More"}
-          <ChevronDown className={cn("w-4 h-4 transition-transform duration-300", isReadMore && "rotate-180")} />
-        </button>
 
         {/* Accordion FAQ Section */}
         <div className="mt-20 space-y-4">

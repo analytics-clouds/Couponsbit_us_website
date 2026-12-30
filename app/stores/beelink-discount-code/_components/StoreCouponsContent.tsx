@@ -50,7 +50,6 @@ export default function BeelinkCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [showModal, setShowModal] = useState(false);
   const [activeModalCoupon, setActiveModalCoupon] = useState<Coupon | null>(null);
@@ -625,7 +624,7 @@ export default function BeelinkCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <h3 className="text-xl font-black text-[#056bFA] mb-4">Save More on Powerful Computing with Beelink Coupon Codes</h3>
                   <p>
                     Whether you're building a home office, upgrading your entertainment setup, creating a compact workstation, or exploring AI-ready computing, Beelink delivers innovative hardware that combines performance with space-saving design. Before placing your next order, visit Couponsbit to discover the latest <strong>Beelink coupon codes, Beelink promo codes, and exclusive technology deals</strong> that help you save on <Link href="/stores/hp-discount-code">mini PCs</Link>, NAS systems, docking solutions, and accessories.
@@ -697,17 +696,8 @@ export default function BeelinkCouponsContent() {
                     <p>Browse the latest Beelink coupon codes, promo codes, and exclusive technology deals on Couponsbit today and save more on innovative computing solutions designed for modern work and everyday life.</p>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#056bFA] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* FAQs Accordion */}
                 <div className="faq-section mt-20 space-y-4">

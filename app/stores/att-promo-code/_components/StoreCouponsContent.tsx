@@ -63,7 +63,6 @@ const STORE_URL = "https://www.att.com";
 export default function ATTCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -416,7 +415,7 @@ export default function ATTCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Your phone plan, home internet, connected devices, and streaming services can become a pretty significant part of your monthly budget. So when you're switching carriers, upgrading your phone, adding a new line, or setting up internet at home, it makes sense to look for every available way to save.
                   </p>
@@ -427,7 +426,7 @@ export default function ATTCouponsContent() {
                     CouponsBit makes that search easier by bringing together available AT&T coupons, promotional offers, deals, and savings opportunities in one place. Whether you're shopping for a new iPhone, switching your wireless service, or looking for AT&T Fiber, check the latest offers before completing your order.
                   </p>
 
-                  <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                  <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                     <p>
                       Looking for an AT&T promo code before you shop is a simple step that can help you identify available savings before committing to a new plan or device.
                     </p>
@@ -490,9 +489,6 @@ export default function ATTCouponsContent() {
                       </div>
                     </div>
 
-                    {!isReadMore && (
-                      <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                    )}
                   </div>
 
                   <div className="space-y-8">
@@ -512,18 +508,8 @@ export default function ATTCouponsContent() {
                     </div>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* Accordion FAQ Section */}
                 <div className="faq-section mt-20 space-y-4">

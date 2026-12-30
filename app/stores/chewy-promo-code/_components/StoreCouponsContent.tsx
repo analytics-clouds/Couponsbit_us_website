@@ -61,7 +61,6 @@ export default function ChewyCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCoupon, setExpandedCoupon] = useState<string | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [revealedCodes, setRevealedCodes] = useState<Set<string>>(new Set());
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
@@ -867,7 +866,7 @@ export default function ChewyCouponsContent() {
   </table>
 </div>
 
-        <div className={`text-gray-600 font-medium leading-relaxed space-y-6 relative transition-all ${!isReadMore ? 'max-h-[500px] overflow-hidden' : ''}`}>
+        <div className="text-gray-600 font-medium leading-relaxed space-y-6 relative transition-all">
           
           {/* Intro */}
           <div className="space-y-4">
@@ -1010,18 +1009,8 @@ export default function ChewyCouponsContent() {
             <p>Before your next order, check CouponsBit for the latest Chewy promo code, Chewy coupon code, and Chewy discount code. A simple search before checkout could help you save more on the products your pets need every day.</p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button 
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-        >
-          {isReadMore ? "Read Less" : "Read More"} 
-          <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${isReadMore ? "rotate-180" : ""}`} />
-        </button>
 
         {/* FAQs Accordion */}
         <div className="faq-section mt-20 space-y-4">

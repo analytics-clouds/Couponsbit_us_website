@@ -54,7 +54,6 @@ const STORE_URL = "https://www.kohls.com";
 export default function KohlsCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
   const [showModal, setShowModal] = useState(false);
@@ -376,7 +375,7 @@ export default function KohlsCouponsContent() {
                   Kohl's Promo Code, Coupon Code & Discount Offers
                 </h2>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Shopping for clothes, shoes, beauty products, <Link href="/stores/target-discount-code" className="text-[#056bfa] hover:underline">home essentials</Link>, or gifts often means comparing multiple offers before you check out. At Kohl's, there are several ways to look for a better deal, from promotional discounts and sale events to Kohl's Cash and Rewards. That makes checking for a Kohl's promo code before completing your order a useful step.
                   </p>
@@ -642,18 +641,8 @@ export default function KohlsCouponsContent() {
                     </div>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown className={cn("w-4 h-4 transition-transform duration-300", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* Accordion FAQ Section */}
                 <div className="mt-20 space-y-4">

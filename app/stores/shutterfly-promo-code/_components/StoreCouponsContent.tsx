@@ -65,7 +65,6 @@ const STORE_URL = "https://www.shutterfly.com";
 export default function ShutterflyCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -401,7 +400,7 @@ export default function ShutterflyCouponsContent() {
                 </div>
 
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Some memories deserve more than a spot in your phone's camera roll. Shutterfly makes it easy to turn everyday moments, family celebrations, vacations, milestones, and special occasions into <Link href="/stores/etsy-coupon-code">personalized products</Link> you can actually hold onto. From photo books and prints to greeting cards, <Link href="/stores/wayfair-discount-code" className="text-[#056bfa] hover:underline">wall art</Link>, calendars, gifts, and home décor, the platform offers plenty of ways to bring your favorite photographs to life.
                   </p>
@@ -531,14 +530,8 @@ export default function ShutterflyCouponsContent() {
                     </p>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button onClick={() => setIsReadMore(!isReadMore)} className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline">
-                  {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* FAQ */}
                 <div className="faq-section mt-20 space-y-4">

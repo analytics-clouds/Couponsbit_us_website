@@ -29,7 +29,6 @@ const BRAND = "#056bfa";
 export default function TideweCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -318,12 +317,7 @@ export default function TideweCouponsContent() {
           TIDEWE Coupon Code: Tactical Outdoor Gear, Military Discounts &amp; Field Essentials
         </h2>
 
-        <div
-          className={cn(
-            "text-gray-600 font-semibold leading-relaxed space-y-6 relative transition-all duration-300",
-            !isReadMore && "max-h-[540px] overflow-hidden"
-          )}
-        >
+        <div className="text-gray-600 font-semibold leading-relaxed space-y-6 relative transition-all duration-300">
           <p>
             When outdoor conditions become challenging, dependable equipment matters. Whether you are preparing for extended field activities, navigating unpredictable weather, or looking for practical outdoor equipment, TIDEWE offers a range of gear designed around protection, mobility, and functionality.
           </p>
@@ -726,24 +720,8 @@ export default function TideweCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-36 bg-gradient-to-t from-[#f5f5f5] via-[#f5f5f5]/80 to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button
-          type="button"
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-8 flex items-center gap-2 text-[#056bfa] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-        >
-          {isReadMore ? "Read Less" : "Read More"}
-          <ChevronDown
-            className={cn(
-              "w-4 h-4 transition-transform duration-200",
-              isReadMore && "rotate-180"
-            )}
-          />
-        </button>
 
         {/* FAQ Section */}
         <div className="faq-section mt-20 space-y-4">

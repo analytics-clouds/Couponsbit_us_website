@@ -53,7 +53,6 @@ const STORE_URL = "https://www.safelite.com";
 export default function SafeliteCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [openCoupon, setOpenCoupon] = useState<string | null>(null);
 
@@ -330,12 +329,7 @@ export default function SafeliteCouponsContent() {
                   Safelite Promo Code, Coupon Code & Discount Offers
                 </h2>
 
-                <div
-                  className={cn(
-                    "text-gray-500 font-bold leading-relaxed space-y-6 relative",
-                    !isReadMore && "max-h-[500px] overflow-hidden"
-                  )}
-                >
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     A small windshield chip can turn into a much bigger problem when you keep driving on it. Whether you are dealing with a cracked windshield, broken side window, damaged rear glass, or a vehicle that needs windshield recalibration, getting the right auto glass service matters. And before you schedule, checking for a Safelite promo code can be a useful way to see whether an eligible offer is available.
                   </p>
@@ -604,23 +598,8 @@ export default function SafeliteCouponsContent() {
                     </div>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown
-                    className={cn(
-                      "w-4 h-4 transition-transform duration-300",
-                      isReadMore && "rotate-180"
-                    )}
-                  />
-                </button>
 
                 {/* Accordion FAQ Section */}
                 <div className="mt-20 space-y-4">

@@ -60,7 +60,6 @@ export default function LoveJerkyCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [showModal, setShowModal] = useState(false);
   const [activeModalCoupon, setActiveModalCoupon] = useState<Coupon | null>(null);
@@ -505,7 +504,7 @@ export default function LoveJerkyCouponsContent() {
   </table>
 </div>
 
-        <div className={`text-gray-600 font-medium leading-relaxed space-y-6 relative transition-all ${!isReadMore ? 'max-h-[500px] overflow-hidden' : ''}`}>
+        <div className="text-gray-600 font-medium leading-relaxed space-y-6 relative transition-all">
           
           {/* Intro */}
           <div className="space-y-4">
@@ -602,18 +601,8 @@ export default function LoveJerkyCouponsContent() {
             <p>Before placing your next order, check CouponsBit for a Love's Jerky Co promo code, Love's Jerky Co coupon code, or Love's Jerky Co discount code. A quick search before checkout could help you save on your next snack haul.</p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button 
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-        >
-          {isReadMore ? "Read Less" : "Read More"} 
-          <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${isReadMore ? "rotate-180" : ""}`} />
-        </button>
 
         {/* FAQs Accordion */}
         <div className="faq-section mt-20 space-y-4">

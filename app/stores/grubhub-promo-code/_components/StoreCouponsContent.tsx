@@ -65,7 +65,6 @@ const STORE_URL = "https://www.grubhub.com";
 export default function GrubhubCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -489,7 +488,7 @@ export default function GrubhubCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     When you're hungry, the last thing you want to do is spend more than necessary on your meal. Whether you're ordering lunch during a busy workday, grabbing dinner after a long day, or getting food for a group of friends, Grubhub makes it easy to explore nearby restaurants and order online.
                   </p>
@@ -643,14 +642,8 @@ export default function GrubhubCouponsContent() {
                     </p>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button onClick={() => setIsReadMore(!isReadMore)} className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline">
-                  {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* FAQ */}
                 <div className="faq-section mt-20 space-y-4">

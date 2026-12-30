@@ -30,7 +30,6 @@ const BRAND = "#056bfa";
 export default function HollisterCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -101,10 +100,9 @@ export default function HollisterCouponsContent() {
               </div>
 
               <div className="hidden md:block flex-1">
-                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg bg-gradient-to-br from-[#1e3a5f] to-[#0d2240] flex items-center justify-center">
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="flex flex-col items-center justify-center w-full h-full gap-4">
-                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797415763/hollister-logo.webp" alt="Hollister Promo Code" width={180} height={90} className="object-contain max-h-[100px]" fetchPriority="high" />
-                    <span className="text-white font-black text-lg tracking-widest uppercase">Shop Now</span>
+                <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
+                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1798630439/hollister-promo-code.webp" alt="Hollister Promo Code" width={600} height={250} className="w-full h-full object-cover" fetchPriority="high" />
                   </a>
                 </div>
               </div>
@@ -301,12 +299,7 @@ export default function HollisterCouponsContent() {
           Hollister Promo Codes, Clothing Deals &amp; Discounts
         </h2>
 
-        <div
-          className={cn(
-            "text-gray-600 font-semibold leading-relaxed space-y-8 relative transition-all duration-300",
-            !isReadMore && "max-h-[540px] overflow-hidden"
-          )}
-        >
+        <div className="text-gray-600 font-semibold leading-relaxed space-y-8 relative transition-all duration-300">
           <p>
             Looking to refresh your wardrobe with comfortable, laid-back fashion? Hollister brings together casual clothing, everyday essentials, and trend-inspired styles for men and women. From classic Hollister jeans and cozy hoodies to summer-ready Hollister swimsuits and versatile dresses, the brand offers plenty of options for creating effortless outfits. Before shopping, visit CouponsBit to explore the latest Hollister promo codes, discount offers, and clothing deals that can help you save on your favorite styles.
           </p>
@@ -564,24 +557,8 @@ export default function HollisterCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-36 bg-gradient-to-t from-[#f5f5f5] via-[#f5f5f5]/80 to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button
-          type="button"
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-8 flex items-center gap-2 text-[#056bfa] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-        >
-          {isReadMore ? "Read Less" : "Read More"}
-          <ChevronDown
-            className={cn(
-              "w-4 h-4 transition-transform duration-200",
-              isReadMore && "rotate-180"
-            )}
-          />
-        </button>
 
         {/* FAQ Section */}
         <div className="faq-section mt-20 space-y-4">

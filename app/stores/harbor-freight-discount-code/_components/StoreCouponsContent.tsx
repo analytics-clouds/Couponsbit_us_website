@@ -50,7 +50,6 @@ const STORE_URL = "https://www.harborfreight.com/";
 export default function HarborFreightCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -494,7 +493,7 @@ export default function HarborFreightCouponsContent() {
   </div>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <p>
             Harbor Freight is a popular American retailer for tools, equipment, <Link href="/stores/carcovers-discount-code">automotive supplies</Link>, hardware, and workshop essentials. From hand tools and power tools to automotive equipment, generators, welding supplies, storage solutions, outdoor equipment, and safety gear, Harbor Freight serves DIYers, mechanics, contractors, tradespeople, and homeowners across the United States.
           </p>
@@ -505,7 +504,7 @@ export default function HarborFreightCouponsContent() {
             Whether you need a new power tool for a home project, automotive equipment for your garage, storage for your workshop, or larger equipment for professional use, checking available Harbor Freight offers before checkout can help you get more value from your shopping budget.
           </p>
 
-          <div className={cn("text-gray-600 space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+          <div className="text-gray-600 space-y-6 relative">
   <div className="space-y-4">
     <h3 className="text-xl font-black text-[#056bfa]">Find a Harbor Freight Discount Code</h3>
     <p>
@@ -682,9 +681,6 @@ export default function HarborFreightCouponsContent() {
     </div>
   </div>
 
-  {!isReadMore && (
-    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-white to-transparent pointer-events-none" />
-  )}
 </div>
 
           <div className="space-y-8 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-12">
@@ -745,14 +741,8 @@ export default function HarborFreightCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button onClick={() => setIsReadMore(!isReadMore)} className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline">
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQ */}
         <div className="faq-section mt-20 space-y-4">

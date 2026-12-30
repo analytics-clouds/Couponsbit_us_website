@@ -64,7 +64,7 @@ const STORE_URL = "https://www.1800flowers.com";
 export default function FlowersCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
+
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -410,7 +410,7 @@ export default function FlowersCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6">
                   <p>
                     Sending flowers has always been one of the easiest ways to make someone feel special. The only problem? Finding the right bouquet, choosing a delivery date, and staying within your gifting budget can turn a simple idea into a whole shopping mission. That is why 1-800-Flowers is here for your help.
                   </p>
@@ -421,7 +421,6 @@ export default function FlowersCouponsContent() {
                     Whether you're planning ahead for a major holiday or suddenly realize that someone's birthday is tomorrow, CouponsBit can help you discover available 1-800-Flowers coupons, promotions, deals, and other ways to save before checkout.
                   </p>
 
-                  <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
                     <p>
                       What’s the Hype About 1-800-Flowers? 1-800-Flowers.com is an online gifting company known for flowers, plants, arrangements, and gifts delivered for different occasions. Its roots go back to 1976, when founder Jim McCann opened his first retail florist shop. The company later became one of the recognizable names in online flower delivery.
                     </p>
@@ -485,10 +484,6 @@ export default function FlowersCouponsContent() {
                       </div>
                     </div>
 
-                    {!isReadMore && (
-                      <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                    )}
-                  </div>
 
                   <div className="space-y-8">
                     <div className="space-y-4">
@@ -506,18 +501,7 @@ export default function FlowersCouponsContent() {
                     </div>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
-
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* Accordion FAQ Section */}
                 <div className="faq-section mt-20 space-y-4">

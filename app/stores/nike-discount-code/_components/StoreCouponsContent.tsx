@@ -53,7 +53,6 @@ const STORE_URL = "https://www.amazon.com/s?k=Nike&crid=2D1JWZ64GE8LU&sprefix=ni
 export default function NikeCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
   const [showModal, setShowModal] = useState(false);
@@ -410,7 +409,7 @@ export default function NikeCouponsContent() {
 </div>
 
         {/* Collapsible Text Container */}
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           
           <p>
             Looking for a Nike discount code to save on your next pair of sneakers, workout clothes, or sports gear? CouponsBit helps shoppers discover the latest Nike discounts, promo codes, sale offers, and other ways to spend less on Nike products.
@@ -590,19 +589,9 @@ export default function NikeCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
         {/* Read More / Read Less Button */}
-        <button 
-          onClick={() => setIsReadMore(!isReadMore)} 
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-        >
-          {isReadMore ? "Read Less" : "Read More"} 
-          <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* Dynamic FAQ Accordion Section */}
         <div className="faq-section mt-20 space-y-4">

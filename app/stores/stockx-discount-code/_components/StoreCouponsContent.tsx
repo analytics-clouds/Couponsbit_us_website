@@ -50,7 +50,6 @@ const STORE_URL = "https://www.stockx.com";
 export default function StockXCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -458,7 +457,7 @@ export default function StockXCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Looking for a StockX discount code to save on your next purchase? Whether you want limited-edition sneakers, trending streetwear, collectible cards, or sought-after accessories, finding the right deal can make shopping for your next favourite item more rewarding. CouponsBit helps you explore StockX promo codes and available offers so you can check for potential savings before placing an order.
                   </p>
@@ -546,18 +545,8 @@ export default function StockXCouponsContent() {
                     Compare listings, review the terms, and apply a valid promo code at checkout to make the most of your shopping experience.
                   </p>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* Accordion FAQ Section */}
                 <div className="faq-section mt-20 space-y-4">

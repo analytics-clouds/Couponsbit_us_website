@@ -55,7 +55,6 @@ export default function SuperrunCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [showModal, setShowModal] = useState(false);
   const [activeModalCoupon, setActiveModalCoupon] = useState<Coupon | null>(null);
@@ -419,7 +418,7 @@ export default function SuperrunCouponsContent() {
         </div>
 
         {/* Collapsible Text Container */}
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           
           <p>
             Looking for the latest Superun coupon code, Superun promo code, or Superun discount code? CouponsBit helps you find current Superun offers, treadmill deals, and fitness equipment discounts so you can save more when upgrading your home workout setup.
@@ -587,19 +586,9 @@ export default function SuperrunCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
         {/* Read More / Read Less Button */}
-        <button 
-          onClick={() => setIsReadMore(!isReadMore)} 
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-        >
-          {isReadMore ? "Read Less" : "Read More"} 
-          <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* Dynamic FAQ Accordion Section */}
         <div className="faq-section mt-20 space-y-4">

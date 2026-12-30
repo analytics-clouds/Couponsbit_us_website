@@ -66,7 +66,6 @@ const STORE_URL = "https://dorerose.pxf.io/9VQ0m0";
 export default function DoreAndRoseCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
   const [showModal, setShowModal] = useState(false);
@@ -427,12 +426,7 @@ export default function DoreAndRoseCouponsContent() {
         </div>
 
         {/* Expandable Text Content */}
-        <div
-          className={cn(
-            "text-gray-500 font-bold leading-relaxed space-y-6 relative",
-            !isReadMore && "max-h-[500px] overflow-hidden"
-          )}
-        >
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <p>
             Want to spend less on premium <Link href="/stores/bamboocool-discount-code" className="text-[#056bfa] hover:underline">sleepwear</Link> and bedtime essentials? Before buying from <strong>Dore & Rose</strong>, check <strong>CouponsBit</strong> for a Dore & Rose discount coupon code, promotional offer, or current sale. You may find ways to lower the price of everything from pajamas and silk pillowcases to sleep masks, bedding, and cooling products.
           </p>
@@ -644,24 +638,9 @@ export default function DoreAndRoseCouponsContent() {
           </div>
 
           {/* Gradient Mask when collapsed */}
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
         {/* Read More / Read Less Toggle Button */}
-        <button
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-        >
-          {isReadMore ? "Read Less" : "Read More"}
-          <ChevronDown
-            className={cn(
-              "w-4 h-4 transition-transform",
-              isReadMore && "rotate-180"
-            )}
-          />
-        </button>
 
         {/* FAQ Accordion Section */}
         <div className="faq-section mt-20 space-y-4">

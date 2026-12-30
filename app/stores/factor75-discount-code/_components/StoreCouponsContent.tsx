@@ -5,21 +5,13 @@ import Link from "next/link";
 import {
   ChevronRight,
   Star,
-  Tag,
-  Percent,
-  Users,
-  BadgeCheck,
   ExternalLink,
-  ShieldCheck,
-  PiggyBank,
-  RefreshCw,
   Copy,
   ChevronDown,
   Laptop,
   CheckCircle,
   X,
   Plane,
-  Utensils, Dumbbell, Scale, Flame, Leaf, Apple,
   Tv,
   Code, LayoutGrid,
   Zap
@@ -55,7 +47,6 @@ export default function Factor75CouponsContent() {
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
   const [showModal, setShowModal] = useState(false);
   const [activeModalCoupon, setActiveModalCoupon] = useState<Coupon | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   // Slide auto-play
@@ -515,7 +506,7 @@ export default function Factor75CouponsContent() {
   </table>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <div className="space-y-4">
             <h3 className="text-xl font-black text-[#056bfa] mb-2">Factor Offer at a Glance</h3>
             <p>
@@ -694,18 +685,8 @@ export default function Factor75CouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#056bfa] font-black text-xs uppercase tracking-widest hover:underline"
-        >
-          {isReadMore ? "Read Less" : "Read More"}{" "}
-          <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQ */}
         <div className="faq-section mt-20 space-y-4">
@@ -773,13 +754,15 @@ export default function Factor75CouponsContent() {
                   <p className="text-black font-black text-[11px] uppercase tracking-widest leading-none group-hover:text-[#056bfa] transition-colors">{coupon.topLabel} {coupon.mainValue}</p>
                   <p className="text-gray-600 font-medium text-[12px] truncate leading-none mt-0.5 normal-case">{coupon.title}</p>
                 </div>
-                <button
-                  onClick={() => handleCopy(coupon)}
+                <a
+                  href="https://factorus.sjv.io/c/4303217/3278845/41435?subId1=1016"
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
                   aria-label={`Get Factor deal: ${coupon.topLabel} ${coupon.mainValue}`}
                   className="bg-red-50 text-[#056bfa] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90"
                 >
                   Get Deal
-                </button>
+                </a>
               </div>
             ))}
           </div>
@@ -788,9 +771,8 @@ export default function Factor75CouponsContent() {
 
     </div>
   </div>
-</section>
+      </section>
 
-        
       </main>
 
       <Footer />

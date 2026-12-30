@@ -51,7 +51,6 @@ const STORE_URL = "https://www.fashionnova.com/";
 export default function FashionNovaCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -573,7 +572,7 @@ export default function FashionNovaCouponsContent() {
   </div>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <p>
             Fashion Nova is a popular fashion destination for shoppers looking for trend-focused clothing, statement pieces, everyday essentials, and outfits for almost every occasion. From women’s dresses and jeans to matching sets, activewear, shoes, accessories, and men’s and kids’ collections, the brand offers a broad selection of styles designed around current fashion trends. Fashion Nova with Fashion Nova discount code also has dedicated plus-size collections and more, making it easier for shoppers to find styles across a wide range of sizes.
           </p>
@@ -584,7 +583,7 @@ export default function FashionNovaCouponsContent() {
             Whether you are refreshing your wardrobe with new dresses, looking for Fashion Nova jeans, building a complete outfit with a matching set, or shopping for shoes and accessories, it is worth checking the latest Fashion Nova promo code and available offers before placing your order.
           </p>
 
-          <div className={cn("text-gray-600 space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+          <div className="text-gray-600 space-y-6 relative">
   <div className="space-y-4">
     <h3 className="text-xl font-black text-[#056bfa]">Find a Fashion Nova Discount Code</h3>
     <p>
@@ -606,9 +605,6 @@ export default function FashionNovaCouponsContent() {
     Couponsbit makes it easier to compare the available savings opportunities and find a Fashion Nova offer that matches what you are planning to purchase.
   </p>
 
-  {!isReadMore && (
-    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-white to-transparent pointer-events-none" />
-  )}
 </div>
 
           <div className="space-y-4">
@@ -635,7 +631,7 @@ export default function FashionNovaCouponsContent() {
             </p>
           </div>
 
-          <div className={cn("text-gray-600 space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+          <div className="text-gray-600 space-y-6 relative">
   <div className="space-y-4">
     <h3 className="text-xl font-black text-[#056bfa]">Shop Women's Fashion at Fashion Nova</h3>
     <p>
@@ -731,9 +727,6 @@ export default function FashionNovaCouponsContent() {
     </p>
   </div>
 
-  {!isReadMore && (
-    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-white to-transparent pointer-events-none" />
-  )}
 </div>
 
           <div className="space-y-8 bg-white p-10 rounded-[40px] border border-[#f0f0f0] shadow-sm my-12">
@@ -797,14 +790,8 @@ export default function FashionNovaCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button onClick={() => setIsReadMore(!isReadMore)} className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline">
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQ */}
         <div className="faq-section mt-20 space-y-4">

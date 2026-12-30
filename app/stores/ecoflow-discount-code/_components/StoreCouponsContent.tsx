@@ -56,7 +56,6 @@ const STORE_URL = "https://ecoflowtechnologyinc.pxf.io/c/4303217/2780662/31823?s
 export default function EcoFlowContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -376,12 +375,7 @@ export default function EcoFlowContent() {
                   </table>
                 </div>
 
-                <div
-                  className={cn(
-                    "text-gray-500 font-bold leading-relaxed space-y-6 relative",
-                    !isReadMore && "max-h-[500px] overflow-hidden"
-                  )}
-                >
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Looking for an EcoFlow Global discount code to save on portable power solutions, solar products, or backup batteries? CouponsBit brings together the latest EcoFlow Global coupons, promotional offers, and deals in one place, helping you check available savings before completing your purchase. Whether you need reliable power for home backup, outdoor adventures, travel, or everyday energy needs, checking CouponsBit first can help you make a smarter purchase.
                   </p>
@@ -489,23 +483,8 @@ export default function EcoFlowContent() {
                     </div>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown
-                    className={cn(
-                      "w-4 h-4 transition-transform duration-300",
-                      isReadMore && "rotate-180"
-                    )}
-                  />
-                </button>
 
                 {/* Accordion FAQ Section */}
                 <div className="mt-20 space-y-4">

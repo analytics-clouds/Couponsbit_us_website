@@ -40,7 +40,6 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [filterType, setFilterType] = useState<"all" | "codes" | "deals">("all");
   const [sortOrder, setSortOrder] = useState<"featured" | "discount">("featured");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [isFavorite, setIsFavorite] = useState(false);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
@@ -568,7 +567,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <h3 className="text-xl font-black text-[#056BFA] mb-4">Save More on Your Next Trip with CheapFlights Coupon Codes</h3>
                   <p>
                     Finding affordable airfare doesn't have to be complicated. Whether you're planning a family vacation, a business trip, or a last-minute getaway, CheapFlights helps travelers book flights, hotels, rental cars, and <Link href="/stores/expedia-discount-code" className="text-[#056bfa] hover:underline">vacation packages</Link> at competitive prices. Before you complete your booking, visit Couponsbit to discover the latest <strong>CheapFlights coupon codes, CheapFlights promo codes, and exclusive travel deals</strong> that can help you save more on every journey.
@@ -640,17 +639,8 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                     <p>Explore the latest CheapFlights coupon codes, promo codes, and exclusive travel deals on Couponsbit today and enjoy smarter savings on your next adventure.</p>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#056BFA] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* FAQs Accordion */}
                 <div className="faq-section mt-20 space-y-4">

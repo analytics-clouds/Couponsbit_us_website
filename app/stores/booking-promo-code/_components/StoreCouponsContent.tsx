@@ -50,7 +50,6 @@ const STORE_URL = "https://www.booking.com/";
 export default function BookingCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -504,7 +503,7 @@ export default function BookingCouponsContent() {
   </div>
 </div>
 
-        <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
           <p>
             Booking.com is one of the world's best-known online travel platforms, helping travelers search and book accommodation, flights, rental cars, attractions, airport taxis, and other travel-related services. From hotels and resorts to apartments, vacation homes, hostels, guesthouses, and unique stays, the platform gives travelers a broad range of options for planning trips in the United States and around the world.
           </p>
@@ -515,7 +514,7 @@ export default function BookingCouponsContent() {
             CouponsBit helps travelers discover available Booking.com coupon codes, discount offers, vouchers, deals, and other promotional opportunities before they make a booking. Since travel promotions can vary by destination, property, travel dates, and booking conditions, checking the latest available offer can help you make a more informed decision.
           </p>
 
-          <div className={cn("text-gray-600 space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+          <div className="text-gray-600 space-y-6 relative">
   <div className="space-y-4">
     <h3 className="text-xl font-black text-[#056bfa]">Find a Booking.com Promo Code</h3>
     <p>
@@ -640,9 +639,6 @@ export default function BookingCouponsContent() {
     </div>
   </div>
 
-  {!isReadMore && (
-    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-white to-transparent pointer-events-none" />
-  )}
 </div>
 
           <div className="space-y-4">
@@ -742,14 +738,8 @@ export default function BookingCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button onClick={() => setIsReadMore(!isReadMore)} className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline">
-          {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-        </button>
 
         {/* FAQ */}
         <div className="faq-section mt-20 space-y-4">

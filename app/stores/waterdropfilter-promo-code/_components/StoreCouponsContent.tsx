@@ -55,7 +55,6 @@ export default function WaterdropCouponsContent() {
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
   const [showModal, setShowModal] = useState(false);
   const [activeModalCoupon, setActiveModalCoupon] = useState<Coupon | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   useEffect(() => {
@@ -507,12 +506,7 @@ export default function WaterdropCouponsContent() {
           Waterdrop Coupon Code, Promo Codes &amp; Water Filter Deals
         </h2>
 
-        <div
-          className={cn(
-            "text-gray-600 font-semibold leading-relaxed space-y-6 relative transition-all duration-300",
-            !isReadMore && "max-h-[540px] overflow-hidden"
-          )}
-        >
+        <div className="text-gray-600 font-semibold leading-relaxed space-y-6 relative transition-all duration-300">
           <p>
             Looking for a Waterdrop coupon code to save on home water filtration systems? Waterdrop offers a wide range of water purification solutions designed to make clean drinking water more accessible and convenient. From advanced reverse osmosis systems to countertop water filters and whole-house filtration solutions, the brand offers options for different household needs. With a Waterdrop promo code, you can save on selected water filtration products while upgrading your everyday water quality.
           </p>
@@ -566,24 +560,8 @@ export default function WaterdropCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-36 bg-gradient-to-t from-[#f5f5f5] via-[#f5f5f5]/80 to-transparent pointer-events-none" />
-          )}
         </div>
 
-        <button
-          type="button"
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-8 flex items-center gap-2 text-[#056bfa] font-black text-xs uppercase tracking-widest hover:underline cursor-pointer"
-        >
-          {isReadMore ? "Read Less" : "Read More"}
-          <ChevronDown
-            className={cn(
-              "w-4 h-4 transition-transform duration-200",
-              isReadMore && "rotate-180"
-            )}
-          />
-        </button>
 
         {/* FAQ Section */}
         <div className="faq-section mt-20 space-y-4">

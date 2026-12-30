@@ -167,7 +167,6 @@ export default function ObsbotCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
   const [expandedCoupon, setExpandedCoupon] = useState<string | null>(null);
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [revealedCodes, setRevealedCodes] = useState<Set<string>>(new Set());
   const [open, setOpen] = useState(false);
@@ -656,7 +655,7 @@ export default function ObsbotCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <h3 className="text-xl font-black text-[#056bfa] mb-4">Save More on Smart Cameras with OBSBOT Coupon Codes</h3>
                   <p>
                     High-quality video has become essential for content creators, remote professionals, educators, and streamers. Whether you're hosting virtual meetings, creating YouTube content, live streaming, or recording online courses, OBSBOT offers innovative AI-powered camera solutions designed to make video production easier and more professional. Before making your purchase, check the latest <strong>OBSBOT coupon codes</strong>, promo offers, and camera discounts on CouponsBit to maximize your savings.
@@ -744,17 +743,8 @@ export default function ObsbotCouponsContent() {
                     <p>Browse the latest OBSBOT coupon codes, promo offers, and AI camera deals on CouponsBit today and save on your next content creation upgrade.</p>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"} <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* FAQs Accordion */}
                 <div className="faq-section mt-20 space-y-4">

@@ -61,7 +61,6 @@ export default function YasIslandCouponsContent() {
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [filterType, setFilterType] = useState<"all" | "code" | "deal">("all");
   const [sortOrder, setSortOrder] = useState<"popular" | "newest">("popular");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [isFavorite, setIsFavorite] = useState(false);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
@@ -767,7 +766,7 @@ export default function YasIslandCouponsContent() {
                 </div>
 
                 {/* Expandable Content Area */}
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative transition-all", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative transition-all">
                   <div className="space-y-4">
                     <p>
                       Planning an exciting getaway to Abu Dhabi? A Yas Island promo code can help you look for savings on <Link href="/stores/klook-discount-code">theme park tickets</Link>, experiences, stays, and other activities across one of the UAE’s most popular entertainment destinations. Whether you are traveling with family, planning a weekend with friends, or building a complete Abu Dhabi holiday, Yas Island brings attractions, entertainment, dining, shopping, and hotels together in one destination.
@@ -805,7 +804,7 @@ export default function YasIslandCouponsContent() {
                     </p>
                   </div>
 
-                  <div className={cn("text-gray-600 space-y-8 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                  <div className="text-gray-600 space-y-8 relative">
                     {/* Ferrari World Yas Island */}
                     <div className="space-y-4">
                       <h2 className="text-2xl font-black text-[#056bfa]">Ferrari World Yas Island</h2>
@@ -1201,9 +1200,6 @@ export default function YasIslandCouponsContent() {
                     </div>
 
                     {/* Truncation Gradient Overlay */}
-                    {!isReadMore && (
-                      <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-white to-transparent pointer-events-none" />
-                    )}
                   </div>
 
 
@@ -1258,18 +1254,8 @@ export default function YasIslandCouponsContent() {
                     </p>
                   </div>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}{" "}
-                  <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* Accordion FAQs */}
                 <div className="faq-section mt-20 space-y-4">

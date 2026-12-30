@@ -34,7 +34,6 @@ const STORE_URL = "https://www.ikea.com";
 export default function IkeaCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
   const [showModal, setShowModal] = useState(false);
@@ -460,7 +459,7 @@ export default function IkeaCouponsContent() {
                   </table>
                 </div>
 
-                <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
+                <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative">
                   <p>
                     Giving your home a fresh look doesn't have to mean replacing everything or spending beyond your budget. An IKEA promo code can help you save on selected furniture, storage solutions, kitchen essentials, lighting, and home accessories. Whether you're furnishing a new apartment, upgrading your bedroom, or organising a small space, check CouponsBit for available IKEA promo codes and deals before shopping.
                   </p>
@@ -594,18 +593,8 @@ export default function IkeaCouponsContent() {
                     Compare member prices, check the offer conditions, and apply an eligible coupon at checkout. A little planning can help you find the right home furnishing products while making the most of available savings.
                   </p>
 
-                  {!isReadMore && (
-                    <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-                  )}
                 </div>
 
-                <button
-                  onClick={() => setIsReadMore(!isReadMore)}
-                  className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline"
-                >
-                  {isReadMore ? "Read Less" : "Read More"}
-                  <ChevronDown className={cn("w-4 h-4 transition-transform", isReadMore && "rotate-180")} />
-                </button>
 
                 {/* Accordion FAQ Section */}
                 <div className="faq-section mt-20 space-y-4">

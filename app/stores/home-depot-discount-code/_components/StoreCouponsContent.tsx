@@ -56,7 +56,6 @@ const STORE_URL = "https://www.amazon.com/s?k=homedepot&crid=3ROYD5NBY7HR6&spref
 export default function HomeDepotCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
-  const [isReadMore, setIsReadMore] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
 
@@ -617,12 +616,7 @@ export default function HomeDepotCouponsContent() {
   </div>
 </div>
 
-        <div
-          className={cn(
-            "text-gray-500 font-bold leading-relaxed space-y-6 relative transition-all duration-500",
-            !isReadMore && "max-h-[500px] overflow-hidden"
-          )}
-        >
+        <div className="text-gray-500 font-bold leading-relaxed space-y-6 relative transition-all duration-500">
           <div className="space-y-4">
             <h3 className="text-xl font-black text-[#056bfa] mb-4">
               Find a Home Depot Discount Code and Save on Your Next Order
@@ -1203,24 +1197,9 @@ export default function HomeDepotCouponsContent() {
             </p>
           </div>
 
-          {!isReadMore && (
-            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#f5f5f5] to-transparent pointer-events-none" />
-          )}
         </div>
 
         {/* Read More / Read Less Toggle */}
-        <button
-          onClick={() => setIsReadMore(!isReadMore)}
-          className="mt-10 flex items-center gap-2 text-[#0344b0] font-black text-xs uppercase tracking-widest hover:underline focus:outline-none"
-        >
-          {isReadMore ? "Read Less" : "Read More"}{" "}
-          <ChevronDown
-            className={cn(
-              "w-4 h-4 transition-transform duration-300",
-              isReadMore && "rotate-180"
-            )}
-          />
-        </button>
 
         {/* Dynamic FAQ Accordion */}
         <div className="faq-section mt-20 space-y-4">
