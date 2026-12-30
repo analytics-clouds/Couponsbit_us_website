@@ -1,0 +1,112 @@
+{
+  "version": "1.0",
+  "schema": "https://entitymap.org/spec/v1.0",
+  "publisher": {
+    "name": "Couponsbit",
+    "url": "https://www.couponsbit.us"
+  },
+  "generated": "2026-12-30T00:00:00Z",
+  "verificationStatus": "self-declared",
+  "entities": [
+    {
+      "entityId": "e_001",
+      "@type": "Organization",
+      "name": "Couponsbit",
+      "description": "A coupon and deals website for US shoppers.",
+      "relations": [
+        {
+          "predicate": "OFFERS",
+          "targetId": "e_002",
+          "targetName": "Promo code and discount code listings"
+        },
+        {
+          "predicate": "OFFERS",
+          "targetId": "e_003",
+          "targetName": "Online deals"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "c_001",
+          "text": "Couponsbit is a coupon and deals website for US shoppers.",
+          "sourceUrl": "https://www.couponsbit.us/about",
+          "pageTitle": "About Couponsbit | Promo Codes & Discount Codes for US Shoppers",
+          "publisher": "Couponsbit"
+        },
+        {
+          "chunkId": "c_002",
+          "text": "We may earn a commission if you buy through links on Couponsbit.",
+          "sourceUrl": "https://www.couponsbit.us/about",
+          "pageTitle": "About Couponsbit | Promo Codes & Discount Codes for US Shoppers",
+          "publisher": "Couponsbit"
+        }
+      ]
+    },
+    {
+      "entityId": "e_002",
+      "@type": "Service",
+      "name": "Promo code and discount code listings",
+      "description": "Store-wise promo codes and discount codes listed on Couponsbit.",
+      "relations": [
+        {
+          "predicate": "PRODUCED_BY",
+          "targetId": "e_001",
+          "targetName": "Couponsbit"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "c_003",
+          "text": "Explore top stores and save big with verified coupons & exclusive deals.",
+          "sourceUrl": "https://www.couponsbit.us/stores",
+          "pageTitle": "Promo Codes & Discount Codes for All Stores | Couponsbit",
+          "publisher": "Couponsbit"
+        }
+      ]
+    },
+    {
+      "entityId": "e_003",
+      "@type": "Service",
+      "name": "Online deals",
+      "description": "Deals pages listing current offers, including deals of the day and of the week.",
+      "relations": [
+        {
+          "predicate": "PRODUCED_BY",
+          "targetId": "e_001",
+          "targetName": "Couponsbit"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "c_004",
+          "text": "Best Online Deals, Promo Codes & Exclusive Discounts On Couponsbit",
+          "sourceUrl": "https://www.couponsbit.us/deals",
+          "pageTitle": "Online Deals, Promo Codes & Discount Codes | Couponsbit",
+          "publisher": "Couponsbit"
+        }
+      ]
+    },
+    {
+      "entityId": "e_004",
+      "@type": "Taxonomy",
+      "name": "Couponsbit coupon categories",
+      "description": "15 categories used to organise offers: Electronics, Travel, Entertainment, Software & Digital, Mobile & Telecom, Health & Wellness, Home & Lifestyle, Food & Dining, Gaming & Digital Goods, Baby & Maternity, Automotive, Hotels & Accommodation, Eyewear, Fashion and Gifts.",
+      "relations": [
+        {
+          "predicate": "PART_OF",
+          "targetId": "e_002",
+          "targetName": "Promo code and discount code listings"
+        }
+      ],
+      "hasChunks": [
+        {
+          "chunkId": "c_005",
+          "text": "Verified coupon codes and exclusive deals across every category — all in one place.",
+          "sourceUrl": "https://www.couponsbit.us/categories",
+          "pageTitle": "Promo Codes & Discount Codes by Category | Couponsbit",
+          "publisher": "Couponsbit"
+        }
+      ]
+    }
+  ]
+}
