@@ -170,7 +170,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                 </div>
 
                 <p className="text-gray-500 font-bold text-sm md:text-base max-w-3xl leading-relaxed mb-6">
-                  Looking for the latest Expedia USA discount code? Save up to 40% on hotels, flights, vacation packages, and car rentals with verified Expedia travel deals. You can also enjoy up to $464 off select hotel stays in top destinations worldwide. Whether you're planning a family vacation, business trip, romantic getaway, or weekend escape, Expedia USA makes it easy to compare prices, earn travel rewards, and book your entire trip while saving more with exclusive offers throughout Jan 2027.
+                  An Expedia CA promo code helps you save up to 35% on eligible travel deals priced in CA$, including a 5-night Phuket flight + hotel package from CA $685 per traveller. You can also book The Imperial New Delhi from CA $314 (30% off) or choose a Hanoi package from CA $697 per traveller (26% off). In December 2026, compare total CA$ prices, review taxes and fees, and bundle flights with hotels to get better overall value.
                 </p>
                 <a href="https://expedia.com/affiliates/pub1/canada_sub1" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: "#056bfa" }}>
                   Visit Store <ExternalLink className="w-3.5 h-3.5" />

@@ -2,8 +2,8 @@
 import type { Metadata } from "next";
 import StoreCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Expedia USA Discount Code: 40% Off + $464 Off | Jan 2027";
-const DESCRIPTION = "Save up to 40% with the latest Expedia USA discount code. Get up to $464 off hotels, plus verified deals on flights, car rentals, and vacation packages this Jan 2027.";
+const TITLE = "Expedia CA Promo Code: Save 35% on Phuket Packages | Jan 2027";
+const DESCRIPTION = "Use an Expedia CA promo code to save up to 35% on Phuket packages and up to 30% on hotels. Explore Expedia CA discount code deals in  Jan 2027.";
 
 export const metadata: Metadata = {
   title: {
