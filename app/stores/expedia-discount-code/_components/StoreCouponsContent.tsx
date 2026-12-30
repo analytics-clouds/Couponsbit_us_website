@@ -490,90 +490,104 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                 </h2>
 
                 <div className="my-12 overflow-x-auto rounded-[24px] border-2 border-gray-100 bg-white shadow-sm">
-                  <table className="w-full text-left border-collapse min-w-[850px]">
-                    <thead>
-                      <tr className="bg-[#056BFA] rounded-tl-[24px] rounded-tr-[24px] rounded-bl-none rounded-br-none">
-                        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider rounded-l-xl">Offer</th>
-                        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Discount / Price</th>
-                        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Eligibility</th>
-                        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Key Conditions</th>
-                        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider rounded-r-xl">Applicable On</th>
-                      </tr>
-                    </thead>
-                    <tbody className="text-gray-600 font-bold text-[14px]">
-                      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                        <td className="p-5 text-black font-black align-middle max-w-[220px]">Expedia USA – Big Summer Sale</td>
-                        <td className="p-5 text-[#056BFA] font-black align-middle">Up to 40% OFF</td>
-                        <td className="p-5 text-gray-500 align-middle">New & existing customers</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Hotels, vacation rentals, flights & car rentals</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Top USA Destinations</td>
-                      </tr>
-                      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                        <td className="p-5 text-black font-black align-middle max-w-[220px]">Expedia USA – Nashville Hotels</td>
-                        <td className="p-5 text-[#056BFA] font-black align-middle">Save up to $223</td>
-                        <td className="p-5 text-gray-500 align-middle">New & existing customers</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[200px]">The Hayes Street Hotel Nashville Downtown</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Hotels</td>
-                      </tr>
-                      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                        <td className="p-5 text-black font-black align-middle max-w-[220px]">Expedia USA – Los Angeles Hotels</td>
-                        <td className="p-5 text-[#056BFA] font-black align-middle">Save up to $370</td>
-                        <td className="p-5 text-gray-500 align-middle">New & existing customers</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Beverly Laurel Hotel, West Hollywood</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Hotels</td>
-                      </tr>
-                      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                        <td className="p-5 text-black font-black align-middle max-w-[220px]">Expedia USA – Summer Of Soccer Hotel Deals</td>
-                        <td className="p-5 text-[#056BFA] font-black align-middle">Top Rated</td>
-                        <td className="p-5 text-gray-500 align-middle">New & existing customers</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Top-rated hotels in host cities</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Sports Travel Hotels</td>
-                      </tr>
-                      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                        <td className="p-5 text-black font-black align-middle max-w-[220px]">Expedia USA – Atlantic City Hotels</td>
-                        <td className="p-5 text-[#056BFA] font-black align-middle">Save up to $459</td>
-                        <td className="p-5 text-gray-500 align-middle">New & existing customers</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Caesars Atlantic City Resort & Casino</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Hotels</td>
-                      </tr>
-                      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                        <td className="p-5 text-black font-black align-middle max-w-[220px]">Expedia USA – Summer Car Rentals</td>
-                        <td className="p-5 text-[#056BFA] font-black align-middle">Car Rentals</td>
-                        <td className="p-5 text-gray-500 align-middle">New & existing customers</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Free cancellation on select SUVs & sedans</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Car Rentals</td>
-                      </tr>
-                      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                        <td className="p-5 text-black font-black align-middle max-w-[220px]">Expedia USA – One Key+ Rewards Card</td>
-                        <td className="p-5 text-[#056BFA] font-black align-middle">Earn Rewards</td>
-                        <td className="p-5 text-gray-500 align-middle">New & existing customers</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Welcome rewards & anniversary bonuses</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Rewards Card</td>
-                      </tr>
-                      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                        <td className="p-5 text-black font-black align-middle max-w-[220px]">Expedia USA – Tokyo Hotels</td>
-                        <td className="p-5 text-[#056BFA] font-black align-middle">Save up to $464</td>
-                        <td className="p-5 text-gray-500 align-middle">New & existing customers</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Premium international accommodations</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Hotels</td>
-                      </tr>
-                      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
-                        <td className="p-5 text-black font-black align-middle max-w-[220px]">Expedia USA – Hilton Hotel Deals</td>
-                        <td className="p-5 text-[#056BFA] font-black align-middle">Premium Stays</td>
-                        <td className="p-5 text-gray-500 align-middle">New & existing customers</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Exclusive Expedia pricing</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Hilton Hotels & Resorts</td>
-                      </tr>
-                      <tr className="hover:bg-gray-50/50 transition-colors">
-                        <td className="p-5 text-black font-black align-middle max-w-[220px]">Expedia USA – Disney Resort Deals</td>
-                        <td className="p-5 text-[#056BFA] font-black align-middle">Family Rates</td>
-                        <td className="p-5 text-gray-500 align-middle">New & existing customers</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Disney's Grand Floridian Resort and Spa</td>
-                        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Resort Stays</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
+  <table className="w-full text-left border-collapse min-w-[850px]">
+    <thead>
+      <tr className="bg-[#056BFA] rounded-tl-[24px] rounded-tr-[24px] rounded-bl-none rounded-br-none">
+        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider rounded-l-xl">Offer</th>
+        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Discount / Price</th>
+        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Eligibility</th>
+        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider">Key Conditions</th>
+        <th className="p-5 text-[15px] font-black text-white uppercase tracking-wider rounded-r-xl">Applicable On</th>
+      </tr>
+    </thead>
+    <tbody className="text-gray-600 font-bold text-[14px]">
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Last-Minute Travel Deal</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">Up to 25% Off</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Available for a limited period; domestic &amp; international trips</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Hotels, Flights, Vacation Rentals &amp; Packages</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Hanoi Flight + Hotel</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">26% Off (CA $697)</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">3-night stay at Hanoi Sense Legend Hotel &amp; Travel; flights from Delhi (Save CA $243/traveller)</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Flight + Hotel Packages</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">The Imperial New Delhi</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">30% Off (CA $314)</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">9.6/10 rating; includes taxes &amp; fees (was CA $449, save CA $135)</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Luxury Hotels (New Delhi)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Phuket Flight + Hotel</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">35% Off (CA $685)</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">5-night stay at beHOME Phuket (8.8/10); was CA $1,051 (Save CA $366/traveller)</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Flight + Hotel Packages</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Shahpura House, Jaipur</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">27% Off (CA $231)</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Heritage property; includes taxes &amp; fees (was CA $318, save CA $87)</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Heritage Hotels (Jaipur)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Hays AIR, Gurugram</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">29% Off (CA $60)</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">By Ahuja Residences; includes taxes &amp; fees (was CA $85, save CA $25)</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Hotels (Gurugram)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Auradoon Dehradun</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">20% Off (CA $83)</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">By Leisure Hotels; includes taxes &amp; fees (was CA $104, save CA $21)</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Hotels (Dehradun)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Budget Hotels</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">From CA $89/night</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Puri starts at CA $89; also browse Pattaya, Bali &amp; more</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Budget Hotels</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Family Hotels in Shimla</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">From CA $194/night</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Check guest limits &amp; child policies; New York, Singapore &amp; Tokyo also available</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Family Hotels</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Bali and Thailand Hotel Deals</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">From CA $116/night</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Kuta CA $116, Pattaya CA $174, Ubud CA $241 per night</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Beach Hotels (Bali &amp; Thailand)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Luxury and Boutique Hotel Offers</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">Seasonal Discounts</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Well-rated stays in India &amp; overseas; limited-time offer</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Luxury, Boutique &amp; Family Stays</td>
+      </tr>
+      <tr className="hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">New Year Travel Sale</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">Seasonal Sale</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Eligible bookings only; check travel dates &amp; exclusions</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Hotels, Flights, Vacation Rentals &amp; Packages</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
                 <div className={cn("text-gray-500 font-bold leading-relaxed space-y-6 relative", !isReadMore && "max-h-[500px] overflow-hidden")}>
                   <h3 className="text-xl font-black text-[#056BFA] mb-4">Save More on Every Journey with Expedia Coupon Codes</h3>
