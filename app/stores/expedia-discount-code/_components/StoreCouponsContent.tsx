@@ -172,7 +172,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                 <p className="text-gray-500 font-bold text-sm md:text-base max-w-3xl leading-relaxed mb-6">
                   Looking for the latest Expedia USA discount code? Save up to 40% on hotels, flights, vacation packages, and car rentals with verified Expedia travel deals. You can also enjoy up to $464 off select hotel stays in top destinations worldwide. Whether you're planning a family vacation, business trip, romantic getaway, or weekend escape, Expedia USA makes it easy to compare prices, earn travel rewards, and book your entire trip while saving more with exclusive offers throughout Jan 2027.
                 </p>
-                <a href="https://www.dpbolvw.net/click-100938140-13852770?sid=1015" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: "#056bfa" }}>
+                <a href="https://expedia.com/affiliates/pub1/canada_sub1" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: "#056bfa" }}>
                   Visit Store <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>
@@ -320,7 +320,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                   <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
                     In addition to travel booking, Expedia offers the One Key™ rewards program, allowing eligible members to earn and redeem rewards across participating travel brands.
                   </p>
-                  <a href="https://www.dpbolvw.net/click-100938140-13852770?sid=1015" target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
+                  <a href="https://expedia.com/affiliates/pub1/canada_sub1" target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
                     Visit Store <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
