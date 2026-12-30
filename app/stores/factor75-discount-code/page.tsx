@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import Factor75CouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Factor Promo Code CB50BFAST: 50% Off + Free Breakfast";
+const TITLE = "Factor Promo Code CBY50BFAST: 50% Off + Free Breakfast";
 const DESCRIPTION =
-  "Use Factor promo code CB50BFAST for 50% off your first box plus free breakfast for 1 year. Check Factor75 discount code terms and renewal costs.";
+  "Use Factor promo code CBY50BFAST for 50% off your first box plus free breakfast for 1 year. Check Factor75 discount code terms and renewal costs.";
 
 export const metadata: Metadata = {
   title: {

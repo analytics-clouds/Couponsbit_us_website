@@ -168,12 +168,12 @@ export default function Factor75CouponsContent() {
                     </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
   Save more on healthy meals this January 2027 with the latest Factor coupon code offers. Use{" "}
-  <strong className="font-bold text-[#056bfa]">CB50FG</strong> to get{" "}
+  <strong className="font-bold text-[#056bfa]">CBY50FG2</strong> to get{" "}
   <strong className="font-bold text-[#056bfa]">
     50% off your first meal box plus a free 3-pack of Daily Greens
   </strong>{" "}
   on eligible subscriptions. You can also apply{" "}
-  <strong className="font-bold text-[#056bfa]">CB50BFAST</strong> to enjoy{" "}
+  <strong className="font-bold text-[#056bfa]">CBY50BFAST</strong> to enjoy{" "}
   <strong className="font-bold text-[#056bfa]">
     50% off your first order and Free Breakfast for 1 Year
   </strong>{" "}
@@ -451,7 +451,7 @@ export default function Factor75CouponsContent() {
       
 
        {/* SEO Title: Factor Promo Code: 50% Off + Free Breakfast | CouponsBit */}
-{/* Meta Description: Use Factor promo code CB50BFAST for 50% off your first box plus free breakfast for 1 year. Check offer terms, subscription costs and savings. */}
+{/* Meta Description: Use Factor promo code CBY50BFAST for 50% off your first box plus free breakfast for 1 year. Check offer terms, subscription costs and savings. */}
 
 <section className="py-24 bg-[#f5f5f5]">
   <div className="container mx-auto px-4 max-w-7xl">
@@ -460,7 +460,7 @@ export default function Factor75CouponsContent() {
       {/* Left */}
       <div className="prose max-w-none text-left">
         <h2 className="text-3xl font-black text-black mb-6 leading-tight italic">
-          Factor Promo Code CB50BFAST: 50% Off Your First Box
+          Factor Promo Code CBY50BFAST: 50% Off Your First Box
         </h2>
 
         <div className="my-12 overflow-x-auto rounded-[24px] border border-slate-200 bg-white shadow-md">
@@ -519,13 +519,13 @@ export default function Factor75CouponsContent() {
           <div className="space-y-4">
             <h3 className="text-xl font-black text-[#056bfa] mb-2">Factor Offer at a Glance</h3>
             <p>
-              Factor, also known as Factor 75, offers freshly prepared meals that can be heated and enjoyed without spending time shopping, cooking or cleaning up. New customers can use Factor promo code CB50BFAST to get 50% off their first box plus free breakfast for 1 year.
+              Factor, also known as Factor 75, offers freshly prepared meals that can be heated and enjoyed without spending time shopping, cooking or cleaning up. New customers can use Factor promo code CBY50BFAST to get 50% off their first box plus free breakfast for 1 year.
             </p>
             <p>
               While the introductory discount makes the first order more affordable, subsequent deliveries come at different prices, and shipping is charged separately. Here&apos;s a closer look at the offer, its conditions and what you can expect to pay before subscribing.
             </p>
             <p className="text-[#056bfa] font-black">
-              [Get 50% Off Factor With Code CB50BFAST]
+              [Get 50% Off Factor With Code CBY50BFAST]
             </p>
           </div>
 
@@ -544,7 +544,7 @@ export default function Factor75CouponsContent() {
                 <tbody className="text-gray-700 font-bold text-sm divide-y divide-[#f0f0f0]">
                   <tr>
                     <td className="py-3 pr-4">Promo Code</td>
-                    <td className="py-3 pl-4">CB50BFAST</td>
+                    <td className="py-3 pl-4">CBY50BFAST</td>
                   </tr>
                   <tr>
                     <td className="py-3 pr-4">First Box Discount</td>
@@ -591,7 +591,7 @@ export default function Factor75CouponsContent() {
               <li>Enter your ZIP code to check delivery availability.</li>
               <li>Select your meal preferences and the number of meals you want per week.</li>
               <li>Create your account and enter your delivery details.</li>
-              <li>Find the promo code field and enter CB50BFAST.</li>
+              <li>Find the promo code field and enter CBY50BFAST.</li>
               <li>Check whether the 50% first-box discount and free breakfast benefit have been applied.</li>
               <li>Add your eligible breakfast item and review the shipping charges and renewal price before completing your purchase.</li>
             </ol>
@@ -684,13 +684,13 @@ export default function Factor75CouponsContent() {
           <div className="space-y-4">
             <h3 className="text-xl font-black text-[#056bfa] mb-2">Claim Your Factor Promo Code on CouponsBit</h3>
             <p>
-              Factor can be a convenient option if you want ready-to-eat meals and less time spent preparing food. With 50% off your first box and free breakfast for one year, code CB50BFAST offers an opportunity to try the service at a lower introductory cost.
+              Factor can be a convenient option if you want ready-to-eat meals and less time spent preparing food. With 50% off your first box and free breakfast for one year, code CBY50BFAST offers an opportunity to try the service at a lower introductory cost.
             </p>
             <p>
               Before subscribing, compare the first-box price with subsequent delivery charges and check the promotional conditions.
             </p>
             <p className="text-[#056bfa] font-black">
-              [Claim 50% Off Factor on CouponsBit – Use Code CB50BFAST]
+              [Claim 50% Off Factor on CouponsBit – Use Code CBY50BFAST]
             </p>
           </div>
 
@@ -713,7 +713,7 @@ export default function Factor75CouponsContent() {
           {[
             {
               q: "1. What is the Factor 75 promo code?",
-              a: "The Factor promo code CB50BFAST offers new customers 50% off their first box along with one free breakfast item per box for one year, subject to the promotional terms.",
+              a: "The Factor promo code CBY50BFAST offers new customers 50% off their first box along with one free breakfast item per box for one year, subject to the promotional terms.",
             },
             {
               q: "2. Is the entire first Factor box 50% off?",
@@ -721,7 +721,7 @@ export default function Factor75CouponsContent() {
             },
             {
               q: "3. Can existing Factor customers use this promo code?",
-              a: "No. The CB50BFAST offer is intended for new Factor customers. Existing subscribers can check their accounts for other available promotions.",
+              a: "No. The CBY50BFAST offer is intended for new Factor customers. Existing subscribers can check their accounts for other available promotions.",
             },
             {
               q: "4. Can I cancel my Factor subscription after the first box?",
@@ -729,7 +729,7 @@ export default function Factor75CouponsContent() {
             },
             {
               q: "5. Why is my Factor promo code not working?",
-              a: "Check that you've entered CB50BFAST correctly and that you're eligible as a new customer. Also, verify that you've selected an eligible subscription plan. If the discount still doesn't appear, the promotion may have changed or expired.",
+              a: "Check that you've entered CBY50BFAST correctly and that you're eligible as a new customer. Also, verify that you've selected an eligible subscription plan. If the discount still doesn't appear, the promotion may have changed or expired.",
             },
           ].map((faq, i) => (
             <div key={i} className="bg-white rounded-[32px] overflow-hidden border border-[#f0f0f0] shadow-sm transition-all duration-300">
@@ -757,7 +757,7 @@ export default function Factor75CouponsContent() {
         <div className="bg-red-50 rounded-[40px] p-10 border border-[#056bfa]/10">
           <h3 className="text-black font-black text-lg mb-8 uppercase tracking-widest">Popular Factor Searches</h3>
           <div className="flex flex-wrap gap-2.5">
-            {["Factor Promo Code CB50BFAST", "Factor 75 Meals", "50% Off First Box", "Free Breakfast", "Meal Delivery", "Keto Meals", "High Protein Meals", "Skip Delivery"].map(tag => (
+            {["Factor Promo Code CBY50BFAST", "Factor 75 Meals", "50% Off First Box", "Free Breakfast", "Meal Delivery", "Keto Meals", "High Protein Meals", "Skip Delivery"].map(tag => (
               <span key={tag} className="bg-white px-4 py-2.5 rounded-full text-[12px] font-black text-[#056bfa] uppercase tracking-widest shadow-sm border border-white">{tag}</span>
             ))}
           </div>

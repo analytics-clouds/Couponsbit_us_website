@@ -23,12 +23,12 @@ export const FACTOR75_COUPONS: Coupon[] = [
     title: "Factor Coupon Code – 50% Off First Box + Free Greens",
     description:
       "Save 50% on your first Factor box and get free Daily Greens with an active subscription.",
-    code: "CB50FG",
+    code: "CBY50FG2",
     verified: "Verified",
     userType: "All Users",
     validTill: "31 Jan 2027",
     points: [
-      "Use code CB50FG at checkout.",
+      "Use code CBY50FG2 at checkout.",
       "Get 50% off your first Factor box with this offer.",
       "Receive one free 3-pack of Daily Greens per box while supplies last.",
       "Meals are described by the brand as chef-prepared and delivered to your door.",
@@ -44,12 +44,12 @@ export const FACTOR75_COUPONS: Coupon[] = [
     title: "Factor Promo Code: 50% Off First Box + Free Breakfast for 1 Year",
     description:
       "Save 50% on your first meal box and get free breakfast for a full year.",
-    code: "CB50BFAST",
+    code: "CBY50BFAST",
     verified: "Verified",
     userType: "New Users",
     validTill: "31 Jan 2027",
     points: [
-      "Enter code CB50BFAST to activate this limited-time deal.",
+      "Enter code CBY50BFAST to activate this limited-time deal.",
       "Take 50% off your first Factor meal box.",
       "Receive Free Breakfast for 1 Year with a qualifying subscription.",
       "Open to new customers on eligible meal plans.",
