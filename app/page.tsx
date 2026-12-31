@@ -2,11 +2,16 @@ import type { Metadata } from "next";
 import HomePageContent from "./_components/HomePageContent";
 
 const SITE_URL = "https://www.couponsbit.us";
-const TITLE = "Couponsbit | Coupon Codes, Promo Codes & Discount Codes";
-// "2000+ stores", "verified", "updated daily" hata diya: sirf wahi likh jo sach ho
+const TITLE = "Promo Codes, Coupons & Discount Codes | Couponsbit";
+// Sirf wahi claim likho jo sach ho (no "2000+", "verified", "updated daily")
 const DESCRIPTION =
-  "Find coupon codes, promo codes and discount codes for popular US stores. Browse deals on fashion, electronics, travel, software and more.";
-const OG_IMAGE = `${SITE_URL}/og-image.png`;
+  "Find promo codes, coupons and discount codes for popular US stores. Compare deals on fashion, electronics, travel, software and more, and save before checkout.";
+const OG_IMAGE = {
+  url: `${SITE_URL}/og-image.png`,
+  width: 1200,
+  height: 630,
+  alt: "Couponsbit: promo codes and discount codes for US shoppers",
+};
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -23,49 +28,47 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [
-      {
-        url: OG_IMAGE,
-        width: 1200,
-        height: 630,
-        alt: "Couponsbit – coupon codes, promo codes and discount codes for US shoppers",
-      },
-    ],
+    images: [OG_IMAGE],
   },
 
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [OG_IMAGE],
+    images: [{ url: OG_IMAGE.url, alt: OG_IMAGE.alt }],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
-    googleBot: { index: true, follow: true },
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
-
-  // Geo meta: Google ignore karta hai, harmless hai
-  other: { "geo.region": "US", "geo.country": "US", language: "en-US" },
 };
 
-// WebSite aur Organization layout.tsx me hain, yahan sirf WebPage
+// WebSite aur Organization schema layout.tsx me hain
 const homepageSchema = {
   "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": `${SITE_URL}/#webpage`,
-      url: SITE_URL,
-      name: TITLE,
-      description: DESCRIPTION,
-      inLanguage: "en-US",
-      isPartOf: { "@id": `${SITE_URL}/#website` },
-      about: { "@id": `${SITE_URL}/#organization` },
-    },
-  ],
+  "@type": "WebPage",
+  "@id": `${SITE_URL}/#webpage`,
+  url: SITE_URL,
+  name: TITLE,
+  description: DESCRIPTION,
+  inLanguage: "en-US",
+  isPartOf: { "@id": `${SITE_URL}/#website` },
+  about: { "@id": `${SITE_URL}/#organization` },
+  primaryImageOfPage: {
+    "@type": "ImageObject",
+    url: OG_IMAGE.url,
+    width: OG_IMAGE.width,
+    height: OG_IMAGE.height,
+  },
 };
 
 export default function Homepage() {

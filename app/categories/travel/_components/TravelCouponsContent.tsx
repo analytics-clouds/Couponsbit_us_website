@@ -245,7 +245,7 @@ export default function TravelCouponsContent() {
         {/* A — Intro */}
         <div>
           <h2 className="text-3xl sm:text-4xl font-black text-black leading-tight mb-3">
-            Travel Deals, Discounts & Savings for Smart Travelers 2026
+            Travel Deals, Discounts & Savings for Smart Travelers 2027
           </h2>
           <p className="text-gray-600 leading-relaxed mb-4">
             Travel opens the door to new experiences, unforgettable memories, and exciting adventures. Whether you're planning a weekend getaway, a family vacation, a business trip, or an international journey, finding ways to save can make your travel budget go much further. At Couponsbit, we help travelers discover verified travel promo codes and exclusive offers from leading airlines, hotels, vacation providers, and booking platforms.

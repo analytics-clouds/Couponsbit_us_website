@@ -3,9 +3,9 @@ import HealthCouponsContent from "./_components/HealthCouponsContent";
 
 const SITE_URL = "https://www.couponsbit.us";
 const PAGE_URL = `${SITE_URL}/categories/health`;
-const TITLE = "Health & Wellness Discount Codes & Promo Codes – Verified Deals | Sep 2026";
+const TITLE = "Health & Wellness Discount Codes & Promo Codes – Verified Deals | Jan 2027";
 const DESCRIPTION =
-  "Find verified health & wellness discount codes and promo codes for Sep 2026. Save on supplements, vitamins, fitness gear, personal care products, and more with the latest health & wellness deals and discounts at Couponsbit.";
+  "Find verified health & wellness discount codes and promo codes for Jan 2027. Save on supplements, vitamins, fitness gear, personal care products, and more with the latest health & wellness deals and discounts at Couponsbit.";
 const OG_IMAGE = `${SITE_URL}/og-image.png`;
 
 export const metadata: Metadata = {

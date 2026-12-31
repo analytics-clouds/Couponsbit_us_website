@@ -769,7 +769,7 @@ export default function CategoriesPageContent() {
             <div className="relative z-10">
               <h2 className="text-3xl md:text-4xl font-black mb-3">Start Saving Across All Categories</h2>
               <p className="text-white/80 text-base mb-8 max-w-lg mx-auto">
-                Browse verified coupon codes from 2000+ stores. Fashion, travel, tech and more — all in one place.
+                Browse verified coupon codes from stores. Fashion, travel, tech and more — all in one place.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Link href="/stores">

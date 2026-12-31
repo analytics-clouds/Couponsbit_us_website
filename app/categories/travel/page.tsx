@@ -3,7 +3,7 @@ import TravelCouponsContent from "./_components/TravelCouponsContent";
 
 const SITE_URL = "https://www.couponsbit.us";
 const PAGE_URL = `${SITE_URL}/categories/travel`;
-const TITLE = "Travel Promo Codes & Flight Coupon Codes – Hotel Deals 2026";
+const TITLE = "Travel Promo Codes & Flight Coupon Codes – Hotel Deals 2027";
 const DESCRIPTION =
   "Find verified travel promo codes & flight coupon codes for flights, hotels & vacation packages. Best hotel deals online on LATAM Airlines & more with Couponsbit.";
 const OG_IMAGE = `${SITE_URL}/og-image.png`;

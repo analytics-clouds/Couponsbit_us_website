@@ -6,7 +6,7 @@ export interface Coupon {
   title: string;
   description: string;
   code: string;
-  verified: string;
+  lastVerified?: string;
   userType: string;
   validTill: string;
   points: string[];
@@ -21,7 +21,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Promo Code: Deal of the Week, 30% Off",
     description: "Save 30% on select flowers and gifts in the weekly deal.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -39,7 +38,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Promo Code: Fall Fresh Pick Bouquet from $39.99",
     description: "Shop the Fall Fresh Pick Bouquet, starting at $39.99.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -57,7 +55,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Discount Code: Mass Cane Floor Plant, 30% Off",
     description: "Get the Mass Cane Floor Plant for $101.49, down from $144.99.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -75,7 +72,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Discount Code: Chocolate Covered Berries, 15% Off",
     description: "Save 15% on select Chocolate Covered Berries.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -93,7 +89,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Voucher Code: Two Dozen Assorted Roses, 30% Off",
     description: "Get Two Dozen Assorted Roses from $52.49, down from $74.99.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -111,7 +106,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Voucher Code: Double Your Blooms, Save $20",
     description: "Save $20 on eligible arrangements with the Double Your Blooms offer.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -129,7 +123,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Coupon Code: Shades of Spring Bouquet, 30% Off",
     description: "Save 30% on the Shades of Spring Bouquet for a limited time.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -147,7 +140,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Coupon Code: Chocolate Gift Baskets, Up to 30% Off",
     description: "Save up to 30% on select Chocolate Gift Baskets.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -165,7 +157,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Referral Code: Assorted Tulip Bouquet, 15% Off",
     description: "Save 15% on the Assorted Tulip Bouquet.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -183,7 +174,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Referral Code: Personalized Photo Gifts, Up to $25 Off",
     description: "Save up to $25 on select Personalized Photo Gifts.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -201,7 +191,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Deals: Flowers and Fireworks from $9.99",
     description: "Shop Flowers and Fireworks gifts starting at $9.99.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -219,7 +208,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Deals: Spa Baskets from $13.99",
     description: "Browse Spa Baskets starting at $13.99.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -237,7 +225,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Cart Code: Gift Sets from $29.95",
     description: "Shop select gift sets starting at $29.95.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -255,7 +242,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Cart Code: Birthday Gifts from $34",
     description: "Find birthday gifts starting at $34.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [
@@ -273,7 +259,6 @@ export const FLOWERS_COUPONS: Coupon[] = [
     title: "1-800-Flowers Offers: Grand Gardenia Sympathy Arrangement from $44.99",
     description: "Send the Grand Gardenia Sympathy Arrangement, starting at $44.99.",
     code: "",
-    verified: "Verified",
     userType: "All Users",
     validTill: "30 Jan 2027",
     points: [

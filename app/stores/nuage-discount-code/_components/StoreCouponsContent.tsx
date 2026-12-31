@@ -234,10 +234,10 @@ export default function NuagewearCouponsContent() {
             <div className="absolute -right-3 top-8 sm:top-10 w-6 h-6 bg-[#f8f8f8] rounded-full"></div>
             <div className="absolute -right-3 bottom-8 sm:bottom-10 w-6 h-6 bg-[#f8f8f8] rounded-full"></div>
             <div className="text-center px-1">
-              <p className="uppercase tracking-[2px] sm:tracking-[3px] text-[8px] sm:text-[15px] font-semibold leading-3">
+              <p className="uppercase tracking-[2px] sm:tracking-[3px] text-[15px] sm:text-[15px] font-semibold leading-3">
                 {coupon.topLabel}
               </p>
-              <div className="text-[15px] sm:text-2xl font-extrabold leading-none mt-2">
+              <div className="text-[22px] sm:text-3xl font-extrabold leading-none mt-2">
                 {coupon.mainValue}
               </div>
             </div>
@@ -635,22 +635,6 @@ export default function NuagewearCouponsContent() {
             <p><strong>Quick and Easy Savings:</strong> Access coupon codes, promotions, and special deals in one convenient location.</p>
             <p><strong>Completely Free to Use:</strong> CouponsBit helps you save money without any membership or subscription fees.</p>
             <p><strong>Discounts Across Multiple Categories:</strong> In addition to fashion and apparel brands, CouponsBit features deals from travel, technology, lifestyle, beauty, and wellness companies.</p>
-          </div>
-
-          <div className="space-y-4">
-            <h3 className="text-xl font-black text-[#056bfa] mb-4">Shop Nuagewear Coupons by City</h3>
-            <p>Find city-specific delivery estimates, sales tax details and shopper tips for Nuagewear in these locations:</p>
-            <div className="flex flex-wrap gap-3">
-              <Link href="/stores/nuage-discount-code/new-york" className="rounded-full bg-[#e8f6f8] text-[#056bfa] hover:bg-[#056bfa] hover:text-white transition-colors px-4 py-2 text-sm font-bold">New York</Link>
-              <Link href="/stores/nuage-discount-code/boston" className="rounded-full bg-[#e8f6f8] text-[#056bfa] hover:bg-[#056bfa] hover:text-white transition-colors px-4 py-2 text-sm font-bold">Boston</Link>
-              <Link href="/stores/nuage-discount-code/los-angeles" className="rounded-full bg-[#e8f6f8] text-[#056bfa] hover:bg-[#056bfa] hover:text-white transition-colors px-4 py-2 text-sm font-bold">Los Angeles</Link>
-              <Link href="/stores/nuage-discount-code/san-francisco" className="rounded-full bg-[#e8f6f8] text-[#056bfa] hover:bg-[#056bfa] hover:text-white transition-colors px-4 py-2 text-sm font-bold">San Francisco</Link>
-              <Link href="/stores/nuage-discount-code/seattle" className="rounded-full bg-[#e8f6f8] text-[#056bfa] hover:bg-[#056bfa] hover:text-white transition-colors px-4 py-2 text-sm font-bold">Seattle</Link>
-              <Link href="/stores/nuage-discount-code/austin" className="rounded-full bg-[#e8f6f8] text-[#056bfa] hover:bg-[#056bfa] hover:text-white transition-colors px-4 py-2 text-sm font-bold">Austin</Link>
-              <Link href="/stores/nuage-discount-code/miami" className="rounded-full bg-[#e8f6f8] text-[#056bfa] hover:bg-[#056bfa] hover:text-white transition-colors px-4 py-2 text-sm font-bold">Miami</Link>
-              <Link href="/stores/nuage-discount-code/dallas" className="rounded-full bg-[#e8f6f8] text-[#056bfa] hover:bg-[#056bfa] hover:text-white transition-colors px-4 py-2 text-sm font-bold">Dallas</Link>
-              <Link href="/stores/nuage-discount-code/atlanta" className="rounded-full bg-[#e8f6f8] text-[#056bfa] hover:bg-[#056bfa] hover:text-white transition-colors px-4 py-2 text-sm font-bold">Atlanta</Link>
-            </div>
           </div>
 
           <div className="space-y-4">

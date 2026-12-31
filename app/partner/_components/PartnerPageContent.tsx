@@ -704,7 +704,7 @@ export default function PartnerPageContent() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-7xl text-center mb-16">
           <h3 className="text-3xl font-black text-black mb-2">Trusted by India's Leading Brands</h3>
-          <p className="text-gray-400 font-black text-sm uppercase tracking-widest">Join the growing family of 2000+ partner stores</p>
+          <p className="text-gray-400 font-black text-sm uppercase tracking-widest">Join the growing family of partner stores</p>
         </div>
 
         <div className="relative w-full overflow-hidden">

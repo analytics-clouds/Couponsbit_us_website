@@ -213,7 +213,7 @@ export default function MobileCouponsContent() {
         {/* A — Intro */}
         <div>
           <h2 className="text-3xl sm:text-4xl font-black text-black leading-tight mb-3">
-            Mobile Phone Promo Codes, Cell Phone Plan Coupon Codes & Prepaid Phone Deals 2026
+            Mobile Phone Promo Codes, Cell Phone Plan Coupon Codes & Prepaid Phone Deals 2027
           </h2>
           <p className="text-lg font-bold text-[#056bfa] mb-5">Staying connected has never been more important, but mobile services and devices can quickly become expensive. If you're searching for the latest mobile phone promo codes, you've come to the right place.</p>
           <p className="text-gray-600 leading-relaxed mb-4">

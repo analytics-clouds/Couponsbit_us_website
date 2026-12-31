@@ -3,7 +3,7 @@ import SoftwareCouponsContent from "./_components/SoftwareCouponsContent";
 
 const SITE_URL = "https://www.couponsbit.us";
 const PAGE_URL = `${SITE_URL}/categories/software`;
-const TITLE = "Software Promo Codes & Software Coupon Codes – Tech Deals 2026";
+const TITLE = "Software Promo Codes & Software Coupon Codes – Tech Deals 2027";
 const DESCRIPTION =
   "Find verified software promo codes & software coupon codes for game keys, web hosting, creative assets & AI tools. Best tech software deals on Driffle, Bluehost, Envato Elements, Sintra & more.";
 const OG_IMAGE = `${SITE_URL}/og-image.png`;

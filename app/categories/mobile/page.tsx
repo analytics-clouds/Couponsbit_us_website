@@ -3,7 +3,7 @@ import MobileCouponsContent from "./_components/MobileCouponsContent";
 
 const SITE_URL = "https://www.couponsbit.us";
 const PAGE_URL = `${SITE_URL}/categories/mobile`;
-const TITLE = "Mobile Phone Promo Codes & Cell Phone Plan Coupon Codes 2026";
+const TITLE = "Mobile Phone Promo Codes & Cell Phone Plan Coupon Codes 2027";
 const DESCRIPTION =
   "Find verified mobile phone promo codes & cell phone plan coupon codes for SIM plans, prepaid phone deals & international calling. Save on Lyca Mobile & more with Couponsbit.";
 const OG_IMAGE = `${SITE_URL}/og-image.png`;

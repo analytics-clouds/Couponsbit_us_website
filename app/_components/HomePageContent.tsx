@@ -860,7 +860,8 @@ export default function HomePageContent() {
                   className="w-full h-[400px] md:h-[520px] rounded-[48px] object-cover"
                   loading="lazy"
                 />
-                <p className="text-center text-gray-500 text-sm italic mt-8">Trusted by 500,000+ shoppers across India</p>
+                
+             
               </div>
 
               {/* Right Column: Story Text */}

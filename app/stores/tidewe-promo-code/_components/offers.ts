@@ -19,6 +19,24 @@ export interface Coupon {
 export const TIDEWE_COUPONS: Coupon[] = [
   {
     id: "tidewe1",
+    topLabel: "FLAT",
+    mainValue: "15%",
+    offText: "OFF",
+    title: "New Year Promo Code: Save 15% on Select Gear",
+    description: "Kick off the new year with 15% off selected outdoor gear when you use the promo code.",
+    code: "CHEERS15",
+    verified: "Verified",
+    userType: "All Users",
+    validTill: "31 Jan 2027",
+    points: [
+      "Enter code CHEERS15 at checkout to take 15% off eligible gear.",
+      "Browse selected heated gear, blinds, waders, and other participating products.",
+      "Mark the new year with limited-time savings on outdoor essentials.",
+      "The discount covers eligible items only and lasts as long as the promotion does.",
+    ],
+  },
+  {
+    id: "tidewe2",
     topLabel: "UP TO",
     mainValue: "30%",
     offText: "OFF",
@@ -36,7 +54,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe2",
+    id: "tidewe3",
     topLabel: "UP TO",
     mainValue: "20%",
     offText: "OFF",
@@ -54,7 +72,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe3",
+    id: "tidewe4",
     topLabel: "UP TO",
     mainValue: "18%",
     offText: "OFF",
@@ -72,7 +90,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe4",
+    id: "tidewe5",
     topLabel: "BOGO",
     mainValue: "30%",
     offText: "OFF",
@@ -90,7 +108,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe5",
+    id: "tidewe6",
     topLabel: "UP TO",
     mainValue: "50%",
     offText: "OFF",
@@ -108,7 +126,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe6",
+    id: "tidewe7",
     topLabel: "UP TO",
     mainValue: "62%",
     offText: "OFF",
@@ -126,7 +144,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe7",
+    id: "tidewe8",
     topLabel: "FROM",
     mainValue: "$449.99",
     offText: "DEAL",
@@ -144,7 +162,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe8",
+    id: "tidewe9",
     topLabel: "FROM",
     mainValue: "$359.99",
     offText: "DEAL",
@@ -162,7 +180,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe9",
+    id: "tidewe10",
     topLabel: "FROM",
     mainValue: "$459.99",
     offText: "DEAL",
@@ -180,7 +198,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe10",
+    id: "tidewe11",
     topLabel: "FROM",
     mainValue: "$99.99",
     offText: "DEAL",
@@ -198,7 +216,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe11",
+    id: "tidewe12",
     topLabel: "FROM",
     mainValue: "$89.99",
     offText: "DEAL",
@@ -216,7 +234,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe12",
+    id: "tidewe13",
     topLabel: "UP TO",
     mainValue: "37%",
     offText: "OFF",
@@ -234,7 +252,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe13",
+    id: "tidewe14",
     topLabel: "MEMBER",
     mainValue: "DEAL",
     offText: "PRICE",
@@ -252,7 +270,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe14",
+    id: "tidewe15",
     topLabel: "HOT",
     mainValue: "SALE",
     offText: "NOW",
@@ -270,7 +288,7 @@ export const TIDEWE_COUPONS: Coupon[] = [
     ],
   },
   {
-    id: "tidewe15",
+    id: "tidewe16",
     topLabel: "HOT",
     mainValue: "SALE",
     offText: "NOW",

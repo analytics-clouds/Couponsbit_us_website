@@ -3,7 +3,7 @@ import EntertainmentCouponsContent from "./_components/EntertainmentCouponsConte
 
 const SITE_URL = "https://www.couponsbit.us";
 const PAGE_URL = `${SITE_URL}/categories/entertainment`;
-const TITLE = "Entertainment Coupon Codes & Event Ticket Promo Codes 2026";
+const TITLE = "Entertainment Coupon Codes & Event Ticket Promo Codes 2027";
 const DESCRIPTION =
   "Find verified entertainment coupon codes & event ticket promo codes for concerts, sports & live shows. Best concert & ticket deals on StubHub, Viagogo & more.";
 const OG_IMAGE = `${SITE_URL}/og-image.png`;

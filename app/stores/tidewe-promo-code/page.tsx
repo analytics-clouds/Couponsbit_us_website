@@ -2,9 +2,9 @@
 import { Suspense } from "react";
 import TideweCouponsContent from "./_components/StoreCouponsContent";
 
-const TITLE = "Tidewe Promo Code: Get 62% Off Hunting Blinds | Jan 2027";
+const TITLE = "Tidewe Promo Code: Save 62% on Hunting Blinds | Jan 2027";
 const DESCRIPTION =
-  "Save with the latest Tidewe promo code and Tidewe discount code to get up to 62% off hunting blinds and 20% off hunting gear. Verified deals for Jan 2027.";
+  "Use a Tidewe promo code like CHEERS15 to save 15% on eligible gear or enjoy up to 62% off hunting blinds. Find the latest Tidewe discount code deals in Jan 2027.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

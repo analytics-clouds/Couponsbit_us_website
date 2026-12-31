@@ -81,7 +81,8 @@ export default function TideweCouponsContent() {
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Tidewe Promo Code</h1>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      Gear up for your next adventure with the latest Tidewe promo code, featuring up to 62% off the VisTrilogy Hunting Blind and up to 20% off hunting gear in Jan 2027. You can also save up to 50% on the Vis360 Hunting Blind and shop hunting jackets from $99.99 or heated waders from $149.99. Looking for a Tidewe discount code? We regularly verify working offers to help you save on hunting blinds, waders, apparel, and outdoor equipment.
+                      A Tidewe promo code such as CHEERS15 gives you 15% off eligible outdoor gear, while the biggest deals reach 62% off selected VisTrilogy Hunting Blinds. You can also save up to 50% on the Vis360 Hunting Blind, shop hunting apparel for up to 30% off, and browse heated vests, waders, and hunting jackets at discounted prices. In January 2027, apply CHEERS15 at checkout when eligible and compare sale items to maximise your savings on hunting and outdoor essentials.ogy Hunting Blind and up to 20% off hunting gear in Jan 2027. You can also save up to 50% on the Vis360 Hunting Blind and shop hunting jackets from $99.99 or heated waders from $149.99. Looking for a Tidewe discount code? We regularly verify working offers to help you save on hunting blinds, waders, apparel, and outdoor equipment.
+                    
                     </p>
                     <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: BRAND }}>
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />

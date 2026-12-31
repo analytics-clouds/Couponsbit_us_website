@@ -3,7 +3,7 @@ import ElectronicsCouponsContent from "./_components/ElectronicsCouponsContent";
 
 const SITE_URL = "https://www.couponsbit.us";
 const PAGE_URL = `${SITE_URL}/categories/electronics`;
-const TITLE = "Electronics Coupon Codes & Promo Codes – Verified Deals 2026";
+const TITLE = "Electronics Coupon Codes & Promo Codes – Verified Deals 2027";
 const DESCRIPTION =
   "Find verified electronics coupon codes & promo codes for gadgets, AR glasses, security cameras & smart devices. Best electronics deals & discounts on Couponsbit.";
 const OG_IMAGE = `${SITE_URL}/og-image.png`;

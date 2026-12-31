@@ -46,7 +46,7 @@ import { allStores } from "@/lib/stores-data";
 
 export default function StoresPageContent() {
   const [searchQuery, setSearchQuery] = useState("");
-  const [selectedCategory, setSelectedCategory] = useState("All Stores (2000+)");
+  const [selectedCategory, setSelectedCategory] = useState("All Stores");
   const [showDropdown, setShowDropdown] = useState(false);
   const searchBoxRef = useRef<HTMLDivElement>(null);
 
@@ -70,7 +70,7 @@ export default function StoresPageContent() {
   const [showAllLimit, setShowAllLimit] = useState(allStores.length);
 
   const tabs = [
-    "All Stores (2000+)",
+    "All Stores",
     "Popular",
     "Fashion",
     "Electronics",
@@ -86,7 +86,7 @@ export default function StoresPageContent() {
     const matchesSearch = store.name.toLowerCase().includes(searchQuery.toLowerCase());
     if (!matchesSearch) return false;
 
-    if (selectedCategory === "All Stores (2000+)") return true;
+    if (selectedCategory === "All Stores") return true;
     if (selectedCategory === "Popular") return store.popular;
     if (selectedCategory === "Fashion") return store.category === "Fashion";
     if (selectedCategory === "Electronics") return store.category === "Electronics";
@@ -217,7 +217,7 @@ export default function StoresPageContent() {
                 <button
                   onClick={() => {
                     setSearchQuery("");
-                    setSelectedCategory("All Stores (2000+)");
+                    setSelectedCategory("All Stores");
                   }}
                   className="bg-[#056bfa] hover:bg-[#0451c4] text-white text-xs font-black uppercase tracking-wider px-5 py-2.5 rounded-xl mt-5 transition-colors"
                 >

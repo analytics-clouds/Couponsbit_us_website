@@ -3,9 +3,9 @@ import EyewearCouponsContent from "./_components/EyewearCouponsContent";
 
 const SITE_URL = "https://www.couponsbit.us";
 const PAGE_URL = `${SITE_URL}/categories/eyewear`;
-const TITLE = "Eyewear Discount Codes & Promo Codes – Verified Deals | Sep 2026";
+const TITLE = "Eyewear Discount Codes & Promo Codes – Verified Deals | Jan 2027";
 const DESCRIPTION =
-  "Find verified eyewear discount codes and promo codes for Sep 2026. Save on glasses, sunglasses, contact lenses, blue light glasses, and more with the latest eyewear deals and discounts at Couponsbit.";
+  "Find verified eyewear discount codes and promo codes for Jan 2027. Save on glasses, sunglasses, contact lenses, blue light glasses, and more with the latest eyewear deals and discounts at Couponsbit.";
 const OG_IMAGE = `${SITE_URL}/og-image.png`;
 
 export const metadata: Metadata = {

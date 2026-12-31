@@ -4,15 +4,8 @@ import React, { useState } from "react";
 import Link from "next/link";
 import {
   ChevronRight,
-  Star,
   Tag,
-  Percent,
-  Users,
-  BadgeCheck,
-  ExternalLink, HeartHandshake, ShieldAlert, Calendar, Receipt,
-  ShieldCheck,
-  PiggyBank,
-  RefreshCw,
+  ExternalLink, HeartHandshake, Calendar, Receipt,
   ChevronDown,
   CheckCircle,
   LayoutGrid,
@@ -27,13 +20,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { cn } from "@/lib/utils";
 import { Coupon, FLOWERS_COUPONS } from "./offers";
-
-interface Deal {
-  id: string;
-  label: string;
-  heading: string;
-  sub: string;
-}
+import { AffiliateNote } from "@/components/AffiliateNote";
 
 interface StoreItem {
   name: string;
@@ -41,14 +28,6 @@ interface StoreItem {
   dealText: string;
   href: string;
 }
-
-const DEALS: Deal[] = [
-  { id: "d1", label: "NEW", heading: "New Customer Offer", sub: "Latest Deals" },
-  { id: "d2", label: "DEAL", heading: "Same-Day Delivery Deal", sub: "Featured Picks" },
-  { id: "d3", label: "DEAL", heading: "Free Shipping Offer", sub: "Featured Picks" },
-  { id: "d4", label: "SALE", heading: "Percentage Off Sitewide", sub: "Featured Picks" },
-  { id: "d5", label: "DEAL", heading: "Plant & Gift Basket Bundle", sub: "Featured Picks" },
-];
 
 const RELATED_STORES: StoreItem[] = [
   { name: "Etsy", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787205138/etsy-logo_rpfkzs.webp", dealText: "Flat 75% OFF", href: "/stores/etsy-coupon-code" },
@@ -64,6 +43,14 @@ const STORE_URL = "https://www.1800flowers.com";
 export default function FlowersCouponsContent() {
   const [showToast, setShowToast] = useState(false);
   const [toastCode, setToastCode] = useState("");
+
+  const handleCopyAndShop = (code: string) => {
+    navigator.clipboard.writeText(code);
+    setToastCode(code);
+    setShowToast(true);
+    setTimeout(() => setShowToast(false), 2000);
+    window.open(STORE_URL, "_blank", "noopener,noreferrer");
+  };
 
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [expandedCouponId, setExpandedCouponId] = useState<string | null>(null);
@@ -114,7 +101,7 @@ export default function FlowersCouponsContent() {
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">1800 Flowers Promo Code</h1>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
-                      1-800-Flowers Promo Code offers help shoppers save on thoughtful gifts, including 30% off select flowers and gifts plus the Fall Fresh Pick Bouquet from $39.99. I’ve reviewed these hand-picked deals to highlight savings like 30% off Two Dozen Assorted Roses, 15% off Chocolate Covered Berries, and gift sets starting at $29.95. 1-800-Flowers Discount Code options in Jan 2027 also include personalized gifts, plants, and seasonal arrangements. These verified deals make it easier to send meaningful gifts while keeping costs lower.
+                      1-800-Flowers Promo Code offers help shoppers save on thoughtful gifts, including 30% off select flowers and gifts plus the Fall Fresh Pick Bouquet from $39.99. I've reviewed these hand-picked deals to highlight savings like 30% off Two Dozen Assorted Roses, 15% off Chocolate Covered Berries, and gift sets starting at $29.95. 1-800-Flowers Discount Code options in Jan 2027 also include personalized gifts, plants, and seasonal arrangements. These verified deals make it easier to send meaningful gifts while keeping costs lower.
                     </p>
                     <a
                       href={STORE_URL}
@@ -168,11 +155,22 @@ export default function FlowersCouponsContent() {
                         <div className="flex-1 flex flex-col lg:flex-row min-w-0">
                           <div className="flex-1 px-3 sm:px-6 py-3 sm:py-5 border-b lg:border-b-0 lg:border-r border-dashed border-gray-300 min-w-0">
                             <div className="flex flex-wrap gap-2 mb-3">
-                              <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
-                              <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">{c.verified} Deal</span>
+                              {c.code ? (
+                                <span className="bg-blue-100 text-blue-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Code</span>
+                              ) : (
+                                <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Deal</span>
+                              )}
                             </div>
-                            <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">{c.title}</h2>
+                            <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">{c.title}</h3>
                             <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">{c.description}</p>
+                            {c.lastVerified && (
+                              <p className="mt-1 text-green-700 text-[11px] font-semibold">
+                                ✓ Last verified:{" "}
+                                <time dateTime={c.lastVerified}>
+                                  {new Date(c.lastVerified).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" })}
+                                </time>
+                              </p>
+                            )}
                             <button type="button" onClick={() => setExpandedCouponId(expandedCouponId === c.id ? null : c.id)} className="mt-3 sm:mt-4 text-[#061b3a] font-bold text-[13px] sm:text-sm flex items-center gap-1">
                               View Details
                               <ChevronDown size={16} className={`transition-transform duration-300 ${expandedCouponId === c.id ? "rotate-180" : ""}`} />
@@ -186,7 +184,14 @@ export default function FlowersCouponsContent() {
                             </div>
                           </div>
                           <div className="w-full lg:w-[210px] flex items-center justify-center px-3 sm:px-5 py-3 sm:py-6">
-                            <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" aria-label={`Shop 1800 Flowers: ${c.title}`} className="w-full lg:w-auto bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block">Get Deal</a>
+                            {c.code ? (
+                              <div className="flex flex-col items-center gap-2">
+                                <span className="border-2 border-dashed border-[#056bfa] rounded-lg px-4 py-1 font-mono font-bold text-sm">{c.code}</span>
+                                <button type="button" onClick={() => handleCopyAndShop(c.code)} aria-label={`Copy code and shop 1800 Flowers: ${c.title}`} className="bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-lg px-6 py-3 rounded-2xl shadow-md">Copy &amp; Shop</button>
+                              </div>
+                            ) : (
+                              <a href={STORE_URL} target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label={`Shop 1800 Flowers: ${c.title}`} className="w-full lg:w-auto bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block">Get Deal</a>
+                            )}
                           </div>
                         </div>
                       </div>
@@ -254,7 +259,7 @@ export default function FlowersCouponsContent() {
                           <cat.icon className={cn("w-4.5 h-4.5", cat.color)} />
                           <span className="text-gray-600 font-bold text-sm group-hover:text-black transition-colors">{cat.name}</span>
                         </div>
-                        <span className="bg-[#e8f6f8] text-[#0451c4] px-2.5 py-0.5 rounded-full text-[12px] font-black">{cat.count} Coupons</span>
+                        <ChevronRight className="w-4 h-4 text-gray-400 group-hover:text-[#056bfa] transition-colors" />
                       </Link>
                     ))}
                   </div>
@@ -501,8 +506,8 @@ export default function FlowersCouponsContent() {
                     1-800-Flowers Promo Code FAQs
                   </h3>
                   {[
-                    { q: "Does 1-800-Flowers have promo codes?", a: "Yes. 1-800-Flowers maintains a dedicated promotions page featuring current promo codes, coupons, discounts, and other offers. Promotions change regularly, so availability can vary." },
-                    { q: "How do I find a 1-800-Flowers promo code?", a: "You can check CouponsBit for currently available 1-800-Flowers promotions before placing your order. Compare the available code with any sale offers running directly on the brand's website." },
+                    { q: "Does 1-800-Flowers have promo codes?", a: "1-800-Flowers runs promotions that change regularly. Offers marked Deal on this page need no code. Check the brand's site for current promo codes and terms." },
+                    { q: "How do I find a 1-800-Flowers promo code?", a: "Check the offers on this page and the promotions on the 1-800-Flowers website. If an offer shows a code, enter it at checkout." },
                     { q: "Can I use a 1-800-Flowers coupon on sale items?", a: "It depends on the specific promotion. Some codes may apply only to eligible products or exclude certain sale collections. Always review the terms of the offer before checkout." },
                     { q: "Does 1-800-Flowers offer same-day delivery?", a: "Yes, eligible flowers and gifts can be available for same-day delivery depending on the product, destination, and ordering time. Enter the recipient's ZIP code to see the options available for that location." },
                     { q: "What can I buy from 1-800-Flowers besides flowers?", a: "You can shop plants, gift baskets, gourmet food, chocolate-covered strawberries, cakes, balloons, keepsakes, and other gifts in addition to floral arrangements." },

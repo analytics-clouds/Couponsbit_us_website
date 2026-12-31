@@ -3,9 +3,9 @@ import GiftCouponsContent from "./_components/GiftCouponsContent";
 
 const SITE_URL = "https://www.couponsbit.us";
 const PAGE_URL = `${SITE_URL}/categories/gift`;
-const TITLE = "Gift Discount Codes & Promo Codes – Verified Deals | Nov 2026";
+const TITLE = "Gift Discount Codes & Promo Codes – Verified Deals | Jan 2027";
 const DESCRIPTION =
-  "Find verified gift discount codes and promo codes for Nov 2026. Save on personalized gifts, flowers, photo gifts, and more with the latest deals at Couponsbit.";
+  "Find verified gift discount codes and promo codes for Jan 2027. Save on personalized gifts, flowers, photo gifts, and more with the latest deals at Couponsbit.";
 const OG_IMAGE = "https://res.cloudinary.com/couponsbit/image/upload/v1793604459/gift-category_chorbz.webp";
 
 export const metadata: Metadata = {
