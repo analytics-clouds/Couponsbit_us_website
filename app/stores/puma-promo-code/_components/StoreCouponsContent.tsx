@@ -81,14 +81,6 @@ export default function PumaCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Puma Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1,2,3,4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(41.3k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Upgrade your sportswear for less with the latest Puma promo code, offering up to 55% off Club Kayzer Sneakers and an extra 10% off your first order in Jan 2027. You'll also find 50% off Glidepacer Pro running shoes, 53% off R78 Soft Sneakers, and 55% off selected hoodies. Looking for a Puma discount code? We regularly verify and update working offers, helping you save on shoes, apparel, activewear, and accessories with confidence.
                     </p>

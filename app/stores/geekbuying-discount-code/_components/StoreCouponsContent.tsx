@@ -159,14 +159,6 @@ export default function GeekbuyingCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Geekbuying Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Looking for the latest Geekbuying promo code? Save up to 56% on top tech products with verified offers available throughout Jan 2027. Enjoy 56% off the DJI Mic Mini, 40% off the ZIKE 100W GaN Charging Station, 46% off the LONGER Laser Engraver, and great deals on Joyor electric scooters, Android tablets, and more. Whether you're shopping for gadgets, smart devices, creator gear, or e-mobility products, Geekbuying offers unbeatable savings with the latest discount codes, coupons, and limited-time deals.
                     </p>

@@ -110,14 +110,6 @@ export default function RedWeekCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">RedWeek Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(18.2k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Plan your next getaway for less with the latest RedWeek promo code offers this Jan 2027. Browse verified timeshare rentals from just $42 per night, including stays at Club Wyndham Ocean Walk, Marriott's Aruba Surf Club, Marriott's Maui Ocean Club, and Marriott's Ko Olina Beach Club. Whether you're visiting Hawaii, Aruba, California, or Florida, you'll find thousands of owner-listed vacation rentals at competitive nightly rates. Looking for a RedWeek discount code? We regularly update the latest travel deals to help you save on resort stays and family vacations.
                     </p>

@@ -155,14 +155,6 @@ export default function WaterdropCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Waterdrop Filter Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(12k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
                       Enjoy cleaner water for less with the latest Waterdrop Filter promo code and explore verified offers in Jan 2027. Save up to $500 during the seasonal sale, 10% on subscription orders, or 29% off the Y1CH Reverse Osmosis Water Cooler. You can also get 28% off the CT01 Water Filter Dispenser and 27% off the 3-Stage Whole House Water Filter System. Looking for a Waterdrop Filter discount code? We regularly verify working deals to help you save on water filters, reverse osmosis systems, dispensers, and replacement filters.
                     </p>

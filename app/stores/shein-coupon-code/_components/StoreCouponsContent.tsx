@@ -128,14 +128,6 @@ export default function SheinCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Shein Coupon Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.4</span>
-                      <span className="text-gray-600 font-bold text-sm">(28.9k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Fashion lovers can stretch their budget further with a SHEIN Promo Code packed with limited-time savings in Jan 2027. Verified offers include up to 90% off Super Savings, up to 85% off the Final Bell Sale, and up to 70% off Back to School styles. You'll also find affordable picks like the INAWLY Long Sleeve Top for $11.49 and the BAE Plus Size Floral Camisole for $10.99. Looking for a working SHEIN Discount Code? These regularly updated deals help you save on clothing, beauty, swimwear, and accessories.
                     </p>

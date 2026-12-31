@@ -104,14 +104,6 @@ export default function SailyContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Saily Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(1,400 Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Saily Promo Code users can unlock verified travel savings with 15% off eligible eSIM data plans and flexible international mobile packages. Saily Discount Code offers also include US phone numbers from $1.99 per month and referral rewards up to US$10 in credits. These working Jan 2027 deals help travelers stay connected abroad without physical SIM cards. I recommend comparing destination coverage, plan limits, and available codes to choose the right mobile data option for your next trip.
                     </p>

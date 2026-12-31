@@ -141,14 +141,6 @@ export default function ValvolineCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Valvoline Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(38.7k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Use a Valvoline Promo Code or Valvoline Discount Code to save on oil changes and vehicle maintenance this Jan 2027. Our regularly updated offers include up to 50% off vehicle maintenance services, $15 off a Synthetic Blend Oil Change, and up to 40% off radiator services. You can also save $10 on a Full-Service Conventional Oil Change or 20% on select items. Wondering how much you can save at Valvoline? Check our verified offers before booking your next service.
                     </p>

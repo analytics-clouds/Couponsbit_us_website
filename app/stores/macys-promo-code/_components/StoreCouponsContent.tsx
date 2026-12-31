@@ -143,14 +143,6 @@ export default function MacysCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Macy's Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(41.2k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Find standout savings across fashion, home, beauty, and more with the latest Macy’s Promo Code offers this Jan 2027. Enjoy up to 60% off during the Big Home Event, up to 75% off Diamond Sale jewelry, or take an extra 10%–30% off in the Friends & Family Sale. Looking for even more deals? A Macy’s Discount Code unlocks 40%–60% off Star Deals Week and up to 40% off the Great Shoe Sale. Our verified offers are updated regularly to help you shop for less.
                     </p>

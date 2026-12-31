@@ -113,14 +113,6 @@ export default function InstacartCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Instacart Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.4</span>
-                      <span className="text-gray-600 font-bold text-sm">(14.6k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Instacart Promo Code offers help shoppers save $50 on first orders and enjoy $20 off with free delivery options. Instacart Discount Code deals also include $35 off the first two orders, 40% off first purchases, and $10 off qualifying grocery orders. From fresh groceries and household essentials to everyday supplies, these hand-picked offers reduce delivery costs. Verified codes are updated for Jan 2027, helping customers find tested savings on convenient grocery shopping and eligible Instacart purchases.
                     </p>

@@ -149,14 +149,6 @@ export default function One8CouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">One8 Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-60" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(8k+ Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
                       Grab the latest One8 promo code to save up to 45% during the Black Friday Sale, plus an extra 5% off on eligible prepaid orders. You can also use a discount code for 5% off men's, women's, and cricket collections or shop lifestyle sneakers from ₹4,499. Browse sneakers, cricket shoes, T-shirts, jackets, caps, and accessories with verified offers regularly updated for Jan 2027. Looking for One8 savings? These working deals help you maximize every purchase.
                     </p>

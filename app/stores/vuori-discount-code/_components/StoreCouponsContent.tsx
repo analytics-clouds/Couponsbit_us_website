@@ -79,14 +79,6 @@ export default function VuoriCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Vuori Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.8</span>
-                      <span className="text-gray-600 font-bold text-sm">(7.3k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Vuori Promo Code shoppers can save on performance apparel with up to 40% off select orders and 25% off eligible activewear purchases. Vuori Discount Code offers also include 20% off storewide products and free shipping on $75+ orders. I recommend these verified deals for Jan 2027 customers looking for workout clothes, travel wear, and everyday essentials. Tested offers help active lifestyle shoppers upgrade their wardrobe while finding better prices on comfortable, versatile Vuori styles.
                     </p>

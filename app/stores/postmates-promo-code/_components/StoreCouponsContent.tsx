@@ -111,14 +111,6 @@ export default function PostmatesContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Postmates Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.4</span>
-                      <span className="text-gray-600 font-bold text-sm">(3,200 Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Postmates Promo Code brings fresh savings on food delivery with offers like 20% off Surf Club Sushi Chestnut and $8 off Nourish Cafe Hyde orders. Postmates Discount Code deals also include free delivery on orders over $15 and meals under $15 from select restaurants. I recommend these hand-picked offers for Jan 2027 users who want affordable dining options. Verified deals help customers enjoy burgers, sushi, desserts, groceries, and everyday meals without overspending.
                     </p>

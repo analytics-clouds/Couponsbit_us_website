@@ -151,14 +151,6 @@ export default function TetrCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Tetr Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-60" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(1.2k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
                       Explore world-class learning opportunities with a Tetr promo code and discover innovative global education programs in Jan 2027. Verified listings include the Pathfinder: US Edition from USD 33,000, the Global Gap Year Program for USD 55,000, and the Family Business Program priced at USD 62,790. Looking for a discount code? Browse international entrepreneurship, technology, and leadership programs spanning multiple countries, with regularly updated information to help you compare your options confidently.
                     </p>

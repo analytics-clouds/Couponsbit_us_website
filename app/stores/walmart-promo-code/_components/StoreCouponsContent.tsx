@@ -141,14 +141,6 @@ export default function WalmartCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Walmart Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(64.8k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Big-ticket savings are easy to find with a Walmart Promo Code featuring verified offers throughout Jan 2027. Current highlights include up to 65% off select electronics, the Acer Nitro 27-inch Curved Gaming Monitor for just $119, and up to 35% off phones and tech. You'll also find everyday savings on home essentials, bedding, kitchen storage, and more, plus a 30-day Walmart+ trial for only $1. Wondering if Walmart has working discount codes? These regularly updated deals help you save across electronics, home, and everyday essentials.
                     </p>

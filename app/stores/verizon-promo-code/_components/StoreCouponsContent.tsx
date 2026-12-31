@@ -111,14 +111,6 @@ export default function VerizonCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Verizon Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.3</span>
-                      <span className="text-gray-600 font-bold text-sm">(21.4k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Verizon Promo Code deals help customers reduce wireless and internet costs with plans starting at $30/month and Home Internet from $30/month. I’ve reviewed these hand-picked offers, including up to $500 in Home Internet savings, 85% off select accessories, and $100 off the Samsung Galaxy S25 Edge. Verizon Discount Code options in Jan 2027 also include savings for students, military members, and first responders. These verified deals make it easier to choose affordable mobile plans, devices, and connectivity services.
                     </p>

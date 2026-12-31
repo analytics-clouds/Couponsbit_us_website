@@ -158,13 +158,6 @@ export default function ReolinkCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Reolink Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4, 5].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                      </div>
-                      <span className="text-black font-black text-sm">4.7</span>
-                      <span className="text-gray-600 font-bold text-sm">(10.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Save more with the latest Reolink Discount Code and Reolink Promo Code for January 2027. Enjoy up to 50% OFF selected Reolink security cameras and up to $450 OFF the RLK16-1200D8-A Security System. You can also save $260 OFF the TrackFlex Floodlight WiFi bundle, 20% OFF the Solar Floodlight Cam, and explore deals on 4K PoE, WiFi, and smart home security cameras. Browse verified Reolink offers to upgrade your home or business security for less.
                     </p>

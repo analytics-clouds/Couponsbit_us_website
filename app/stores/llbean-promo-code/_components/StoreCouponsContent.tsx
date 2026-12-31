@@ -112,14 +112,6 @@ export default function LLBeanCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">LL Bean Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(14.2k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       L.L.Bean Promo Code offers help shoppers save on outdoor gear, clothing, and home essentials, including up to 60% off sale styles and up to 55% off select home goods. I’ve reviewed these hand-picked deals to highlight 50% off outerwear, 25% off eligible orders, and the Women’s VentureSoft Pullover for $59.99. L.L.Bean Discount Code options in Jan 2027 also include first-order savings and seasonal markdowns. These verified deals make it easier to shop durable apparel, footwear, and gear at reduced prices.
                     </p>

@@ -110,14 +110,6 @@ export default function VistaprintContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Vistaprint Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(2,100 Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       VistaPrint Promo Code shoppers can save on custom products with up to 40% off calendars and free economy shipping on orders over $100. VistaPrint Discount Code offers also include 20% off first orders and $20 off $100+ purchases with SHOPCART. I recommend these verified deals for Jan 2027 customers creating business cards, apparel, prints, and personalized gifts. Tested offers help businesses and individuals reduce costs while designing quality custom products for everyday and professional needs.
                     </p>

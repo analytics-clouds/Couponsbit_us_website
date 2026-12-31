@@ -182,16 +182,6 @@ export default function UltrahumanCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Ultrahuman Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map((i) => (
-                          <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
-                        ))}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.9</span>
-                      <span className="text-gray-600 font-bold text-sm">(8.1k Ratings)</span>
-                    </div>
                     <p className="text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Save more with the latest Ultrahuman Discount Code and Ultrahuman Promo Code for January 2027. Enjoy up to 40% OFF the Ultrahuman Ring AIR, 30% OFF selected products, and 20% OFF sitewide wellness deals. You can also get 3 free months of UltrahumanX with eligible purchases. Browse verified Ultrahuman offers to save on smart rings, sleep tracking, recovery monitoring, metabolism insights, and advanced wearable health technology designed to improve your overall wellness.
                     </p>

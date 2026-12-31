@@ -98,14 +98,6 @@ export default function BookingCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Booking Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(61.4k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                      Planning your next trip? A Booking promo code can unlock up to 40% off select Las Vegas stays and Carnival Cruise Line bookings, while eligible hotels offer 20% off and 15% off selected reservations. New customers can also claim 10% off their first eligible booking in Jan 2027. Looking for a discount code? We regularly verify and update these offers, helping you save on hotels, flights, cruises, and vacation stays with confidence.
                     </p>

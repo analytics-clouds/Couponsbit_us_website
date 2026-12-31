@@ -127,16 +127,6 @@ export default function MixtilesCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Mixtiles Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map((i) => (
-                          <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
-                        ))}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-60" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(16.3k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Mixtiles Promo Code helps shoppers save on personalized photo decor with offers like 77% off select purchases and 50% off orders over £199 using T50. Mixtiles Discount Code options include 55% off £149+ orders, plus custom photo tiles and wall art collections. I recommend these hand-picked deals after checking current savings for Jan 2027 shoppers. Verified codes make it easier to create gallery walls while spending less on memorable home displays with trusted photo decoration choices.
                     </p>

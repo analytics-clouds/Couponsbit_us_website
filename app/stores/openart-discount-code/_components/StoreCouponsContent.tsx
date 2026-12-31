@@ -229,14 +229,6 @@ export default function OpenartCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Openart.AI Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Save more with the latest OpenArt Discount Code and OpenArt Promo Code for January 2027. Get up to 27% OFF the Wonder Annual Plan or save 22% OFF the Infinite Annual Plan. You can also start with the Essential Plan from just $14/month or upgrade to the Advanced Plan for $29/month. Browse verified OpenArt offers to access over 100 AI image, video, and audio models, commercial usage rights, and up to 106,000 monthly credits for creating professional AI content.
                     </p>

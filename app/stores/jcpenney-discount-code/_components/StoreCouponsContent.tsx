@@ -98,14 +98,6 @@ export default function JcpenneyCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">JCPenney Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.3</span>
-                      <span className="text-gray-600 font-bold text-sm">(31.2k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Refresh your wardrobe and home for less with a JCPenney Promo Code featuring verified savings in Jan 2027. Current highlights include up to 70% off fine jewelry on qualifying purchases, up to 70% off clearance styles, and up to 50% plus an extra 30% off the Home Sale. You'll also find deals on women's dresses, jeans, shoes, Levi's apparel, and seasonal fashion. Looking for a working JCPenney Discount Code? These regularly updated offers help you save across fashion, jewelry, home essentials, and more.
                     </p>

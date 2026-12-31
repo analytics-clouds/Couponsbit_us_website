@@ -154,14 +154,6 @@ export default function HostingerCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Hostinger Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Save more with the latest Hostinger Discount Code and Hostinger Promo Code for January 2027. Enjoy up to 80% OFF selected hosting plans or start web hosting from just $2.99/month. You can also get Cloud Startup Hosting from $7.99/month, a free domain with eligible plans, AI-powered website building tools, optimized WordPress hosting, and a 30-day money-back guarantee. Browse verified Hostinger offers to launch blogs, business websites, online stores, and WordPress sites at affordable prices.
                     </p>

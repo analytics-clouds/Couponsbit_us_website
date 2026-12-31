@@ -118,14 +118,6 @@ export default function PeacockCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Peacock Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.3</span>
-                      <span className="text-gray-600 font-bold text-sm">(15.2k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Cut the cost of streaming with regularly updated Peacock Promo Code offers available in Jan 2027. Current verified deals include up to 65% off eligible purchases, 50% off qualifying orders, and Peacock Premium from $7.99 per month. Eligible military members can also subscribe from $2.99 per month, while Walmart+ members may receive Peacock Premium at no extra cost. Wondering if Peacock has working promo codes? Yes—these verified savings make it easier to enjoy movies, TV shows, and live entertainment for less.
                     </p>

@@ -112,14 +112,6 @@ export default function VividSeatsCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Vivid Seats Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.3</span>
-                      <span className="text-gray-600 font-bold text-sm">(10.8k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Vivid Seats Promo Code deals help fans save on live events, including 15% off first purchases and tickets for events under $100. I’ve reviewed these hand-picked offers to highlight options like student savings, $20 off orders of $200 or more, and Seattle Seahawks tickets from $5. Vivid Seats Discount Code offers in Jan 2027 cover concerts, sports, festivals, and theater events. These verified deals make it easier to compare ticket prices and find seats for your favorite experiences at better value.
                     </p>

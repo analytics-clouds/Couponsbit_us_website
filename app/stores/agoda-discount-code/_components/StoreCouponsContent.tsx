@@ -128,14 +128,6 @@ export default function AgodaCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Agoda Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Agoda Promo Code helps travelers save with up to 50% off the Go City New York Explorer Pass and U.S. hotels starting from just $5 per night. Agoda Discount Code offers also include up to 20% off Anaheim attractions and up to 16% off the Niagara Falls 2-Day Tour. I recommend these verified deals for Jan 2027 travelers booking hotels, attraction tickets, sightseeing tours, and vacation experiences. Tested offers make planning memorable trips more affordable while stretching your travel budget.
                     </p>

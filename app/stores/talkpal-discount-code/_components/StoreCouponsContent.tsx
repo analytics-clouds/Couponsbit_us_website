@@ -128,14 +128,6 @@ export default function TalkpalCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Talkpal.AI Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Looking for the latest Talkpal discount code? Save up to 75% on Premium plans with verified Talkpal promo codes, exclusive offers, and limited-time discounts. New users can also enjoy a 14-day free trial on eligible annual plans before subscribing. Unlock AI-powered language learning with unlimited conversations, roleplays, pronunciation practice, and advanced lessons. Whether you're learning for school, travel, or work, Talkpal Premium helps you improve your speaking confidence while saving more on your subscription.
                     </p>

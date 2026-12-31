@@ -160,14 +160,6 @@ export default function WishCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Wish.com Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Looking for the latest Wish promo code? Save up to 67% on trending products with verified offers throughout Jan 2027. Enjoy 67% off the Flower Bee Fidget Ring, up to 60% off Daily Deals, plus discounts on pet beds, charging cables, scooter accessories, reading glasses, voice recorders, and more. Whether you're shopping for home essentials, electronics, pet supplies, fashion, or unique gadgets, Wish offers incredible value with the latest discount codes, coupons, and limited-time deals across thousands of products.
                     </p>

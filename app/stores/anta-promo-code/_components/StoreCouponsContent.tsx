@@ -97,14 +97,6 @@ export default function AntaCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Anta Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(24.6k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Shop the ANTA holiday event with an ANTA Promo Code and save up to 60% off selected footwear, apparel, and basketball gear. Get extra seasonal savings with 25% off orders of $350+, 20% off $250+ orders, and 15% off $150+ orders on qualifying purchases. Explore popular collections like KAI basketball shoes, running footwear, jackets, and activewear. These verified offers are available in Jan 2027. Looking for an ANTA Discount Code? These hand-picked holiday deals help you upgrade your sports wardrobe for less.
                     </p>

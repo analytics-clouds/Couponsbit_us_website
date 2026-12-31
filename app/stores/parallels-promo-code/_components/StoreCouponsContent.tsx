@@ -151,14 +151,6 @@ export default function ParallelsCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Parallels Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-60" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.7</span>
-                      <span className="text-gray-600 font-bold text-sm">(3.2k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
                       Parallels Promo Code helps users cut software costs with offers like 50% off Desktop Software and 59% off eligible upgrades. Shop Parallels Desktop plans, Standard, Pro, Business Editions, and Toolbox options for running Windows apps on Mac devices. These verified codes and hand-picked deals are working in Jan 2027, with options starting at INR 4,499.50 per year. The Parallels Discount Code collection gives professionals, students, and Mac users more ways to save while choosing the right virtualization solution. Check eligibility before completing your purchase for accurate savings.
                     </p>

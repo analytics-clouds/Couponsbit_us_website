@@ -118,14 +118,6 @@ export default function ItcHotelsCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">ITC Hotels Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(21.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       ITC Hotels Promo Code options help travelers unlock verified hotel savings, including up to 50% membership benefits and flat 33% off selected Goa stays. ITC Hotels Discount Code deals also feature up to 20% off All-In Getaway packages and 33% off extended escapes. These working Jan 2027 offers cover luxury stays, dining benefits, spa services, and vacation packages. I recommend checking property availability, membership requirements, and package details to secure the best ITC Hotels experience for your trip.
                     </p>

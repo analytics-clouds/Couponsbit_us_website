@@ -128,14 +128,6 @@ export default function NikeCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Nike Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(94.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Refresh your sportswear without overspending by using a Nike Promo Code featuring standout clearance savings in Jan 2027. Verified offers include 60% off Nike One Women’s High-Rise Leggings, 43% off Ava Rover Premium Men’s Shoes, and 40% off Air Max Excee Men’s Shoes. You'll also find discounts on Jordan apparel, walking shoes, and kids' footwear, plus free shipping on qualifying Nike Member orders over $50. If you're wondering whether Nike has working promo codes, these regularly updated deals deliver real savings across footwear, apparel, and training essentials.
                     </p>

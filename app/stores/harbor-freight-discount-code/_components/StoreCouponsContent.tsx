@@ -98,14 +98,6 @@ export default function HarborFreightCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Harbor Freight Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(44.1k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                      Upgrade your workshop for less with a Harbor Freight Promo Code featuring verified savings in Jan 2027. Current offers include 33% off eligible purchases, the 12,000 lb. Winch for $399.99, and the 3 Ton Professional Floor Jack for $159.99. You'll also find member pricing on welders, utility trailers, steam cleaners, and cordless power tools. Wondering if Harbor Freight has a working discount code? These regularly updated deals help you save on automotive equipment, garage tools, and heavy-duty hardware.
                     </p>

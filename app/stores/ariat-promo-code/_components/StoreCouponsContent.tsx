@@ -79,14 +79,6 @@ export default function AriatCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Ariat Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.7</span>
-                      <span className="text-gray-600 font-bold text-sm">(6.8k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Save more on premium western wear with the latest Ariat Promo Code offers this Jan 2027. Enjoy an extra 25% off select items, an extra 20% off sale styles, or shop sale products from just $9. You can also grab 15% off eligible orders, 10% off your first purchase, and free rush shipping on orders over $250. We regularly verify every Ariat Discount Code, making it easy to find tested savings on boots, apparel, accessories, and outdoor gear.
                     </p>

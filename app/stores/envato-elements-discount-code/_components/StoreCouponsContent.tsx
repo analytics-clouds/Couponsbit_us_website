@@ -147,13 +147,6 @@ export default function EnvatoCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Envato Elements Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4, 5].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                      </div>
-                      <span className="text-black font-black text-sm">4.8</span>
-                      <span className="text-gray-600 font-bold text-sm">(21k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Save more with the latest Envato Elements Discount Code and Envato Elements Promo Code for January 2027. Enjoy 50% OFF annual subscription plans or get unlimited creative assets from just $16.50/month. Students can save 30% OFF, while teams can get up to 34% OFF on eligible plans. Browse millions of premium templates, graphics, videos, photos, fonts, music, and AI-powered creative tools with unlimited downloads and a commercial license for freelancers, agencies, marketers, and content creators.
                     </p>

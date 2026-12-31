@@ -112,14 +112,6 @@ export default function CoachOutletCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Coach Outlet Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.4</span>
-                      <span className="text-gray-600 font-bold text-sm">(12.7k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Coach Outlet shoppers can unlock major savings with a Coach Outlet Promo Code in Jan 2027, including 80% off the Tonal Signature Down Jacket for $150 and 70% off the Signature Canvas 3-in-1 Wallet for $53.40. Explore discounted handbags, accessories, footwear, and outerwear while finding designer styles at lower prices. Looking for a Coach Outlet Discount Code? We regularly update verified codes and hand-picked deals to help you discover current savings across popular collections.
                     </p>

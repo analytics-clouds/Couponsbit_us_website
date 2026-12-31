@@ -98,14 +98,6 @@ export default function BirkenstockCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Birkenstock Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(7.2k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Whether you're shopping for the family or premium styles, a Birkenstock Promo Code can help you save in Jan 2027. Enjoy up to 50% off select little kids' footwear, explore the exclusive 1774 Uerzell Suede collection from $395, or browse men's clogs starting at just $59 for everyday comfort. Wondering if Birkenstock has a Birkenstock Discount Code? We regularly update verified codes and hand-picked deals, making it easy to find the latest offers before you shop.
                     </p>

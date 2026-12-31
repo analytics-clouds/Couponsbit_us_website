@@ -113,14 +113,6 @@ export default function ShutterflyCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Shutterfly Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-10" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.1</span>
-                      <span className="text-gray-600 font-bold text-sm">(6.7k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Create memorable keepsakes with Shutterfly Promo Code offers, including 50% off cards and stationery plus 40% off photo books with extra pages. Shutterfly Discount Code deals also feature photo mugs from $9.99, wall calendars from $37.99, and extra 20% off fleece blankets. From personalized gifts and prints to custom stationery, these hand-picked savings help shoppers design meaningful products. Verified codes are updated for Jan 2027, giving customers tested ways to save on Shutterfly photo creations.
                     </p>

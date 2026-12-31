@@ -81,14 +81,6 @@ export default function CarharttCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Carhartt Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1,2,3,4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(19.6k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Save more with the latest Carhartt promo code, featuring up to 15% off eligible workwear plus free shipping on orders over $125 in Jan 2027. You'll also find extra 15% off selected items and storewide savings on jackets, hoodies, boots, pants, and accessories. Looking for a Carhartt discount code? We regularly update and verify working offers, making it easy to grab dependable workwear and outdoor gear at lower prices before these limited-time deals end.
                     </p>

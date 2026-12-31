@@ -112,14 +112,6 @@ export default function HalaraCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Halara Coupon code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.4</span>
-                      <span className="text-gray-600 font-bold text-sm">(9.8k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Halara Promo Code deals bring shoppers major savings on activewear, dresses, leggings, and everyday fashion, including up to 80% off flash sale styles and 20% off storewide purchases. I’ve reviewed these hand-picked offers to highlight valuable discounts like the $100 coupon bundle with free shipping and up to 60% off skirts and skorts. Halara Discount Code options in Jan 2027 also include bundle deals, bestsellers, and affordable picks like $24.95 leggings. These verified deals help shoppers refresh their wardrobe while spending less.
                     </p>

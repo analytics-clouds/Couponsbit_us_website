@@ -114,14 +114,6 @@ export default function TheAyurvedaExperienceCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">The Ayurveda Experience Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(19.4k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       The Ayurveda Experience Promo Code offers verified skincare savings, including 50% off Yauvari Amplified Youth Spring for $24 and 20% off eligible storewide Ayurvedic products. The Ayurveda Experience Discount Code deals also include the Day & Night Face Oil Duo for $81 and Balaayah Firming Body Oil for $45. These working Jan 2027 offers cover face oils, creams, masks, and wellness essentials. I recommend checking product availability and discount terms to choose the right Ayurvedic skincare deal before checkout.
                     </p>

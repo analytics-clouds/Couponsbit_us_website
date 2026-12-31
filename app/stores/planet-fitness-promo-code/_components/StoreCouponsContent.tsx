@@ -112,14 +112,6 @@ export default function PlanetFitnessCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Planet Fitness Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.2</span>
-                      <span className="text-gray-600 font-bold text-sm">(24.9k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Planet Fitness Promo Code deals make affordable gym memberships even better, with offers starting at $1 down and plans from $10 a month. I’ve reviewed these hand-picked promotions to highlight the first month free, two free months on eligible memberships, and PF Black Card plans from $24.99 a month. Planet Fitness Discount Code offers in Jan 2027 also include Classic Membership pricing and seasonal fitness promotions. These verified deals help new members join for less while enjoying flexible membership options.
                     </p>

@@ -81,14 +81,6 @@ export default function GlasseslitCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Glasseslit Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1,2,3,4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(12.4k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       A GlassesLit promo code helps you save up to 43% on selected spring hinge eyeglasses, with prices dropping from $29.95 to $17 on eligible styles. You can also buy one pair of frames with lenses and get the second pair at 50% off, while orders over $69 qualify for free shipping in the US and Canada. For the biggest savings in January 2027, combine frame discounts with the BOGO offer whenever eligible before completing your order.
                     </p>

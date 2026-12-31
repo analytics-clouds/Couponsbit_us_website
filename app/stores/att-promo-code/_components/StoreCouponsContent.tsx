@@ -111,14 +111,6 @@ export default function ATTCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">AT&T Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.2</span>
-                      <span className="text-gray-600 font-bold text-sm">(18.6k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       AT&T Promo Code deals help customers save on the latest devices and services, including up to $1,900 off the Samsung Galaxy Z Fold8 Ultra and up to $1,200 off the iPhone 18 Pro Max with qualifying trade-ins. I’ve reviewed these hand-picked offers to highlight $300 off Apple Watch bundles, 50% off Samsung accessories, and fiber savings up to $150. AT&T Discount Code options in Jan 2027 also include wireless plans from $25 a month and device upgrades. These verified deals make switching or upgrading more affordable.
                     </p>

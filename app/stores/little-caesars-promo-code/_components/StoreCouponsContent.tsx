@@ -99,14 +99,6 @@ export default function LittleCaesarsCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Little Caesars Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.3</span>
-                      <span className="text-gray-600 font-bold text-sm">(27.9k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Feed the whole family for less with the latest Little Caesars promo code offers in Jan 2027. Enjoy 20% off select menu categories, order two large pizzas for just $4.99 each, or save $5 on orders of $30 or more. You can also claim free Crazy Puffs with a qualifying pizza purchase and discounts on delivery orders. Our verified codes are regularly updated, helping you save on pizzas, sides, and combo meals with confidence.
                     </p>

@@ -203,14 +203,6 @@ export default function UltahostCouponsContent() {
                         <Heart className={cn("w-5 h-5", isFavorite && "fill-current")} />
                       </button>
                     </div>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Looking for the latest UltaHost promo codes and discount codes for January 2027? Save up to 62% on premium hosting services, including Game Hosting, Shared Hosting, VPS, Dedicated Servers, Windows Hosting, and Mac Hosting. Whether you're building a personal website, business platform, online store, or game server, UltaHost delivers reliable performance at competitive prices. Explore our verified January 2027 UltaHost promo codes, discount codes, coupon codes, and voucher deals to unlock exclusive savings on hosting plans starting from just $2.00 per month.
                     </p>

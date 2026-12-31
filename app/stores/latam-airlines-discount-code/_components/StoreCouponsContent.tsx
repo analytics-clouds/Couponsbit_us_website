@@ -147,13 +147,6 @@ export default function LatamCouponsContent() {
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2 flex items-center gap-2">
                       Latam Airlines Discount Code
                     </h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4, 5].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                      </div>
-                      <span className="text-black font-black text-sm">4.7</span>
-                      <span className="text-gray-600 font-bold text-sm">(25k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Save more with the latest LATAM Airlines Discount Code and LATAM Airlines Promo Code for January 2027. Enjoy up to 40% OFF on travel packages, hotels, and car rentals, or earn 40,000 bonus miles with eligible LATAM Airlines credit cards. You can also book flights from New York to Santiago starting at $308 and Miami to Punta Cana from just $136. Browse verified LATAM Airlines offers to save on flights, vacation packages, and travel essentials for your next trip.
                     </p>

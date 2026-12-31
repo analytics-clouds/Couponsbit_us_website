@@ -115,14 +115,6 @@ export default function HmCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">H&M Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(52.6k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Refresh your wardrobe for less with the latest H&M Promo Code offers this Jan 2027. Save up to 72% on women's summer fashion, 70% on beauty products, and grab the Regular-Fit Jacquard Resort Shirt for just $6.99 (77% off). Looking for even more savings? An H&M Discount Code can help you score deals on activewear, home bedding, and everyday essentials, including H&M MOVE Sports Leggings for $16.99. Our verified offers are updated regularly so you never miss the best value.
                     </p>

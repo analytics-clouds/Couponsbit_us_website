@@ -99,14 +99,6 @@ export default function IkeaCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">IKEA Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(12.4k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       IKEA shoppers can discover smart savings with an IKEA Promo Code in Jan 2027, including up to 70% off select products and up to 40% off bedsheets, cushions, and home accessories. Explore furniture, storage solutions, lighting, bedding, and decor to refresh your space at lower prices. Looking for an IKEA Discount Code? We regularly update verified codes and hand-picked deals to help shoppers find current offers on home essentials.
                     </p>

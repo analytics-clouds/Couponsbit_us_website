@@ -206,14 +206,6 @@ export default function KiwiCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Kiwi.com Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                      Save more with the latest Kiwi Discount Code and Kiwi Promo Code for January 2027. Join the Kiwi.com Club for free to unlock travel rewards worth up to $580 and access exclusive member-only fares. You can also book flights from just $64, with popular routes including Portland to Los Angeles from $64, Vancouver to Los Angeles from $102, and Chicago to Los Angeles from $320. Browse verified Kiwi offers to save on domestic and international travel.
                     </p>

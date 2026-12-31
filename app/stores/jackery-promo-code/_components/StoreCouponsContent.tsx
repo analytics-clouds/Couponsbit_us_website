@@ -97,14 +97,6 @@ export default function JackeryCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Jackery Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(31.4k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Jackery Promo Code helps shoppers save big on reliable backup power with offers like 52% off Explorer 2000 v2 and $1,600 off HomePower 3000. Find portable power stations, solar generators, and home backup systems designed for emergencies, outdoor trips, and everyday energy needs. These verified Jackery deals are working in Jan 2027 and include models with powerful capacity and long battery life. Use a Jackery Discount Code to get tested savings on premium power solutions before the offers end.
                     </p>

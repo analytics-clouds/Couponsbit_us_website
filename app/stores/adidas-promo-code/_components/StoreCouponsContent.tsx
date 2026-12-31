@@ -125,14 +125,6 @@ export default function AdidasCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Adidas Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-60" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(12.8k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Upgrade your sportswear for less with the latest adidas promo code and adidas discount code offers in Jan 2027. Save up to 50% during the Fall Refresh Sale or enjoy an extra 30% off summer apparel and select soccer jerseys. You'll also find favorite styles up to 40% off and new arrivals from just $15. Our verified codes are regularly updated, helping you save on shoes, apparel, accessories, and official team gear with confidence.
                     </p>

@@ -112,14 +112,6 @@ export default function RestCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Rest Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(2.8k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Rest Promo Code deals bring verified savings on cooling sleep essentials, including 40% off Evercool Cooling Pajamas Shorts Set for $77 and 25% off the Evercool+ Cooling Starter Sheet Set for $134. Rest Discount Code offers also feature up to 30% off selected bedding and sleepwear products. These working Jan 2027 deals cover pillows, sheets, comforters, and pajamas designed for comfortable nights. I recommend checking sizes and availability to find the best cooling bedding offers before they sell out.
                     </p>

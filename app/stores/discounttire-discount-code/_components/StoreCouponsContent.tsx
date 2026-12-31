@@ -163,14 +163,6 @@ export default function DiscountTireCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Discount Tire Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Planning to replace your tires? A Discount Tire Promo Code can help you unlock up to $130 in instant savings, while a Discount Tire Discount Code offers even more ways to cut costs this Jan 2027. Browse Yokohama YK-GTX tires from $129, Milestar Interceptor AS810 tires from $95, or save $80 on a qualifying set of four tires. Our verified offers are regularly updated, making it easy to find the best deal before you check out.
                     </p>

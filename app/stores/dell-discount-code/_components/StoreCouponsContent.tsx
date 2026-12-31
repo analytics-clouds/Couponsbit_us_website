@@ -163,14 +163,6 @@ export default function DellCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Dell Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Looking for the latest Dell discount code? Save up to $1,700 on Dell gaming PCs and enjoy up to $1,100 off the premium Dell XPS 16. You'll also find verified deals on laptops, desktops, monitors, accessories, and business PCs throughout Jan 2027. Whether you're a student, gamer, professional, or business user, Dell offers exclusive discounts, education savings, and limited-time promotions to help you upgrade your setup while spending less.
                     </p>

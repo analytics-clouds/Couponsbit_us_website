@@ -98,14 +98,6 @@ export default function KrogerDigitalCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Kroger Digital Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.4</span>
-                      <span className="text-gray-600 font-bold text-sm">(37.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                     Stretch your grocery budget with the latest Kroger promo code offers available in Jan 2027. New customers can save $30 on their first qualifying pickup or delivery order with free delivery, or get $15 off orders over $75. You'll also find Red Baron Pizza from $2.99, 10X Fuel Points on Simple Truth products, and fresh produce deals. Our verified codes are regularly updated, making it easy to enjoy extra savings on groceries, pantry staples, and household essentials.
                     </p>

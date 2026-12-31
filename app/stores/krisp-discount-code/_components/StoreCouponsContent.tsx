@@ -231,14 +231,6 @@ export default function KrispCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Krisp.AI Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Save more with the latest Krisp Discount Code and Krisp Promo Code for January 2027. Enjoy up to 80% OFF select AI meeting and noise cancellation plans, 50% OFF eligible subscriptions, 40% OFF storewide, and 30% OFF annual, premium, and business plans. Krisp uses advanced AI to remove background noise, enhance voice quality, transcribe meetings, and improve online communication. Browse verified Krisp offers to save on AI-powered tools for remote work, sales teams, businesses, and virtual meetings.
                     </p>

@@ -113,14 +113,6 @@ export default function FlowersCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">1800 Flowers Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.3</span>
-                      <span className="text-gray-600 font-bold text-sm">(9.8k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       1-800-Flowers Promo Code offers help shoppers save on thoughtful gifts, including 30% off select flowers and gifts plus the Fall Fresh Pick Bouquet from $39.99. I’ve reviewed these hand-picked deals to highlight savings like 30% off Two Dozen Assorted Roses, 15% off Chocolate Covered Berries, and gift sets starting at $29.95. 1-800-Flowers Discount Code options in Jan 2027 also include personalized gifts, plants, and seasonal arrangements. These verified deals make it easier to send meaningful gifts while keeping costs lower.
                     </p>

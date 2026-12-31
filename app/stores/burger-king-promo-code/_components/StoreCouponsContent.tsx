@@ -98,14 +98,6 @@ export default function BurgerKingCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Burger King Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.3</span>
-                      <span className="text-gray-600 font-bold text-sm">(52.6k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Stretch your fast-food budget with a Burger King Promo Code featuring verified dining offers in Jan 2027. Top savings include 50% off orders above Rs 199, the $5 Duo Meal Deal, and Whopper Wednesday for just $3.98. Royal Perks members can also earn 2X Crowns on eligible King Jr. Meals and enjoy free fries with qualifying purchases. Looking for a working Burger King Discount Code? These regularly updated deals help you save on burgers, combo meals, family favorites, and limited-time menu specials.
                     </p>

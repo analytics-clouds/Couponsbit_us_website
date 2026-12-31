@@ -158,14 +158,6 @@ export default function DriffleCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Driffle Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(14k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Save more with the latest Driffle Discount Code and Driffle Promo Code for January 2027. Enjoy up to 95% OFF on XCOM 2 and up to 81% OFF on EA SPORTS FC 26. You can also save up to 94% on Neverwinter Nights: Enhanced Edition, 61% OFF Monster Hunter Wilds, 57% OFF Roblox Gift Cards, and 55% OFF Ghost of Tsushima Director's Cut. Browse verified Driffle deals on digital game keys, gift cards, and gaming currencies with instant delivery.
                     </p>

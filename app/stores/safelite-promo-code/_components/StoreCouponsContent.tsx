@@ -101,14 +101,6 @@ export default function SafeliteCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Safelite Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.4</span>
-                      <span className="text-gray-600 font-bold text-sm">(7.8k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Safelite Promo Code options help drivers reduce auto glass costs with verified offers like up to $100 off replacement services and $45 off eligible repairs. Safelite Discount Code savings also include $60 off auto glass replacement and 10% off for qualifying groups such as military, AAA, AARP, and first responders. These working Jan 2027 deals cover windshield repair and replacement services with tested savings codes. I recommend confirming eligibility and applying the best code before scheduling your Safelite service.
                     </p>

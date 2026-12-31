@@ -162,14 +162,6 @@ export default function DoorDashCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">DoorDash Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Ordering takeout costs less with the latest DoorDash Coupon Code offers available this Jan 2027. Enjoy 30% off eligible restaurant orders, $0 delivery fee on your first order, or save 15% on Taco Bell orders over $34. A DoorDash Discount Code can also unlock deals like Starbucks Caramel Frappuccino from $7.15 and $5 off Zio Al’s orders over $35. Our verified offers are refreshed regularly, making it simple to grab extra savings before checkout.
                     </p>

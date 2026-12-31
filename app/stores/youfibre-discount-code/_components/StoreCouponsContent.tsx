@@ -103,14 +103,6 @@ export default function YouFibreContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">YouFibre Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(2,300 Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       YouFibre Promo Code offers bring verified broadband savings, including Full Fibre 1000 at £25/month and YOU 2000 plans from £30/month with high-speed full fibre connectivity. YouFibre Discount Code deals also feature YOU 8000 at £50/month with speeds up to 7000 Mbps. These working Jan 2027 offers suit streamers, remote workers, and multi-device homes needing reliable internet. I recommend checking availability, contract terms, and speed requirements to choose the right YouFibre broadband plan.
                     </p>

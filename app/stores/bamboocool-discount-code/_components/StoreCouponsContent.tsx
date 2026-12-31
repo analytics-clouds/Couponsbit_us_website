@@ -146,14 +146,6 @@ export default function BamboocoolCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Bamboocool Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.4</span>
-                      <span className="text-gray-600 font-bold text-sm">(14.2k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                      Refresh your wardrobe with the latest BambooCool promo code and enjoy up to 25% off the Summer Collection for a limited time. You can also pick up the BambooCool Men’s Polo Shirt from just $27.29 or save 20% on your first order after signing up. These verified discount code offers are regularly updated for Jan 2027, making it easy to save on breathable underwear, polos, pajamas, and everyday apparel designed for lasting comfort.
                     </p>

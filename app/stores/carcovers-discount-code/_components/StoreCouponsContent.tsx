@@ -163,14 +163,6 @@ export default function CarCoversCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">CarCovers Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Protect your vehicle for less with the latest CarCovers promo code and enjoy up to 50% off clearance items plus 15% off eligible storewide purchases. You can also save $30 on Platinum and Black Satin Shield Covers or grab free standard shipping on qualifying orders. These verified discount code offers are regularly updated for Jan 2027, making it easy to save on car covers, truck covers, SUV covers, and premium detailing accessories while shopping with confidence.
                     </p>

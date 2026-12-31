@@ -106,14 +106,6 @@ export default function JDSportsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">JD Sports Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(4,200 Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       JD Sports Promo Code shoppers can find verified savings with up to 50% off accessories and clothing, including selected Nike, adidas, Jordan, Puma, and New Balance items. JD Sports Discount Code deals also feature the adidas Diamond Bag for Rp275,000 and Nike Aura Crossbody Bag for Rp341,400. These working Jan 2027 offers cover sneakers, apparel, and sports accessories for everyday style. I recommend checking sizes and product availability to secure the best hand-picked JD Sports savings before checkout.
                     </p>

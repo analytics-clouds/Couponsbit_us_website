@@ -149,14 +149,6 @@ export default function SimbyeCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Simbye Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-70" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.7</span>
-                      <span className="text-gray-600 font-bold text-sm">(2.1k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
                       Stay connected worldwide for less with a Simbye promo code in Jan 2027. Verified offers include up to 35% off eligible travel eSIM plans, 20% off selected eSIM purchases, and 15% off your first order. Looking for a discount code? Simbye provides digital eSIM plans for international travel, making it easy to access mobile data without a physical SIM card. We regularly update these verified deals to help travelers save on reliable global connectivity.
                     </p>

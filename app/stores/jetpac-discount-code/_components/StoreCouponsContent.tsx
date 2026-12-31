@@ -233,21 +233,6 @@ export default function JetpacCouponsContent() {
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">
                       Jetpac Discount Code
                     </h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map((i) => (
-                          <Star
-                            key={i}
-                            className="w-4 h-4 fill-yellow-400 text-yellow-400"
-                          />
-                        ))}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.4</span>
-                      <span className="text-gray-600 font-bold text-sm">
-                        (9.7k Ratings)
-                      </span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Stay connected worldwide with the latest Jetpac promo code and Jetpac discount code offers in Jan 2027. Save up to 70% on international eSIM plans and use code ANC10 for an extra 10% off eligible purchases. Travelers can also get up to 53% off airport lounge access, worldwide voice calls from $4.99, and Jetpac storewide savings. Our verified codes are regularly updated, helping you cut travel costs on eSIMs, lounge services, and mobile connectivity solutions.
                     </p>

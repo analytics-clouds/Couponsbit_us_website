@@ -79,14 +79,6 @@ export default function SaksFifthAvenueCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Saks Fifth Avenue Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.7</span>
-                      <span className="text-gray-600 font-bold text-sm">(8.6k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Saks Fifth Avenue Promo Code shoppers can enjoy designer savings with 25% off qualifying orders and 20% off purchases over $250. Saks Fifth Avenue Discount Code offers also include 15% off designer styles and email sign-up savings. I recommend these verified deals for Jan 2027 customers browsing luxury clothing, accessories, beauty, and footwear. Tested offers help fashion shoppers find reduced prices on premium brands while adding extra value to every designer purchase.
                     </p>

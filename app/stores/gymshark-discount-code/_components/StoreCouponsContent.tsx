@@ -98,14 +98,6 @@ export default function GymsharkCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Gymshark Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(9.4k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Gymshark shoppers can use a Gymshark Promo Code in Jan 2027 to unlock verified savings, including 50% off the Lift Seamless Zip Up Jacket for $37.50 and 50% off the Soft Sculpt Sports Bra for $25. Additional deals include 40% off Apex Seamless Leggings and selected women’s joggers. A Gymshark Discount Code helps customers save on activewear, training gear, and fitness essentials. Tested offers make updating your workout wardrobe more affordable with current product discounts.
 

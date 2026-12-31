@@ -160,14 +160,6 @@ export default function EtihadCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Etihad Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Looking for the latest Etihad discount code? Save up to 30% OFF on Business Class flights and enjoy 25% OFF selected Europe hotel stays with verified offers available throughout Jan 2027. You can also book international flights with up to 20% OFF, find round-trip fares to Málaga from $522, and unlock exclusive student savings on eligible bookings. Browse the latest Etihad promo codes, coupons, and travel deals to make your next business trip or vacation more affordable.
                     </p>

@@ -165,14 +165,6 @@ export default function StubHubCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Stubhub Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(18k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
                       Save more on live events with the latest StubHub Discount Code and StubHub Promo Code for January 2027. Enjoy 10% OFF sitewide ticket orders over $40 or get $20 OFF your first booking as a new customer. Students can also save $25 OFF eligible ticket purchases. Browse verified StubHub deals on NBA Playoffs, The Lion King, Under The Big Sky Festival, rock concerts, sports events, theater shows, and thousands of live experiences at great prices.
                     </p>

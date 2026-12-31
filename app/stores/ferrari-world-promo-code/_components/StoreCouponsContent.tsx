@@ -122,14 +122,6 @@ export default function FerrariWorldCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Ferrari World Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-70" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.8</span>
-                      <span className="text-gray-600 font-bold text-sm">(2.1k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
                       Enjoy more value during your Yas Island visit with a Ferrari World promo code in Jan 2027. Verified offers include up to 25% off dining and shopping for eligible members, up to 20% off W Abu Dhabi Yas Island stays, and up to 20% off Yas Plaza Hotels offers. Looking for a discount code? These regularly updated benefits help visitors save on restaurants, hotels, and experiences while exploring Ferrari World and nearby Yas Island attractions.
                     </p>

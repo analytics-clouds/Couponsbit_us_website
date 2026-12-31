@@ -104,14 +104,6 @@ export default function EtsyCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Etsy Coupon Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(68.3k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Find unique handmade products for less with an Etsy Promo Code featuring verified savings throughout Jan 2027. Current offers include 75% off Custom Neon Signs, 70% off Custom Keepsake Gifts, and up to 70% off select jewelry designs. You can also save up to 65% on new arrivals or shop personalized home décor, gifts, rings, and vintage finds at reduced prices. Looking for a working Etsy Discount Code? These regularly updated deals help you save across thousands of participating Etsy sellers.
                     </p>

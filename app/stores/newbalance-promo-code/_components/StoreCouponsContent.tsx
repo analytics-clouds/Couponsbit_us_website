@@ -149,14 +149,6 @@ export default function NewBalanceCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">New Balance Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-70" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.7</span>
-                      <span className="text-gray-600 font-bold text-sm">(3.8k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
                       Step into bigger savings with a New Balance promo code and shop top footwear and apparel deals in Jan 2027. Verified offers include up to 70% off selected shoes, up to 60% off footwear, and 15% off your first online order when you subscribe. Looking for a discount code? You can also find up to 53% off apparel and retailer-exclusive savings across sneakers, running shoes, activewear, and accessories with regularly updated deals.
                     </p>

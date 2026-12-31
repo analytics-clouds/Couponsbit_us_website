@@ -126,13 +126,6 @@ export default function AnantaraCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Anantara Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4, 5].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                      </div>
-                      <span className="text-black font-black text-sm">4.9</span>
-                      <span className="text-gray-600 font-bold text-sm">(5.4k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Anantara travelers can use an Anantara promo code to access verified savings in Jan 2027, including up to 35% off Mui Ne Resort stays and Chiang Mai flexible stays from $311. Additional offers include up to 25% off Anantara Riverside Bangkok and luxury escapes across global destinations. Anantara discount code options help guests find better value on resorts, villas, and hotel packages. Tested deals make planning premium vacations easier while keeping accommodation costs more manageable.
                     </p>

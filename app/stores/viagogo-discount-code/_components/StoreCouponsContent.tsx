@@ -156,14 +156,6 @@ export default function ViaggogoCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Viagogo Discount Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.4</span>
-                      <span className="text-gray-600 font-bold text-sm">(12k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Save on live entertainment with the latest Viagogo Discount Code and Viagogo Promo Code for January 2027. Book event tickets from just $49 or grab World Cup tickets from $120 and Coachella Music Festival tickets from $603. You can also find deals on Westlife concerts, Katseye Governors Ball, Madonna parking passes, sports events, theater shows, and thousands of live experiences worldwide. Browse verified Viagogo offers to secure your seats before tickets sell out.
                     </p>

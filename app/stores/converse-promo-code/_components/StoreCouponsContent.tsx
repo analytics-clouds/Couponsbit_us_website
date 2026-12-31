@@ -125,16 +125,6 @@ export default function ConverseCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Converse Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map((i) => (
-                          <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
-                        ))}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-60" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(22.1k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Converse fans can find fresh savings with a Converse Promo Code in Jan 2027, including 50% off the Chuck Taylor Leather Platform for $36 and 40% off the Chuck Taylor Dainty Canvas for $29. Shop discounted sneakers, apparel, and everyday styles while exploring classic designs at lower prices. Looking for a Converse Discount Code? We regularly update verified codes and hand-picked deals to help shoppers discover current offers on popular Converse collections.
                     </p>

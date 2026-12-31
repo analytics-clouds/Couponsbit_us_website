@@ -99,14 +99,6 @@ export default function TuroContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Turo Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(1,900 Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Turo Promo Code helps travelers reduce rental costs with up to $1,000 off monthly rentals and 20% off eligible car bookings. Turo Discount Code deals also include $83 off BMW rentals and vehicles starting at $62 for budget-friendly trips. I recommend these verified offers for Jan 2027 drivers searching for flexible rentals, electric cars, and extended stays. Tested deals make it easier to compare vehicles and secure convenient transportation while spending less on your next journey.
                     </p>

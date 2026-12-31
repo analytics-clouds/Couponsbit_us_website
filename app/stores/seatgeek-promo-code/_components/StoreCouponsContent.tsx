@@ -113,14 +113,6 @@ export default function SeatgeekCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">SeatGeek Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.4</span>
-                      <span className="text-gray-600 font-bold text-sm">(11.2k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Find better event savings with SeatGeek Promo Code offers, including $20 off your first $100+ ticket order and up to $20 off eligible purchases. SeatGeek Discount Code deals also feature 10% off concert tickets, $10 off first orders over $150, and savings on sports events. From NBA games and concerts to live entertainment, these hand-picked offers help fans book tickets for less. Verified codes are updated for Jan 2027, providing tested savings for upcoming events and experiences.
                     </p>

@@ -130,14 +130,6 @@ export default function DecathlonCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Decathlon Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-60" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(3,100+ Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
                       Save more on your next order with a Decathlon Promo Code offering up to 75% off selected sports shoes, fitness equipment, winter essentials, and outdoor gear. You can also enjoy up to ₹3,000 instant bank savings on eligible card EMI purchases, plus 2X membership points on orders above ₹1,999. These verified offers are live in Jan 2027, making it a great time to shop for quality sports products. Use a Decathlon Discount Code to maximize your savings before these limited-time deals end.
                     </p>

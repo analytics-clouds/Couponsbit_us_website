@@ -110,14 +110,6 @@ export default function EpicCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Epic Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-40" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.5</span>
-                      <span className="text-gray-600 font-bold text-sm">(21.3k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       EpicTV shoppers can use an EpicTV Promo Code in Jan 2027 to unlock verified savings, including up to 30% off eligible shop orders with code B30 and up to 20% off all orders with code D. Additional offers include 10% off selected Petzl and DMM climbing products. An EpicTV Discount Code helps outdoor enthusiasts save on adventure gear and equipment. Tested deals make it easier to shop climbing essentials while reducing costs on selected products.
                     </p>

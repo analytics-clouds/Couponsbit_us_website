@@ -151,14 +151,6 @@ export default function StarbucksCouponsContent() {
                   </a>
                   <div>
                     <h1 className="text-black font-black text-3xl md:text-4xl mb-2">Starbucks Promo Code</h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-80" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.8</span>
-                      <span className="text-gray-600 font-bold text-sm">(12k+ Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-7 max-w-[400px] text-justify">
                       Starbucks Promo Code shoppers can find fresh savings with up to 50% off selected items and 20% off holiday merchandise. Explore bestselling drinks from ₹325, coffee beverages from ₹194, and seasonal Starbucks products while enjoying verified deals in Jan 2027. I recommend checking these hand-picked offers before ordering to find the best value across drinks, food, and merchandise. Starbucks Deals also include Rewards benefits like bonus Stars and free birthday drinks, helping regular customers unlock more perks with every purchase.
                     </p>

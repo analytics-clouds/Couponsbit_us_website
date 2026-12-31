@@ -166,14 +166,6 @@ export default function SpiritHalloweenCouponsContent() {
                     <h1 className="text-black font-black text-2xl md:text-2xl mb-2">
                        Spirit halloweens Promo Code - 4 Ft 6 In Scary Sitting Scarecrow Animatronic – SAVE 36% |January 2027
                     </h1>
-                    <div className="flex items-center gap-1.5 mb-3">
-                      <div className="flex items-center">
-                        {[1, 2, 3, 4].map(i => <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />)}
-                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 opacity-50" />
-                      </div>
-                      <span className="text-black font-black text-sm">4.6</span>
-                      <span className="text-gray-600 font-bold text-sm">(32.5k Ratings)</span>
-                    </div>
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Get ready for spooky savings with these limited-time Halloween deals! Save 75% on the Lil Skelly Bones Collectible Statue for just $9.97, 72% on the Killer Cornfield Garage Door Cover for $49.97, and 50% on the 21-Inch LED Jumping Spider Animatronic for $49.99. Enjoy 66% off the Beetlejuice Sign, 60% off the Trick 'r Treat Crossbody Bag, and 36% off the Scary Sitting Scarecrow Animatronic. Plus, discover Wolfie, the Bog Monster, and FREE SHIPPING on orders over $40!
                     </p>
