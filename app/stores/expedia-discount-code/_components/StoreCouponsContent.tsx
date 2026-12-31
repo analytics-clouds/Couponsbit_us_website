@@ -547,6 +547,41 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
         <td className="p-5 text-gray-500 align-middle max-w-[240px]">Hotels (Dehradun)</td>
       </tr>
       <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">The Clayfield Hotel (Expedia)</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">25% Off (CA $329/night)</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">9.6/10 rating; Unbound Collection by Hyatt; includes taxes &amp; fees (was CA $439)</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Luxury Hotels (Niagara-on-the-Lake)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Paris Las Vegas Hotel (Expedia)</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">~66% Off (CA $49/night)</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Caesars Rewards property; prices falling from CA $145 total to CA $49/night</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Casino &amp; Strip Hotels (Las Vegas)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Royal Harbour Resort (Expedia)</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">30% Off (CA $210)</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Seasonal Boxing Week savings; includes taxes &amp; fees (was CA $300)</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Resorts (Blue Mountains)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Cambridge Suites Mississauga (Expedia)</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">22% Off (CA $140)</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">9.0/10 rating; includes taxes &amp; fees (was CA $179)</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Business &amp; Leisure Hotels (Mississauga)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Inn at the Falls (Expedia)</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">~52% Off (CA $158)</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Short-time Boxing Week pricing; drops from about CA $328 to CA $158</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Weekend Getaway Hotels (Bracebridge)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
         <td className="p-5 text-black font-black align-middle max-w-[220px]">Budget Hotels</td>
         <td className="p-5 text-[#056BFA] font-black align-middle">From CA $89/night</td>
         <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
@@ -568,11 +603,60 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
         <td className="p-5 text-gray-500 align-middle max-w-[240px]">Beach Hotels (Bali &amp; Thailand)</td>
       </tr>
       <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Lisbon Hotels (Expedia)</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">From CA $239/night</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Coastal sights, historic neighborhoods &amp; budget-fit lodging comparison</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">City Break Hotels (Lisbon)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Miami Beach Hotels (Expedia)</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">From CA $537/night</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Beachfront areas with access to beaches, dining &amp; nightlife</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Beach &amp; Luxury Hotels (Miami Beach)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Reykjavik Hotels (Expedia)</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">From CA $340/night</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Competitive winter pricing; fits couples, families &amp; solo travelers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Winter &amp; Adventure Hotels (Reykjavik)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Bromont Hotels (Expedia)</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">From CA $280/night</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Skiing &amp; outdoor activities; compare options before booking</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Ski &amp; Weekend Hotels (Quebec)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Sheraton New York (Expedia)</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">From CA $193/night</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Close to Times Square attractions; on-site dining &amp; comfortable rooms</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">City &amp; Business Hotels (Manhattan)</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Boxing Week Hotel Savings (Expedia)</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">Seasonal Discounts</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Limited-time seasonal offer on select hotels in Canada &amp; abroad</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Luxury, Family &amp; Business Stays</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
         <td className="p-5 text-black font-black align-middle max-w-[220px]">Luxury and Boutique Hotel Offers</td>
         <td className="p-5 text-[#056BFA] font-black align-middle">Seasonal Discounts</td>
         <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
         <td className="p-5 text-gray-500 align-middle max-w-[200px]">Well-rated stays in India &amp; overseas; limited-time offer</td>
         <td className="p-5 text-gray-500 align-middle max-w-[240px]">Luxury, Boutique &amp; Family Stays</td>
+      </tr>
+      <tr className="border-b border-gray-200 hover:bg-gray-50/50 transition-colors">
+        <td className="p-5 text-black font-black align-middle max-w-[220px]">Top-Rated Hotels &amp; Vacation Deals (Expedia)</td>
+        <td className="p-5 text-[#056BFA] font-black align-middle">Competitive Rates</td>
+        <td className="p-5 text-gray-500 align-middle">New &amp; existing customers</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[200px]">Destinations across Canada, US &amp; Europe; compare ratings &amp; amenities</td>
+        <td className="p-5 text-gray-500 align-middle max-w-[240px]">Hotels &amp; Vacation Deals</td>
       </tr>
       <tr className="hover:bg-gray-50/50 transition-colors">
         <td className="p-5 text-black font-black align-middle max-w-[220px]">New Year Travel Sale</td>
