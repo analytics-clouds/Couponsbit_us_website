@@ -60,43 +60,16 @@ export const NotificationPanel = ({ isOpen }: NotificationPanelProps) => {
           </div>
           <div className="max-h-[400px] overflow-y-auto">
             <NotificationItem
-              text="🎄 Amazon Christmas Sale 2026 – Up to 70% OFF on Tech, Fashion, Toys & More. Grab Your Gifts Before They Sell Out!"
-              image="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/amazon-logo_vt811s.webp"
+              text="🦌 Tidewe Promo Code – Save Up to 30% OFF on Hunting Gear, Waders, Boots & Camo Apparel. Shop the Latest Tidewe Deals!"
+              image="https://res.cloudinary.com/zzlsqavg/image/upload/v1797570890/tidewe-logo.webp"
               ctaLabel="Shop Now"
-              ctaHref="/stores/amazon-discount-code"
+              ctaHref="/stores/tidewe-promo-code"
             />
             <NotificationItem
-              text="🎁 Nike Christmas Deals – Up to 60% OFF on Shoes, Apparel & Sportswear. Perfect Gifts for Everyone!"
-              image="https://res.cloudinary.com/couponsbit/image/upload/v1787050069/nike-logo_loaadj.webp"
+              text="🎁 Outln Promo Code – Up to 50% OFF on Outdoor & Adventure Gear. Grab the Best Outln Deals Now!"
+              image="https://res.cloudinary.com/zzlsqavg/image/upload/v1796889554/outln-logo.webp"
               ctaLabel="Shop Now"
-              ctaHref="/stores/nike-discount-code"
-            />
-            <NotificationItem
-              text="⛄ Adidas Christmas Sale – Save Up to 50% OFF on Sneakers, Clothing & Sports Gear This Holiday Season"
-              image="https://res.cloudinary.com/couponsbit/image/upload/v1788783181/adidas-logo_brulmo.webp"
-              ctaLabel="Shop Now"
-              ctaHref="/stores/adidas-promo-code"
-              isRead
-            />
-            <NotificationItem
-              text="🦌 Christmas Feast Delivered – Get Up to 30% OFF on DoorDash Holiday Orders This Week"
-              image="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/doordash-logo_pjyf0k.webp"
-              ctaLabel="Shop Now"
-              ctaHref="/stores/doordash-promo-code"
-            />
-            <NotificationItem
-              text="🎅 Apple Christmas Gifts – Save on iPhone, AirPods, iPad & MacBook. Best Tech Gifts of 2026!"
-              image="https://res.cloudinary.com/couponsbit/image/upload/v1787124406/apple-logo_xjfpay.webp"
-              ctaLabel="Shop Now"
-              ctaHref="/stores/apple-discount-code"
-              isRead
-            />
-            <NotificationItem
-              text="🛷 Christmas Holiday Travel Deals – Up to 40% OFF on Hotels & Stays. Book Your Christmas Getaway Now!"
-              image="https://res.cloudinary.com/couponsbit/image/upload/v1787201459/booking-logo_lxbxiz.webp"
-              ctaLabel="Shop Now"
-              ctaHref="/stores/booking-promo-code"
-              isRead
+              ctaHref="/stores/outln-promo-code"
             />
           </div>
         </motion.div>

@@ -162,14 +162,11 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
 
               <div className="flex-1 text-center md:text-left">
                 <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 mb-3">
-                  <h1 className="text-2xl md:text-4xl font-black text-black tracking-tight">Expedia Discount Code</h1>
-                  <span className="bg-[#e8f6f8] text-[#0451c4] text-xs font-black px-3.5 py-1.5 rounded-full flex items-center gap-1.5">
-                    <ShieldCheck className="w-3.5 h-3.5" /> Verified Store
-                  </span>
+                  <h1 className="text-2xl md:text-4xl font-black text-black tracking-tight">Expedia CA Promo Code | Latest Hotel &amp; Travel Deals January 2027</h1>
                 </div>
 
                 <p className="text-gray-500 font-bold text-sm md:text-base max-w-3xl leading-relaxed mb-6">
-                  An Expedia CA promo code helps you save up to 35% on eligible travel deals priced in CA$, including a 5-night Phuket flight + hotel package from CA $685 per traveller. You can also book The Imperial New Delhi from CA $314 (30% off) or choose a Hanoi package from CA $697 per traveller (26% off). In December 2026, compare total CA$ prices, review taxes and fees, and bundle flights with hotels to get better overall value.
+                  An Expedia CA promo code helps you save up to 66% on eligible hotel stays, including Paris Las Vegas Hotel &amp; Casino from CA $49 per night. You can also enjoy 25% off The Clayfield, 30% off Royal Harbour Resort, and 52% off Inn at the Falls, with prices shown in CA$ and taxes included on eligible bookings. In January 2027, compare hotel rates, review guest ratings, and book early to secure the best value on your next trip across Canada and international destinations.
                 </p>
                 <a href="https://expedia.com/affiliates/pub1/canada_sub1" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: "#056bfa" }}>
                   Visit Store <ExternalLink className="w-3.5 h-3.5" />

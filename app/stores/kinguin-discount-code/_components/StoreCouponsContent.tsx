@@ -30,7 +30,6 @@ import {
 import { cn } from "@/lib/utils";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
-import Season from "@/components/ui/Season";
 import { type Coupon, KINGUIN_COUPONS } from "./offers";
 
 interface StoreCouponsContentProps {
@@ -72,12 +71,12 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
   };
 
   const RELATED_STORES = [
-    { name: "Driffle", dealText: "Up to 90% OFF", href: "/stores/driffle-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494082/driffle-coupon-code_qfxsmi.jpg" },
-    { name: "Unipin", dealText: "Up to 50% OFF", href: "/stores/unipin-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494083/unipin-coupon-code_a2w0l6.jpg" },
-    { name: "GamsGo", dealText: "Up to 70% OFF", href: "/stores/gamsgo-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494081/gamsgo-coupon-code_sqwaw5.jpg" },
-    { name: "Envato Elements", dealText: "Up to 60% OFF", href: "/stores/envato-elements-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494080/envato-elements-coupon-code_i4f11n.jpg" },
-    { name: "Hostinger", dealText: "Up to 75% OFF", href: "/stores/hostinger-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494080/hostinger-coupon-code_goyh88.jpg" },
-    { name: "Sintra", dealText: "Up to 40% OFF", href: "/stores/sintra-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1783494081/sintra-coupon-code_r7m23k.jpg" },
+    { name: "Driffle", dealText: "Up to 90% OFF", href: "/stores/driffle-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1781775923/driffle-coupon-code_n2upgl.webp" },
+    { name: "Unipin", dealText: "Up to 50% OFF", href: "/stores/unipin-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1782198037/unipijn-coupon-code_nh4xhc.webp" },
+    { name: "GamsGo", dealText: "Up to 70% OFF", href: "/stores/gamsgo-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1787739252/gamesgo-logo_xo1xw9.webp" },
+    { name: "Envato Elements", dealText: "Up to 60% OFF", href: "/stores/envato-elements-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1781775923/envato-coupon-code_rhfnbt.webp" },
+    { name: "Hostinger", dealText: "Up to 75% OFF", href: "/stores/hostinger-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1785130842/hostinger-logo_m9ubvs.webp" },
+    { name: "Sintra", dealText: "Up to 40% OFF", href: "/stores/sintra-discount-code", logo: "https://res.cloudinary.com/couponsbit/image/upload/v1781776169/sintra-coupon-code_piyu2d.webp" },
   ];
 
   return (
@@ -180,8 +179,6 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
           </div>
         </section>
 
-        {/* Section 2: Season Component */}
-        <Season />
 
         {/* Section 3 & 4: Coupons List + Sidebar */}
         <section className="py-12 bg-white">

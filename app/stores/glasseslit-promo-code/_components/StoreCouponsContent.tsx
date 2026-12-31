@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState } from "react";
 import Link from "next/link";
@@ -98,27 +98,6 @@ export default function GlasseslitCouponsContent() {
                   </div>
                 </a>
               </div>
-            </div>
-          </div>
-        </section>
-
-        <section className="hidden md:block bg-[#f5f5f5] py-5 border-y border-[#f0f0f0]">
-          <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-0">
-              {[
-                { icon: Star,       title: "Top Deals",        sub: "Best Glasseslit eyewear offers" },
-                { icon: ShieldCheck, title: "Verified Coupons", sub: "100% working & tested codes" },
-                { icon: PiggyBank,  title: "Big Savings",      sub: "Save up to 60% on selected frames" },
-                { icon: RefreshCw,  title: "Updated Daily",    sub: "New offers every single day" },
-              ].map((item, i) => (
-                <div key={i} className="flex items-center gap-3 justify-center md:border-r last:border-0 border-[#e0e0e0] px-4">
-                  <item.icon className="w-6 h-6 text-[#056bfa] shrink-0" />
-                  <div className="text-left">
-                    <p className="text-black font-black text-sm leading-none">{item.title}</p>
-                    <p className="text-gray-500 font-bold text-[12px] mt-0.5">{item.sub}</p>
-                  </div>
-                </div>
-              ))}
             </div>
           </div>
         </section>
