@@ -30,7 +30,7 @@ import { Footer } from "@/components/Footer";
 import { cn } from "@/lib/utils";
 import { type Coupon, OUTLN_COUPONS } from "./offers";
 
-const AFFILIATE_URL = "https://www.awin1.com/cread.php?awinmid=36144&awinaffid=3180917";
+const AFFILIATE_URL = "https://performance.gotrackier.com/click?campaign_id=5109&pub_id=1015";
 
 interface StoreItem {
   name: string;
