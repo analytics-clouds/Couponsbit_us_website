@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/jcpenney-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/jcpenney-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/jcpenney-discount-code",
       "x-default": "https://www.couponsbit.us/stores/jcpenney-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use a JCPenney Promo Code to get up to 70% off fine jewelry and up to $500 off the Back-to-School Sale. Verified JCPenney Discount Code deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787639269/jcpenny-logo_kra7ur.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const jcpenneySchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/jcpenney-discount-code#brand", name: "JCPenney", url: "https://www.jcpenney.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/jcpenney-discount-code#webpage",

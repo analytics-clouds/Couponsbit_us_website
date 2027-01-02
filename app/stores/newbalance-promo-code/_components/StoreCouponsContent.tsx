@@ -91,7 +91,7 @@ export default function NewBalanceCouponsContent() {
             <a
               href={STORE_URL}
               target="_blank"
-              rel="nofollow noopener noreferrer"
+              rel="nofollow sponsored noopener noreferrer"
               onClick={() => setShowModal(false)}
               className="block w-full bg-[#056bfa] text-white font-black py-4 rounded-2xl mb-3 hover:bg-[#005f91] transition-colors"
             >
@@ -142,7 +142,7 @@ export default function NewBalanceCouponsContent() {
               {/* Left: Store Info */}
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer">
+                  <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1795168908/newbalance-logo.webp" alt="New Balance" width={112} height={112} className="w-full h-full object-contain" fetchPriority="high" />
                     </div>
@@ -155,7 +155,7 @@ export default function NewBalanceCouponsContent() {
                     <a
                       href={STORE_URL}
                       target="_blank"
-                      rel="nofollow noopener noreferrer"
+                      rel="nofollow sponsored noopener noreferrer"
                       className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors"
                     >
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -167,7 +167,7 @@ export default function NewBalanceCouponsContent() {
 
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                  <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                     <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797512091/new-balance-promo-code.webp" alt="New Balance Promo Code" className="w-full h-full object-cover" />
                   </a>
                 </div>
@@ -283,7 +283,7 @@ export default function NewBalanceCouponsContent() {
                             <a
                               href={STORE_URL}
                               target="_blank"
-                              rel="nofollow noopener noreferrer"
+                              rel="nofollow sponsored noopener noreferrer"
                               aria-label={`Get New Balance deal: ${coupon.title}`}
                               className="w-full bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block"
                             >
@@ -330,7 +330,7 @@ export default function NewBalanceCouponsContent() {
                   <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
                     Searching for a real New Balance discount code? Always check the offer details before applying a code. A promotion may have restrictions based on the product category, purchase amount, expiration date, or other conditions.
                   </p>
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
+                  <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
                     Visit Store <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
@@ -467,7 +467,7 @@ export default function NewBalanceCouponsContent() {
         {/* Section 7: SEO Text Section */}
         <section className="py-24 bg-[#f5f5f5]">
           <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_380px] gap-20">
 
               {/* Left Column: Main Text Content */}
               <div className="prose max-w-none text-justify">
@@ -624,9 +624,9 @@ export default function NewBalanceCouponsContent() {
 
                 {/* FAQ Accordion */}
                 <div className="faq-section mt-20 space-y-4">
-                  <h3 className="text-2xl font-black text-black mb-8">
+                  <h2 className="text-2xl font-black text-black mb-8">
                     New Balance Promo Code FAQs
-                  </h3>
+                  </h2>
                   {[
                     { q: "Does New Balance Have a Promo Code?", a: "New Balance may offer promotional codes, sale events, and discount deals at different times. Check CouponsBit for currently available New Balance promo codes before making a purchase." },
                     { q: "Does New Balance Offer Free Shipping?", a: "New Balance typically offers free standard shipping on orders that meet a minimum purchase threshold. Check the current terms on CouponsBit or at checkout before placing your order." },
@@ -725,7 +725,7 @@ export default function NewBalanceCouponsContent() {
                         <a
                           href={STORE_URL}
                           target="_blank"
-                          rel="nofollow noopener noreferrer"
+                          rel="nofollow sponsored noopener noreferrer"
                           className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90"
                         >
                           Get Deal

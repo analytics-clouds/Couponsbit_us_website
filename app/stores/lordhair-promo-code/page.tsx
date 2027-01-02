@@ -18,7 +18,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": CANONICAL,
       "en-GB": CANONICAL,
-      "en-IN": CANONICAL,
       "x-default": CANONICAL,
     },
   },
@@ -30,7 +29,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788248210/lorthair-logo_g84ojx.webp",
@@ -68,6 +67,7 @@ export const metadata: Metadata = {
 const lordhairSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/lordhair-promo-code#brand", name: "Lordhair", url: "https://www.lordhair.com" },
     {
       "@type": "WebPage",
       "@id": `${CANONICAL}#webpage`,

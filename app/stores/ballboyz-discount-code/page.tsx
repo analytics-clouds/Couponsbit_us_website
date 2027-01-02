@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const ballboyzSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/ballboyz-discount-code#brand", name: "Ballboyz" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/ballboyz-discount-code#webpage",

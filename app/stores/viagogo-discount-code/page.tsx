@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const viagogoSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/viagogo-discount-code#brand", name: "viagogo", url: "https://www.viagogo.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/viagogo-discount-code#webpage",

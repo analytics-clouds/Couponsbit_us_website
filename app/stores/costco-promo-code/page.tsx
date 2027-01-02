@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const costcoSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/costco-promo-code#brand", name: "Costco", url: "https://www.costco.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/costco-promo-code#webpage",

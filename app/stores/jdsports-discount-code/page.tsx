@@ -58,6 +58,7 @@ export const metadata: Metadata = {
 const jdsportsSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/jdsports-discount-code#brand", name: "JD Sports", url: "https://www.jdsports.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/jdsports-discount-code#webpage",

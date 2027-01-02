@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/shutterfly-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/shutterfly-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/shutterfly-promo-code",
       "x-default": "https://www.couponsbit.us/stores/shutterfly-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use Shutterfly Promo Code and Shutterfly Discount Code to save 50% on cards and stationery plus get personalized photo mugs for $13.99. Verified Jan 2027 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788783181/shutterfly-logo_wvvske.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const shutterflySchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/shutterfly-promo-code#brand", name: "Shutterfly", url: "https://www.shutterfly.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/shutterfly-promo-code#webpage",

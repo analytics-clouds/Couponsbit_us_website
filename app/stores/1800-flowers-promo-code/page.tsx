@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const flowersSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/1800-flowers-promo-code#brand", name: "1-800-Flowers", url: "https://www.1800flowers.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/1800-flowers-promo-code#webpage",

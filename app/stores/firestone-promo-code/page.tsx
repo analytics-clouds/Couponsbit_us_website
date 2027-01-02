@@ -39,6 +39,7 @@ export const metadata: Metadata = {
 const firestoneSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/firestone-promo-code#brand", name: "Firestone Complete Auto Care", url: "https://www.firestonecompleteautocare.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/firestone-promo-code#webpage",

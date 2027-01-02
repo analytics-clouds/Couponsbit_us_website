@@ -63,6 +63,7 @@ export const metadata: Metadata = {
 const nespressoSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/nespresso-promo-code#brand", name: "Nespresso", url: "https://www.nespresso.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/nespresso-promo-code#webpage",

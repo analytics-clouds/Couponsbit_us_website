@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/agoda-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/agoda-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/agoda-discount-code",
       "en-PK": "https://www.couponsbit.us/stores/agoda-discount-code",
       "x-default": "https://www.couponsbit.us/stores/agoda-discount-code",
     },
@@ -30,7 +29,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN", "en_PK"],
+    alternateLocale: ["en_GB", "en_PK"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1782892785/agoda-coupon-code_abuhau.jpg",
@@ -64,6 +63,7 @@ export const metadata: Metadata = {
 const agodaSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/agoda-discount-code#brand", name: "Agoda", url: "https://www.agoda.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/agoda-discount-code#webpage",

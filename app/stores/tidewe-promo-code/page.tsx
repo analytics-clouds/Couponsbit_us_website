@@ -39,6 +39,7 @@ export const metadata: Metadata = {
 const tideweSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/tidewe-promo-code#brand", name: "Tidewe", url: "https://www.tidewe.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/tidewe-promo-code#webpage",

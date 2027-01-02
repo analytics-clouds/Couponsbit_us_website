@@ -29,7 +29,6 @@ export const metadata: Metadata = {
       "en-GB": "https://www.couponsbit.us/stores/qatar-holidays-discount-code",
       "en-AU": "https://www.couponsbit.us/stores/qatar-holidays-discount-code",
       "en-CA": "https://www.couponsbit.us/stores/qatar-holidays-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/qatar-holidays-discount-code",
       "x-default": "https://www.couponsbit.us/stores/qatar-holidays-discount-code",
     },
   },
@@ -40,7 +39,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit USA",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_AU", "en_CA", "en_IN"],
+    alternateLocale: ["en_GB", "en_AU", "en_CA"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1783502778/qatar-coupon-code_maxmdi.jpg",
@@ -79,6 +78,7 @@ export default function QatarHolidaysPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
+      { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/qatar-holidays-discount-code#brand", name: "Qatar Airways Holidays", url: "https://www.qatarairwaysholidays.com" },
       {
         "@type": "WebPage",
         "@id": "https://www.couponsbit.us/stores/qatar-holidays-discount-code#webpage",

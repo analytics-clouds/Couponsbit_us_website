@@ -39,6 +39,7 @@ export const metadata: Metadata = {
 const vansSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/vans-promo-code#brand", name: "Vans", url: "https://www.vans.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/vans-promo-code#webpage",

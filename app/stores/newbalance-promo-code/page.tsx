@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const newBalanceSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/newbalance-promo-code#brand", name: "New Balance", url: "https://www.newbalance.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/newbalance-promo-code#webpage",

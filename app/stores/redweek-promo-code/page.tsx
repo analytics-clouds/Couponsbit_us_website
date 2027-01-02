@@ -64,6 +64,7 @@ export const metadata: Metadata = {
 const redweekSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/redweek-promo-code#brand", name: "RedWeek", url: "https://www.redweek.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/redweek-promo-code#webpage",

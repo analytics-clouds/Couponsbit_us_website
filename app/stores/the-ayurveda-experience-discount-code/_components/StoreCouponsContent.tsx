@@ -107,7 +107,7 @@ export default function TheAyurvedaExperienceCouponsContent() {
             <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer">
+                  <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <Image src="https://res.cloudinary.com/couponsbit/image/upload/v1787295215/tae-logo_dwfmfi.webp" alt="The Ayurveda Experience" width={112} height={112} sizes="112px" className="w-full h-full object-contain" fetchPriority="high" />
                     </div>
@@ -120,7 +120,7 @@ export default function TheAyurvedaExperienceCouponsContent() {
                     <a
                       href={STORE_URL}
                       target="_blank"
-                      rel="nofollow noopener noreferrer"
+                      rel="nofollow sponsored noopener noreferrer"
                       className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors"
                     >
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -134,7 +134,7 @@ export default function TheAyurvedaExperienceCouponsContent() {
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg group">
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: 1 }}>
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/v1788258588/6_vxpofa.webp" alt="The Ayurveda Experience Discount Code" width={800} height={350} className="w-full h-full object-contain bg-[#f8f8f8]" fetchPriority="high" />
                     </a>
                   </div>
@@ -187,9 +187,9 @@ export default function TheAyurvedaExperienceCouponsContent() {
                                 Verified Deal
                               </span>
                             </div>
-                            <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">
+                            <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">
                               {c.title}
-                            </h2>
+                            </h3>
                             <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">
                               {c.description}
                             </p>
@@ -223,7 +223,7 @@ export default function TheAyurvedaExperienceCouponsContent() {
                             <a
                               href={STORE_URL}
                               target="_blank"
-                              rel="nofollow noopener noreferrer"
+                              rel="nofollow sponsored noopener noreferrer"
                               aria-label={`Shop The Ayurveda Experience: ${c.title}`}
                               className="w-full lg:w-auto bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block"
                             >
@@ -268,7 +268,7 @@ export default function TheAyurvedaExperienceCouponsContent() {
                   <a
                     href={STORE_URL}
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="nofollow sponsored noopener noreferrer"
                     className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2"
                   >
                     Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -370,7 +370,7 @@ export default function TheAyurvedaExperienceCouponsContent() {
         {/* SEO Text Section */}
         <section className="py-24 bg-[#f5f5f5]">
           <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_380px] gap-20">
               <div className="prose max-w-none text-justify">
                 <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
                   The Ayurveda Experience Discount Codes, Promo Codes & Wellness Deals 2026
@@ -571,7 +571,7 @@ export default function TheAyurvedaExperienceCouponsContent() {
 
                 {/* FAQ */}
                 <div className="faq-section mt-20 space-y-4">
-                  <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h3>
+                  <h2 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h2>
                   {[
                     { q: "What is The Ayurveda Experience?", a: "The Ayurveda Experience is a wellness brand offering Ayurvedic hair oils, skincare, herbal supplements and wellness kits." },
                     { q: "Does The Ayurveda Experience offer discount codes?", a: "Yes. The Ayurveda Experience runs promotions such as hair oil offers and first order discount picks." },
@@ -616,7 +616,7 @@ export default function TheAyurvedaExperienceCouponsContent() {
                           <p className="text-black font-black text-[11px] uppercase tracking-widest leading-none group-hover:text-[#056bfa] transition-colors">{deal.heading}</p>
                           <p className="text-gray-600 font-medium text-[12px] truncate leading-none mt-0.5 normal-case">{deal.sub}</p>
                         </div>
-                        <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" aria-label={`Shop The Ayurveda Experience: ${deal.heading}`} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
+                        <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label={`Shop The Ayurveda Experience: ${deal.heading}`} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
                       </div>
                     ))}
                   </div>

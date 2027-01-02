@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const halaraSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/halara-coupon-code#brand", name: "Halara", url: "https://www.thehalara.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/halara-coupon-code#webpage",

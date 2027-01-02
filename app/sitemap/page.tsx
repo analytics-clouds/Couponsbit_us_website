@@ -6,7 +6,6 @@ const PAGE_URL = `${SITE_URL}/sitemap`;
 const TITLE = "Sitemap | Couponsbit";
 const DESCRIPTION =
   "Browse Couponsbit pages in one place: stores, categories, deals, seasonal offers, blog posts and info pages.";
-const OG_IMAGE = `${SITE_URL}/og-image.png`;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -23,27 +22,18 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [
-      {
-        url: OG_IMAGE,
-        width: 1200,
-        height: 630,
-        alt: "Couponsbit Sitemap",
-      },
-    ],
   },
 
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
-  // HTML sitemap: index nahi, par links follow hon
+  // HTML sitemap: index + follow
   robots: {
-    index: false,
+    index: true,
     follow: true,
   },
 

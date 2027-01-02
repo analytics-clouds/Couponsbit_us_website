@@ -58,6 +58,7 @@ export const metadata: Metadata = {
 const hertzSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/hertz-discount-code#brand", name: "Hertz", url: "https://www.hertz.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/hertz-discount-code#webpage",

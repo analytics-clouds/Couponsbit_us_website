@@ -127,7 +127,7 @@ export default function WiskiiCouponsContent() {
               {/* Left: Store Info */}
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
-                  <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow noopener noreferrer">
+                  <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow sponsored noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <Image src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1784699426/wishki-logo_qveoyb.webp" alt="Wiskii" width={112} height={112} sizes="112px" className="w-full h-full object-contain" fetchPriority="high" />
                     </div>
@@ -140,7 +140,7 @@ export default function WiskiiCouponsContent() {
                     <a
                       href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015"
                       target="_blank"
-                      rel="nofollow noopener noreferrer"
+                      rel="nofollow sponsored noopener noreferrer"
                       className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors"
                     >
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -157,21 +157,21 @@ export default function WiskiiCouponsContent() {
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg group">
                   {/* Slide 1 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 0 ? 1 : 0 }}>
-                    <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/v1784717111/wiskii-discount-code_wnl3vz.webp" alt="Wiskii Discount Code" width={800} height={350} className="w-full h-full object-contain bg-[#f5f5f5]" fetchPriority="high" />
                     </a>
                   </div>
 
                   {/* Slide 2 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 1 ? 1 : 0 }}>
-                    <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/v1784717110/wiskii-promo-code_cwoaev.webp" alt="Wiskii Promo Code" width={800} height={350} className="w-full h-full object-contain bg-[#f5f5f5]" loading="lazy" />
                     </a>
                   </div>
 
                   {/* Slide 3 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 2 ? 1 : 0 }}>
-                    <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/v1784717096/wiskii-vocuher-code_jdzve0.webp" alt="Wiskii Voucher Code" width={800} height={350} className="w-full h-full object-contain bg-[#f5f5f5]" loading="lazy" />
                     </a>
                   </div>
@@ -235,7 +235,7 @@ export default function WiskiiCouponsContent() {
                               <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
                               <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Verified Deal</span>
                             </div>
-                            <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">{c.title}</h2>
+                            <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">{c.title}</h3>
                             <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">{c.description}</p>
                             <button type="button" onClick={() => setOpenCoupon(openCoupon === c.id ? null : c.id)} className="mt-3 sm:mt-4 text-[#061b3a] font-bold text-[13px] sm:text-sm flex items-center gap-1">
                               View Details
@@ -250,7 +250,7 @@ export default function WiskiiCouponsContent() {
                             </div>
                           </div>
                           <div className="w-full lg:w-[210px] flex items-center justify-center px-3 sm:px-5 py-3 sm:py-6">
-                            <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow noopener noreferrer" aria-label={`Get Wiskii deal: ${c.title}`} className="w-full lg:w-auto bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block">Get Deal</a>
+                            <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label={`Get Wiskii deal: ${c.title}`} className="w-full lg:w-auto bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block">Get Deal</a>
                           </div>
                         </div>
                       </div>
@@ -293,7 +293,7 @@ export default function WiskiiCouponsContent() {
                   <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
                     Every collection is developed through multiple design fittings to ensure an exceptional fit and comfortable feel. WISKII also partners with leading textile innovators such as LYCRA® and NILIT® to produce body-contouring, stretchy, and ultra-soft activewear suitable for workouts and casual wear alike.
                   </p>
-                  <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
+                  <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
                     Visit Store <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
@@ -422,7 +422,7 @@ export default function WiskiiCouponsContent() {
 
         <section className="py-24 bg-[#f5f5f5]">
           <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_380px] gap-20">
               {/* Left: Main Content Area */}
               <div className="prose max-w-none text-justify">
                 <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
@@ -618,7 +618,7 @@ export default function WiskiiCouponsContent() {
 
                 {/* Frequently Asked Questions */}
                 <div className="faq-section mt-20 space-y-4">
-                  <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h3>
+                  <h2 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h2>
                   {[
                     { q: "What is WISKII Active?", a: "WISKII Active is a women's premium activewear brand that combines fashion-forward designs with high-performance fabrics to create stylish athletic clothing." },
                     { q: "What products does WISKII Active sell?", a: "The brand offers sports bras, leggings, workout tops, matching sets, tennis apparel, dresses, skirts, jackets, swimwear, and lifestyle clothing." },
@@ -671,7 +671,7 @@ export default function WiskiiCouponsContent() {
                           <p className="text-black font-black text-[11px] uppercase tracking-widest leading-none group-hover:text-[#056bfa] transition-colors">{deal.title}</p>
                           <p className="text-gray-600 font-medium text-[12px] truncate leading-none mt-0.5 normal-case">{deal.description}</p>
                         </div>
-                        <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow noopener noreferrer" aria-label={`Get WISKII Active deal: ${deal.title}`} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
+                        <a href="https://performance.gotrackier.com/click?campaign_id=4725&pub_id=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label={`Get WISKII Active deal: ${deal.title}`} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
                       </div>
                     ))}
                   </div>

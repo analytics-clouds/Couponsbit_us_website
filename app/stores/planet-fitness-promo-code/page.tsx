@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const planetFitnessSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/planet-fitness-promo-code#brand", name: "Planet Fitness", url: "https://www.planetfitness.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/planet-fitness-promo-code#webpage",

@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const kohlsSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/kohls-coupon-code#brand", name: "Kohl's", url: "https://www.kohls.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/kohls-coupon-code#webpage",

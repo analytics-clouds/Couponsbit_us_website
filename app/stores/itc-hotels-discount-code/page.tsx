@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/itc-hotels-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/itc-hotels-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/itc-hotels-discount-code",
       "x-default": "https://www.couponsbit.us/stores/itc-hotels-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "ITC Hotels Promo Code and ITC Hotels Discount Code offer 50% membership savings plus 33% off Goa stays. Get verified Jan 2027 deals now.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787124413/itc-hotels-logo_ceakgl.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const itcHotelsSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/itc-hotels-discount-code#brand", name: "ITC Hotels", url: "https://www.itchotels.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/itc-hotels-discount-code#webpage",

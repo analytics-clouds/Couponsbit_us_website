@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/latam-airlines-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/latam-airlines-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/latam-airlines-discount-code",
       "x-default": "https://www.couponsbit.us/stores/latam-airlines-discount-code",
     },
   },
@@ -29,7 +28,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/latam-airlines-coupon-code_pvcsml.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const latamSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/latam-airlines-discount-code#brand", name: "LATAM Airlines", url: "https://www.latamairlines.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/latam-airlines-discount-code#webpage",

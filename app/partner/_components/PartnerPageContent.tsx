@@ -846,7 +846,7 @@ export default function PartnerPageContent() {
                         <Phone className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-[#056bfa]" />
                         <input 
                           type="tel" 
-                          placeholder="+91 00000 00000"
+                          placeholder="(555) 123-4567"
                           maxLength={10}
                           className={cn(
                             "w-full pl-12 pr-4 py-4 rounded-2xl border-2 font-bold text-sm outline-none transition-all",

@@ -16,7 +16,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/spirit-halloween-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/spirit-halloween-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/spirit-halloween-discount-code",
       "x-default": "https://www.couponsbit.us/stores/spirit-halloween-discount-code",
     },
   },
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1784699426/spirti-logo_x4nbor.webp",
@@ -65,6 +64,7 @@ export const metadata: Metadata = {
 const spiritHalloweenSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/spirit-halloween-discount-code#brand", name: "Spirit Halloween", url: "https://www.spirithalloween.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/spirit-halloween-discount-code#webpage",

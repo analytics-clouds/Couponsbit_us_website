@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/booking-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/booking-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/booking-promo-code",
       "x-default": "https://www.couponsbit.us/stores/booking-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use a Booking promo code to save up to 40% on hotels and cruises, plus enjoy a discount code for 20% off eligible stays. Verified deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787639269/booking-logo_dtnn30.webp",
@@ -67,6 +66,7 @@ export const metadata: Metadata = {
 const bookingSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/booking-promo-code#brand", name: "Booking.com", url: "https://www.booking.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/booking-promo-code#webpage",

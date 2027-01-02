@@ -41,6 +41,7 @@ export const metadata: Metadata = {
 const carharttSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/carhartt-promo-code#brand", name: "Carhartt", url: "https://www.carhartt.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/carhartt-promo-code#webpage",

@@ -62,6 +62,12 @@ const tribesignsSchema = {
       ],
     },
     {
+      "@type": "Organization",
+      "@id": "https://www.couponsbit.us/stores/tribesigns-promo-code#brand",
+      name: "Tribesigns",
+      url: "https://www.tribesigns.com",
+    },
+    {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "@id": "https://www.couponsbit.us/stores/tribesigns-promo-code#faq",
@@ -71,7 +77,7 @@ const tribesignsSchema = {
       "name": "What is the latest Tribesigns promo code?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You can use C12 as the Tribesigns promo code for additional savings on eligible purchases. Check the terms at checkout to confirm its availability and applicable discount."
+        "text": "You can use CB12 as the Tribesigns promo code for additional savings on eligible purchases. Check the terms at checkout to confirm its availability and applicable discount."
       }
     },
     {
@@ -103,7 +109,7 @@ const tribesignsSchema = {
       "name": "Can I combine the Tribesigns promo code with other discounts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Whether promo code C12 can be combined with another offer depends on the applicable terms. Review the conditions of each promotion and check the final order total before completing your purchase."
+        "text": "Whether promo code CB12 can be combined with another offer depends on the applicable terms. Review the conditions of each promotion and check the final order total before completing your purchase."
       }
     }
   ]

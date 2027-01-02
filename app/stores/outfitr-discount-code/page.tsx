@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const outfitrSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/outfitr-discount-code#brand", name: "Outfitr", url: "https://outfitr.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/outfitr-discount-code#webpage",

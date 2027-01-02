@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const hokaSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/hoka-coupon-code#brand", name: "HOKA", url: "https://www.hoka.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/hoka-coupon-code#webpage",

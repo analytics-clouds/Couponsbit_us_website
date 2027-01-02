@@ -6,7 +6,6 @@ const PAGE_URL = "https://www.couponsbit.us/about";
 const TITLE = "About Couponsbit | Promo Codes & Discount Codes for US Shoppers";
 const DESCRIPTION =
   "Couponsbit is a coupon and deals website for US shoppers. Learn how we list promo codes and discount codes, and how we earn commissions.";
-const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -23,21 +22,12 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [
-      {
-        url: OG_IMAGE,
-        width: 1200,
-        height: 630,
-        alt: "About Couponsbit – promo codes and discount codes for US shoppers",
-      },
-    ],
   },
 
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 

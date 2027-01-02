@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code",
       "x-default": "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "The Ayurveda Experience Promo Code and Discount Code offer 50% off Yauvari Youth Spring plus 20% off skincare. Get verified Jan 2027 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787295215/tae-logo_dwfmfi.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const theAyurvedaExperienceSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code#brand", name: "The Ayurveda Experience", url: "https://theayurvedaexperience.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/the-ayurveda-experience-discount-code#webpage",

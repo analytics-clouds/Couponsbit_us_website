@@ -16,7 +16,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/signalring-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/signalring-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/signalring-discount-code",
       "x-default": "https://www.couponsbit.us/stores/signalring-discount-code",
     },
   },
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787037375/singnalring_i9epcf.jpg",
@@ -66,6 +65,7 @@ export const metadata: Metadata = {
 const signalRingSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/signalring-discount-code#brand", name: "SignalRing" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/signalring-discount-code#webpage",

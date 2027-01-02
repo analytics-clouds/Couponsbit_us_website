@@ -63,6 +63,7 @@ export const metadata: Metadata = {
 const harryAndDavidSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/harry-and-david-promo-code#brand", name: "Harry & David", url: "https://www.harryanddavid.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/harry-and-david-promo-code#webpage",

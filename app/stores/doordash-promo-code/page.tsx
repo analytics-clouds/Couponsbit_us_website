@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/doordash-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/doordash-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/doordash-promo-code",
       "x-default": "https://www.couponsbit.us/stores/doordash-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Enjoy 30% off eligible orders with a DoorDash Promo code, plus $0 delivery on your first order. Find the latest DoorDash Discount Code deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/doordash-logo_pjyf0k.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const doorDashSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/doordash-promo-code#brand", name: "DoorDash", url: "https://www.doordash.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/doordash-promo-code#webpage",

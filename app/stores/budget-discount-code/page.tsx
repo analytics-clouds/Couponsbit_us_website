@@ -63,6 +63,7 @@ export const metadata: Metadata = {
 const budgetSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/budget-discount-code#brand", name: "Budget", url: "https://www.budget.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/budget-discount-code#webpage",

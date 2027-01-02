@@ -56,6 +56,7 @@ export const metadata: Metadata = {
 const safeliteSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/safelite-promo-code#brand", name: "Safelite", url: "https://www.safelite.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/safelite-promo-code#webpage",

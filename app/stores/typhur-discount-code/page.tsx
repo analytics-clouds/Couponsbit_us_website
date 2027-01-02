@@ -58,6 +58,7 @@ export const metadata: Metadata = {
 const typhurSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/typhur-discount-code#brand", name: "Typhur", url: "https://www.typhur.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/typhur-discount-code#webpage",

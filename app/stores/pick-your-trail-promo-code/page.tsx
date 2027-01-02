@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const pickYourTrailSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/pick-your-trail-promo-code#brand", name: "Pickyourtrail", url: "https://pickyourtrail.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/pick-your-trail-promo-code#webpage",

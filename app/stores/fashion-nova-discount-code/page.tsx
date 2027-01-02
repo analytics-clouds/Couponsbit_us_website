@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/fashion-nova-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/fashion-nova-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/fashion-nova-discount-code",
       "x-default": "https://www.couponsbit.us/stores/fashion-nova-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use a Fashion Nova Promo Code to get Buy One, Get One Free and 80% off the Kissed By Nature Bikini Set. Verified Fashion Nova Discount Code deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787571687/fashion-nova_cm1al3.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const fashionNovaSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/fashion-nova-discount-code#brand", name: "Fashion Nova", url: "https://www.fashionnova.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/fashion-nova-discount-code#webpage",

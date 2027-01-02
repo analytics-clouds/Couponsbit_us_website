@@ -62,6 +62,7 @@ export const metadata: Metadata = {
 const isinwheelSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/isinwheel-discount-code#brand", name: "iSinwheel", url: "https://www.isinwheel.co.uk" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/isinwheel-discount-code#webpage",

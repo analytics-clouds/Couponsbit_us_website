@@ -25,7 +25,7 @@ export const metadata: Metadata = {
       "Get the latest Krisp Discount Code and Krisp Promo Code for January 2027. Save up to 80% OFF AI meeting, noise cancellation, and business plans.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_PH", "en_IN", "de_DE"],
+    alternateLocale: ["en_PH", "de_DE"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1782730730/krisp-logo_ajv3iv.webp",
@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const krispSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/krisp-discount-code#brand", name: "Krisp", url: "https://krisp.ai" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/krisp-discount-code#webpage",

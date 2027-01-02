@@ -90,7 +90,7 @@ export default function JackeryCouponsContent() {
             <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
-                  <a href={AFFILIATE_URL} target="_blank" rel="nofollow noopener noreferrer">
+                  <a href={AFFILIATE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1796904960/jackery-logo.webp" alt="Jackery" width={112} height={112} className="w-full h-full object-contain" />
                     </div>
@@ -103,7 +103,7 @@ export default function JackeryCouponsContent() {
                     <a
                       href={AFFILIATE_URL}
                       target="_blank"
-                      rel="nofollow noopener noreferrer"
+                      rel="nofollow sponsored noopener noreferrer"
                       className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors"
                     >
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -116,7 +116,7 @@ export default function JackeryCouponsContent() {
               {/* Banner */}
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
-                  <a href={AFFILIATE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                  <a href={AFFILIATE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                     <img
                       src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797332257/jackery-promo-code.webp"
                       alt="Jackery Promo Code"
@@ -162,7 +162,7 @@ export default function JackeryCouponsContent() {
                               <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
                               <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Verified Deal</span>
                             </div>
-                            <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">{coupon.title}</h2>
+                            <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">{coupon.title}</h3>
                             <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">{coupon.description}</p>
                             <button
                               type="button"
@@ -184,7 +184,7 @@ export default function JackeryCouponsContent() {
                             <a
                               href={AFFILIATE_URL}
                               target="_blank"
-                              rel="nofollow noopener noreferrer"
+                              rel="nofollow sponsored noopener noreferrer"
                               aria-label={`Get Jackery deal: ${coupon.title}`}
                               className="w-full lg:w-auto bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block"
                             >
@@ -332,7 +332,7 @@ export default function JackeryCouponsContent() {
         {/* SEO Section */}
         <section className="py-24 bg-[#f5f5f5]">
   <div className="container mx-auto px-4 max-w-7xl">
-    <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+    <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_380px] gap-20">
 
       {/* Main Content Column */}
       <div className="prose max-w-none">
@@ -806,9 +806,9 @@ export default function JackeryCouponsContent() {
           <hr className="my-10 border-gray-200" />
 
           {/* FAQs Section Header in H3 */}
-          <h3 className="text-2xl font-black text-black mt-16 mb-8">
+          <h2 className="text-2xl font-black text-black mt-16 mb-8">
             Jackery Promo Code FAQs
-          </h3>
+          </h2>
 
           {/* FAQ List */}
           <div className="space-y-4">

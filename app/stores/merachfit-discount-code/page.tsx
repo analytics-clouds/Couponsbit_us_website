@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/merachfit-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/merachfit-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/merachfit-discount-code",
       "x-default": "https://www.couponsbit.us/stores/merachfit-discount-code",
     },
   },
@@ -29,7 +28,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/merachfit-logo_kz4fuc.webp",
@@ -63,6 +62,7 @@ export const metadata: Metadata = {
 const merachFitSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/merachfit-discount-code#brand", name: "Merach" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/merachfit-discount-code#webpage",

@@ -39,6 +39,7 @@ export const metadata: Metadata = {
 const hollisterSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/hollister-promo-code#brand", name: "Hollister", url: "https://www.hollisterco.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/hollister-promo-code#webpage",

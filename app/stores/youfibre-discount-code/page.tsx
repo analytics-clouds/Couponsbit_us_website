@@ -58,6 +58,7 @@ export const metadata: Metadata = {
 const youfibreSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/youfibre-discount-code#brand", name: "YouFibre", url: "https://www.youfibre.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/youfibre-discount-code#webpage",

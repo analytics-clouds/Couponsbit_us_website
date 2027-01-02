@@ -62,6 +62,7 @@ export const metadata: Metadata = {
 const majorFitnessSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/major-fitness-discount-code#brand", name: "Major Fitness" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/major-fitness-discount-code#webpage",

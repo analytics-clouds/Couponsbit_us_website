@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const one8Schema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/one8-promo-code#brand", name: "One8", url: "https://www.one8.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/one8-promo-code#webpage",

@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/chewy-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/chewy-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/chewy-promo-code",
       "x-default": "https://www.couponsbit.us/stores/chewy-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use a Chewy Promo Code and Chewy Discount Code to get 50% off your first order plus a free $15 eGift Card on $49+ orders. Verified Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/chewy-logo_nadir3.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const chewySchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/chewy-promo-code#brand", name: "Chewy", url: "https://www.chewy.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/chewy-promo-code#webpage",

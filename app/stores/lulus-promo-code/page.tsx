@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const lulusSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/lulus-promo-code#brand", name: "Lulus", url: "https://www.lulus.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/lulus-promo-code#webpage",

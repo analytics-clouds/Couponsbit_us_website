@@ -18,7 +18,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": CANONICAL,
       "en-GB": CANONICAL,
-      "en-IN": CANONICAL,
       "x-default": CANONICAL,
     },
   },
@@ -30,7 +29,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788248210/tp-link-logo_y9efya.webp",
@@ -68,6 +67,7 @@ export const metadata: Metadata = {
 const tplinkSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/tplink-promo-code#brand", name: "TP-Link", url: "https://www.tp-link.com" },
     {
       "@type": "WebPage",
       "@id": `${CANONICAL}#webpage`,

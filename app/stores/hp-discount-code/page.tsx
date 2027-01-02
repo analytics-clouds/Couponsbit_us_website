@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const hpSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/hp-discount-code#brand", name: "HP", url: "https://www.hp.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/hp-discount-code#webpage",

@@ -1,0 +1,19 @@
+{
+  "name": "Couponsbit — Coupon Codes, Promo Codes & Deals",
+  "short_name": "Couponsbit",
+  "description": "Find coupon codes, promo codes and deals for popular stores in the US, across travel, electronics, fashion, software, food and more.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#056bfa",
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

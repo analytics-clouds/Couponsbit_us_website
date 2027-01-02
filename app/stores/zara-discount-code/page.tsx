@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/zara-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/zara-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/zara-discount-code",
       "x-default": "https://www.couponsbit.us/stores/zara-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use a Zara Promo Code to save 80% on the Short Lace Godet Dress and get the Oversized Linen Blend Shirt for $45.90. Verified Zara Discount Code deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787124413/zara-logo_ba1o0i.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const zaraSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/zara-discount-code#brand", name: "Zara", url: "https://www.zara.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/zara-discount-code#webpage",

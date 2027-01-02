@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const dellSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/dell-discount-code#brand", name: "Dell", url: "https://www.dell.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/dell-discount-code#webpage",

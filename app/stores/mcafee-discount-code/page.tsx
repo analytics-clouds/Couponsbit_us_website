@@ -65,6 +65,7 @@ export const metadata: Metadata = {
 const mcafeeSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/mcafee-discount-code#brand", name: "McAfee", url: "https://www.mcafee.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/mcafee-discount-code#webpage",

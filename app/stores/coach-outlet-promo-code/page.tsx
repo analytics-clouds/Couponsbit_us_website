@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const coachOutletSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/coach-outlet-promo-code#brand", name: "Coach Outlet", url: "https://www.coachoutlet.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/coach-outlet-promo-code#webpage",

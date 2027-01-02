@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/dore-and-rose-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/dore-and-rose-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/dore-and-rose-promo-code",
       "x-default": "https://www.couponsbit.us/stores/dore-and-rose-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Save up to 65% with a Dore & Rose Promo Code or shop a Dore & Rose Discount Code for the Cooling Sleep Bundle from $121.95. Verified Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1786949027/dore-and-rose-logo_jsa9ki.webp",
@@ -65,6 +64,7 @@ export const metadata: Metadata = {
 const doreAndRoseSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/dore-and-rose-promo-code#brand", name: "Dore & Rose" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/dore-and-rose-promo-code#webpage",

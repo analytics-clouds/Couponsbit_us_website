@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const attSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/att-promo-code#brand", name: "AT&T", url: "https://www.att.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/att-promo-code#webpage",

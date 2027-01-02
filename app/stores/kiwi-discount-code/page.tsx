@@ -61,6 +61,7 @@ export const metadata: Metadata = {
 const kiwiSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/kiwi-discount-code#brand", name: "Kiwi.com", url: "https://www.kiwi.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/kiwi-discount-code#webpage",

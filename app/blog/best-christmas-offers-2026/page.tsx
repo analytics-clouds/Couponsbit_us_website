@@ -45,6 +45,7 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large" },
   },
 
   other: { "geo.region": "US", "geo.country": "US", language: "en-US" },

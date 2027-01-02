@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const simbyeSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/simbye-promo-code#brand", name: "Simbye" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/simbye-promo-code#webpage",

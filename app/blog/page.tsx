@@ -3,7 +3,6 @@ import BlogContent from "./_components/BlogContent";
 
 const PAGE_URL = "https://www.couponsbit.us/blog";
 const BASE = "https://www.couponsbit.us/blog";
-const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
 
 // Primary: promo code | Secondary: discount code
 const TITLE = "Couponsbit Blog – Promo Code Guides & Online Shopping Tips";
@@ -58,27 +57,19 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [
-      {
-        url: OG_IMAGE,
-        width: 1200,
-        height: 630,
-        alt: "Couponsbit Blog – promo code guides and online shopping tips",
-      },
-    ],
   },
 
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 
   robots: {
     index: true,
     follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large" },
   },
 
   // Geo meta: Google ignore karta hai, harmless hai
@@ -105,6 +96,18 @@ const blogSchema = {
         url: `${BASE}/${post.slug}`,
         datePublished: post.date,
       })),
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.couponsbit.us/#organization",
+      name: "Couponsbit",
+      url: "https://www.couponsbit.us",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/couponsbit-logo_kxqyir.webp",
+        width: 200,
+        height: 60,
+      },
     },
     {
       "@type": "BreadcrumbList",

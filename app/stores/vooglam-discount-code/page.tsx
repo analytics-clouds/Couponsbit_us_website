@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/vooglam-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/vooglam-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/vooglam-discount-code",
       "x-default": "https://www.couponsbit.us/stores/vooglam-discount-code",
     },
   },
@@ -26,7 +25,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1784699425/vooglam-logo_qe8mis.webp",
@@ -63,6 +62,7 @@ export const metadata: Metadata = {
 const vooglamSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/vooglam-discount-code#brand", name: "Vooglam", url: "https://www.vooglam.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/vooglam-discount-code#webpage",

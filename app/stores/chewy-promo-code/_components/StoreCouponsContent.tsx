@@ -113,7 +113,7 @@ export default function ChewyCouponsContent() {
                 <p className="text-[#056bfa] font-bold text-sm">No code needed – discount applied automatically</p>
               </div>
             )}
-            <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" onClick={() => setShowModal(false)} className="w-full bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-base px-6 py-4 rounded-2xl shadow-md transition-all duration-300 text-center block">Continue to Store →</a>
+            <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" onClick={() => setShowModal(false)} className="w-full bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-base px-6 py-4 rounded-2xl shadow-md transition-all duration-300 text-center block">Continue to Store →</a>
           </div>
         </div>
       )}
@@ -155,7 +155,7 @@ export default function ChewyCouponsContent() {
               {/* Left: Store Info */}
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
-                  <a href="https://www.chewy.com/" target="_blank" rel="nofollow noopener noreferrer">
+                  <a href="https://www.chewy.com/" target="_blank" rel="nofollow sponsored noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <Image src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/chewy-logo_nadir3.webp" alt="Chewy" width={112} height={112} sizes="112px" className="w-full h-full object-contain" fetchPriority="high" />
                     </div>
@@ -168,7 +168,7 @@ export default function ChewyCouponsContent() {
                     <a
                       href="https://www.chewy.com/"
                       target="_blank"
-                      rel="nofollow noopener noreferrer"
+                      rel="nofollow sponsored noopener noreferrer"
                       className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors"
                     >
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -185,21 +185,21 @@ export default function ChewyCouponsContent() {
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg group">
                   {/* Slide 1 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 0 ? 1 : 0 }}>
-                    <a href="https://www.chewy.com/" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://www.chewy.com/" target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/v1786518247/115_qcxrtd.webp" alt="Chewy Discount Code" width={800} height={350} className="w-full h-full object-contain bg-[#f5f5f5]" fetchPriority="high" />
                     </a>
                   </div>
 
                   {/* Slide 2 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 1 ? 1 : 0 }}>
-                    <a href="https://www.chewy.com/" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://www.chewy.com/" target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/v1786518247/116_c8qgm2.webp" alt="Chewy Promo Code" width={800} height={350} className="w-full h-full object-contain bg-[#f5f5f5]" loading="lazy" />
                     </a>
                   </div>
 
                   {/* Slide 3 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 2 ? 1 : 0 }}>
-                    <a href="https://www.chewy.com/" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://www.chewy.com/" target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/v1786518246/117_jwpvre.webp" alt="Chewy Voucher Code" width={800} height={350} className="w-full h-full object-contain bg-[#f5f5f5]" loading="lazy" />
                     </a>
                   </div>
@@ -257,7 +257,7 @@ export default function ChewyCouponsContent() {
             <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
             <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Verified Deal</span>
           </div>
-          <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy – 50% OFF First Autoship Order</h2>
+          <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy – 50% OFF First Autoship Order</h3>
           <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">Get 50% OFF your first Autoship order on eligible flea & tick medications</p>
           <button type="button" onClick={() => setExpandedCouponId(expandedCouponId === "c1" ? null : "c1")} className="mt-3 sm:mt-4 text-[#061b3a] font-bold text-[13px] sm:text-sm flex items-center gap-1">
             View Details
@@ -299,7 +299,7 @@ export default function ChewyCouponsContent() {
             <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
             <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Verified Deal</span>
           </div>
-          <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy – FREE $15 eGift Card on $49+ Orders</h2>
+          <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy – FREE $15 eGift Card on $49+ Orders</h3>
           <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">Get a FREE $15 eGift Card with an eligible $49+ order</p>
           <button type="button" onClick={() => setExpandedCouponId(expandedCouponId === "c2" ? null : "c2")} className="mt-3 sm:mt-4 text-[#061b3a] font-bold text-[13px] sm:text-sm flex items-center gap-1">
             View Details
@@ -341,7 +341,7 @@ export default function ChewyCouponsContent() {
             <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
             <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Verified Deal</span>
           </div>
-          <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy – Buy 3, Get the 4th FREE on Top-Rated Toys</h2>
+          <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy – Buy 3, Get the 4th FREE on Top-Rated Toys</h3>
           <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">Buy 3, Get the 4th FREE on selected top-rated pet toys</p>
           <button type="button" onClick={() => setExpandedCouponId(expandedCouponId === "c3" ? null : "c3")} className="mt-3 sm:mt-4 text-[#061b3a] font-bold text-[13px] sm:text-sm flex items-center gap-1">
             View Details
@@ -383,7 +383,7 @@ export default function ChewyCouponsContent() {
             <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
             <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Verified Deal</span>
           </div>
-          <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy Promo Code – 50% OFF Your First Order</h2>
+          <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy Promo Code – 50% OFF Your First Order</h3>
           <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">Get 50% OFF your first order with Chewy</p>
           <button type="button" onClick={() => setExpandedCouponId(expandedCouponId === "c4" ? null : "c4")} className="mt-3 sm:mt-4 text-[#061b3a] font-bold text-[13px] sm:text-sm flex items-center gap-1">
             View Details
@@ -425,7 +425,7 @@ export default function ChewyCouponsContent() {
             <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
             <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Verified Deal</span>
           </div>
-          <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy Promo Code – Nylabone Tough Chewer Dog Toy for $12.74</h2>
+          <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy Promo Code – Nylabone Tough Chewer Dog Toy for $12.74</h3>
           <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">Get the Nylabone Tough Chewer Dog Toy for $12.74</p>
           <button type="button" onClick={() => setExpandedCouponId(expandedCouponId === "c5" ? null : "c5")} className="mt-3 sm:mt-4 text-[#061b3a] font-bold text-[13px] sm:text-sm flex items-center gap-1">
             View Details
@@ -467,7 +467,7 @@ export default function ChewyCouponsContent() {
             <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
             <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Verified Deal</span>
           </div>
-          <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy Promo Code – $15 eGift Card on $49+ Orders</h2>
+          <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy Promo Code – $15 eGift Card on $49+ Orders</h3>
           <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">New customers can get a $15 eGift Card when spending $49 or more</p>
           <button type="button" onClick={() => setExpandedCouponId(expandedCouponId === "c6" ? null : "c6")} className="mt-3 sm:mt-4 text-[#061b3a] font-bold text-[13px] sm:text-sm flex items-center gap-1">
             View Details
@@ -509,7 +509,7 @@ export default function ChewyCouponsContent() {
             <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
             <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Verified Deal</span>
           </div>
-          <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy Promo Code – 50% OFF First Autoship on Flea & Tick Products</h2>
+          <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy Promo Code – 50% OFF First Autoship on Flea & Tick Products</h3>
           <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">Get 50% OFF your first Autoship on eligible prescription flea & tick products</p>
           <button type="button" onClick={() => setExpandedCouponId(expandedCouponId === "c7" ? null : "c7")} className="mt-3 sm:mt-4 text-[#061b3a] font-bold text-[13px] sm:text-sm flex items-center gap-1">
             View Details
@@ -551,7 +551,7 @@ export default function ChewyCouponsContent() {
             <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
             <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Verified Deal</span>
           </div>
-          <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy Promo Code – Frontline Plus for Small Dogs from $40.98</h2>
+          <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy Promo Code – Frontline Plus for Small Dogs from $40.98</h3>
           <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">Get Frontline Plus Flea & Tick Treatment for Small Dogs from $40.98</p>
           <button type="button" onClick={() => setExpandedCouponId(expandedCouponId === "c8" ? null : "c8")} className="mt-3 sm:mt-4 text-[#061b3a] font-bold text-[13px] sm:text-sm flex items-center gap-1">
             View Details
@@ -593,7 +593,7 @@ export default function ChewyCouponsContent() {
             <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
             <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Verified Deal</span>
           </div>
-          <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy Promo Code – FREE Delivery on First Orders Over $35</h2>
+          <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">Chewy Promo Code – FREE Delivery on First Orders Over $35</h3>
           <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">Get FREE 1–3 day delivery on qualifying first-time orders over $35</p>
           <button type="button" onClick={() => setExpandedCouponId(expandedCouponId === "c9" ? null : "c9")} className="mt-3 sm:mt-4 text-[#061b3a] font-bold text-[13px] sm:text-sm flex items-center gap-1">
             View Details
@@ -655,7 +655,7 @@ export default function ChewyCouponsContent() {
                   <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
                     One of Chewy's biggest advantages is convenience. Instead of visiting multiple stores for pet food, supplements, toys, and healthcare products, customers can manage their pet shopping from one platform. With features such as Autoship, pharmacy services, customer support, and regular promotions, Chewy has become a popular choice for millions of pet owners across the US.
                   </p>
-                  <a href="https://www.chewy.com/" target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
+                  <a href="https://www.chewy.com/" target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
                     Visit Store <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
@@ -771,7 +771,7 @@ export default function ChewyCouponsContent() {
 
         <section className="py-24 bg-[#f5f5f5]">
   <div className="container mx-auto px-4 max-w-7xl">
-    <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+    <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_380px] gap-20">
       
       {/* Left: Text Content */}
       <div className="prose max-w-none text-justify">
@@ -1006,7 +1006,7 @@ export default function ChewyCouponsContent() {
 
         {/* FAQs Accordion */}
         <div className="faq-section mt-20 space-y-4">
-          <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h3>
+          <h2 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h2>
           {[
             {
               q: "Where can I find a Chewy promo code?",
@@ -1101,7 +1101,7 @@ export default function ChewyCouponsContent() {
                 <a 
                   href="#" 
                   target="_blank" 
-                  rel="nofollow noopener noreferrer" 
+                  rel="nofollow sponsored noopener noreferrer" 
                   aria-label={`Get deal: ${deal.heading}`} 
                   className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90"
                 >

@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const gymsharkSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/gymshark-discount-code#brand", name: "Gymshark", url: "https://www.gymshark.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/gymshark-discount-code#webpage",

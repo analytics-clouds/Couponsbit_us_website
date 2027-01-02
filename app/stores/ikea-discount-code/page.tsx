@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const ikeaSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/ikea-discount-code#brand", name: "IKEA", url: "https://www.ikea.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/ikea-discount-code#webpage",

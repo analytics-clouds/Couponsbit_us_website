@@ -6,7 +6,6 @@ const URL = "https://www.couponsbit.us/stores";
 // Primary: promo code | Secondary: discount code
 const TITLE = "Promo Codes & Discount Codes for All Stores | Couponsbit";
 const DESCRIPTION = `Browse promo codes and discount codes for ${allStores.length} online stores. Find deals across fashion, travel, electronics, software and more.`;
-const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
 
 // TODO: ek store ka id print kar ke check kar ki slug poora hai ya nahi
 // (sitemap me URL aise hain: /stores/helium10-discount-code)
@@ -27,21 +26,12 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [
-      {
-        url: OG_IMAGE,
-        width: 1200,
-        height: 630,
-        alt: "Promo codes and discount codes for all stores – Couponsbit",
-      },
-    ],
   },
 
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 

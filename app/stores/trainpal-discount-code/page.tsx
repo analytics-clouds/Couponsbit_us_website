@@ -63,6 +63,7 @@ export const metadata: Metadata = {
 const trainpalSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/trainpal-discount-code#brand", name: "TrainPal", url: "https://www.mytrainpal.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/trainpal-discount-code#webpage",

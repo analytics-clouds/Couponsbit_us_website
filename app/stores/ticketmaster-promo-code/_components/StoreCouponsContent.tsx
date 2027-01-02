@@ -72,7 +72,7 @@ export default function TicketmasterCouponsContent() {
             <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer">
+                  <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <Image src="https://res.cloudinary.com/couponsbit/image/upload/v1793614081/ticketmaster-logo_boxlia.webp" alt="Ticketmaster" width={112} height={112} sizes="112px" className="w-full h-full object-contain" fetchPriority="high" />
                     </div>
@@ -82,7 +82,7 @@ export default function TicketmasterCouponsContent() {
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Ticketmaster Promo Code users can cut event costs with up to 65% off eligible orders and 50% off select tickets for live entertainment. Ticketmaster Discount Code offers also include 2 Live Nation tickets for $55 and 20% off qualifying purchases. I recommend these verified deals for Jan 2027 shoppers booking concerts, shows, and events. Tested offers help fans compare ticket savings and enjoy memorable experiences while keeping their entertainment budget under control.
                     </p>
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors">
+                    <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors">
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
                     </a>
                   </div>
@@ -91,7 +91,7 @@ export default function TicketmasterCouponsContent() {
 
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                  <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                     <img src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797242574/ticketmaster-creative.webp" alt="Ticketmaster Promo Code" width={800} height={350} className="w-full h-full object-cover" fetchPriority="high" />
                   </a>
                 </div>
@@ -125,7 +125,7 @@ export default function TicketmasterCouponsContent() {
                               <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
                               <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Verified Deal</span>
                             </div>
-                            <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">{c.title}</h2>
+                            <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">{c.title}</h3>
                             <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">{c.description}</p>
                             <button type="button" onClick={() => setExpandedCouponId(expandedCouponId === c.id ? null : c.id)} className="mt-3 sm:mt-4 text-[#061b3a] font-bold text-[13px] sm:text-sm flex items-center gap-1">
                               View Details <ChevronDown size={16} className={`transition-transform duration-300 ${expandedCouponId === c.id ? "rotate-180" : ""}`} />
@@ -139,7 +139,7 @@ export default function TicketmasterCouponsContent() {
                             </div>
                           </div>
                           <div className="w-full lg:w-[210px] flex items-center justify-center px-3 sm:px-5 py-3 sm:py-6">
-                            <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" aria-label={`Shop Ticketmaster: ${c.title}`} className="w-full lg:w-auto bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block">Get Deal</a>
+                            <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label={`Shop Ticketmaster: ${c.title}`} className="w-full lg:w-auto bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block">Get Deal</a>
                           </div>
                         </div>
                       </div>
@@ -171,7 +171,7 @@ export default function TicketmasterCouponsContent() {
 
                   </p>
 
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
+                  <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
                     Visit Store <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
@@ -268,7 +268,7 @@ export default function TicketmasterCouponsContent() {
 
         <section className="py-24 bg-[#f5f5f5]">
           <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_380px] gap-20">
 
               {/* Main Content Area */}
               <div className="prose max-w-none text-justify">
@@ -498,9 +498,9 @@ export default function TicketmasterCouponsContent() {
 
                 {/* Accordion FAQ Section */}
                 <div className="faq-section mt-20 space-y-4">
-                  <h3 className="text-2xl font-black text-black mb-8">
+                  <h2 className="text-2xl font-black text-black mb-8">
                     Frequently Asked Questions
-                  </h3>
+                  </h2>
                   {[
                     {
                       q: "1. Where can I find a Ticketmaster promo code?",
@@ -611,7 +611,7 @@ export default function TicketmasterCouponsContent() {
                         <a
                           href={STORE_URL}
                           target="_blank"
-                          rel="nofollow noopener noreferrer"
+                          rel="nofollow sponsored noopener noreferrer"
                           aria-label={`Shop Ticketmaster: ${deal.heading}`}
                           className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90"
                         >

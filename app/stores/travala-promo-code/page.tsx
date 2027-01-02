@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const travalaSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/travala-promo-code#brand", name: "Travala", url: "https://www.travala.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/travala-promo-code#webpage",

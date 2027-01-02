@@ -23,7 +23,6 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: SITE_TITLE,
-    template: "%s | Couponsbit",
   },
   description: SITE_DESCRIPTION,
   applicationName: "Couponsbit",
@@ -37,20 +36,11 @@ export const metadata: Metadata = {
     siteName: "Couponsbit",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    images: [
-      {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Couponsbit – coupon codes and deals for US shoppers",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    images: ["/og-image.jpg"],
     site: "@couponsbit",
   },
   robots: {
@@ -64,6 +54,7 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+  manifest: "/manifest.json",
   icons: {
     icon: "/favicon.png",
   },
@@ -100,6 +91,17 @@ const siteSchema = {
         width: 200,
         height: 60,
       },
+      description:
+        "Couponsbit is a US coupon and deals website that helps shoppers find promo codes, coupon codes and discount codes from popular stores across fashion, electronics, travel, software, food and more.",
+      areaServed: { "@type": "Country", name: "United States" },
+      knowsAbout: [
+        "Coupon Codes",
+        "Promo Codes",
+        "Discount Codes",
+        "Online Shopping Deals",
+        "Seasonal Sales",
+        "Affiliate Offers",
+      ],
       email: "support.couponsbit@gmail.com",
       contactPoint: {
         "@type": "ContactPoint",
@@ -108,8 +110,14 @@ const siteSchema = {
         availableLanguage: "English",
         areaServed: "US",
       },
-      // TODO: apne asli social profiles confirm kar ke daal
-      sameAs: ["https://twitter.com/couponsbit"],
+      // Same profiles as the footer (components/Footer.tsx)
+      sameAs: [
+        "https://www.facebook.com/people/Couponsbit/61596112703314/",
+        "https://www.instagram.com/couponsbit_/",
+        "https://x.com/Couponsbit26",
+        "https://www.youtube.com/channel/UCr9e22fOvzGJQ4HG7lsKYyg",
+        "https://www.linkedin.com/company/couponsbit/",
+      ],
     },
   ],
 };

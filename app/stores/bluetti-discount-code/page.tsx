@@ -16,7 +16,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/bluetti-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/bluetti-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/bluetti-discount-code",
       "x-default": "https://www.couponsbit.us/stores/bluetti-discount-code",
     },
   },
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1785130842/bluetti-power-logo_osmets.webp",
@@ -66,6 +65,7 @@ export const metadata: Metadata = {
 const bluettiSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/bluetti-discount-code#brand", name: "Bluetti", url: "https://www.bluettipower.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/bluetti-discount-code#webpage",

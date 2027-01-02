@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const restSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/rest-discount-code#brand", name: "Rest" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/rest-discount-code#webpage",

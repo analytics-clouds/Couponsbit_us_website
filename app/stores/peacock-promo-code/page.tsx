@@ -58,6 +58,7 @@ export const metadata: Metadata = {
 const peacockSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/peacock-promo-code#brand", name: "Peacock", url: "https://www.peacocktv.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/peacock-promo-code#webpage",

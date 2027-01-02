@@ -65,6 +65,7 @@ export const metadata: Metadata = {
 const ringconnSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/ringconn-discount-code#brand", name: "RingConn", url: "https://ringconn.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/ringconn-discount-code#webpage",

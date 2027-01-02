@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const lycaSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/lyca-mobile-discount-code#brand", name: "Lyca Mobile", url: "https://www.lycamobile.co.uk" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/lyca-mobile-discount-code#webpage",

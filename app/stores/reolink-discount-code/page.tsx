@@ -63,6 +63,7 @@ export const metadata: Metadata = {
 const reolinkSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/reolink-discount-code#brand", name: "Reolink", url: "https://reolink.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/reolink-discount-code#webpage",

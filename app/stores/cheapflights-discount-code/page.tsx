@@ -68,6 +68,7 @@ export default function CheapflightsPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
+      { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/cheapflights-discount-code#brand", name: "Cheapflights", url: "https://www.cheapflights.com" },
       {
         "@type": "WebPage",
         "@id": "https://www.couponsbit.us/stores/cheapflights-discount-code#webpage",

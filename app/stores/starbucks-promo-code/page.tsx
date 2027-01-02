@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const starbucksSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/starbucks-promo-code#brand", name: "Starbucks", url: "https://www.starbucks.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/starbucks-promo-code#webpage",

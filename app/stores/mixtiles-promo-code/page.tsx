@@ -61,6 +61,7 @@ export const metadata: Metadata = {
 const mixtilesSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/mixtiles-promo-code#brand", name: "Mixtiles", url: "https://www.mixtiles.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/mixtiles-promo-code#webpage",

@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const xteinkSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/xteink-promo-code#brand", name: "Xteink", url: "https://www.xteink.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/xteink-promo-code#webpage",

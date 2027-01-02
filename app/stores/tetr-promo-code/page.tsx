@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const tetrSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/tetr-promo-code#brand", name: "TETR.IO", url: "https://tetr.io" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/tetr-promo-code#webpage",

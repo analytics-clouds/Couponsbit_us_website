@@ -65,6 +65,7 @@ export const metadata: Metadata = {
 const jackerySchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/jackery-promo-code#brand", name: "Jackery", url: "https://www.jackery.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/jackery-promo-code#webpage",

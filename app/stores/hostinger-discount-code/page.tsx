@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/hostinger-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/hostinger-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/hostinger-discount-code",
       "x-default": "https://www.couponsbit.us/stores/hostinger-discount-code",
     },
   },
@@ -29,7 +28,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1785130842/hostinger-logo_m9ubvs.webp",
@@ -64,6 +63,7 @@ export const metadata: Metadata = {
 const hostingerSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/hostinger-discount-code#brand", name: "Hostinger", url: "https://www.hostinger.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/hostinger-discount-code#webpage",

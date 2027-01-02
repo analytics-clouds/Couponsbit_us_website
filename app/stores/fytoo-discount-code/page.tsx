@@ -63,6 +63,7 @@ export const metadata: Metadata = {
 const fytooSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/fytoo-discount-code#brand", name: "Fytoo" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/fytoo-discount-code#webpage",

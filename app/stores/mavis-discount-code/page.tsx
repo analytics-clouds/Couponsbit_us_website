@@ -63,6 +63,7 @@ export const metadata: Metadata = {
 const mavisSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/mavis-discount-code#brand", name: "Mavis Tires & Brakes", url: "https://www.mavis.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/mavis-discount-code#webpage",

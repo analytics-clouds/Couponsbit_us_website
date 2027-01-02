@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/vivid-seats-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/vivid-seats-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/vivid-seats-promo-code",
       "x-default": "https://www.couponsbit.us/stores/vivid-seats-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Save with Vivid Seats Promo Code offers featuring 15% off first purchases and events under $100. Get a verified Vivid Seats Discount Code Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788951742/vividset-logo_pzyiuj.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const vividSeatsSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/vivid-seats-promo-code#brand", name: "Vivid Seats", url: "https://www.vividseats.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/vivid-seats-promo-code#webpage",

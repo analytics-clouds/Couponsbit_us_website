@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/grubhub-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/grubhub-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/grubhub-promo-code",
       "x-default": "https://www.couponsbit.us/stores/grubhub-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use Grubhub Promo Code and Grubhub Discount Code to get 80% off orders and 25% off $15+ new diner purchases. Verified Jan 2027 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788868873/grubhub-logo_zzagn2.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const grubhubSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/grubhub-promo-code#brand", name: "Grubhub", url: "https://www.grubhub.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/grubhub-promo-code#webpage",

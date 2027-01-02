@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/pandora-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/pandora-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/pandora-promo-code",
       "x-default": "https://www.couponsbit.us/stores/pandora-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use Pandora Promo Code and Pandora Discount Code to save 50% on Spider-Man charms and 30% on rings. Verified Jan 2027 jewelry deals.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788951742/pandora-logo_gnbedt.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const pandoraSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/pandora-promo-code#brand", name: "Pandora", url: "https://www.pandora.net" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/pandora-promo-code#webpage",

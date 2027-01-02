@@ -44,7 +44,7 @@ function userConfirmationHtml(name: string): string {
               <tr>
                 <td style="background:linear-gradient(135deg,#f0f6ff 0%,#e8f0fe 100%);border-left:4px solid #056bfa;border-radius:0 12px 12px 0;padding:20px 24px;">
                   <p style="margin:0;color:#0344b0;font-size:14px;font-weight:700;">&#9200; We typically respond within 48 hours</p>
-                  <p style="margin:6px 0 0;color:#555555;font-size:13px;">Our partnerships team is available Monday to Saturday, 9 AM – 6 PM IST.</p>
+                  <p style="margin:6px 0 0;color:#555555;font-size:13px;">Our partnerships team is available Monday to Saturday, 9 AM – 6 PM PT.</p>
                 </td>
               </tr>
             </table>
@@ -117,7 +117,7 @@ function adminNotificationHtml(data: {
     ["Phone", data.phone || "—"],
     ["Company Name", data.companyName],
     ["Partnership Type", data.partnershipType],
-    ["Submitted At", new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" }) + " IST"],
+    ["Submitted At", new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }) + " PT"],
   ];
 
   return `<!DOCTYPE html>

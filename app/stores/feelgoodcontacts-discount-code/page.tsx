@@ -19,7 +19,6 @@ export const metadata: Metadata = {
       "en-US": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code",
       "en-AU": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code",
       "en-CA": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code",
       "en-AL": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code",
       "en-IS": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code",
       "en-IL": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code",
@@ -74,6 +73,7 @@ export const metadata: Metadata = {
 const feelgoodSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code#brand", name: "Feel Good Contacts", url: "https://www.feelgoodcontacts.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/feelgoodcontacts-discount-code#webpage",

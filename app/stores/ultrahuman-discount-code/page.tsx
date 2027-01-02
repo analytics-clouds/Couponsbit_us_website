@@ -16,7 +16,6 @@ export const metadata: Metadata = {
     canonical: "https://www.couponsbit.us/stores/ultrahuman-discount-code",
     languages: {
       "en-US": "https://www.couponsbit.us/stores/ultrahuman-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/ultrahuman-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/ultrahuman-discount-code",
       "en-AE": "https://www.couponsbit.us/stores/ultrahuman-discount-code",
       "en-CA": "https://www.couponsbit.us/stores/ultrahuman-discount-code",
@@ -65,6 +64,7 @@ export const metadata: Metadata = {
 const ultrahumanSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/ultrahuman-discount-code#brand", name: "Ultrahuman", url: "https://www.ultrahuman.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/ultrahuman-discount-code#webpage",

@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/aliexpress-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/aliexpress-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/aliexpress-promo-code",
       "x-default": "https://www.couponsbit.us/stores/aliexpress-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Save with AliExpress Promo Code and AliExpress Discount Code. Get up to 70% off Welcome Deals and best sellers from $0.99. Verified Jan 2027 savings.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788783184/aliexpress-logo_uued0o.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const aliexpressSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/aliexpress-promo-code#brand", name: "AliExpress", url: "https://www.aliexpress.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/aliexpress-promo-code#webpage",

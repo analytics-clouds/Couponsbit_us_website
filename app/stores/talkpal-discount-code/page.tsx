@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["de_DE", "ja_JP", "en_IN", "en_AU", "en_GB", "en_PK"],
+    alternateLocale: ["de_DE", "ja_JP", "en_AU", "en_GB", "en_PK"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1782288847/talkpal-coupon-code_gozaoz.webp",
@@ -61,6 +61,7 @@ export const metadata: Metadata = {
 const talkpalSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/talkpal-discount-code#brand", name: "Talkpal", url: "https://talkpal.ai" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/talkpal-discount-code#webpage",

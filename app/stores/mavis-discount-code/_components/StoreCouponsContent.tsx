@@ -72,7 +72,7 @@ export default function MavisCouponsContent() {
             <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer">
+                  <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <Image src="https://res.cloudinary.com/couponsbit/image/upload/v1793688836/mavis-logo_fhmyy8.webp" alt="Mavis" width={112} height={112} sizes="112px" className="w-full h-full object-contain" fetchPriority="high" />
                     </div>
@@ -82,7 +82,7 @@ export default function MavisCouponsContent() {
                     <p className="store-description text-gray-600 text-sm leading-relaxed max-w-[400px] text-justify">
                       Mavis Promo Code helps drivers reduce auto care costs with up to $250 off tire sets and $160 off eligible tire purchases. Mavis Discount Code offers also include $35 off wheel alignment services and all-season tires starting at $61.49. I recommend these verified deals for Jan 2027 customers replacing tires or booking vehicle maintenance. Tested offers make it easier to save on essential services, including brakes, oil changes, exhaust repairs, and everyday car care needs.
                     </p>
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors">
+                    <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors">
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
                     </a>
                   </div>
@@ -91,7 +91,7 @@ export default function MavisCouponsContent() {
 
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg">
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                  <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                     <Image src="https://res.cloudinary.com/zzlsqavg/image/upload/v1797917772/mavis-promo-code.webp" alt="Mavis Discount Code" fill className="object-cover" fetchPriority="high" />
                   </a>
                 </div>
@@ -147,7 +147,7 @@ export default function MavisCouponsContent() {
                               <span className="bg-red-100 text-red-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Limited Time</span>
                               <span className="bg-green-100 text-green-700 text-[7px] sm:text-[9px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase whitespace-nowrap">Verified Deal</span>
                             </div>
-                            <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">{c.title}</h2>
+                            <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">{c.title}</h3>
                             <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">{c.description}</p>
                             <button type="button" onClick={() => setOpen(!open)} className="mt-3 sm:mt-4 text-[#061b3a] font-bold text-[13px] sm:text-sm flex items-center gap-1">
                               View Details <ChevronDown size={16} className={`transition-transform duration-300 ${open ? "rotate-180" : ""}`} />
@@ -161,7 +161,7 @@ export default function MavisCouponsContent() {
                             </div>
                           </div>
                           <div className="w-full lg:w-[210px] flex items-center justify-center px-3 sm:px-5 py-3 sm:py-6">
-                            <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" aria-label={`Book Mavis Service: ${c.title}`} className="w-full lg:w-auto bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block">Get Deal</a>
+                            <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label={`Book Mavis Service: ${c.title}`} className="w-full lg:w-auto bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block">Get Deal</a>
                           </div>
                         </div>
                       </div>
@@ -188,7 +188,7 @@ export default function MavisCouponsContent() {
                   <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
                     The brand is known for convenient online booking, transparent pricing, and a satisfaction guarantee across its service locations.
                   </p>
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
+                  <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
                     Visit Store <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
@@ -279,7 +279,7 @@ export default function MavisCouponsContent() {
 
         <section className="py-24 bg-[#f5f5f5]">
           <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_380px] gap-20">
 
               <div className="prose max-w-none text-justify">
                 <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
@@ -354,7 +354,7 @@ export default function MavisCouponsContent() {
 
 
                 <div className="faq-section mt-20 space-y-4">
-                  <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions About Mavis Discount Codes</h3>
+                  <h2 className="text-2xl font-black text-black mb-8">Frequently Asked Questions About Mavis Discount Codes</h2>
                   {[
                     { q: "1. Where can I find a Mavis discount code?", a: "Visit the Mavis page on CouponsBit to check available discount codes and service coupons. You can also check Mavis's official website for current promotional offers." },
                     { q: "2. Does Mavis offer discounts on tires?", a: "Yes. Mavis regularly offers discounts on tire purchases, including $50 off when you buy a set of 4 qualifying tires. Check CouponsBit or the Mavis website for current tire deals." },
@@ -413,7 +413,7 @@ export default function MavisCouponsContent() {
                           <p className="text-black font-black text-[11px] uppercase tracking-widest leading-none group-hover:text-[#056bfa] transition-colors">{deal.heading}</p>
                           <p className="text-gray-600 font-medium text-[12px] truncate leading-none mt-0.5 normal-case">{deal.sub}</p>
                         </div>
-                        <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" aria-label={`Book Mavis: ${deal.heading}`} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
+                        <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label={`Book Mavis: ${deal.heading}`} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
                       </div>
                     ))}
                   </div>

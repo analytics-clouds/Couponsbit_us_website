@@ -94,7 +94,8 @@ export default function StoresPageContent() {
     if (selectedCategory === "Beauty") return store.category === "Beauty";
     if (selectedCategory === "Home & Living") return store.category === "Home & Living";
     if (selectedCategory === "Sports") return store.category === "Sports";
-    if (selectedCategory === "More ▾") return store.category === "More";
+    // "More" = every store whose category has no tab of its own
+    if (selectedCategory === "More ▾") return !["Fashion", "Electronics", "Travel", "Beauty", "Home & Living", "Sports"].includes(store.category);
     return true;
   }).sort((a, b) => a.name.localeCompare(b.name));
 

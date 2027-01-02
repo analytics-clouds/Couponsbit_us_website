@@ -16,7 +16,6 @@ export const metadata: Metadata = {
     canonical: "https://www.couponsbit.us/stores/udemy-discount-code",
     languages: {
       "en-US": "https://www.couponsbit.us/stores/udemy-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/udemy-discount-code",
       "en-BR": "https://www.couponsbit.us/stores/udemy-discount-code",
       "en-MX": "https://www.couponsbit.us/stores/udemy-discount-code",
       "en-JP": "https://www.couponsbit.us/stores/udemy-discount-code",
@@ -65,6 +64,7 @@ export const metadata: Metadata = {
 const udemySchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/udemy-discount-code#brand", name: "Udemy", url: "https://www.udemy.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/udemy-discount-code#webpage",

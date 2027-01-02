@@ -62,6 +62,7 @@ export const metadata: Metadata = {
 const rayneoSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/rayneo-discount-code#brand", name: "RayNeo", url: "https://www.rayneo.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/rayneo-discount-code#webpage",

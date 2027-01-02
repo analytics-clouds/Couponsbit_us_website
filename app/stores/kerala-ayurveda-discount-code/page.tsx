@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const keralaAyurvedaSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/kerala-ayurveda-discount-code#brand", name: "Kerala Ayurveda", url: "https://keralaayurveda.store" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/kerala-ayurveda-discount-code#webpage",

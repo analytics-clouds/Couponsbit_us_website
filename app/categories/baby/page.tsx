@@ -6,7 +6,6 @@ const PAGE_URL = `${SITE_URL}/categories/baby`;
 const TITLE = "Baby & Maternity Discount Codes & Promo Codes – Verified Deals | Jan 2027";
 const DESCRIPTION =
   "Find verified baby & maternity discount codes and promo codes for Jan 2027. Save on baby gear, maternity wear, nursery essentials, feeding products, and more with the latest deals and discounts at Couponsbit.";
-const OG_IMAGE = `${SITE_URL}/og-image.png`;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -27,21 +26,12 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [
-      {
-        url: OG_IMAGE,
-        width: 1200,
-        height: 630,
-        alt: "Baby & Maternity Discount Codes & Promo Codes – Couponsbit",
-      },
-    ],
   },
 
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 

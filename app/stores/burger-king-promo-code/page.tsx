@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/burger-king-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/burger-king-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/burger-king-promo-code",
       "x-default": "https://www.couponsbit.us/stores/burger-king-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use a Burger King Promo Code to get 50% off orders above Rs 199 and the $5 Duo Meal Deal. Verified Burger King Discount Code offers for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787639269/burger-king-logo_m4nwmx.webp",
@@ -60,6 +59,7 @@ export const metadata: Metadata = {
 const burgerKingSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/burger-king-promo-code#brand", name: "Burger King", url: "https://www.bk.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/burger-king-promo-code#webpage",

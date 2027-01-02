@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/farfetch-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/farfetch-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/farfetch-promo-code",
       "x-default": "https://www.couponsbit.us/stores/farfetch-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Save with Farfetch Promo Code: 75% off TechnoMarine watches and women’s accessories from $75. Get a verified Farfetch Discount Code Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788951742/farfetch-logo_c4ik3i.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const farfetchSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/farfetch-promo-code#brand", name: "Farfetch", url: "https://www.farfetch.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/farfetch-promo-code#webpage",

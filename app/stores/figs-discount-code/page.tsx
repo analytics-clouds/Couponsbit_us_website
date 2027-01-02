@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const figsSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/figs-discount-code#brand", name: "FIGS", url: "https://www.wearfigs.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/figs-discount-code#webpage",

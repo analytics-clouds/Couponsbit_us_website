@@ -62,6 +62,7 @@ export const metadata: Metadata = {
 const cartersSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/carters-promo-code#brand", name: "Carter's", url: "https://www.carters.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/carters-promo-code#webpage",

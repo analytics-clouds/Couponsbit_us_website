@@ -46,6 +46,7 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large" },
   },
 
   // Geo meta: Google ignore karta hai, harmless hai

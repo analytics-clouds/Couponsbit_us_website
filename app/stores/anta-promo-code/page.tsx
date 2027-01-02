@@ -65,6 +65,7 @@ export const metadata: Metadata = {
 const antaSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/anta-promo-code#brand", name: "ANTA", url: "https://anta.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/anta-promo-code#webpage",

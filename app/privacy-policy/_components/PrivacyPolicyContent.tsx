@@ -99,13 +99,15 @@ You may disable cookies through your browser settings, but some website features
 const AccordionItem: React.FC<{ section: PolicySection, isOpen: boolean, onToggle: () => void }> = ({ section, isOpen, onToggle }) => {
   return (
     <div id={section.id} className="bg-white rounded-2xl border border-[#f0f0f0] mb-3 overflow-hidden">
-      <button
-        onClick={onToggle}
-        className="w-full py-5 px-6 flex items-center justify-between text-left hover:bg-[#f9f9f9] transition-all duration-300"
-      >
-        <span className="text-base font-bold text-black">{section.title}</span>
-        <ChevronDown className={cn("w-5 h-5 text-[#056bfa] transition-transform duration-300", isOpen && "rotate-180")} />
-      </button>
+      <h3>
+        <button
+          onClick={onToggle}
+          className="w-full py-5 px-6 flex items-center justify-between text-left hover:bg-[#f9f9f9] transition-all duration-300"
+        >
+          <span className="text-base font-bold text-black">{section.title}</span>
+          <ChevronDown className={cn("w-5 h-5 text-[#056bfa] transition-transform duration-300", isOpen && "rotate-180")} />
+        </button>
+      </h3>
       <motion.div
         initial={false}
         animate={{ height: isOpen ? "auto" : 0 }}
@@ -215,7 +217,7 @@ export default function PrivacyPolicyContent() {
       <section className="bg-gradient-to-br from-[#056bfa] to-[#0451c4] py-16 text-center">
         <div className="container mx-auto px-4 max-w-4xl">
           <div className="text-5xl mb-6">🔒</div>
-          <h2 className="text-3xl font-black text-white mb-4">Your Privacy is Our Priority</h2>
+          <p className="text-3xl font-black text-white mb-4">Your Privacy is Our Priority</p>
           <p className="text-white/80 text-lg mb-10">Have privacy concerns? Contact our privacy team directly</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link href="/contact" className="w-full sm:w-auto px-9 py-4 bg-white text-[#056bfa] rounded-full font-bold text-base shadow-lg transition-all hover:scale-105 text-center">

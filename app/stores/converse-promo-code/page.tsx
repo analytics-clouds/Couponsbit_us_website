@@ -61,6 +61,7 @@ export const metadata: Metadata = {
 const converseSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/converse-promo-code#brand", name: "Converse", url: "https://www.converse.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/converse-promo-code#webpage",

@@ -15,7 +15,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/little-caesars-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/little-caesars-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/little-caesars-promo-code",
       "x-default": "https://www.couponsbit.us/stores/little-caesars-promo-code",
     },
   },
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
       "Grab a Little Caesars promo code or Little Caesars coupon code for 20% off select categories and 2 large pizzas for $4.99 each. Verified Jan 2027. Order now.  ",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787571687/little-ceaser-pizza_mbcw0k.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const littleCaesarsSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/little-caesars-promo-code#brand", name: "Little Caesars", url: "https://littlecaesars.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/little-caesars-promo-code#webpage",

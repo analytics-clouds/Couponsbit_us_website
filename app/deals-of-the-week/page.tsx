@@ -6,7 +6,6 @@ const PAGE_URL = "https://www.couponsbit.us/deals-of-the-week";
 const TITLE = "Deals of the Week – Promo Codes & Discount Codes | Couponsbit";
 const DESCRIPTION =
   "Browse this week's featured online deals, promo codes and discount codes from popular US stores on Couponsbit.";
-const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -23,21 +22,12 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [
-      {
-        url: OG_IMAGE,
-        width: 1200,
-        height: 630,
-        alt: "Couponsbit deals of the week – promo codes and discount codes",
-      },
-    ],
   },
 
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 

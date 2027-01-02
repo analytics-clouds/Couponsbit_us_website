@@ -58,6 +58,7 @@ export const metadata: Metadata = {
 const ecoflowSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/ecoflow-discount-code#brand", name: "EcoFlow", url: "https://www.ecoflow.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/ecoflow-discount-code#webpage",

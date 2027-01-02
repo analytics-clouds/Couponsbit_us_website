@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/wiskii-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/wiskii-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/wiskii-discount-code",
       "x-default": "https://www.couponsbit.us/stores/wiskii-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Save with a Wiskii promo code and Wiskii discount code on a Flower Bee Fidget Ring at 67% off and DIY Rhinestone Nail Art Stones from $3.12. Verified Jan 2027 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1784699426/wishki-logo_qveoyb.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const wishkiSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/wiskii-discount-code#brand", name: "Wiskii" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/wiskii-discount-code#webpage",

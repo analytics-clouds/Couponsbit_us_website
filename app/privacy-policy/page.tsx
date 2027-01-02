@@ -5,7 +5,6 @@ const PAGE_URL = "https://www.couponsbit.us/privacy-policy";
 const TITLE = "Privacy Policy | Couponsbit";
 const DESCRIPTION =
   "Read the Couponsbit Privacy Policy to learn how we collect, use and protect your information when you use our coupon and deals website.";
-const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -22,14 +21,12 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Couponsbit Privacy Policy" }],
   },
 
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 

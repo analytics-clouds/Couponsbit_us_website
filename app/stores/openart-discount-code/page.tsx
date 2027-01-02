@@ -13,7 +13,6 @@ export const metadata: Metadata = {
     canonical: "https://www.couponsbit.us/stores/openart-discount-code",
     languages: {
       "en-US": "https://www.couponsbit.us/stores/openart-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/openart-discount-code",
       "en-PK": "https://www.couponsbit.us/stores/openart-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/openart-discount-code",
       "x-default": "https://www.couponsbit.us/stores/openart-discount-code",
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
       "Get the latest OpenArt Discount Code and OpenArt Promo Code for January 2027. Save up to 27% OFF annual plans or subscribe from just $14/month with verified offers.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_IN", "en_PK", "en_GB"],
+    alternateLocale: ["en_PK", "en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1782288848/emergent-coupon-code_oeaxoh_aeoxm7.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const openartSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/openart-discount-code#brand", name: "OpenArt", url: "https://openart.ai" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/openart-discount-code#webpage",

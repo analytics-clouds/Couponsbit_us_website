@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const ferrariWorldSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/ferrari-world-promo-code#brand", name: "Ferrari World Abu Dhabi", url: "https://www.ferrariworldabudhabi.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/ferrari-world-promo-code#webpage",

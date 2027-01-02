@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const sephoraSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/sephora-promo-code#brand", name: "Sephora", url: "https://www.sephora.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/sephora-promo-code#webpage",

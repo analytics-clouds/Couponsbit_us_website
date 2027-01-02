@@ -63,6 +63,7 @@ export const metadata: Metadata = {
 const vuoriSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/vuori-discount-code#brand", name: "Vuori", url: "https://vuoriclothing.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/vuori-discount-code#webpage",

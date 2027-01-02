@@ -19,7 +19,6 @@ export const metadata: Metadata = {
       "en-GB": "https://www.couponsbit.us/stores/beelink-discount-code",
       "en-AU": "https://www.couponsbit.us/stores/beelink-discount-code",
       "en-CA": "https://www.couponsbit.us/stores/beelink-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/beelink-discount-code",
       "x-default": "https://www.couponsbit.us/stores/beelink-discount-code",
     },
   },
@@ -32,7 +31,7 @@ export const metadata: Metadata = {
       "Find the latest Beelink discount codes and deals for Jan 2027. Save $450 on GTR9 Pro AI Mini PC, get up to 35% off ME Mini NAS PC, 30% off SSD upgrades, and more AI Mini PC offers.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_AU", "en_CA", "en_IN"],
+    alternateLocale: ["en_GB", "en_AU", "en_CA"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1783494081/beelink-coupon-code_gephnd.jpg",
@@ -68,6 +67,7 @@ export const metadata: Metadata = {
 const beelinkSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/beelink-discount-code#brand", name: "Beelink", url: "https://www.bee-link.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/beelink-discount-code#webpage",

@@ -39,6 +39,7 @@ export const metadata: Metadata = {
 const glasseslitSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/glasseslit-promo-code#brand", name: "Glasseslit" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/glasseslit-promo-code#webpage",

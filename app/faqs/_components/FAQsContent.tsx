@@ -90,15 +90,17 @@ const FAQ_DATA: FAQGroup[] = [
 const AccordionItem: React.FC<{ faq: FAQ, isOpen: boolean, onToggle: () => void }> = ({ faq, isOpen, onToggle }) => {
   return (
     <div className="border-b border-[#f0f0f0] last:border-0">
-      <button
-        onClick={onToggle}
-        className="w-full py-5 px-6 flex items-center justify-between text-left hover:bg-[#f9f9f9] transition-all duration-300 group"
-      >
-        <span className="text-base font-semibold text-black">{faq.question}</span>
-        <div className="text-[#056bfa] transition-transform duration-300">
-          {isOpen ? <Minus className="w-5 h-5 shrink-0" /> : <Plus className="w-5 h-5 shrink-0" />}
-        </div>
-      </button>
+      <h3>
+        <button
+          onClick={onToggle}
+          className="w-full py-5 px-6 flex items-center justify-between text-left hover:bg-[#f9f9f9] transition-all duration-300 group"
+        >
+          <span className="text-base font-semibold text-black">{faq.question}</span>
+          <div className="text-[#056bfa] transition-transform duration-300">
+            {isOpen ? <Minus className="w-5 h-5 shrink-0" /> : <Plus className="w-5 h-5 shrink-0" />}
+          </div>
+        </button>
+      </h3>
       <motion.div
         initial={false}
         animate={{ height: isOpen ? "auto" : 0 }}
@@ -243,7 +245,7 @@ export default function FAQsContent() {
       <section className="bg-gradient-to-br from-[#056bfa] to-[#0451c4] py-16 text-center">
         <div className="container mx-auto px-4 max-w-4xl">
      
-          <h2 className="text-3xl font-black text-white mb-4">Still Have Questions?</h2>
+          <p className="text-3xl font-black text-white mb-4">Still Have Questions?</p>
           <p className="text-white/80 text-lg mb-10">Our support team is always ready to help you</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link href="/contact" className="w-full sm:w-auto px-9 py-4 bg-white text-[#056bfa] rounded-full font-bold text-base shadow-lg transition-all hover:scale-105 text-center">

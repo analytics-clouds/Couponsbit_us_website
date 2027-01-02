@@ -61,6 +61,7 @@ export const metadata: Metadata = {
 const obsbotSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/obsbot-discount-code#brand", name: "OBSBOT", url: "https://www.obsbot.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/obsbot-discount-code#webpage",

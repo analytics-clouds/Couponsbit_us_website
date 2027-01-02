@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const deervalleySchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/deer-valley-discount-code#brand", name: "DeerValley", url: "https://www.deervalleybath.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/deer-valley-discount-code#webpage",

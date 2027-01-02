@@ -16,7 +16,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/inspiring-vacation-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/inspiring-vacation-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/inspiring-vacation-discount-code",
       "x-default": "https://www.couponsbit.us/stores/inspiring-vacation-discount-code",
     },
   },
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1784784971/inspiring-vacation-logo_mokiew.webp",
@@ -66,6 +65,7 @@ export const metadata: Metadata = {
 const inspiringVacationSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/inspiring-vacation-discount-code#brand", name: "Inspiring Vacations", url: "https://www.inspiringvacations.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/inspiring-vacation-discount-code#webpage",

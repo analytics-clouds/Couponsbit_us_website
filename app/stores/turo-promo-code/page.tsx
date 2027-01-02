@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const turoSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/turo-promo-code#brand", name: "Turo", url: "https://turo.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/turo-promo-code#webpage",

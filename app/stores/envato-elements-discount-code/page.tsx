@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/envato-elements-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/envato-elements-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/envato-elements-discount-code",
       "en-PK": "https://www.couponsbit.us/stores/envato-elements-discount-code",
       "x-default": "https://www.couponsbit.us/stores/envato-elements-discount-code",
     },
@@ -30,7 +29,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN", "en_PK"],
+    alternateLocale: ["en_GB", "en_PK"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775923/envato-coupon-code_rhfnbt.webp",
@@ -65,6 +64,7 @@ export const metadata: Metadata = {
 const envatoSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/envato-elements-discount-code#brand", name: "Envato Elements", url: "https://elements.envato.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/envato-elements-discount-code#webpage",

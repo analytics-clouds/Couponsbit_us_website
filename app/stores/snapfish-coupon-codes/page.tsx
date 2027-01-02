@@ -61,6 +61,7 @@ export const metadata: Metadata = {
 const snapfishSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/snapfish-coupon-codes#brand", name: "Snapfish", url: "https://www.snapfish.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/snapfish-coupon-codes#webpage",

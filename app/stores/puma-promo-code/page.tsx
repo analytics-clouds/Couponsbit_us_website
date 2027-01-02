@@ -39,6 +39,7 @@ export const metadata: Metadata = {
 const pumaSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/puma-promo-code#brand", name: "Puma", url: "https://www.puma.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/puma-promo-code#webpage",

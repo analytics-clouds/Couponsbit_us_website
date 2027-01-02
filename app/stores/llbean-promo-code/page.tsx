@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const llbeanSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/llbean-promo-code#brand", name: "L.L.Bean", url: "https://www.llbean.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/llbean-promo-code#webpage",

@@ -142,7 +142,7 @@ export default function RingconnCouponsContent() {
               <a
                 href={modalData.affiliateUrl}
                 target="_blank"
-                rel="nofollow noopener noreferrer"
+                rel="nofollow sponsored noopener noreferrer"
                 onClick={() => setModalData(prev => ({ ...prev, isOpen: false }))}
                 className="w-full py-3.5 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2"
               >
@@ -182,7 +182,7 @@ export default function RingconnCouponsContent() {
               {/* Left: Store Info */}
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer">
+                  <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <Image src={STORE_LOGO} alt="RingConn" width={112} height={112} sizes="112px" className="w-full h-full object-contain" fetchPriority="high" />
                     </div>
@@ -218,7 +218,7 @@ export default function RingconnCouponsContent() {
                       <a
                         href={STORE_URL}
                         target="_blank"
-                        rel="nofollow noopener noreferrer"
+                        rel="nofollow sponsored noopener noreferrer"
                         className="inline-flex items-center gap-1.5 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors"
                       >
                         Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -247,7 +247,7 @@ export default function RingconnCouponsContent() {
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg group">
                   <div className="absolute inset-0">
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/v1784716726/ringconn-voucher-code_pqidl5.webp" alt="RingConn Discount Code" width={800} height={350} className="w-full h-full object-contain bg-[#f5f5f5]" fetchPriority="high" />
                     </a>
                   </div>
@@ -410,7 +410,7 @@ export default function RingconnCouponsContent() {
                                   <a
                                     href={coupon.affiliateUrl}
                                     target="_blank"
-                                    rel="nofollow noopener noreferrer"
+                                    rel="nofollow sponsored noopener noreferrer"
                                     aria-label={`Get RingConn deal: ${coupon.title}`}
                                     className="w-full lg:w-auto bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block"
                                   >
@@ -457,7 +457,7 @@ export default function RingconnCouponsContent() {
                   <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
                     RingConn offers smart rings that monitor sleep quality, heart rate, blood oxygen levels, stress, activity, and recovery. One of its standout advantages is that users can access health data through the companion app without paying recurring subscription fees. The company has also introduced features like sleep apnea monitoring and women's health tracking in its latest products.
                   </p>
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
+                  <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
                     Visit Store <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
@@ -582,7 +582,7 @@ export default function RingconnCouponsContent() {
         {/* Section 7: SEO Text Section */}
         <section className="py-24 bg-[#f5f5f5]">
           <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_380px] gap-20">
               {/* Left: Main Content Area */}
               <div className="prose max-w-none text-justify">
                 <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
@@ -742,7 +742,7 @@ export default function RingconnCouponsContent() {
 
                 {/* Frequently Asked Questions */}
                 <div className="faq-section mt-20 space-y-4">
-                  <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h3>
+                  <h2 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h2>
                   {[
                     { q: "What is RingConn?", a: "RingConn is a wearable technology brand that develops smart rings capable of tracking sleep, activity, heart rate, stress, blood oxygen, recovery, and other health metrics." },
                     { q: "Does RingConn require a monthly subscription?", a: "No. RingConn allows users to access health tracking features through its app without a recurring subscription fee." },
@@ -795,7 +795,7 @@ export default function RingconnCouponsContent() {
                           <p className="text-black font-black text-[11px] uppercase tracking-widest leading-none group-hover:text-[#056bfa] transition-colors">{deal.topLabel} {deal.mainValue} {deal.offText}</p>
                           <p className="text-gray-600 font-medium text-[12px] truncate leading-none mt-0.5 normal-case">{deal.title}</p>
                         </div>
-                        <a href={deal.affiliateUrl} target="_blank" rel="nofollow noopener noreferrer" aria-label={`Get RingConn deal: ${deal.title}`} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
+                        <a href={deal.affiliateUrl} target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label={`Get RingConn deal: ${deal.title}`} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
                       </div>
                     ))}
                   </div>

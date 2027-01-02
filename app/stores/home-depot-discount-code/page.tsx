@@ -15,7 +15,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/home-depot-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/home-depot-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/home-depot-discount-code",
       "x-default": "https://www.couponsbit.us/stores/home-depot-discount-code",
     },
   },
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
       "Use a Home Depot Promo Code to get up to $350 off select appliances and up to $120 off select tools. Verified Home Depot Discount Code deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787295216/home-depot-logo_aipbiv.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const homeDepotSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/home-depot-discount-code#brand", name: "The Home Depot", url: "https://www.homedepot.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/home-depot-discount-code#webpage",

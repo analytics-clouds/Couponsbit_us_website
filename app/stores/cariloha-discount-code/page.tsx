@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const carilohaSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/cariloha-discount-code#brand", name: "Cariloha", url: "https://cariloha.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/cariloha-discount-code#webpage",

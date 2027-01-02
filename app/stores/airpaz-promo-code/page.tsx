@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const airpazSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/airpaz-promo-code#brand", name: "Airpaz", url: "https://www.airpaz.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/airpaz-promo-code#webpage",

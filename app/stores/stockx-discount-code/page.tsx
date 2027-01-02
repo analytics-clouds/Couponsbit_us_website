@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const stockxSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/stockx-discount-code#brand", name: "StockX", url: "https://stockx.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/stockx-discount-code#webpage",

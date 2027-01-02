@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const factor75Schema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/factor75-discount-code#brand", name: "Factor75", url: "https://www.factor75.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/factor75-discount-code#webpage",

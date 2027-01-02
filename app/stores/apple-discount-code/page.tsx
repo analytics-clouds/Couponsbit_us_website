@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/apple-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/apple-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/apple-discount-code",
       "x-default": "https://www.couponsbit.us/stores/apple-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use an Apple Promo Code and Apple Discount Code with code MSM for 25% off eligible purchases and get up to $150 gift card on qualifying Mac and iPad deals. Verified Jan 2027 offers.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787205138/apple-logo_vrakxu.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const appleSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/apple-discount-code#brand", name: "Apple", url: "https://www.apple.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/apple-discount-code#webpage",

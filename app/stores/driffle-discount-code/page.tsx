@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/driffle-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/driffle-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/driffle-discount-code",
       "en-PK": "https://www.couponsbit.us/stores/driffle-discount-code",
       "x-default": "https://www.couponsbit.us/stores/driffle-discount-code",
     },
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
       "Get the latest Driffle Discount Code and Driffle Promo Code for January 2027. Save up to 95% OFF on XCOM 2 and up to 81% OFF EA SPORTS FC 26.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN", "en_PK"],
+    alternateLocale: ["en_GB", "en_PK"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775923/driffle-coupon-code_n2upgl.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const driffleSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/driffle-discount-code#brand", name: "Driffle", url: "https://driffle.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/driffle-discount-code#webpage",

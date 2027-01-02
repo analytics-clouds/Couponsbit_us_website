@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const postmatesSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/postmates-promo-code#brand", name: "Postmates", url: "https://postmates.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/postmates-promo-code#webpage",

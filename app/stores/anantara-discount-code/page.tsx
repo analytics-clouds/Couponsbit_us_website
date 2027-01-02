@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const anantaraSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/anantara-discount-code#brand", name: "Anantara", url: "https://www.anantara.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/anantara-discount-code#webpage",

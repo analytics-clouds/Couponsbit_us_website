@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/hm-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/hm-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/hm-promo-code",
       "x-default": "https://www.couponsbit.us/stores/hm-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Save up to 72% with an H&M Promo Code or use an H&M Discount Code for up to 70% off beauty products. Verified deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787124418/hm-logo_nn4tfs.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const hmSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/hm-promo-code#brand", name: "H&M", url: "https://www2.hm.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/hm-promo-code#webpage",

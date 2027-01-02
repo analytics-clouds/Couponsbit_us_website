@@ -18,7 +18,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": CANONICAL,
       "en-GB": CANONICAL,
-      "en-IN": CANONICAL,
       "x-default": CANONICAL,
     },
   },
@@ -30,7 +29,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788434147/ogl-logo_p8i400.webp",
@@ -67,6 +66,7 @@ export const metadata: Metadata = {
 const oglmoveSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/oglmove-discount-code#brand", name: "OGLmove" },
     {
       "@type": "WebPage",
       "@id": `${CANONICAL}#webpage`,

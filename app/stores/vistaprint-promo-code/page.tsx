@@ -56,6 +56,7 @@ export const metadata: Metadata = {
 const vistaprintSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/vistaprint-promo-code#brand", name: "Vistaprint", url: "https://www.vistaprint.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/vistaprint-promo-code#webpage",

@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/instacart-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/instacart-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/instacart-promo-code",
       "x-default": "https://www.couponsbit.us/stores/instacart-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Save with Instacart Promo Code and Instacart Discount Code. Get $50 off first orders and $35 off your first 2 orders. Verified Jan 2027 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788868873/instacart-logo_yhmlhq.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const instacartSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/instacart-promo-code#brand", name: "Instacart", url: "https://www.instacart.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/instacart-promo-code#webpage",

@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const parallelsSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/parallels-promo-code#brand", name: "Parallels", url: "https://www.parallels.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/parallels-promo-code#webpage",

@@ -7,7 +7,6 @@ const PAGE_URL = `${SITE_URL}/categories/automotive`;
 const TITLE = "Automotive Promo Codes & Discount Codes | Couponsbit";
 const DESCRIPTION =
   "Browse automotive promo codes and discount codes from popular stores, including car parts, accessories, car rentals and tires.";
-const OG_IMAGE = `${SITE_URL}/og-image.png`;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -24,21 +23,12 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [
-      {
-        url: OG_IMAGE,
-        width: 1200,
-        height: 630,
-        alt: "Automotive promo codes and discount codes – Couponsbit",
-      },
-    ],
   },
 
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 

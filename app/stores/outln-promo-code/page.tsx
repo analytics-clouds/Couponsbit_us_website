@@ -63,6 +63,7 @@ export const metadata: Metadata = {
 const outlnSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/outln-promo-code#brand", name: "Outln" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/outln-promo-code#webpage",

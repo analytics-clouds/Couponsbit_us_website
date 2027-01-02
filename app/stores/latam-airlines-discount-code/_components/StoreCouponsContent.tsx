@@ -87,7 +87,7 @@ export default function LatamCouponsContent() {
               <span className="text-[#056bfa] font-black text-2xl font-mono">{activeModalCoupon.code}</span>
             </div>
             <a href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015"
-              target="_blank" rel="nofollow noopener noreferrer"
+              target="_blank" rel="nofollow sponsored noopener noreferrer"
               onClick={() => setShowModal(false)}
               className="block w-full bg-[#056bfa] text-white font-black py-4 rounded-2xl mb-3 hover:bg-[#005f91] transition-colors">
               Continue to LATAM Airlines →
@@ -138,7 +138,7 @@ export default function LatamCouponsContent() {
               {/* Left: Store Info */}
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
-                  <a href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015" target="_blank" rel="nofollow noopener noreferrer">
+                  <a href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015" target="_blank" rel="nofollow sponsored noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1781775924/latam-airlines-coupon-code_pvcsml.webp" alt="LATAM Airlines" width={112} height={112} className="w-full h-full object-contain" />
                     </div>
@@ -153,7 +153,7 @@ export default function LatamCouponsContent() {
                     <a
                       href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015"
                       target="_blank"
-                      rel="nofollow noopener noreferrer"
+                      rel="nofollow sponsored noopener noreferrer"
                       className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors"
                     >
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -168,21 +168,21 @@ export default function LatamCouponsContent() {
                 <div className="relative rounded-2xl overflow-hidden h-[250px] md:h-[250px] shadow-lg group">
                   {/* Slide 1 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 0 ? 1 : 0 }}>
-                    <a href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1782128905/latam_airlines_promo_code_jzlmrg.webp" alt="LATAM Airlines Discount Code" width={800} height={350} className="w-full h-full object-cover" />
                     </a>
                   </div>
 
                   {/* Slide 2 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 1 ? 1 : 0 }}>
-                    <a href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1782128905/latam_airlines_discount_code_lp5s9f.webp" alt="LATAM Airlines Voucher Code" width={800} height={350} className="w-full h-full object-cover" />
                     </a>
                   </div>
 
                   {/* Slide 3 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 2 ? 1 : 0 }}>
-                    <a href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1782128905/latam_airlines_broucher_code_oiwbr0.webp" alt="LATAM Airlines Promo Code" width={800} height={350} className="w-full h-full object-cover" />
                     </a>
                   </div>
@@ -272,7 +272,7 @@ export default function LatamCouponsContent() {
                             <a
                               href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015"
                               target="_blank"
-                              rel="nofollow noopener noreferrer"
+                              rel="nofollow sponsored noopener noreferrer"
                               aria-label={`Get deal: ${coupon.title}`}
                               className="w-full bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block"
                             >
@@ -313,7 +313,7 @@ export default function LatamCouponsContent() {
                   <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
                     LATAM Airlines is one of the largest airline groups in Latin America, serving millions of passengers every year through an extensive network of domestic and international routes. The airline connects major cities across countries such as Brazil, Chile, Peru, Colombia, Ecuador, and Argentina, while also offering flights to North America, Europe, Oceania, and other global destinations.
                   </p>
-                  <a href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
+                  <a href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
                     Visit Store <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
@@ -431,7 +431,7 @@ export default function LatamCouponsContent() {
 
         <section className="py-24 bg-[#f5f5f5]">
   <div className="container mx-auto px-4 max-w-7xl">
-    <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+    <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_380px] gap-20">
       {/* Left: Text Content */}
       <div className="prose max-w-none text-justify">
         <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
@@ -580,7 +580,7 @@ export default function LatamCouponsContent() {
 
         {/* FAQs Accordion */}
         <div className="faq-section mt-20 space-y-4">
-          <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h3>
+          <h2 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h2>
           {[
             { q: "Does LATAM Airlines offer coupon codes?", a: "Yes. LATAM Airlines occasionally offers promotional fares, discount codes, and limited-time travel deals." },
             { q: "Where can I find LATAM Airlines promo codes?", a: "You can find the latest LATAM Airlines coupon codes and travel deals on Couponsbit." },
@@ -637,7 +637,7 @@ export default function LatamCouponsContent() {
                   </p>
                   <p className="text-gray-600 font-medium text-[12px] truncate leading-none mt-0.5 normal-case">{coupon.description}</p>
                 </div>
-                <a href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
+                <a href="https://latamairlines.sjv.io/c/4303217/2023250/25131?subId1=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
               </div>
             ))}
           </div>

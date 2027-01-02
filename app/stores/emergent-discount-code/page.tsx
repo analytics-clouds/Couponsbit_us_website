@@ -16,7 +16,6 @@ export const metadata: Metadata = {
     canonical: "https://www.couponsbit.us/stores/emergent-discount-code",
     languages: {
       "en-US": "https://www.couponsbit.us/stores/emergent-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/emergent-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/emergent-discount-code",
       "x-default": "https://www.couponsbit.us/stores/emergent-discount-code",
     },
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const emergentSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/emergent-discount-code#brand", name: "Emergent" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/emergent-discount-code#webpage",

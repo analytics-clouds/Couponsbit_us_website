@@ -6,7 +6,6 @@ const PAGE_URL = "https://www.couponsbit.us/categories";
 const TITLE = "Promo Codes & Discount Codes by Category | Couponsbit";
 const DESCRIPTION =
   "Browse promo codes and discount codes by category, including fashion, electronics, travel, software, gaming and more.";
-const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
 
 // Slugs tere sitemap ke hisaab se hain.
 // TODO: live category pages se confirm kar, aur ho sake to ise shared data file se import kar
@@ -43,21 +42,12 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [
-      {
-        url: OG_IMAGE,
-        width: 1200,
-        height: 630,
-        alt: "Couponsbit – promo codes and discount codes by category",
-      },
-    ],
   },
 
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 

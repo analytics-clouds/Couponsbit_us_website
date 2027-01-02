@@ -6,7 +6,6 @@ const PAGE_URL = "https://www.couponsbit.us/faqs";
 const TITLE = "Couponsbit FAQs – How to Use Promo Codes & Discount Codes";
 const DESCRIPTION =
   "Answers to common questions about using promo codes and discount codes on Couponsbit, how our offers work, and what to do if a code does not work.";
-const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
 
 // TODO: ye array ek shared file me rakh aur FAQsContent me bhi wahi use kar,
 // taaki page aur schema ke sawal-jawab hamesha same rahein
@@ -68,21 +67,12 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [
-      {
-        url: OG_IMAGE,
-        width: 1200,
-        height: 630,
-        alt: "Couponsbit FAQs – how to use promo codes and discount codes",
-      },
-    ],
   },
 
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 

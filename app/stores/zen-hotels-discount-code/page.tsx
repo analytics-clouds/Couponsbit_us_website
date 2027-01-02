@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["tr_TR", "en_IN", "de_DE", "en_GB", "en_PK"],
+    alternateLocale: ["tr_TR", "de_DE", "en_GB", "en_PK"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1782288848/zen-hotels-coupon-code_fbtoik.webp",
@@ -61,6 +61,7 @@ export const metadata: Metadata = {
 const zenhotelsSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/zen-hotels-discount-code#brand", name: "ZenHotels", url: "https://www.zenhotels.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/zen-hotels-discount-code#webpage",

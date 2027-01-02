@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const remitlySchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/remitly-promo-code#brand", name: "Remitly", url: "https://www.remitly.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/remitly-promo-code#webpage",

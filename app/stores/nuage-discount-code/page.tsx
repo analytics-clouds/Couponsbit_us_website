@@ -63,6 +63,7 @@ export const metadata: Metadata = {
 const nuagewearSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/nuage-discount-code#brand", name: "Nuagewear" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/nuage-discount-code#webpage",

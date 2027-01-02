@@ -15,7 +15,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/subway-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/subway-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/subway-discount-code",
       "x-default": "https://www.couponsbit.us/stores/subway-discount-code",
     },
   },
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
       "Find the latest Subway discount code, promo code, and deals for Jan 2027. Save 20% as a new customer or member, with Subway meals from $4.99 and daily deals.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787295215/subway-logo_eosuh6.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const subwaySchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/subway-discount-code#brand", name: "Subway", url: "https://www.subway.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/subway-discount-code#webpage",

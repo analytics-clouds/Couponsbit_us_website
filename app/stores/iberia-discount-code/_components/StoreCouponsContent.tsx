@@ -144,7 +144,7 @@ export default function IberiaCouponsContent() {
               <a
                 href={STORE_URL}
                 target="_blank"
-                rel="nofollow noopener noreferrer"
+                rel="nofollow sponsored noopener noreferrer"
                 className="w-full inline-flex items-center justify-center gap-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-black text-base py-3.5 rounded-2xl transition-colors shadow-md"
               >
                 Go to Iberia <ExternalLink className="w-4 h-4" />
@@ -176,7 +176,7 @@ export default function IberiaCouponsContent() {
             <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
-                  <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer">
+                  <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <Image src="https://res.cloudinary.com/couponsbit/image/upload/v1788248209/iberia-logo_ssnbjg.webp" alt="Iberia" width={112} height={112} sizes="112px" className="w-full h-full object-contain" fetchPriority="high" />
                     </div>
@@ -190,7 +190,7 @@ export default function IberiaCouponsContent() {
                       <a
                         href={STORE_URL}
                         target="_blank"
-                        rel="nofollow noopener noreferrer"
+                        rel="nofollow sponsored noopener noreferrer"
                         className="inline-flex items-center gap-1.5 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors"
                       >
                         Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -216,7 +216,7 @@ export default function IberiaCouponsContent() {
               <div className="hidden md:block flex-1">
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg group">
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: 1 }}>
-                    <a href={STORE_URL} target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href={STORE_URL} target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/v1788349790/8_py6eim.webp" alt="Iberia Discount Code" width={800} height={350} className="w-full h-full object-contain bg-[#f8f8f8]" fetchPriority="high" />
                     </a>
                   </div>
@@ -587,7 +587,7 @@ export default function IberiaCouponsContent() {
         {/* SEO Text Section */}
         <section className="py-24 bg-[#f5f5f5]">
           <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_380px] gap-20">
 
               {/* Main Content Area */}
               <div className="prose max-w-none text-justify">
@@ -1332,7 +1332,7 @@ export default function IberiaCouponsContent() {
 
                 {/* Accordion FAQs */}
                 <div className="faq-section mt-20 space-y-4">
-                  <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions About Iberia Discount Codes</h3>
+                  <h2 className="text-2xl font-black text-black mb-8">Frequently Asked Questions About Iberia Discount Codes</h2>
                   {[
                     { q: "Where can I find an Iberia discount code?", a: "You can check CouponsBit for available Iberia discount codes, promo codes, coupon offers, and flight deals before booking. Iberia also states that customers can learn about its latest promotional codes through its website, social media channels, newsletters, and Iberia Club promotions." },
                     { q: "What is an Iberia discount code?", a: "An Iberia discount code is a promotional code that can provide a discount on an eligible Iberia booking. The exact discount, eligible flights, booking dates, and conditions depend on the promotion." },

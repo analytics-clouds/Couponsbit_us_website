@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/nike-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/nike-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/nike-discount-code",
       "x-default": "https://www.couponsbit.us/stores/nike-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Grab a Nike Promo Code with 60% off Nike One Women’s High-Rise Leggings and 29% off Sportswear Women’s Track Shorts. Verified deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787050069/nike-logo_loaadj.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const nikeSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/nike-discount-code#brand", name: "Nike", url: "https://www.nike.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/nike-discount-code#webpage",

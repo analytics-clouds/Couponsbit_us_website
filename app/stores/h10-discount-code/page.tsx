@@ -58,6 +58,7 @@ export const metadata: Metadata = {
 const h10Schema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/h10-discount-code#brand", name: "H10 Hotels", url: "https://www.h10hotels.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/h10-discount-code#webpage",

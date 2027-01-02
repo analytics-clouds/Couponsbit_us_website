@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/harbor-freight-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/harbor-freight-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/harbor-freight-discount-code",
       "x-default": "https://www.couponsbit.us/stores/harbor-freight-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use a Harbor Freight Promo Code to get 33% off your purchase and the 12,000 lb. Winch for $399.99. Verified Harbor Freight Discount Code deals for Jan 2027. ",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787571687/harbor-frigth_m4sdhc.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const harborFreightSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/harbor-freight-discount-code#brand", name: "Harbor Freight", url: "https://www.harborfreight.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/harbor-freight-discount-code#webpage",

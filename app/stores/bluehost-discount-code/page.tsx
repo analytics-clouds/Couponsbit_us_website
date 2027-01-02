@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/bluehost-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/bluehost-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/bluehost-discount-code",
       "x-default": "https://www.couponsbit.us/stores/bluehost-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Get the latest Bluehost Discount Code and Bluehost Promo Code for January 2027. Save 69% OFF hosting plans or get WordPress Hosting from $1.99/month.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1781775924/bluehost-coupon-code_j8pvdt.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const bluehostSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/bluehost-discount-code#brand", name: "Bluehost", url: "https://www.bluehost.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/bluehost-discount-code#webpage",

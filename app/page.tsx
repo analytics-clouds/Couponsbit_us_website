@@ -7,9 +7,9 @@ const TITLE = "Promo Codes, Coupons & Discount Codes | Couponsbit";
 const DESCRIPTION =
   "Find promo codes, coupons and discount codes for popular US stores. Compare deals on fashion, electronics, travel, software and more, and save before checkout.";
 const OG_IMAGE = {
-  url: `${SITE_URL}/og-image.png`,
-  width: 1200,
-  height: 630,
+  url: `${SITE_URL}/logo.png`,
+  width: 1347,
+  height: 542,
   alt: "Couponsbit: promo codes and discount codes for US shoppers",
 };
 

@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/lovejurky-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/lovejurky-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/lovejurky-discount-code",
       "x-default": "https://www.couponsbit.us/stores/lovejurky-discount-code",
     },
   },
@@ -29,7 +28,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002073/lovejurky-logo_o9v01b.webp",
@@ -67,6 +66,7 @@ export const metadata: Metadata = {
 const loveJerkySchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/lovejurky-discount-code#brand", name: "LovesJerkyCo" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/lovejurky-discount-code#webpage",

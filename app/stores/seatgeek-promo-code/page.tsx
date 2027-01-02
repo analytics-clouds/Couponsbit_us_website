@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/seatgeek-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/seatgeek-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/seatgeek-promo-code",
       "x-default": "https://www.couponsbit.us/stores/seatgeek-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use SeatGeek Promo Code and SeatGeek Discount Code to get $20 off first orders and 10% off concert tickets. Verified Jan 2027 ticket deals.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788868873/seatgeek-logo_rhvjww.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const seatgeekSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/seatgeek-promo-code#brand", name: "SeatGeek", url: "https://seatgeek.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/seatgeek-promo-code#webpage",

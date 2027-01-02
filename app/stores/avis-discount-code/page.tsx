@@ -65,6 +65,7 @@ export const metadata: Metadata = {
 const avisSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/avis-discount-code#brand", name: "Avis", url: "https://www.avis.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/avis-discount-code#webpage",

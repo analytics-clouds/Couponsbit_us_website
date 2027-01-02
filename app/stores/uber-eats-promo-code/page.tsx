@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/uber-eats-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/uber-eats-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/uber-eats-promo-code",
       "x-default": "https://www.couponsbit.us/stores/uber-eats-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use an Uber Eats Promo Code to get up to 60% off orders over $15 and $10 off your first order. Verified Uber Eats Discount Code deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1786949027/uber-eats-logo_d4dwih.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const uberEatsSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/uber-eats-promo-code#brand", name: "Uber Eats", url: "https://www.ubereats.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/uber-eats-promo-code#webpage",

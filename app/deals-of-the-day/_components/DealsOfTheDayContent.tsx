@@ -393,7 +393,7 @@ export default function DealsOfTheDayContent() {
             <div className="space-y-6">
               {[
                 { q: "What are Deals of the Day on Couponsbit?", a: "Deals of the Day are our freshest handpicked coupons and offers updated every single day at midnight. Our team selects the absolute best deals from various stores so you always save the most." },
-                { q: "How often are Deals of the Day updated?", a: "Every deal on this page is refreshed daily at midnight IST. Bookmark this page and check it every morning for the freshest savings of the day." },
+                { q: "How often are Deals of the Day updated?", a: "Every deal on this page is refreshed daily at midnight PT. Bookmark this page and check it every morning for the freshest savings of the day." },
                 { q: "Do Deals of the Day expire?", a: "Yes! Deals of the Day are valid for 24 hours only. Make sure to grab them before they expire to maximize your dynamic shopping savings." },
                 { q: "Can I get cashback on Deals of the Day?", a: "Yes! Many of our daily deals include cashback offers. Look for the cashback tag on deal cards and activate them before making your purchase." }
               ].map((faq, i) => (

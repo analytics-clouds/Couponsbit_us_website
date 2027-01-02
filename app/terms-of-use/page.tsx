@@ -5,7 +5,6 @@ const PAGE_URL = "https://www.couponsbit.us/terms-of-use";
 const TITLE = "Terms of Use | Couponsbit";
 const DESCRIPTION =
   "Read the Couponsbit Terms of Use before using our coupon and deals website, including how our promo codes, discount codes and affiliate links work.";
-const OG_IMAGE = "https://www.couponsbit.us/og-image.png";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -22,14 +21,12 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Couponsbit Terms of Use" }],
   },
 
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: [OG_IMAGE],
     site: "@couponsbit",
   },
 

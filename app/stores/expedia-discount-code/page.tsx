@@ -78,6 +78,7 @@ export default function ExpediaPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
+      { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/expedia-discount-code#brand", name: "Expedia", url: "https://www.expedia.com" },
       {
         "@type": "WebPage",
         "@id": "https://www.couponsbit.us/stores/expedia-discount-code#webpage",

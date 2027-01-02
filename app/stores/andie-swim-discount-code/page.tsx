@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const andieSwimSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/andie-swim-discount-code#brand", name: "Andie Swim", url: "https://andieswim.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/andie-swim-discount-code#webpage",

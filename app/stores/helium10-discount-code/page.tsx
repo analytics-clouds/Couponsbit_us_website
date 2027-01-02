@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/helium10-discount-code",
       "en-CN": "https://www.couponsbit.us/stores/helium10-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/helium10-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/helium10-discount-code",
       "en-DE": "https://www.couponsbit.us/stores/helium10-discount-code",
       "x-default": "https://www.couponsbit.us/stores/helium10-discount-code",
@@ -65,6 +64,7 @@ export const metadata: Metadata = {
 const helium10Schema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/helium10-discount-code#brand", name: "Helium 10", url: "https://www.helium10.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/helium10-discount-code#webpage",

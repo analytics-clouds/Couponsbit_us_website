@@ -58,6 +58,7 @@ export const metadata: Metadata = {
 const sailySchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/saily-discount-code#brand", name: "Saily", url: "https://saily.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/saily-discount-code#webpage",

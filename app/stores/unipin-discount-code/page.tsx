@@ -61,6 +61,7 @@ export const metadata: Metadata = {
 const unipinSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/unipin-discount-code#brand", name: "UniPin", url: "https://www.unipin.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/unipin-discount-code#webpage",

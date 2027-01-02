@@ -61,6 +61,7 @@ export const metadata: Metadata = {
 const edibleArrangementsSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/edible-arrangements-coupon-code#brand", name: "Edible Arrangements", url: "https://www.ediblearrangements.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/edible-arrangements-coupon-code#webpage",

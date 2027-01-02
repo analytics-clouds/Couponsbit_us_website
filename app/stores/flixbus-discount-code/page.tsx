@@ -74,6 +74,7 @@ export default function FlixBusPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
+      { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/flixbus-discount-code#brand", name: "FlixBus", url: "https://www.flixbus.com.au" },
       {
         "@type": "WebPage",
         "@id": "https://www.couponsbit.us/stores/flixbus-discount-code#webpage",

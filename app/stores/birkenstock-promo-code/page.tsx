@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const birkenstockSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/birkenstock-promo-code#brand", name: "Birkenstock", url: "https://www.birkenstock.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/birkenstock-promo-code#webpage",

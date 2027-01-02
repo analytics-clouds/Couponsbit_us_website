@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/samsung-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/samsung-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/samsung-promo-code",
       "x-default": "https://www.couponsbit.us/stores/samsung-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Save with Samsung Promo Code and Samsung Discount Code. Get 60% off accessories and save $1,400 on OLED TVs. Verified Jan 2027 deals.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788868873/samsung-logo_o6jp7u.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const samsungSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/samsung-promo-code#brand", name: "Samsung", url: "https://www.samsung.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/samsung-promo-code#webpage",

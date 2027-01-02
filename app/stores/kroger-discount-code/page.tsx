@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/kroger-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/kroger-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/kroger-discount-code",
       "x-default": "https://www.couponsbit.us/stores/kroger-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use a Kroger promo code and Kroger coupon code to get $30 off first orders plus free delivery or save $15 on $75+ orders. Verified Jan 2027. Shop today.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787639269/kroger-logo_berwr1.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const krogerDigitalSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/kroger-discount-code#brand", name: "Kroger", url: "https://www.kroger.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/kroger-discount-code#webpage",

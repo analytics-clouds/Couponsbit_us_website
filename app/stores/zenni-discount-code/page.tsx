@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/zenni-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/zenni-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/zenni-discount-code",
       "x-default": "https://www.couponsbit.us/stores/zenni-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Save with Zenni Optical Promo Code deals featuring 75% off Blokz lenses and eyeglasses under $30. Get a verified Zenni Optical Discount Code Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788951742/zenni-logo_ktqkou.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const zenniSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/zenni-discount-code#brand", name: "Zenni Optical", url: "https://www.zennioptical.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/zenni-discount-code#webpage",

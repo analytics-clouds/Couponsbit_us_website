@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const ariatSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/ariat-promo-code#brand", name: "Ariat", url: "https://www.ariat.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/ariat-promo-code#webpage",

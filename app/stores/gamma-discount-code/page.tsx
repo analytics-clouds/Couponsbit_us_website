@@ -58,6 +58,7 @@ export const metadata: Metadata = {
 const gammaSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/gamma-discount-code#brand", name: "Gamma", url: "https://gamma.app" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/gamma-discount-code#webpage",

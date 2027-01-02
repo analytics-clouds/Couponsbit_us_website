@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/papajohns-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/papajohns-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/papajohns-promo-code",
       "x-default": "https://www.couponsbit.us/stores/papajohns-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use Papa Johns Promo Code and Papa Johns Discount Code to save 30% on orders and get pizzas from $9.99. Verified Jan 2027 pizza deals.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1788868873/papa-johns_zqsir3.webp",
@@ -62,6 +61,7 @@ export const metadata: Metadata = {
 const papajohnsSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/papajohns-promo-code#brand", name: "Papa Johns", url: "https://www.papajohns.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/papajohns-promo-code#webpage",

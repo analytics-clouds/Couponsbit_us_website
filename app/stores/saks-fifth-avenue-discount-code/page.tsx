@@ -63,6 +63,7 @@ export const metadata: Metadata = {
 const saksFifthAvenueSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/saks-fifth-avenue-discount-code#brand", name: "Saks Fifth Avenue", url: "https://www.saksfifthavenue.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/saks-fifth-avenue-discount-code#webpage",

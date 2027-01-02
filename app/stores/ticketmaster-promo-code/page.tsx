@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 const ticketmasterSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/ticketmaster-promo-code#brand", name: "Ticketmaster", url: "https://www.ticketmaster.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/ticketmaster-promo-code#webpage",

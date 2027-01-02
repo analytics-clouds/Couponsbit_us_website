@@ -58,6 +58,7 @@ export const metadata: Metadata = {
 const singaporeAirlinesSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/singapore-airlines-promo-code#brand", name: "Singapore Airlines", url: "https://www.singaporeair.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/singapore-airlines-promo-code#webpage",

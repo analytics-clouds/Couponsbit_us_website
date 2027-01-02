@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const waterdropSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/waterdropfilter-promo-code#brand", name: "Waterdrop", url: "https://www.waterdropfilter.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/waterdropfilter-promo-code#webpage",

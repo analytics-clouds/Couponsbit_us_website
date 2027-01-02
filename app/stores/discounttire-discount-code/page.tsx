@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/discounttire-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/discounttire-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/discounttire-discount-code",
       "x-default": "https://www.couponsbit.us/stores/discounttire-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use a Discount Tire Promo Code and Discount Tire Discount Code to save up to $130 or get $80 off a set of 4 tires. Verified Jan 2027. ",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1786002074/discounttie-logo_lcrloj.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const discountTireSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/discounttire-discount-code#brand", name: "Discount Tire", url: "https://www.discounttire.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/discounttire-discount-code#webpage",

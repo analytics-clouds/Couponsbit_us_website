@@ -58,6 +58,7 @@ export const metadata: Metadata = {
 const verizonSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/verizon-promo-code#brand", name: "Verizon", url: "https://www.verizon.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/verizon-promo-code#webpage",

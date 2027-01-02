@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/shein-coupon-code",
       "en-GB": "https://www.couponsbit.us/stores/shein-coupon-code",
-      "en-IN": "https://www.couponsbit.us/stores/shein-coupon-code",
       "x-default": "https://www.couponsbit.us/stores/shein-coupon-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use a SHEIN Promo Code to get up to 90% off the Local Warehouse Sale and the SXY Plus Size 3-Piece Floral Swim Set for $20.99. Verified SHEIN Discount Code deals for Jan 2027.  ",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1786949026/shein-logo_nukqfb.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const sheinSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/shein-coupon-code#brand", name: "SHEIN", url: "https://us.shein.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/shein-coupon-code#webpage",

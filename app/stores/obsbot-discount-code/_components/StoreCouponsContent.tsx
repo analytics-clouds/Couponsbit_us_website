@@ -233,7 +233,7 @@ export default function ObsbotCouponsContent() {
               {/* Left: Store Info */}
               <div className="lg:w-[45%]">
                 <div className="flex flex-col sm:flex-row items-start gap-6 mb-0 md:mb-8">
-                  <a href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015" target="_blank" rel="nofollow noopener noreferrer">
+                  <a href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015" target="_blank" rel="nofollow sponsored noopener noreferrer">
                     <div className="w-28 h-28 shrink-0 border-2 border-[#f0f0f0] rounded-2xl shadow-md flex items-center justify-center bg-white overflow-hidden">
                       <Image src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1782373659/obsbot-coupon-code_rs8fff.jpg" alt="Obsbot" width={112} height={112} sizes="112px" className="w-full h-full object-contain" fetchPriority="high" />
                     </div>
@@ -246,7 +246,7 @@ export default function ObsbotCouponsContent() {
                     <a
                       href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015"
                       target="_blank"
-                      rel="nofollow noopener noreferrer"
+                      rel="nofollow sponsored noopener noreferrer"
                       className="inline-flex items-center gap-1.5 mt-4 mb-2 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors"
                     >
                       Visit Store <ExternalLink className="w-3.5 h-3.5" />
@@ -263,21 +263,21 @@ export default function ObsbotCouponsContent() {
                 <div className="relative rounded-2xl overflow-hidden h-[250px] shadow-lg group">
                   {/* Slide 1 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 0 ? 1 : 0 }}>
-                    <a href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1782731749/obsbot-promo-code_kl2mr9.webp" alt="Obsbot Discount Code" width={800} height={350} className="w-full h-full object-cover" fetchPriority="high" />
                     </a>
                   </div>
 
                   {/* Slide 2 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 1 ? 1 : 0 }}>
-                    <a href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1782731749/obsbot-voucher-code_vkf9dh.webp" alt="Obsbot Promo Code" width={800} height={350} className="w-full h-full object-cover" loading="lazy" />
                     </a>
                   </div>
 
                   {/* Slide 3 */}
                   <div className="absolute inset-0 transition-opacity duration-500" style={{ opacity: activeSlide === 2 ? 1 : 0 }}>
-                    <a href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="block w-full h-full">
+                    <a href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" className="block w-full h-full">
                       <img src="https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1782731749/obsbot-discount-code_c0nxb3.webp" alt="Obsbot Voucher Code" width={800} height={350} className="w-full h-full object-cover" loading="lazy" />
                     </a>
                   </div>
@@ -416,7 +416,7 @@ export default function ObsbotCouponsContent() {
                             <a
                               href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015"
                               target="_blank"
-                              rel="nofollow noopener noreferrer"
+                              rel="nofollow sponsored noopener noreferrer"
                               aria-label={`Get Obsbot deal: ${coupon.title}`}
                               className="w-full bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block"
                             >
@@ -458,7 +458,7 @@ export default function ObsbotCouponsContent() {
                   <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
                     OBSBOT is an artificial intelligence camera brand founded in 2016 with a mission to transform the way people create and capture video content. The company specializes in AI-powered cameras and webcams that use smart tracking, gesture control, and automated framing technologies to simplify video production.
                   </p>
-                  <a href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
+                  <a href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
                     Visit Store <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
@@ -574,7 +574,7 @@ export default function ObsbotCouponsContent() {
 
         <section className="py-24 bg-[#f5f5f5]">
           <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_380px] gap-20">
 
               {/* Left: Text Content */}
               <div className="prose max-w-none text-justify">
@@ -740,7 +740,7 @@ export default function ObsbotCouponsContent() {
 
                 {/* FAQs Accordion */}
                 <div className="faq-section mt-20 space-y-4">
-                  <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h3>
+                  <h2 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h2>
                   {[
                     { q: "What is OBSBOT?", a: "OBSBOT is an AI camera company that develops intelligent webcams, tracking cameras, and video production tools for creators, businesses, and professionals." },
                     { q: "What is OBSBOT best known for?", a: "The brand is best known for its AI-powered tracking webcams and smart camera technology that automatically follows users during recording and streaming." },
@@ -798,7 +798,7 @@ export default function ObsbotCouponsContent() {
                           <p className="text-black font-black text-[11px] uppercase tracking-widest leading-none group-hover:text-[#056bfa] transition-colors">{deal.heading}</p>
                           <p className="text-gray-600 font-medium text-[12px] truncate leading-none mt-0.5 normal-case">{deal.sub}</p>
                         </div>
-                        <a href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015" target="_blank" rel="nofollow noopener noreferrer" aria-label={`Get OBSBOT deal: ${deal.heading}`} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
+                        <a href="https://obsbotamazonsellerus.pxf.io/c/6434050/3434711/46044?subId1=1015" target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label={`Get OBSBOT deal: ${deal.heading}`} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
                       </div>
                     ))}
                   </div>

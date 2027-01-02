@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/philips-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/philips-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/philips-discount-code",
       "x-default": "https://www.couponsbit.us/stores/philips-discount-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use a Philips promo code and Philips discount code to get up to 70% off dining lights and £120 off Sonicare DiamondClean 9900. Verified Jan 2027 offers. Save now.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1784881809/philips-logo_yuwckz.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const philipsSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/philips-discount-code#brand", name: "Philips", url: "https://www.philips.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/philips-discount-code#webpage",

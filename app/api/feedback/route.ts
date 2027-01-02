@@ -102,7 +102,7 @@ function adminNotificationHtml(data: {
     ["Feedback Category", data.category],
     ["Store / Brand", data.storeName || "—"],
     ["Platform", data.sourcePlatform || "Couponsbit Website"],
-    ["Submitted At", new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" }) + " IST"],
+    ["Submitted At", new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" }) + " PT"],
   ];
 
   return `<!DOCTYPE html>

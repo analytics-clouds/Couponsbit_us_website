@@ -68,6 +68,7 @@ export default function KinguinPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
+      { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/kinguin-discount-code#brand", name: "Kinguin", url: "https://www.kinguin.net" },
       {
         "@type": "WebPage",
         "@id": "https://www.couponsbit.us/stores/kinguin-discount-code#webpage",

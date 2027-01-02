@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/ultahost-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/ultahost-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/ultahost-discount-code",
       "x-default": "https://www.couponsbit.us/stores/ultahost-discount-code",
     },
   },
@@ -29,7 +28,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/f_auto,q_auto/v1784699425/ultahost-logo_zsnpu7.webp",
@@ -68,6 +67,7 @@ export const metadata: Metadata = {
 const ultahostSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/ultahost-discount-code#brand", name: "UltaHost", url: "https://ultahost.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/ultahost-discount-code#webpage",

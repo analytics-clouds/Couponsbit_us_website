@@ -115,7 +115,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
               <a
                 href={modalData.affiliateUrl}
                 target="_blank"
-                rel="nofollow noopener noreferrer"
+                rel="nofollow sponsored noopener noreferrer"
                 onClick={() => setModalData(prev => ({ ...prev, isOpen: false }))}
                 className="w-full py-3.5 bg-[#056bfa] hover:bg-[#005f91] text-white font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2"
               >
@@ -171,7 +171,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                   Looking for the latest FlixBus discount code? Save up to 50% on eligible bus tickets and use coupon code FLXAUGND to get an extra 20% off app bookings. Travel across Australia with affordable fares, including routes starting from $9.99, and enjoy comfortable coaches with modern amenities. Whether you're planning a weekend getaway, daily commute, or holiday trip, FlixBus offers verified discounts and budget-friendly travel options to help you save more throughout Jan 2027.
                 </p>
 
-                <a href="https://www.flixbus.com.au/" target="_blank" rel="nofollow noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: "#056bfa" }}>
+                <a href="https://www.flixbus.com.au/" target="_blank" rel="nofollow sponsored noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mb-2 text-white font-bold text-sm px-5 py-2.5 rounded-full shadow-sm transition-colors" style={{ backgroundColor: "#056bfa" }}>
                   Visit Store <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>
@@ -222,9 +222,9 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                                 Verified Deal
                               </span>
                             </div>
-                            <h2 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">
+                            <h3 className="text-[15px] sm:text-[22px] font-extrabold text-[#061b3a] leading-[22px] sm:leading-snug">
                               {coupon.title}
-                            </h2>
+                            </h3>
                             <p className="mt-2 sm:mt-3 text-gray-600 text-[13px] sm:text-sm leading-6">
                               {coupon.description}
                             </p>
@@ -264,7 +264,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                             <a
                               href={coupon.affiliateUrl}
                               target="_blank"
-                              rel="nofollow noopener noreferrer"
+                              rel="nofollow sponsored noopener noreferrer"
                               aria-label={`Get FlixBus deal: ${coupon.title}`}
                               className="w-full lg:w-auto bg-[#056bfa] hover:bg-[#005f91] text-white font-bold text-[18px] sm:text-lg px-6 sm:px-10 lg:px-6 py-3 sm:py-4 rounded-2xl shadow-md transition-all duration-300 text-center block lg:whitespace-nowrap"
                             >
@@ -326,7 +326,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                   <p className="text-gray-500 font-bold text-sm leading-relaxed mb-6 text-justify">
                     For Australians planning holidays, business trips, weekend escapes, or university travel, using a FlixBus voucher code can further reduce ticket prices and stretch every travel dollar.
                   </p>
-                  <a href="https://www.flixbus.com.au/" target="_blank" rel="nofollow noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
+                  <a href="https://www.flixbus.com.au/" target="_blank" rel="nofollow sponsored noopener noreferrer" className="text-[#056bfa] font-black text-sm flex items-center gap-1.5 hover:underline decoration-2">
                     Visit Store <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
@@ -445,7 +445,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
         {/* Section 7: SEO Text Section */}
         <section className="py-24 bg-[#f5f5f5]">
           <div className="container mx-auto px-4 max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-20">
+            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_380px] gap-20">
               {/* Left: Text Content */}
               <div className="prose max-w-none text-justify">
                 <h2 className="text-3xl font-black text-black mb-10 leading-tight italic">
@@ -759,7 +759,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
 
                 {/* FAQs Accordion */}
                 <div className="faq-section mt-20 space-y-4">
-                  <h3 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h3>
+                  <h2 className="text-2xl font-black text-black mb-8">Frequently Asked Questions</h2>
                   {[
                     { q: "Where can I find a FlixBus discount code?", a: "You can browse the latest FlixBus promotions on CouponsBit before making your booking." },
                     { q: "How do I apply a FlixBus voucher code?", a: "Simply enter the promotional code in the coupon or promo code field during checkout before completing your payment." },
@@ -819,7 +819,7 @@ export default function StoreCouponsContent({ relatedStores }: StoreCouponsConte
                           <p className="text-black font-black text-[11px] uppercase tracking-widest leading-none group-hover:text-[#056bfa] transition-colors">{deal.topLabel} {deal.mainValue} {deal.offText}</p>
                           <p className="text-gray-600 font-medium text-[12px] truncate leading-none mt-0.5 normal-case">{deal.description}</p>
                         </div>
-                        <a href={deal.affiliateUrl} target="_blank" rel="nofollow noopener noreferrer" aria-label={`Get FlixBus deal: ${deal.title}`} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
+                        <a href={deal.affiliateUrl} target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label={`Get FlixBus deal: ${deal.title}`} className="bg-[#e8f6f8] text-[#0451c4] px-3.5 py-2 rounded-xl text-[12px] font-black uppercase tracking-widest hover:bg-[#056bfa] hover:text-white transition-all active:scale-90">Get Deal</a>
                       </div>
                     ))}
                   </div>

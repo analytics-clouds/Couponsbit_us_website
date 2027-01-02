@@ -39,6 +39,7 @@ export const metadata: Metadata = {
 const jockeySchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/jockey-promo-code#brand", name: "Jockey", url: "https://www.jockey.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/jockey-promo-code#webpage",

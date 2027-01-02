@@ -59,6 +59,7 @@ export const metadata: Metadata = {
 const stubHubSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/stubhub-discount-code#brand", name: "StubHub", url: "https://www.stubhub.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/stubhub-discount-code#webpage",

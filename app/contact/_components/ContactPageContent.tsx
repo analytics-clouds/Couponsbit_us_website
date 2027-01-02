@@ -184,7 +184,7 @@ export default function ContactPageContent() {
           <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6">
             {[
               { icon: Mail, text: "support.couponsbit@gmail.com" },
-              { icon: Phone, text: "+91 83682 16673" },
+              { icon: Clock, text: "Mon–Sat, 9 AM–6 PM PT" },
             ].map((item, i) => (
               <motion.div 
                 key={i}
@@ -251,26 +251,26 @@ export default function ContactPageContent() {
               </Button>
             </motion.div>
 
-            {/* Card 2 — Phone */}
-            <motion.div 
+            {/* Card 2 — Support Hours */}
+            <motion.div
               whileHover={{ y: -6 }}
               className="bg-white border border-[#f0f0f0] rounded-[32px] p-10 text-center shadow-sm hover:shadow-xl hover:border-[#056bfa] transition-all duration-300 group"
             >
               <div className="w-20 h-20 bg-gradient-to-br from-[#056bfa] to-[#0451c4] rounded-full flex items-center justify-center mx-auto mb-6 shadow-lg group-hover:scale-110 transition-transform">
-                <Phone className="w-8 h-8 text-white" />
+                <Clock className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-xl font-black text-black mb-3">Call Us</h3>
+              <h3 className="text-xl font-black text-black mb-3">Support Hours</h3>
               <p className="text-gray-500 text-sm leading-relaxed mb-6">
-                Speak directly with our support team Monday to Saturday between 9AM and 6PM IST
+                Our support team answers emails and contact form messages Monday to Saturday between 9AM and 6PM Pacific Time
               </p>
-              <p className="text-[#056bfa] font-bold text-base">+91 83682 16673</p>
-              <p className="text-gray-500 text-sm mt-1">Mon–Sat, 9AM–6PM IST</p>
-              <Button 
+              <p className="text-[#056bfa] font-bold text-base">Mon–Sat, 9AM–6PM PT</p>
+              <p className="text-gray-500 text-sm mt-1">Pacific Time (San Jose, CA)</p>
+              <Button
                 variant="outline"
-                onClick={() => window.location.href = 'tel:+918368216673'}
+                onClick={scrollToForm}
                 className="mt-8 border-[#056bfa] text-[#056bfa] hover:bg-[#056bfa] hover:text-white rounded-full px-8 font-bold transition-all"
               >
-                Call Now
+                Send a Message
               </Button>
             </motion.div>
 
@@ -371,7 +371,7 @@ export default function ContactPageContent() {
                               <Phone className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#056bfa]" />
                               <input 
                                 type="tel"
-                                placeholder="+91 00000 00000"
+                                placeholder="(555) 123-4567"
                                 className="w-full h-14 pl-12 pr-4 bg-white border-2 border-[#e0e0e0] rounded-2xl text-sm font-medium focus:border-[#056bfa] outline-none focus:ring-4 focus:ring-[#056bfa]/10 transition-all"
                                 value={formData.phone}
                                 onChange={(e) => setFormData({...formData, phone: e.target.value})}

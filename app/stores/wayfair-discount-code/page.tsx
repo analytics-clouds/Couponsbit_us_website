@@ -15,7 +15,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/wayfair-discount-code",
       "en-GB": "https://www.couponsbit.us/stores/wayfair-discount-code",
-      "en-IN": "https://www.couponsbit.us/stores/wayfair-discount-code",
       "x-default": "https://www.couponsbit.us/stores/wayfair-discount-code",
     },
   },
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
       "Use a Wayfair promo code and Wayfair coupon code to save up to 80% on closeout items plus an extra 10% off for new subscribers. Verified Jan 2027. Shop now.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787124413/wayfair-logo_upnj98.webp",
@@ -61,6 +60,7 @@ export const metadata: Metadata = {
 const wayfairSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/wayfair-discount-code#brand", name: "Wayfair", url: "https://www.wayfair.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/wayfair-discount-code#webpage",

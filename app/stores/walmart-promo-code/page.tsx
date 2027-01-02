@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     languages: {
       "en-US": "https://www.couponsbit.us/stores/walmart-promo-code",
       "en-GB": "https://www.couponsbit.us/stores/walmart-promo-code",
-      "en-IN": "https://www.couponsbit.us/stores/walmart-promo-code",
       "x-default": "https://www.couponsbit.us/stores/walmart-promo-code",
     },
   },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       "Use a Walmart Promo Code to get up to 65% off Electronics and the Acer Nitro 27' Curved Gaming Monitor for $119. Verified Walmart Discount Code deals for Jan 2027.",
     siteName: "Couponsbit",
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_IN"],
+    alternateLocale: ["en_GB"],
     images: [
       {
         url: "https://res.cloudinary.com/couponsbit/image/upload/v1787037375/walamrt-logo_upfxvc.webp",
@@ -65,6 +64,7 @@ export const metadata: Metadata = {
 const walmartSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    { "@type": "Organization", "@id": "https://www.couponsbit.us/stores/walmart-promo-code#brand", name: "Walmart", url: "https://www.walmart.com" },
     {
       "@type": "WebPage",
       "@id": "https://www.couponsbit.us/stores/walmart-promo-code#webpage",
